@@ -1,0 +1,874 @@
+premises-unstated:
+  declare: |
+    (declare-sort Argument 0) ; arguments
+    (declare-sort Belief 0) ; beliefs and premises
+    (declare-sort Person 0) ; people
+    (declare-fun writer (Argument) Person) ; the writer of the argument
+    (declare-fun typical-ordinary (Argument) Bool) ; the argument is a typical argument in ordinary writing
+    (declare-fun premise-of (Belief Argument) Bool) ; the belief is a premise of the argument
+    (declare-fun states (Person Belief) Bool) ; the person states the belief or premise
+    (declare-fun relies-on (Argument Belief) Bool) ; the argument relies on the belief
+  steps:
+    - says: A typical argument in ordinary writing relies on beliefs that the writer does not state.
+      means: (forall ((a Argument)) (=> (typical-ordinary a) (exists ((b Belief)) (and (relies-on a b) (not (states (writer a) b))))))
+    - says: A belief on which an argument relies is a premise of the argument.
+      means: (forall ((a Argument) (b Belief)) (=> (relies-on a b) (premise-of b a)))
+    - says: A typical argument in ordinary writing has premises that the writer does not state.
+      means: (forall ((a Argument)) (=> (typical-ordinary a) (exists ((b Belief)) (and (premise-of b a) (not (states (writer a) b))))))
+which-premise:
+  declare: |
+    (declare-sort Argument 0) ; arguments
+    (declare-sort Premise 0) ; premises
+    (declare-sort Person 0) ; people
+    (declare-fun writer (Argument) Person) ; the writer of the argument
+    (declare-fun premise-of (Premise Argument) Bool) ; the premise is a premise of the argument
+    (declare-fun states (Person Premise) Bool) ; the person states the premise
+    (declare-fun certain-from-words (Premise Argument) Bool) ; the premise of the argument can be told with certainty from the words alone
+    (declare-fun interprets (Person Argument) Bool) ; the person interprets the argument
+  steps:
+    - says: A premise that the writer of an argument does not state cannot be told with certainty from the words alone.
+      means: (forall ((p Premise) (a Argument)) (=> (and (premise-of p a) (not (states (writer a) p))) (not (certain-from-words p a))))
+    - says: Whoever states a premise that cannot be told with certainty from the words alone interprets the argument.
+      means: (forall ((x Person) (p Premise) (a Argument)) (=> (and (premise-of p a) (not (certain-from-words p a)) (states x p)) (interprets x a)))
+    - says: Whoever states a premise that the writer of an argument does not state interprets the argument.
+      means: (forall ((x Person) (p Premise) (a Argument)) (=> (and (premise-of p a) (not (states (writer a) p)) (states x p)) (interprets x a)))
+which-premise > Two rules help to find the missing premise:
+  declare: |
+    (declare-sort Argument 0) ; arguments
+    (declare-sort Thing 0) ; things that may show or help something, a group of terms included
+    (declare-fun once-terms (Argument) Thing) ; the terms that occur only once in the argument
+    (declare-fun shows-needed-terms (Thing Argument) Bool) ; the thing shows which terms the missing premise of the argument has to contain
+    (declare-fun helps-find-premise (Thing Argument) Bool) ; the thing helps to find the missing premise of the argument
+  steps:
+    - says: The terms that occur only once in an argument show which terms the missing premise has to contain.
+      means: (forall ((a Argument)) (shows-needed-terms (once-terms a) a))
+    - says: Whatever shows which terms the missing premise has to contain helps to find the missing premise.
+      means: (forall ((x Thing) (a Argument)) (=> (shows-needed-terms x a) (helps-find-premise x a)))
+    - says: The terms that occur only once in an argument help to find the missing premise.
+      means: (forall ((a Argument)) (helps-find-premise (once-terms a) a))
+a-reading:
+  declare: |
+    (declare-sort Argument 0) ; arguments
+    (declare-sort Belief 0) ; beliefs and premises
+    (declare-sort Person 0) ; people
+    (declare-fun writer (Argument) Person) ; the writer of the argument
+    (declare-fun typical-ordinary (Argument) Bool) ; the argument is a typical argument in ordinary writing
+    (declare-fun premise-of (Belief Argument) Bool) ; the belief is a premise of the argument
+    (declare-fun states (Person Belief) Bool) ; the person states the belief or premise
+    (declare-fun makes-list (Person Argument) Bool) ; the person makes a list of premises for the argument
+    (declare-fun interprets (Person Argument) Bool) ; the person interprets the argument
+  steps:
+    - says: A typical argument in ordinary writing has premises that the writer does not state.
+      means: (forall ((a Argument)) (=> (typical-ordinary a) (exists ((b Belief)) (and (premise-of b a) (not (states (writer a) b))))))
+    - says: Whoever makes a list of premises for an argument states the premises that the writer does not state.
+      means: (forall ((x Person) (a Argument)) (=> (makes-list x a) (forall ((b Belief)) (=> (and (premise-of b a) (not (states (writer a) b))) (states x b)))))
+    - says: Whoever states a premise that the writer of an argument does not state interprets the argument.
+      means: (forall ((x Person) (b Belief) (a Argument)) (=> (and (premise-of b a) (not (states (writer a) b)) (states x b)) (interprets x a)))
+    - says: Whoever makes a list of premises for a typical argument in ordinary writing interprets the argument.
+      means: (forall ((x Person) (a Argument)) (=> (and (typical-ordinary a) (makes-list x a)) (interprets x a)))
+many-facts:
+  declare: |
+    (declare-sort Question 0) ; questions
+    (declare-sort Answer 0) ; answers and conclusions
+    (declare-fun typical-hard (Question) Bool) ; the question is a typical hard question
+    (declare-fun answer-to (Question) Answer) ; the answer to the question
+    (declare-fun probably-no-rule-case (Answer) Bool) ; the answer probably rests on no case under one general rule
+    (declare-fun rests-on-many-facts (Answer) Bool) ; the answer rests on many facts weighed together
+  steps:
+    - says: The answer to a typical hard question rests on many facts weighed together.
+      means: (forall ((q Question)) (=> (typical-hard q) (rests-on-many-facts (answer-to q))))
+    - says: An answer that rests on many facts weighed together probably rests on no case under one general rule.
+      means: (forall ((c Answer)) (=> (rests-on-many-facts c) (probably-no-rule-case c)))
+    - says: The answer to a typical hard question probably rests on no case under one general rule.
+      means: (forall ((q Question)) (=> (typical-hard q) (probably-no-rule-case (answer-to q))))
+misrepresentation:
+  declare: |
+    (declare-sort Question 0) ; questions
+    (declare-sort Answer 0) ; answers and conclusions
+    (declare-fun typical-hard (Question) Bool) ; the question is a typical hard question
+    (declare-fun answer-to (Question) Answer) ; the answer to the question
+    (declare-fun probably-no-rule-case (Answer) Bool) ; the answer probably rests on no case under one general rule
+    (declare-sort Text 0) ; arguments, syllogisms among them
+    (declare-fun argument (Text) Bool) ; it is an argument
+    (declare-fun syllogism (Text) Bool) ; it is a syllogism
+    (declare-fun conclusion (Text) Answer) ; its conclusion
+    (declare-fun presents-as-rule-case (Text Answer) Bool) ; it presents the answer as resting on a case under one general rule
+    (declare-fun risks-misrepresentation (Text) Bool) ; it risks misrepresentation
+  steps:
+    - says: The answer to a typical hard question probably rests on no case under one general rule.
+      means: (forall ((q Question)) (=> (typical-hard q) (probably-no-rule-case (answer-to q))))
+    - says: A syllogism presents its conclusion as resting on a case under one general rule.
+      means: (forall ((s Text)) (=> (syllogism s) (presents-as-rule-case s (conclusion s))))
+    - says: An argument that presents an answer as resting on a case under one general rule risks misrepresentation, if the answer probably rests on none.
+      means: (forall ((s Text) (c Answer)) (=> (and (argument s) (presents-as-rule-case s c) (probably-no-rule-case c)) (risks-misrepresentation s)))
+    - says: A syllogism whose conclusion is the answer to a typical hard question risks misrepresentation.
+      means: (forall ((s Text) (q Question)) (=> (and (syllogism s) (typical-hard q) (= (conclusion s) (answer-to q))) (risks-misrepresentation s)))
+  truths:
+    - says: A syllogism is an argument.
+      means: (forall ((s Text)) (=> (syllogism s) (argument s)))
+misrepresentation > Every justified conclusion has a rule behind it:
+  declare: |
+    (declare-sort Evidence 0) ; pieces of evidence
+    (declare-sort Conclusion 0) ; conclusions and rules
+    (declare-sort Case 0) ; cases
+    (declare-fun about-one-case (Conclusion) Bool) ; the conclusion is about one case
+    (declare-fun case-of (Conclusion) Case) ; the case that the conclusion is about
+    (declare-fun for-every-case (Conclusion) Conclusion) ; the conclusion about every case of the same kind
+    (declare-fun justifies (Evidence Conclusion) Bool) ; the evidence justifies the conclusion or rule
+    (declare-fun general-rule (Conclusion) Bool) ; it is a general rule
+    (declare-fun falls-under (Case Conclusion) Bool) ; the case falls under the rule
+  steps:
+    - says: Whatever evidence justifies a conclusion about one case justifies the conclusion about every case of the same kind.
+      means: (forall ((e Evidence) (c Conclusion)) (=> (and (about-one-case c) (justifies e c)) (justifies e (for-every-case c))))
+    - says: A conclusion about every case of the same kind is a general rule under which the one case falls.
+      means: (forall ((c Conclusion)) (=> (about-one-case c) (and (general-rule (for-every-case c)) (falls-under (case-of c) (for-every-case c)))))
+    - says: Whatever evidence justifies a conclusion about one case justifies a general rule under which the case falls.
+      means: (forall ((e Evidence) (c Conclusion)) (=> (and (about-one-case c) (justifies e c)) (exists ((r Conclusion)) (and (general-rule r) (falls-under (case-of c) r) (justifies e r)))))
+misrepresentation > A rule devised for the occasion:
+  declare: |
+    (declare-sort Rule 0) ; rules
+    (declare-sort Case 0) ; cases
+    (declare-sort Claim 0) ; conclusions
+    (declare-fun conclusion-about (Case) Claim) ; the conclusion about the case
+    (declare-fun general (Rule) Bool) ; the rule is general
+    (declare-fun devised-for (Rule Case) Bool) ; the rule is devised for the one case
+    (declare-fun easier-to-admit (Rule Claim) Bool) ; the rule is easier to admit than the conclusion
+    (declare-fun helps-prove (Rule Claim) Bool) ; the rule helps to prove the conclusion
+  steps:
+    - says: A general rule devised for one case is no easier to admit than the conclusion about the case.
+      means: (forall ((r Rule) (c Case)) (=> (and (general r) (devised-for r c)) (not (easier-to-admit r (conclusion-about c)))))
+    - says: A general rule helps to prove a conclusion only if the rule is easier to admit than the conclusion.
+      means: (forall ((r Rule) (k Claim)) (=> (and (general r) (helps-prove r k)) (easier-to-admit r k)))
+    - says: A general rule devised for one case does not help to prove the conclusion about the case.
+      means: (forall ((r Rule) (c Case)) (=> (and (general r) (devised-for r c)) (not (helps-prove r (conclusion-about c)))))
+one-right-form > The claim is open to doubt:
+  declare: |
+    (declare-sort Claim 0) ; claims
+    (declare-sort Item 0) ; things that a claim can depend on
+    (declare-sort Person 0) ; people
+    (declare-const one-form Claim) ; the claim that every sentence has one logical form
+    (declare-const general-line Item) ; a general line between putting a sentence into symbols and explaining its meaning
+    (declare-fun depends-on (Claim Item) Bool) ; the claim depends on the thing
+    (declare-fun has-shown-acceptable (Person Item) Bool) ; the person has so far shown that the thing is acceptable
+    (declare-fun open-to-doubt (Claim) Bool) ; the claim is open to doubt
+  steps:
+    - says: The claim that every sentence has one logical form depends on a general line between putting a sentence into symbols and explaining its meaning.
+      means: (depends-on one-form general-line)
+    - says: Nobody has yet shown that a general line between putting a sentence into symbols and explaining its meaning is acceptable.
+      means: (not (exists ((p Person)) (has-shown-acceptable p general-line)))
+    - says: A claim that depends on something that nobody has yet shown to be acceptable is open to doubt.
+      means: (forall ((c Claim) (x Item)) (=> (and (depends-on c x) (not (exists ((p Person)) (has-shown-acceptable p x)))) (open-to-doubt c)))
+    - says: The claim that every sentence has one logical form is open to doubt.
+      means: (open-to-doubt one-form)
+one-right-form > The form is chosen for a purpose:
+  declare: |
+    (declare-sort Sentence 0) ; sentences
+    (declare-fun use-settles-form (Sentence) Bool) ; the way people use the sentence settles which logical form it has
+    (declare-fun form-chosen-for-purpose (Sentence) Bool) ; the logical form of the sentence is chosen for a purpose
+  steps:
+    - says: The way in which people use a sentence does not settle which logical form the sentence has.
+      means: (forall ((s Sentence)) (not (use-settles-form s)))
+    - says: If the use of a sentence does not settle its logical form, the logical form is chosen for a purpose.
+      means: (forall ((s Sentence)) (=> (not (use-settles-form s)) (form-chosen-for-purpose s)))
+    - says: The logical form of a sentence is chosen for a purpose.
+      means: (forall ((s Sentence)) (form-chosen-for-purpose s))
+one-right-form > Some readings are preferable to others:
+  declare: |
+    (declare-sort Argument 0) ; arguments
+    (declare-sort Reading 0) ; readings
+    (declare-fun reading-of (Reading Argument) Bool) ; the reading is a reading of the argument
+    (declare-fun more-credible (Reading Reading Argument) Bool) ; the first reading makes the argument more credible than the second reading does
+    (declare-fun preferable-by-charity (Reading Reading) Bool) ; by the principle of charity the first reading is preferable to the second
+  steps:
+    - says: By the principle of charity, a reading that makes an argument more credible than another reading is preferable to the other reading.
+      means: (forall ((r Reading) (s Reading) (a Argument)) (=> (more-credible r s a) (preferable-by-charity r s)))
+    - says: Some readings of an argument make the argument more credible than other readings.
+      means: (exists ((a Argument) (r Reading) (s Reading)) (and (reading-of r a) (reading-of s a) (distinct r s) (more-credible r s a)))
+    - says: By the principle of charity, some readings of an argument are preferable to other readings.
+      means: (exists ((a Argument) (r Reading) (s Reading)) (and (reading-of r a) (reading-of s a) (distinct r s) (preferable-by-charity r s)))
+old-authors > Yes, if the author is told apart from the restatement:
+  declare: |
+    (declare-sort View 0) ; views
+    (declare-sort Restatement 0) ; restatements
+    (declare-fun old (View) Bool) ; the view is old
+    (declare-fun restates-today (Restatement View) Bool) ; the restatement restates the view in the terms of today
+    (declare-fun may-restate (View Restatement) Bool) ; the view may be restated by this restatement
+    (declare-fun presented-as-history (Restatement) Bool) ; the restatement is presented as history
+    (declare-fun openly-called-restatement (Restatement) Bool) ; the restatement is openly called a restatement
+  steps:
+    - says: An old view may be restated in the terms of today, unless the restatement is presented as history.
+      means: (forall ((v View) (r Restatement)) (=> (and (old v) (restates-today r v) (not (presented-as-history r))) (may-restate v r)))
+    - says: A restatement that is openly called a restatement is not presented as history.
+      means: (forall ((r Restatement)) (=> (openly-called-restatement r) (not (presented-as-history r))))
+    - says: An old view may be restated in the terms of today, if the restatement is openly called a restatement.
+      means: (forall ((v View) (r Restatement)) (=> (and (old v) (restates-today r v) (openly-called-restatement r)) (may-restate v r)))
+"old-authors > Yes: reasoning with old statements means restating them":
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Statements 0) ; bodies of statements
+    (declare-fun reader (Person) Bool) ; the person is a reader
+    (declare-fun of-old-philosopher (Statements) Bool) ; the statements are those of an old philosopher
+    (declare-fun old (Statements) Bool) ; the statements are old statements
+    (declare-fun reasons-with (Person Statements) Bool) ; the person reasons with the statements
+    (declare-fun says-what-follows (Person Statements) Bool) ; the person says what follows from the statements on present assumptions
+    (declare-fun restates-anew (Person Statements) Bool) ; the person restates the statements in new terms
+  steps:
+    - says: To reason with the statements of an old philosopher, a reader has to say what follows from them on present assumptions.
+      means: (forall ((p Person) (s Statements)) (=> (and (reader p) (of-old-philosopher s) (reasons-with p s)) (says-what-follows p s)))
+    - says: Whoever says what follows from old statements on present assumptions restates the statements in new terms.
+      means: (forall ((p Person) (s Statements)) (=> (and (old s) (says-what-follows p s)) (restates-anew p s)))
+    - says: To reason with the statements of an old philosopher, a reader has to restate the statements in new terms.
+      means: (forall ((p Person) (s Statements)) (=> (and (reader p) (of-old-philosopher s) (reasons-with p s)) (restates-anew p s)))
+  truths:
+    - says: The statements of an old philosopher are old statements.
+      means: (forall ((s Statements)) (=> (of-old-philosopher s) (old s)))
+"old-authors > No: only what the author would have accepted":
+  declare: |
+    (declare-sort Author 0) ; authors
+    (declare-sort Account 0) ; accounts
+    (declare-fun account-of-meaning (Account Author) Bool) ; it is an account of what the author meant
+    (declare-fun of-the-past (Author) Bool) ; the author is an author of the past
+    (declare-fun could-accept (Author Account) Bool) ; the author could at some time have been brought to accept the account
+    (declare-fun in-later-terms (Account Author) Bool) ; the account is in terms that did not yet exist for the author
+    (declare-fun wrong (Account) Bool) ; the account is wrong
+  steps:
+    - says: An account of what an author meant is wrong if the author could never have been brought to accept the account.
+      means: (forall ((c Account) (a Author)) (=> (and (account-of-meaning c a) (not (could-accept a c))) (wrong c)))
+    - says: An author of the past could never have been brought to accept an account in terms that did not yet exist.
+      means: (forall ((c Account) (a Author)) (=> (and (of-the-past a) (in-later-terms c a)) (not (could-accept a c))))
+    - says: An account of what an author of the past meant is wrong if given in terms that did not yet exist.
+      means: (forall ((c Account) (a Author)) (=> (and (of-the-past a) (account-of-meaning c a) (in-later-terms c a)) (wrong c)))
+same-word:
+  declare: |
+    (declare-sort Speaker 0) ; speakers
+    (declare-sort Word 0) ; words
+    (declare-sort Meaning 0) ; things that a word can mean
+    (declare-sort Dialogue 0) ; dialogues
+    (declare-const meno Speaker) ; Meno
+    (declare-const socrates Speaker) ; Socrates
+    (declare-const knowledge Word) ; the word knowledge
+    (declare-const store Meaning) ; a store of information
+    (declare-const justified-opinion Meaning) ; a true opinion that a person can justify
+    (declare-const the-dialogue Dialogue) ; the dialogue of Plato in which Meno speaks
+    (declare-fun of-plato (Dialogue) Bool) ; the dialogue is a dialogue of Plato
+    (declare-fun speaks-in (Speaker Dialogue) Bool) ; the speaker is a speaker in the dialogue
+    (declare-fun means-by (Speaker Word Meaning) Bool) ; by the word the speaker means the thing
+  steps:
+    - says: By “knowledge”, Meno, a speaker in a dialogue of Plato, means a store of information.
+      means: (and (of-plato the-dialogue) (speaks-in meno the-dialogue) (means-by meno knowledge store))
+    - says: By “knowledge”, Socrates, another speaker in the dialogue, means a true opinion that a person can justify.
+      means: (and (speaks-in socrates the-dialogue) (distinct socrates meno) (means-by socrates knowledge justified-opinion))
+    - says: A store of information is not the same as a true opinion that a person can justify.
+      means: (distinct store justified-opinion)
+    - says: The same word can mean different things when different speakers in a dialogue of Plato use it.
+      means: (exists ((w Word) (x Speaker) (y Speaker) (d Dialogue) (m Meaning) (n Meaning)) (and (of-plato d) (speaks-in x d) (speaks-in y d) (distinct x y) (means-by x w m) (means-by y w n) (distinct m n)))
+who-speaks:
+  declare: |
+    (declare-sort Speaker 0) ; speakers
+    (declare-sort Word 0) ; words
+    (declare-sort Meaning 0) ; things that a word can mean
+    (declare-sort Dialogue 0) ; dialogues
+    (declare-sort Statement 0) ; statements
+    (declare-sort Way 0) ; ways of taking a statement
+    (declare-fun of-plato (Dialogue) Bool) ; the dialogue is a dialogue of Plato
+    (declare-fun speaks-in (Speaker Dialogue) Bool) ; the speaker is a speaker in the dialogue
+    (declare-fun means-by (Speaker Word Meaning) Bool) ; by the word the speaker means the thing
+    (declare-fun without-speaker (Way) Bool) ; this way takes a statement without its speaker
+    (declare-const logic-way Way) ; the way in which formal logic takes a statement
+    (declare-fun can-be-misunderstood (Statement Way) Bool) ; the statement, taken in this way, can be misunderstood
+    (declare-fun in-plato-dialogue (Statement) Bool) ; the statement is in a dialogue of Plato
+  steps:
+    - says: The same word can mean different things when different speakers in a dialogue of Plato use it.
+      means: (exists ((w Word) (x Speaker) (y Speaker) (d Dialogue) (m Meaning) (n Meaning)) (and (of-plato d) (speaks-in x d) (speaks-in y d) (distinct x y) (means-by x w m) (means-by y w n) (distinct m n)))
+    - says: If the same word can mean different things when different speakers use it, a statement taken without its speaker can be misunderstood.
+      means: (=> (exists ((w Word) (x Speaker) (y Speaker) (m Meaning) (n Meaning)) (and (distinct x y) (means-by x w m) (means-by y w n) (distinct m n))) (forall ((s Statement) (v Way)) (=> (without-speaker v) (can-be-misunderstood s v))))
+    - says: Formal logic takes a statement without its speaker.
+      means: (without-speaker logic-way)
+    - says: A statement in a dialogue of Plato, taken as formal logic takes it, can be misunderstood.
+      means: (forall ((s Statement)) (=> (in-plato-dialogue s) (can-be-misunderstood s logic-way)))
+layers:
+  declare: |
+    (declare-sort Argument 0) ; arguments
+    (declare-sort Source 0) ; things from which an argument is understood
+    (declare-fun of-plato-dialogue (Argument) Bool) ; the argument is an argument of a dialogue of Plato
+    (declare-fun fully-understood-from (Argument Source) Bool) ; the argument is fully understood from the source
+    (declare-fun with-drama (Source Argument) Bool) ; the source gives the argument together with the drama of its dialogue
+    (declare-fun list-of-premises (Source Argument) Bool) ; the source is a list of premises that gives the argument
+  steps:
+    - says: The arguments of a dialogue of Plato are fully understood only together with the drama of the dialogue.
+      means: (forall ((a Argument) (s Source)) (=> (and (of-plato-dialogue a) (fully-understood-from a s)) (with-drama s a)))
+    - says: A list of premises gives the arguments without the drama.
+      means: (forall ((a Argument) (s Source)) (=> (list-of-premises s a) (not (with-drama s a))))
+    - says: From a list of premises, the arguments of a dialogue of Plato are not fully understood.
+      means: (forall ((a Argument) (s Source)) (=> (and (of-plato-dialogue a) (list-of-premises s a)) (not (fully-understood-from a s))))
+life-first:
+  declare: |
+    (declare-const plato-fruit-only-in-ordered-life Bool) ; for Plato, philosophical statements bear genuine fruit only in a well-ordered life
+    (declare-const probably-first-concern Bool) ; ways of living are probably Plato's first concern
+  steps:
+    - says: For Plato, philosophical statements bear genuine fruit only in a well-ordered life.
+      means: plato-fruit-only-in-ordered-life
+    - says: If, for Plato, philosophical statements bear genuine fruit only in a well-ordered life, ways of living are probably Plato’s first concern.
+      means: (=> plato-fruit-only-in-ordered-life probably-first-concern)
+    - says: Ways of living are probably Plato’s first concern.
+      means: probably-first-concern
+ways-of-living:
+  declare: |
+    (declare-sort Thing 0) ; things that can be a concern or be left out
+    (declare-sort PremiseList 0) ; lists of premises
+    (declare-const ways-of-living Thing) ; ways of living
+    (declare-fun probably-first-concern (Thing) Bool) ; the thing is probably Plato's first concern
+    (declare-fun leaves-out (PremiseList Thing) Bool) ; the list leaves out the thing
+  steps:
+    - says: Ways of living are probably Plato’s first concern.
+      means: (probably-first-concern ways-of-living)
+    - says: A list of premises leaves out ways of living.
+      means: (forall ((l PremiseList)) (leaves-out l ways-of-living))
+    - says: A list of premises leaves out something that is probably Plato’s first concern.
+      means: (forall ((l PremiseList)) (exists ((t Thing)) (and (leaves-out l t) (probably-first-concern t))))
+style:
+  declare: |
+    (declare-sort Text 0) ; texts
+    (declare-sort Person 0) ; people
+    (declare-sort Lesson 0) ; things that a style tells its readers
+    (declare-fun philosophical (Text) Bool) ; the text is philosophical
+    (declare-fun style-tells (Text Lesson) Bool) ; the style of the text tells its readers the thing
+    (declare-fun about-truth (Lesson) Bool) ; the thing is about truth
+    (declare-fun into-list (Person Text) Bool) ; the person turns the text into a list of premises
+    (declare-fun restyles (Person Text) Bool) ; the person puts the text into another style
+    (declare-fun can-be-lost (Lesson Person Text) Bool) ; the thing can be lost when the person changes the text
+  steps:
+    - says: The style of a philosophical text tells its readers something about truth.
+      means: (forall ((t Text)) (=> (philosophical t) (exists ((m Lesson)) (and (style-tells t m) (about-truth m)))))
+    - says: Whatever the style of a text tells its readers can be lost when the text is put into another style.
+      means: (forall ((t Text) (m Lesson) (x Person)) (=> (and (style-tells t m) (restyles x t)) (can-be-lost m x t)))
+    - says: Whoever turns a philosophical text into a list of premises puts the text into another style.
+      means: (forall ((x Person) (t Text)) (=> (and (philosophical t) (into-list x t)) (restyles x t)))
+    - says: When a philosophical text is turned into a list of premises, something that its style tells about truth can be lost.
+      means: (forall ((x Person) (t Text)) (=> (and (philosophical t) (into-list x t)) (exists ((m Lesson)) (and (style-tells t m) (about-truth m) (can-be-lost m x t)))))
+effects:
+  declare: |
+    (declare-sort Thing 0) ; things that can matter or be left out
+    (declare-sort Person 0) ; people
+    (declare-const readers-feel Thing) ; what readers feel while they read philosophy ("what readers feel")
+    (declare-fun matters-for-philosophy (Thing) Bool) ; the thing matters for doing philosophy
+    (declare-fun reading-only-search (Person) Bool) ; the person takes reading to be nothing but the search for a meaning
+    (declare-fun leaves-out (Person Thing) Bool) ; the person leaves out the thing
+  steps:
+    - says: What readers feel while they read philosophy matters for doing philosophy.
+      means: (matters-for-philosophy readers-feel)
+    - says: Whoever takes reading to be nothing but the search for a meaning leaves out what readers feel.
+      means: (forall ((x Person)) (=> (reading-only-search x) (leaves-out x readers-feel)))
+    - says: Whoever takes reading to be nothing but the search for a meaning leaves out something that matters for doing philosophy.
+      means: (forall ((x Person)) (=> (reading-only-search x) (exists ((t Thing)) (and (leaves-out x t) (matters-for-philosophy t)))))
+purposes:
+  declare: |
+    (declare-sort Argument 0) ; arguments
+    (declare-sort Situation 0) ; situations
+    (declare-sort Thing 0) ; things that can show or be lost
+    (declare-sort Text 0) ; lists and other things that can take an argument out of a situation
+    (declare-fun purpose (Argument) Thing) ; the purpose of the argument
+    (declare-fun situation (Argument) Situation) ; the situation in which somebody makes the argument
+    (declare-fun shows-in (Thing Situation) Bool) ; the thing shows in the situation
+    (declare-fun list-of-premises (Text Argument) Bool) ; the text is a list of premises for the argument
+    (declare-fun takes-out (Text Argument) Bool) ; the text takes the argument out of its situation
+    (declare-fun can-be-lost (Thing Text) Bool) ; the thing can be lost in the text
+  steps:
+    - says: The purpose of an argument shows in the situation in which somebody makes the argument.
+      means: (forall ((a Argument)) (shows-in (purpose a) (situation a)))
+    - says: A list of premises takes an argument out of the situation in which somebody makes the argument.
+      means: (forall ((l Text) (a Argument)) (=> (list-of-premises l a) (takes-out l a)))
+    - says: Whatever shows in a situation can be lost when an argument is taken out of the situation.
+      means: (forall ((x Thing) (a Argument) (l Text)) (=> (and (shows-in x (situation a)) (takes-out l a)) (can-be-lost x l)))
+    - says: The purpose of an argument can be lost in a list of premises.
+      means: (forall ((l Text) (a Argument)) (=> (list-of-premises l a) (can-be-lost (purpose a) l)))
+purposes > The situation can be written beside the list:
+  declare: |
+    (declare-sort Arguer 0) ; arguers
+    (declare-sort Thing 0) ; things that can be written or lost
+    (declare-sort Text 0) ; lists of premises
+    (declare-fun audience (Arguer) Thing) ; the audience of the arguer
+    (declare-fun aims (Arguer) Thing) ; the aims of the arguer
+    (declare-fun can-be-written-beside (Thing Text) Bool) ; the thing can be written beside the list
+    (declare-fun must-be-lost (Thing) Bool) ; the thing has to be lost
+  steps:
+    - says: The audience and the aims of an arguer can be written beside a list of premises.
+      means: (forall ((x Arguer) (l Text)) (and (can-be-written-beside (audience x) l) (can-be-written-beside (aims x) l)))
+    - says: Whatever can be written beside a list of premises does not have to be lost.
+      means: (forall ((t Thing) (l Text)) (=> (can-be-written-beside t l) (not (must-be-lost t))))
+    - says: The audience and the aims of an arguer do not have to be lost.
+      means: (forall ((x Arguer)) (and (not (must-be-lost (audience x))) (not (must-be-lost (aims x)))))
+"read-for-arguments > Yes: reasoning is the soul of a dialogue":
+  declare: |
+    (declare-sort Work 0) ; works
+    (declare-sort Part 0) ; parts of works
+    (declare-sort Person 0) ; people
+    (declare-fun plato-dialogue (Work) Bool) ; the work is a dialogue of Plato
+    (declare-fun most-important-part (Work) Part) ; the most important part of the work
+    (declare-fun reasoning (Work) Part) ; the reasoning of the work
+    (declare-fun reads (Person Work) Bool) ; the person reads the work
+    (declare-fun should-attend-most (Person Part) Bool) ; the person should attend most of all to the part
+  steps:
+    - says: The most important part of a dialogue of Plato is its reasoning.
+      means: (forall ((w Work)) (=> (plato-dialogue w) (= (most-important-part w) (reasoning w))))
+    - says: Whoever reads a work should attend most of all to its most important part.
+      means: (forall ((x Person) (w Work)) (=> (reads x w) (should-attend-most x (most-important-part w))))
+    - says: Whoever reads a dialogue of Plato should attend most of all to its reasoning.
+      means: (forall ((x Person) (w Work)) (=> (and (plato-dialogue w) (reads x w)) (should-attend-most x (reasoning w))))
+read-for-arguments > Yes, together with the drama:
+  declare: |
+    (declare-sort Thing 0) ; things
+    (declare-const drama-attention Thing) ; attention to the drama of a dialogue
+    (declare-const reasoning-attention Thing) ; attention to the reasoning
+    (declare-fun adds-to (Thing Thing) Bool) ; the first thing adds to the second
+    (declare-fun replaces (Thing Thing) Bool) ; the first thing replaces the second
+    (declare-fun complements (Thing Thing) Bool) ; the first thing complements the second
+  steps:
+    - says: Attention to the drama of a dialogue adds to attention to the reasoning without replacing it.
+      means: (and (adds-to drama-attention reasoning-attention) (not (replaces drama-attention reasoning-attention)))
+    - says: Whatever adds to something else without replacing it complements the other thing.
+      means: (forall ((x Thing) (y Thing)) (=> (and (distinct x y) (adds-to x y) (not (replaces x y))) (complements x y)))
+    - says: Attention to the drama of a dialogue complements attention to the reasoning.
+      means: (complements drama-attention reasoning-attention)
+  truths:
+    - says: Attention to the drama is something else than attention to the reasoning.
+      means: (distinct drama-attention reasoning-attention)
+without-rule:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-fun burned-child (Person) Bool) ; the person is a child once burned by a flame
+    (declare-fun keeps-away (Person) Bool) ; the person keeps away from a flame ("from the next flame")
+    (declare-fun remembers-pain (Person) Bool) ; the person remembers the pain
+    (declare-fun away-because-of-pain (Person) Bool) ; the remembered pain is why the person keeps away from the flame
+    (declare-fun draws-conclusion (Person) Bool) ; the person draws a conclusion
+    (declare-fun thought-of-rule (Person) Bool) ; the person has thought of a general rule about fire
+  steps:
+    - says: A child once burned by a flame keeps away from the next flame, because the child remembers the pain.
+      means: (forall ((c Person)) (=> (burned-child c) (and (keeps-away c) (remembers-pain c) (away-because-of-pain c))))
+    - says: Whoever keeps away from a flame because of a remembered pain draws a conclusion.
+      means: (forall ((x Person)) (=> (and (keeps-away x) (away-because-of-pain x)) (draws-conclusion x)))
+    - says: A child once burned by a flame has not thought of any general rule about fire.
+      means: (forall ((c Person)) (=> (burned-child c) (not (thought-of-rule c))))
+    - says: A child once burned by a flame draws a conclusion without having thought of any general rule about fire.
+      means: (forall ((c Person)) (=> (burned-child c) (and (draws-conclusion c) (not (thought-of-rule c)))))
+without-rule > A walk after a fever:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Claim 0) ; things that are concluded
+    (declare-const unsafe Claim) ; going out thinly dressed after a fever is unsafe
+    (declare-fun lady-hearing (Person) Bool) ; the person is a country lady who hears of a rainy wind
+    (declare-fun concludes-rightly (Person Claim) Bool) ; the person rightly concludes the thing
+    (declare-fun uses-syllogisms (Person) Bool) ; the person puts her thoughts into syllogisms
+  steps:
+    - says: A country lady who hears of a rainy wind rightly concludes that going out thinly dressed after a fever is unsafe.
+      means: (forall ((x Person)) (=> (lady-hearing x) (concludes-rightly x unsafe)))
+    - says: A country lady who hears of a rainy wind does not put her thoughts into syllogisms.
+      means: (forall ((x Person)) (=> (lady-hearing x) (not (uses-syllogisms x))))
+    - says: A country lady who hears of a rainy wind concludes rightly without putting her thoughts into syllogisms.
+      means: (forall ((x Person)) (=> (lady-hearing x) (and (exists ((k Claim)) (concludes-rightly x k)) (not (uses-syllogisms x)))))
+weighing:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Question 0) ; matters that are judged
+    (declare-fun only-probability (Question) Bool) ; on the matter only probability can be had
+    (declare-fun judges-well (Person Question) Bool) ; the person judges the matter well
+    (declare-fun weighs-all (Person Question) Bool) ; the person weighs all the reasons on both sides of the matter
+    (declare-fun only-follows-syllogism (Person Question) Bool) ; on the matter the person only follows a syllogism
+  steps:
+    - says: Where only probability can be had, whoever judges well weighs all the reasons on both sides.
+      means: (forall ((p Person) (q Question)) (=> (and (only-probability q) (judges-well p q)) (weighs-all p q)))
+    - says: Whoever only follows a syllogism does not weigh all the reasons on both sides.
+      means: (forall ((p Person) (q Question)) (=> (only-follows-syllogism p q) (not (weighs-all p q))))
+    - says: Where only probability can be had, whoever only follows a syllogism does not judge well.
+      means: (forall ((p Person) (q Question)) (=> (and (only-probability q) (only-follows-syllogism p q)) (not (judges-well p q))))
+doubt-moves:
+  declare: |
+    (declare-sort Argument 0) ; arguments
+    (declare-sort Step 0) ; steps of reasoning
+    (declare-sort Premise 0) ; premises
+    (declare-fun doubtful-step (Step) Bool) ; the step is doubtful
+    (declare-fun doubtful-premise (Premise) Bool) ; the premise is doubtful
+    (declare-fun made-strict (Step Premise Argument) Bool) ; the step in the argument is made strict by the added premise
+    (declare-fun premise-of (Premise Argument) Bool) ; the premise is a premise of the argument
+    (declare-fun leaves-open (Argument) Bool) ; the argument leaves its conclusion open to doubt
+  steps:
+    - says: Whenever a doubtful step is made strict by an added premise, the added premise is doubtful.
+      means: (forall ((s Step) (p Premise) (a Argument)) (=> (and (doubtful-step s) (made-strict s p a)) (doubtful-premise p)))
+    - says: Whenever a premise of an argument is doubtful, the argument leaves its conclusion open to doubt.
+      means: (forall ((p Premise) (a Argument)) (=> (and (premise-of p a) (doubtful-premise p)) (leaves-open a)))
+    - says: Whenever a doubtful step is made strict by an added premise, the argument leaves its conclusion open to doubt.
+      means: (forall ((s Step) (p Premise) (a Argument)) (=> (and (doubtful-step s) (made-strict s p a)) (leaves-open a)))
+  truths:
+    - says: A premise added to make a step of an argument strict is a premise of that argument.
+      means: (forall ((s Step) (p Premise) (a Argument)) (=> (made-strict s p a) (premise-of p a)))
+no-compulsion:
+  declare: |
+    (declare-sort Syllogism 0) ; syllogisms
+    (declare-sort Person 0) ; people
+    (declare-fun forces-conclusion (Syllogism Person) Bool) ; by its form alone the syllogism forces the person to accept its conclusion
+    (declare-fun forces-premises (Syllogism Person) Bool) ; the form of the syllogism forces the person to accept its premises
+  steps:
+    - says: By its form alone, a syllogism forces a person to accept its conclusion only if its form forces the person to accept its premises.
+      means: (forall ((s Syllogism) (p Person)) (=> (forces-conclusion s p) (forces-premises s p)))
+    - says: The form of a syllogism forces nobody to accept its premises.
+      means: (forall ((s Syllogism) (p Person)) (not (forces-premises s p)))
+    - says: By its form alone, a syllogism forces nobody to accept its conclusion.
+      means: (forall ((s Syllogism) (p Person)) (not (forces-conclusion s p)))
+"must-follow > In favour: the form brings assumptions into the open":
+  declare: |
+    (declare-sort Argument 0) ; arguments
+    (declare-sort Activity 0) ; things done with an argument
+    (declare-fun write-strictly (Argument) Activity) ; writing the argument so that its conclusion follows strictly
+    (declare-fun can-open-assumptions (Activity Argument) Bool) ; the activity can bring the assumptions of the argument into the open
+    (declare-fun can-help-judge (Activity Argument) Bool) ; the activity can help to judge the argument
+  steps:
+    - says: Writing an argument so that its conclusion follows strictly can bring its assumptions into the open.
+      means: (forall ((a Argument)) (can-open-assumptions (write-strictly a) a))
+    - says: Whatever can bring the assumptions of an argument into the open can help to judge the argument.
+      means: (forall ((x Activity) (a Argument)) (=> (can-open-assumptions x a) (can-help-judge x a)))
+    - says: Writing an argument so that its conclusion follows strictly can help to judge the argument.
+      means: (forall ((a Argument)) (can-help-judge (write-strictly a) a))
+"must-follow > Against: the form is too narrow":
+  declare: |
+    (declare-sort Theory 0) ; theories
+    (declare-sort Argument 0) ; arguments
+    (declare-const deductivism Theory) ; deductivism
+    (declare-fun everyday (Argument) Bool) ; the argument is an everyday argument
+    (declare-fun forces-too-narrow (Theory Argument) Bool) ; the theory forces the argument into a form that is too narrow for it
+    (declare-fun should-be-used (Theory Argument) Bool) ; the theory should be used for the argument
+  steps:
+    - says: Deductivism forces everyday arguments into a form that is too narrow for them.
+      means: (forall ((a Argument)) (=> (everyday a) (forces-too-narrow deductivism a)))
+    - says: No theory that forces arguments into a form that is too narrow for them should be used for the arguments.
+      means: (forall ((t Theory) (a Argument)) (=> (forces-too-narrow t a) (not (should-be-used t a))))
+    - says: Deductivism should not be used for everyday arguments.
+      means: (forall ((a Argument)) (=> (everyday a) (not (should-be-used deductivism a))))
+"must-follow > Against: everyday conclusions stay open to revision":
+  declare: |
+    (declare-sort Conclusion 0) ; conclusions
+    (declare-fun ordinary-everyday (Conclusion) Bool) ; the conclusion is an ordinary conclusion of everyday reasoning
+    (declare-fun can-fall-premises-standing (Conclusion) Bool) ; the conclusion can fall although its premises stand
+    (declare-fun follows-strictly (Conclusion) Bool) ; the conclusion follows strictly from its premises
+  steps:
+    - says: An ordinary conclusion of everyday reasoning can fall although its premises stand.
+      means: (forall ((c Conclusion)) (=> (ordinary-everyday c) (can-fall-premises-standing c)))
+    - says: A conclusion that follows strictly from its premises cannot fall although its premises stand.
+      means: (forall ((c Conclusion)) (=> (follows-strictly c) (not (can-fall-premises-standing c))))
+    - says: An ordinary conclusion of everyday reasoning does not follow strictly from its premises.
+      means: (forall ((c Conclusion)) (=> (ordinary-everyday c) (not (follows-strictly c))))
+shows-weak-point:
+  declare: |
+    (declare-sort Demonstration 0) ; proofs
+    (declare-sort Rule 0) ; general rules
+    (declare-sort Thing 0) ; cases and other things that can be thought of
+    (declare-sort Person 0) ; people
+    (declare-fun rule-behind (Demonstration) Rule) ; the general rule behind the proof
+    (declare-fun false-in (Rule Thing) Bool) ; the rule is false in the case
+    (declare-fun known (Thing) Bool) ; the case is known
+    (declare-fun refutes (Thing Demonstration) Bool) ; the thing refutes the proof ("is a refutation of the proof")
+    (declare-fun writes-out (Person Rule) Bool) ; the person writes out the rule
+    (declare-fun probably-thinks-of (Person Thing) Bool) ; the person probably thinks of the thing
+  steps:
+    - says: A case in which the general rule behind a proof is false refutes the proof.
+      means: (forall ((p Demonstration) (c Thing)) (=> (false-in (rule-behind p) c) (refutes c p)))
+    - says: Whoever writes out a general rule that is false in a known case probably thinks of the case.
+      means: (forall ((x Person) (r Rule) (c Thing)) (=> (and (writes-out x r) (false-in r c) (known c)) (probably-thinks-of x c)))
+    - says: If the general rule behind a proof is false in a known case, whoever writes out the rule probably thinks of a refutation.
+      means: (forall ((p Demonstration) (c Thing) (x Person)) (=> (and (false-in (rule-behind p) c) (known c) (writes-out x (rule-behind p))) (exists ((y Thing)) (and (refutes y p) (probably-thinks-of x y)))))
+shows-weak-point > Supplying what was left out:
+  declare: |
+    (declare-sort Argument 0) ; arguments
+    (declare-sort Thing 0) ; syllogisms and other things that state or show
+    (declare-fun syllogism (Thing) Bool) ; the thing is a syllogism
+    (declare-fun everyday (Argument) Bool) ; the argument is an everyday argument
+    (declare-fun states-left-out (Thing Argument) Bool) ; the thing states the proposition that the argument leaves out
+    (declare-fun shows-strength-or-error (Thing Argument) Bool) ; the thing shows the strength or the error of the argument
+  steps:
+    - says: A syllogism states the proposition that an everyday argument leaves out.
+      means: (forall ((a Argument)) (=> (everyday a) (exists ((x Thing)) (and (syllogism x) (states-left-out x a)))))
+    - says: Whatever states the proposition that an everyday argument leaves out shows the strength or the error of the argument.
+      means: (forall ((x Thing) (a Argument)) (=> (and (everyday a) (states-left-out x a)) (shows-strength-or-error x a)))
+    - says: A syllogism shows the strength or the error of an everyday argument.
+      means: (forall ((a Argument)) (=> (everyday a) (exists ((x Thing)) (and (syllogism x) (shows-strength-or-error x a)))))
+shows-weak-point > Breaking an argument into parts:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Argument 0) ; arguments
+    (declare-fun takes-apart (Person Argument) Bool) ; the person takes the argument apart
+    (declare-fun writes-out (Person Argument) Bool) ; the person writes the argument out as premises and a conclusion
+    (declare-fun uses-only-known-way (Person) Bool) ; the person uses the only known way to test a conclusion said to rest on reasons
+  steps:
+    - says: Whoever takes an argument apart uses the only known way to test a conclusion said to rest on reasons.
+      means: (forall ((p Person) (a Argument)) (=> (takes-apart p a) (uses-only-known-way p)))
+    - says: Whoever writes an argument out as premises and a conclusion takes the argument apart.
+      means: (forall ((p Person) (a Argument)) (=> (writes-out p a) (takes-apart p a)))
+    - says: Whoever writes an argument out as premises and a conclusion uses the only known way to test a conclusion said to rest on reasons.
+      means: (forall ((p Person) (a Argument)) (=> (writes-out p a) (uses-only-known-way p)))
+own-judgment:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Argument 0) ; arguments
+    (declare-fun reader (Person) Bool) ; the person is a reader
+    (declare-fun typical-philosophical (Argument) Bool) ; the argument is a typical philosophical argument
+    (declare-fun author (Argument) Person) ; the author of the argument
+    (declare-fun can-judge (Person Argument) Bool) ; the person can judge the argument by his or her own understanding
+    (declare-fun has-to-trust (Person Person) Bool) ; the first person has to trust the second
+  steps:
+    - says: Readers can judge a typical philosophical argument by their own understanding.
+      means: (forall ((r Person) (a Argument)) (=> (and (reader r) (typical-philosophical a)) (can-judge r a)))
+    - says: Whoever can judge an argument by his or her own understanding does not have to trust the author of the argument.
+      means: (forall ((x Person) (a Argument)) (=> (can-judge x a) (not (has-to-trust x (author a)))))
+    - says: Readers do not have to trust the author of a typical philosophical argument.
+      means: (forall ((r Person) (a Argument)) (=> (and (reader r) (typical-philosophical a)) (not (has-to-trust r (author a)))))
+seminar:
+  declare: |
+    (declare-sort Group 0) ; groups of people
+    (declare-const seminar-group Group) ; the one of the two groups that had the seminar
+    (declare-const other-group Group) ; the other of the two groups
+    (declare-fun reliably-different (Group Group) Bool) ; the reasoning of the two groups was reliably different before the seminar
+    (declare-fun had-seminar (Group) Bool) ; the group took the seminar
+    (declare-fun improved-more (Group Group) Bool) ; the reasoning of the first group improved more than that of the second
+    (declare-fun probably-due-to-seminar (Group Group) Bool) ; the greater improvement of the first group over the second is probably due to the seminar
+  steps:
+    - says: Before the seminar, the reasoning of the two groups was not reliably different.
+      means: (not (reliably-different seminar-group other-group))
+    - says: Only one of the two groups took the seminar, and the reasoning of the group with the seminar improved more.
+      means: (and (had-seminar seminar-group) (not (had-seminar other-group)) (improved-more seminar-group other-group))
+    - says: If two groups were not reliably different and the one with a seminar improved more, the improvement is probably due to the seminar.
+      means: (forall ((g Group) (h Group)) (=> (and (not (reliably-different g h)) (had-seminar g) (not (had-seminar h)) (improved-more g h)) (probably-due-to-seminar g h)))
+    - says: The greater improvement is probably due to the seminar.
+      means: (probably-due-to-seminar seminar-group other-group)
+seminar > The study cannot tell:
+  declare: |
+    (declare-sort Study 0) ; studies
+    (declare-sort Group 0) ; groups of people
+    (declare-const the-study Study) ; the study
+    (declare-fun comparison-without-maps (Group Study) Bool) ; the group is a comparison group of the study that trained as intensively without maps
+    (declare-fun can-tell-added (Study) Bool) ; the study can tell what the maps added to the training
+  steps:
+    - says: The study had no comparison group that trained as intensively without maps.
+      means: (not (exists ((g Group)) (comparison-without-maps g the-study)))
+    - says: A study without a comparison group that trained as intensively without maps cannot tell what the maps added to the training.
+      means: (forall ((s Study)) (=> (not (exists ((g Group)) (comparison-without-maps g s))) (not (can-tell-added s))))
+    - says: The study cannot tell what the maps added to the training.
+      means: (not (can-tell-added the-study))
+does-it-train > Yes, more than other courses do:
+  declare: |
+    (declare-sort Course 0) ; courses
+    (declare-fun mapping-course (Course) Bool) ; the course has intensive practice in mapping arguments
+    (declare-fun standard-course (Course) Bool) ; the course is a standard course in critical thinking
+    (declare-fun gain (Course) Int) ; by how much the course improves critical thinking, in hundredths of a standard deviation
+  steps:
+    - says: Courses with intensive practice in mapping arguments improve critical thinking by about 0.8 of a standard deviation.
+      means: (forall ((c Course)) (=> (mapping-course c) (and (>= (gain c) 75) (< (gain c) 85))))
+    - says: Standard courses in critical thinking improve critical thinking by less than 0.4 of a standard deviation.
+      means: (forall ((c Course)) (=> (standard-course c) (< (gain c) 40)))
+    - says: Courses with intensive practice in mapping arguments improve critical thinking more than standard courses in critical thinking.
+      means: (forall ((c Course) (d Course)) (=> (and (mapping-course c) (standard-course d)) (> (gain c) (gain d))))
+"does-it-train > No: logicians make the same mistakes":
+  declare: |
+    (declare-const apparently-logicians-err-as-often Bool) ; formal logicians apparently make formal mistakes as often as other people
+    (declare-const apparently-training-no-gain Bool) ; training in formal logic apparently does not make thinking more accurate
+  steps:
+    - says: Formal logicians apparently make formal mistakes as often as other people.
+      means: apparently-logicians-err-as-often
+    - says: If formal logicians apparently make formal mistakes as often as other people, training in formal logic apparently does not make thinking more accurate.
+      means: (=> apparently-logicians-err-as-often apparently-training-no-gain)
+    - says: Training in formal logic apparently does not make thinking more accurate.
+      means: apparently-training-no-gain
+narrow-claims:
+  declare: |
+    (declare-sort Theory 0) ; theories
+    (declare-fun tested-adversarially (Theory) Bool) ; the theory is tested by the Adversary Method
+    (declare-fun claims-set-apart (Theory) Bool) ; the claims of the theory are set apart from one another
+    (declare-fun repaired-piecemeal (Theory) Bool) ; the defenders of the theory repair it piecemeal
+    (declare-fun thought-through-again (Theory) Bool) ; the defenders of the theory think it through again
+  steps:
+    - says: When a theory is tested by the Adversary Method, the claims of the theory are set apart from one another.
+      means: (forall ((h Theory)) (=> (tested-adversarially h) (claims-set-apart h)))
+    - says: When the claims of a theory are set apart from one another, its defenders repair the theory piecemeal instead of thinking it through again.
+      means: (forall ((h Theory)) (=> (claims-set-apart h) (and (repaired-piecemeal h) (not (thought-through-again h)))))
+    - says: When a theory is tested by the Adversary Method, its defenders repair the theory piecemeal instead of thinking it through again.
+      means: (forall ((h Theory)) (=> (tested-adversarially h) (and (repaired-piecemeal h) (not (thought-through-again h)))))
+narrow-claims > Refutation can improve a view:
+  declare: |
+    (declare-sort Thing 0) ; things that may attack, show or help, refutations included
+    (declare-sort View 0) ; views
+    (declare-fun refutation (Thing) Bool) ; the thing is a refutation
+    (declare-fun attacks (Thing View) Bool) ; the thing attacks the view
+    (declare-fun shows-inadequacy (Thing View) Bool) ; the thing shows what is inadequate in the view
+    (declare-fun helps-improve (Thing View) Bool) ; the thing helps to improve the view
+  steps:
+    - says: A refutation shows what is inadequate in the attacked view.
+      means: (forall ((r Thing) (v View)) (=> (and (refutation r) (attacks r v)) (shows-inadequacy r v)))
+    - says: Whatever shows what is inadequate in an attacked view helps to improve the view.
+      means: (forall ((x Thing) (v View)) (=> (and (exists ((y Thing)) (attacks y v)) (shows-inadequacy x v)) (helps-improve x v)))
+    - says: A refutation helps to improve the attacked view.
+      means: (forall ((r Thing) (v View)) (=> (and (refutation r) (attacks r v)) (helps-improve r v)))
+not-adversaries:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-fun argues (Person) Bool) ; the person argues
+    (declare-fun for-shared-goal (Person) Bool) ; the person argues for the sake of a shared goal
+    (declare-fun must-be-opponent (Person) Bool) ; the person needs to be an opponent
+  steps:
+    - says: People who argue for the sake of a shared goal need not be opponents.
+      means: (forall ((p Person)) (=> (and (argues p) (for-shared-goal p)) (not (must-be-opponent p))))
+    - says: Some people argue for the sake of a shared goal.
+      means: (exists ((p Person)) (and (argues p) (for-shared-goal p)))
+    - says: Some people who argue need not be opponents.
+      means: (exists ((p Person)) (and (argues p) (not (must-be-opponent p))))
+misstated:
+  declare: |
+    (declare-sort Group 0) ; groups of people
+    (declare-sort Kind 0) ; kinds of speaker
+    (declare-const participants Group) ; the participants in the experiment
+    (declare-const similar-people Group) ; people like the participants
+    (declare-const misrepresenting Kind) ; the kind of speaker who misrepresents an opponent
+    (declare-const not-misrepresenting Kind) ; the kind of speaker who does not misrepresent an opponent
+    (declare-fun trusted-less (Group Kind Kind) Bool) ; the group trusted the first kind less than the second
+    (declare-fun probably-trusts-less (Group Kind Kind) Bool) ; the group probably trusts the first kind less than the second
+  steps:
+    - says: Participants in an experiment trusted the kind of speaker who misrepresents an opponent less than the kind who does not.
+      means: (trusted-less participants misrepresenting not-misrepresenting)
+    - says: If the participants trusted one kind of speaker less than another, people like the participants probably trust the one kind less as well.
+      means: (forall ((a Kind) (b Kind)) (=> (trusted-less participants a b) (probably-trusts-less similar-people a b)))
+    - says: People like the participants probably trust the kind of speaker who misrepresents an opponent less than the kind who does not.
+      means: (probably-trusts-less similar-people misrepresenting not-misrepresenting)
+"fight > Yes: logic hides whom it favours":
+  declare: |
+    (declare-sort Thing 0) ; things
+    (declare-fun logical-model (Thing) Bool) ; the thing is a logical model
+    (declare-fun puts-some-first (Thing) Bool) ; the thing puts the interests of some people before the interests of others
+    (declare-fun claims-for-everybody (Thing) Bool) ; the thing claims to hold for everybody
+    (declare-fun hides-whom-it-favours (Thing) Bool) ; the thing hides whom it favours
+  steps:
+    - says: Logical models put the interests of some people before the interests of others, and claim to hold for everybody.
+      means: (forall ((x Thing)) (=> (logical-model x) (and (puts-some-first x) (claims-for-everybody x))))
+    - says: Whatever puts the interests of some people before the interests of others, and claims to hold for everybody, hides whom it favours.
+      means: (forall ((x Thing)) (=> (and (puts-some-first x) (claims-for-everybody x)) (hides-whom-it-favours x)))
+    - says: Logical models hide whom they favour.
+      means: (forall ((x Thing)) (=> (logical-model x) (hides-whom-it-favours x)))
+fight > Only where logic is taken for the only way:
+  declare: |
+    (declare-sort Thing 0) ; things that people can see in some way
+    (declare-sort Trouble 0) ; troubles
+    (declare-const logic Thing) ; logic
+    (declare-fun trouble-with (Thing) Trouble) ; the trouble with the thing
+    (declare-fun only-from-how-seen (Trouble Thing) Bool) ; the trouble comes only from how some people see the thing
+    (declare-fun seen-as-only-way (Thing) Bool) ; some people see the thing as the only way to truth and reason
+    (declare-fun lies-in (Trouble Thing) Bool) ; the trouble lies in the thing itself
+  steps:
+    - says: "The trouble with logic comes only from how some people see logic: as the only way to truth and reason."
+      means: (and (only-from-how-seen (trouble-with logic) logic) (seen-as-only-way logic))
+    - says: Trouble that comes only from how some people see a thing does not lie in the thing itself.
+      means: (forall ((t Trouble) (x Thing)) (=> (only-from-how-seen t x) (not (lies-in t x))))
+    - says: The trouble with logic does not lie in logic itself.
+      means: (not (lies-in (trouble-with logic) logic))
+"fight > No: stated reasons help people to respect each other":
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-fun argue-together (Person) Bool) ; the person argues with others
+    (declare-fun states-reasons (Person) Bool) ; the person states reasons for their views
+    (declare-fun can-learn (Person) Bool) ; the person can learn from disagreement
+    (declare-fun can-respect (Person) Bool) ; the person can respect the differences between them and the others
+  steps:
+    - says: People who argue with one another state reasons for their views.
+      means: (forall ((p Person)) (=> (argue-together p) (states-reasons p)))
+    - says: People who state reasons for their views can learn from disagreement and respect one another’s differences.
+      means: (forall ((p Person)) (=> (states-reasons p) (and (can-learn p) (can-respect p))))
+    - says: People who argue with one another can learn from disagreement and respect one another’s differences.
+      means: (forall ((p Person)) (=> (argue-together p) (and (can-learn p) (can-respect p))))
+"fight > No: a map can be made together":
+  declare: |
+    (declare-sort Act 0) ; things that students can do
+    (declare-const map-together Act) ; drawing one map of the arguments together
+    (declare-fun can-do-in-debate (Act) Bool) ; in a debate, students can do it together
+    (declare-fun can-help-stop-competing (Act) Bool) ; it can help students to stop competing with one another
+  steps:
+    - says: In a debate, students can draw one map of the arguments together.
+      means: (can-do-in-debate map-together)
+    - says: Drawing one map of the arguments together can help students to stop competing with one another.
+      means: (can-help-stop-competing map-together)
+    - says: In a debate, students can do something together that can help them to stop competing with one another.
+      means: (exists ((x Act)) (and (can-do-in-debate x) (can-help-stop-competing x)))
+program-recasts:
+  declare: |
+    (declare-sort Program 0) ; programs
+    (declare-sort Argument 0) ; arguments
+    (declare-const earlier Program) ; the earlier program
+    (declare-fun inductive (Argument) Bool) ; the argument is inductive
+    (declare-fun given-to (Argument Program) Bool) ; the argument was given to the program
+    (declare-fun treats-deductive (Program Argument) Bool) ; the program treated the argument as a deductive argument
+    (declare-fun distorts (Program Argument) Bool) ; the program distorted the argument
+    (declare-fun share-deductive (Program) Int) ; thousandths of the inductive arguments given to the program that it treated as deductive
+    (declare-fun share-distorted (Program) Int) ; thousandths of the inductive arguments given to the program that it distorted
+  steps:
+    - says: An earlier program treated 80.6% of the inductive arguments given to it as deductive arguments.
+      means: (= (share-deductive earlier) 806)
+    - says: An inductive argument that is treated as a deductive argument is distorted.
+      means: (forall ((p Program) (a Argument)) (=> (and (inductive a) (treats-deductive p a)) (distorts p a)))
+    - says: The earlier program distorted at least 80.6% of the inductive arguments given to it.
+      means: (>= (share-distorted earlier) 806)
+  truths:
+    - says: If a program distorted every inductive argument given to it that it treated as deductive, the share it distorted is at least the share it treated as deductive.
+      means: (forall ((p Program)) (=> (forall ((a Argument)) (=> (and (given-to a p) (inductive a) (treats-deductive p a)) (distorts p a))) (>= (share-distorted p) (share-deductive p))))
+untested:
+  declare: |
+    (declare-sort Program 0) ; programs
+    (declare-sort Tests 0) ; bodies of tests
+    (declare-const first-program Program) ; one of the two programs
+    (declare-const second-program Program) ; the other of the two programs
+    (declare-fun tests-of (Program) Tests) ; the tests of the program, those it was tested with
+    (declare-fun mostly-short-texts (Tests) Bool) ; the tests are on mostly short texts, such as arguments from textbooks and debates
+    (declare-fun on-whole-classic (Tests) Bool) ; the tests are on some whole classic work of philosophy
+    (declare-fun show-faithfulness (Tests Program) Bool) ; the tests show how faithfully the program writes out a whole classic work of philosophy
+  steps:
+    - says: The two programs were tested on mostly short texts, such as arguments from textbooks and debates, and on no whole classic work of philosophy.
+      means: (and (distinct first-program second-program) (mostly-short-texts (tests-of first-program)) (mostly-short-texts (tests-of second-program)) (not (on-whole-classic (tests-of first-program))) (not (on-whole-classic (tests-of second-program))))
+    - says: Tests on no whole classic work of philosophy do not show how faithfully a program writes out a whole classic work of philosophy.
+      means: (forall ((ts Tests) (p Program)) (=> (not (on-whole-classic ts)) (not (show-faithfulness ts p))))
+    - says: The tests of the two programs do not show how faithfully they write out a whole classic work of philosophy.
+      means: (and (not (show-faithfulness (tests-of first-program) first-program)) (not (show-faithfulness (tests-of second-program) second-program)))
+program-faithful > More faithfully, if it is taught several kinds of argument:
+  declare: |
+    (declare-sort Program 0) ; programs
+    (declare-const earlier Program) ; the earlier program
+    (declare-const newer Program) ; the newer program
+    (declare-fun taught-several-kinds (Program) Bool) ; the program was taught several kinds of argument
+    (declare-fun share-as-deductive (Program) Int) ; the share of the inductive arguments that the program treated as deductive, in tenths of a percent
+  steps:
+    - says: The earlier program treated 80.6% of the inductive arguments as deductive arguments.
+      means: (= (share-as-deductive earlier) 806)
+    - says: The newer program, which was taught several kinds of argument, treated 8.3% of the inductive arguments as deductive arguments.
+      means: (and (taught-several-kinds newer) (= (share-as-deductive newer) 83))
+    - says: The newer program treated a smaller share of the inductive arguments as deductive arguments than the earlier program.
+      means: (< (share-as-deductive newer) (share-as-deductive earlier))
+program-faithful > Yes, for short arguments from a textbook:
+  declare: |
+    (declare-sort Judges 0) ; groups of judges
+    (declare-sort Maps 0) ; sets of maps
+    (declare-const two-judges Judges) ; the two judges
+    (declare-const program-maps Maps) ; the program's maps of 42 short arguments
+    (declare-fun score (Judges Maps) Int) ; the points out of 3, in hundredths, that the judges give the maps for adding nothing unsupported by the text
+    (declare-fun find-almost-nothing (Judges Maps) Bool) ; the judges find almost nothing unsupported in the maps
+  steps:
+    - says: Two judges gave the program’s maps of 42 short arguments 2.92 of 3 points for adding nothing unsupported by the text.
+      means: (= (score two-judges program-maps) 292)
+    - says: If judges give maps 2.92 of 3 points for adding nothing unsupported by the text, the judges find almost nothing unsupported in the maps.
+      means: (forall ((j Judges) (m Maps)) (=> (= (score j m) 292) (find-almost-nothing j m)))
+    - says: The two judges found almost nothing unsupported in the program’s maps of 42 short arguments.
+      means: (find-almost-nothing two-judges program-maps)
+program-faithful > Not without people:
+  declare: |
+    (declare-sort Task 0) ; tasks
+    (declare-const ordinary-arguing Task) ; arguing in ordinary language
+    (declare-fun seems-to-need-missing (Task) Bool) ; the task seems to require abilities that language models do not yet have
+    (declare-fun should-not-be-fully-left (Task) Bool) ; the task should not be fully left to language models
+  steps:
+    - says: Arguing in ordinary language seems to require abilities that language models do not yet have.
+      means: (seems-to-need-missing ordinary-arguing)
+    - says: Whatever seems to require abilities that language models do not yet have should not be fully left to language models.
+      means: (forall ((t Task)) (=> (seems-to-need-missing t) (should-not-be-fully-left t)))
+    - says: Arguing in ordinary language should not be fully left to language models.
+      means: (should-not-be-fully-left ordinary-arguing)

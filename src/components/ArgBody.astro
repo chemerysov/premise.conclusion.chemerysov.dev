@@ -1,0 +1,95 @@
+---
+// Everything about one argument. The page of a work and the example on the
+// landing page both use this, so neither can say anything the other leaves out;
+// only the links and the numbers of the references differ.
+import Prose from "./Prose.astro";
+import Question from "./Question.astro";
+import Remarks from "./Remarks.astro";
+import SideArg from "./SideArg.astro";
+import Steps from "./Steps.astro";
+import { bearings, inline, toArgument, type Argument, type Mode, type Numbers, type Topic } from "../lib/content";
+import { from } from "../lib/tree";
+
+interface Props {
+	topic: Topic;
+	arg: Argument;
+	mode: Mode;
+	numbers: Numbers;
+}
+const { topic, arg, mode, numbers } = Astro.props;
+const versions = arg.versions ?? [];
+const objections = arg.objections ?? [];
+const questions = arg.questions ?? [];
+const notes = arg.notes ?? [];
+// What the argument is a premise for, and what else speaks for its steps.
+const bearing = bearings(topic, arg);
+---
+
+<div class="arg-body" data-arg={arg.id}>
+	{/* The heading of the argument, where the page has not given it already. */}
+	<div class:list={[arg.steps ? "card" : "plain"]}>
+		<slot />
+		<p class="aim" set:html={inline(topic, arg.aim, mode)} />
+		<Prose topic={topic} text={arg.lead} mode={mode} numbers={numbers} name="into" />
+
+		{arg.steps && <Steps topic={topic} steps={arg.steps} mode={mode} numbers={numbers} />}
+		<Remarks topic={topic} notes={notes} mode={mode} numbers={numbers} />
+	</div>
+
+	{/* Under the argument at once: what the argument is a premise for. Then, in plain sentences and without headings,
+	    what stands beside it: other versions, objections and questions. Headings are kept for the arguments themselves. */}
+	{
+		bearing.length > 0 && (
+			<p class="uses">
+				{/* Nothing stands between the pieces of a sentence, not even a line break, which would show as a space. */}
+				{bearing.map((sentence) => (
+					<>{sentence.links.map((link) => <>{link.before}<a href={toArgument(topic, link.id, mode)}>{link.title}</a></>)}{sentence.central ? <span class="central">{sentence.end}</span> : sentence.end}{" "}</>
+				))}
+			</p>
+		)
+	}
+	{
+		[
+			{ list: versions, lead: arg.toVersions, sign: arg.steps ? "Other versions" : "Answers", kind: "Version" as const, mark: "" },
+			{ list: objections, lead: arg.toObjections, sign: "Objections", kind: "Objection" as const, mark: "o" },
+		].map(
+			(group) =>
+				group.list.length > 0 && (
+					<section>
+						{/* Entries that are set out elsewhere as arguments of their own: one short clause each, whose the
+						    entry is and the entry itself as the link, in one paragraph under the word that names the group. */}
+						{group.list.some((side) => !side.steps) && (
+							<p class="bridge">
+								<span class="sign">{group.sign}:</span> {group.lead && <Fragment set:html={inline(topic, group.lead, mode, numbers)} />}{" "}
+								{group.list.map(
+									(side) =>
+										!side.steps && (
+											<>
+												{from(side.by).replace(/^./, (letter) => letter.toUpperCase())}: <a href={toArgument(topic, side.arg!, mode)}>{side.label}</a>{/[?!]$/.test(side.label!) ? "" : "."}{" "}
+											</>
+										),
+								)}
+							</p>
+						)}
+						<Remarks topic={topic} notes={group.list.flatMap((side) => (side.steps ? [] : (side.notes ?? [])))} mode={mode} numbers={numbers} />
+						{group.list.map(
+							(side, i) =>
+								side.steps && (
+									<SideArg
+										topic={topic}
+										side={side}
+										mode={mode}
+										numbers={numbers}
+										kind={group.kind}
+										form={`${arg.id}~${group.mark}${i}`}
+										before={group.list.every((other) => other.steps) && i === 0 ? group.lead : undefined}
+										sign={group.list.every((other) => other.steps) && i === 0 ? group.sign : undefined}
+									/>
+								),
+						)}
+					</section>
+				),
+		)
+	}
+	{questions.map((question, i) => <Question topic={topic} question={question} mode={mode} numbers={numbers} owner={arg.id} index={i} />)}
+</div>

@@ -1,0 +1,78 @@
+# Names and terms for a newcomer, each explained in the running text where it first comes up; the parts are explained in
+# ../../../plato/arguments/02-crito/terms.yaml.
+
+- id: premise-conclusion
+
+- id: list
+  match: "[Ll]ists? of premises"
+  once: true
+
+- id: informal-logic
+  match: "[Ii]nformal logic"
+  once: true
+
+- id: map
+  match: "([Mm]aps? of (an |the |42 short )?arguments?|[Mm]apping arguments|[Mm]apping of arguments)"
+  once: true
+
+- id: sidgwick
+  match: "Sidgwick"
+  once: true
+
+- id: charity
+  match: "[Pp]rinciple of charity"
+  once: true
+
+- id: syllogism
+  match: "[Ss]yllogisms?"
+  once: true
+
+- id: mill
+  match: "Mill"
+  once: true
+
+- id: schiller
+  match: "Schiller"
+  once: true
+
+- id: formal-logic
+  match: "[Ff]ormal logic(?!ian)"
+  once: true
+
+- id: quine-person
+  match: "Quine"
+  once: true
+
+- id: plato
+
+- id: meno
+  match: "(?<!Plato’s )Meno(?!’s)"
+  once: true
+
+- id: strict
+  match: "(follows? strictly|strictly follows?|strict arguments?|valid(?!ity))"
+  once: true
+
+- id: inductive
+  match: "([Ii]nductive|[Dd]eductive) arguments?"
+  once: true
+
+- id: locke
+  match: "Locke"
+  once: true
+
+- id: standard-deviation
+  match: "standard deviation"
+  once: true
+
+- id: counterexample
+  match: "[Cc]ounterexamples?"
+  once: true
+
+- id: adversary-method
+  match: "Adversary Method"
+  once: true
+
+- id: language-model
+  match: "[Ll]anguage models?"
+  once: true

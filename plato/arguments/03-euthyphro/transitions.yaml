@@ -1,0 +1,499 @@
+# The running text that leads into every argument and out of it, in the order of
+# the page of the work; the rules are explained in ../02-crito/transitions.yaml.
+
+arguments:
+  # Euthyphro's case, and what speaks against it
+  killed-unjustly:
+    before: >-
+      Socrates tells Euthyphro why he is at the court, and Euthyphro tells Socrates why he is there himself. Euthyphro has come to accuse a man of murder, and the man is his own father [^plato:my-father].
+
+
+      The events can be told briefly. The family had a farm on [[d:naxos|Naxos]], an island in the Aegean Sea where Athenians had settled, and employed a hired
+      labourer there. One day the labourer, who was drunk, killed a slave of the family [^plato:the-dead-man]. Euthyphro’s father had him bound and laid in a ditch,
+      and sent to Athens to ask what religious law demanded. By the time the messenger came back, the labourer was dead. The killing may have happened some years earlier, since the trial of Socrates was in 399 BC and Athens had lost the island in 404 BC [^heidel1900:naxos].
+    after: >-
+      A wrong has been done, but it is not yet clear why the son has to be the one who goes to court.
+  pollution-same:
+    before: >-
+      Socrates is astonished, and supposes that the dead man must have been a relative. Nobody, he thinks, would go so far for a stranger. Euthyphro laughs
+      at the thought. What counts for him is whether the killing was just, and not who was killed.
+    after: >-
+      The kinship that ought to hold Euthyphro back therefore counts, for him, on the side of the prosecution. A son who lives in the house of his father is
+      nearer to the stain than anybody else.
+  zeus-example:
+    before: >-
+      Euthyphro also appeals to the highest of the gods, whom all Greeks honour. The old stories tell of three generations of gods,
+      [[d:old-gods|Uranus, Cronos and Zeus]]. Cronos mutilated and overthrew his father Uranus, and was in turn put in chains by his son Zeus
+      [^plato:zeus-bound]. If Zeus may do such a thing to his father, Euthyphro thinks, a son in Athens may take his father to court.
+
+
+      A son who turns against his father with clever reasons had already been shown on the stage. [[d:clouds|The Clouds]], a comedy that ridiculed Socrates, had been performed in Athens in
+      423 BC, more than twenty years before the trial. The poet Aristophanes shows in it how a son learns in the school of Socrates to argue for
+      wrongdoing, and beats his father [^grote1865:clouds].
+    after: With the example of Zeus, Euthyphro has the gods themselves on his side, as he sees the matter.
+  euthyphro-case:
+    before: >-
+      The death of the labourer, the fear of pollution and the example of Zeus together make up the case of Euthyphro.
+
+
+      Greeks knew from the theatre how a duty towards the gods can set a child against a parent. In [[d:oresteia|the Oresteia]], three
+      tragedies by Aeschylus performed in 458 BC, Orestes kills his mother because she has killed his father. The goddesses of vengeance pursue him for the
+      deed, and the god Apollo defends him [^egan1983:oresteia]. Euthyphro’s case is smaller in every respect, and he sees no conflict in it at all.
+    after: Euthyphro is certain of his case, and nobody around him agrees with him.
+  family-objects:
+    before: >-
+      The relatives of Euthyphro think of what a son owes his father. Respect for parents stood next to respect for the gods in Greek morality, and
+      Plato lets others appeal to it as well. In [[d:crito-work|Plato’s Crito]], a work about the weeks after the trial, an old friend offers Socrates an escape from
+      prison, and [[a:crito/parents|the laws of Athens]] tell Socrates that he may do no violence to his city, just as he may do none to his father or mother.
+
+
+      For the family the matter is therefore simple. The father did not kill the labourer, the relatives say, and even if he did, a son ought not to accuse him [^plato:family-angry].
+    after: >-
+      Euthyphro and his family both appeal to piety, and draw opposite conclusions about the same act. Neither side has said what piety is, and without an answer the
+      quarrel cannot be settled.
+  doubt-stories:
+    before: >-
+      Socrates takes no side in the quarrel of the family. What he questions is the story about Zeus. Ordinary Greeks had no sacred books and no teaching that everybody
+      had to believe [^burnet1924:practice]. Most of what they told about the gods stood in the old poems of Homer, Hesiod and others, and
+      [[d:poets|the poets]] sing of gods who deceive, fight and wound one another [^plato:gods-at-war]. Euthyphro believes all of the stories, and says that he could tell
+      stranger things still.
+    after: >-
+      Socrates does not dispute the stories any further, and lets Euthyphro keep his belief in them for the rest of the conversation. Several of the later
+      arguments start from the wars of the gods, and only Euthyphro has to believe in such wars.
+
+  # The first answer
+  laughed-or-hated:
+    before: >-
+      Both men speak about the gods in public, and only Socrates has been charged with impiety. Euthyphro thinks that he knows the reason. Socrates often speaks of
+      his [[d:divine-sign|divine sign]], a kind of voice that sometimes holds him back from an act, and Euthyphro supposes that the accuser, who says that Socrates makes new gods, has the sign in mind [^plato:sign][^burnet1924:sign].
+
+
+      The fellow citizens of Euthyphro do not take his words about the gods seriously. When he speaks in the assembly about the gods and foretells the future, people
+      laugh at him [^plato:laughed-at]. Socrates answers that being laughed at is no great matter, and explains why he himself is in danger all the same.
+    after: >-
+      Socrates will soon have to defend himself in court on the subject on which Euthyphro calls himself an expert.
+  exact-knowledge:
+    before: >-
+      Most people would hesitate to take their own father to court. A mistake would be terrible, since the son himself would then have done one of the worst things
+      that a Greek could do. Euthyphro does not hesitate, and Socrates asks him whether he is not afraid [^plato:not-afraid].
+    after: A claim to exact knowledge can be put to the test by questions.
+  why-ask:
+    before: >-
+      The charge against Socrates and the claim of Euthyphro fit each other well. Socrates is accused by [[d:meletus|Meletus]], a young man whom he hardly knows
+      [^plato:meletus]. With some irony Socrates praises Meletus for beginning his career in the right place, with the care of the young
+      [^plato:meletus-care]. An accused man who could say in court that he has meanwhile taken lessons from an expert would be in a better position.
+    after: >-
+      Socrates asks to become the pupil of Euthyphro, and has one question for his teacher, what piety is.
+  standard:
+    before: >-
+      The question what piety is asks for more than a word. Many different acts are called pious, a sacrifice as well as a kindness to an old father, and Socrates
+      takes it that they all have one thing in common. Socrates calls the common thing a [[d:form|form]], in Greek idea or eidos: what all pious acts share and what
+      makes them pious [^plato:one-idea][^heidel1902:idea]. In later works of Plato the same words name the Forms, things that exist by themselves, apart
+      from everything that people see. Whether Socrates means as much in the Euthyphro is [[a:forms-here|disputed]].
+
+
+      Socrates says what he would do with the answer. Suppose that two people disagree about the length of a table. A ruler settles the matter at once,
+      because both can lay the same measure to the thing. Socrates wants such a measure for acts.
+    after: Only an answer that names the one form of piety can serve such a purpose.
+  one-form:
+    before: >-
+      Not everything true that can be said about piety is an answer to the question of Socrates. Suppose that somebody asks what a triangle is. To point at the gable of a house, or to say that children learn about triangles at school, is to say something true, and the question is still open.
+    after: The demand holds for every answer that Euthyphro will give.
+  example-fails:
+    before: >-
+      Asked what piety is, Euthyphro points at what he is doing himself on the same day, prosecuting a man who has done wrong. The answer comes
+      naturally. Most people, asked what courage or kindness is, begin with a story about somebody who was brave or kind.
+    after: Euthyphro sees what is wanted, and tries again with something general.
+
+  # The second answer
+  enemies-differ:
+    before: >-
+      Euthyphro now says that piety is what is dear to the gods. Greek has a single word for the expression, theophiles, or [[d:god-dear|god-dear]]
+      [^plato:dear-to-the-gods]. Socrates is pleased with the form of the answer, and wants to find out whether it is also true.
+
+
+      To test the second answer, Socrates asks what people, and gods, quarrel about. Two friends who disagree about a sum do not become enemies, because they can settle the matter by counting.
+    after: What holds of quarrels in general holds of quarrels among the gods as well.
+  gods-disagree:
+    before: >-
+      Euthyphro believes that the gods have fought wars against one another. Socrates now makes use of the belief, which he does not share. If the gods fight, there must be
+      something that they fight about.
+    after: Gods who disagree about right and wrong will not all love the same acts.
+  loved-and-hated:
+    before: >-
+      From what the gods think of an act Socrates goes on to what the gods feel about it. Gods, like people, are pleased by what they think right and angry at what they
+      think wrong.
+    after: >-
+      Euthyphro can still hope that his own case is one on which no two gods disagree.
+  quarrel-over-the-act:
+    before: >-
+      Socrates looks at how people argue in court about a killing. An accused man never says that he has committed a murder and ought to go free. The accused says that he did not do it, or that what he did was no murder [^plato:deny-guilt].
+    after: Agreement about the rule leaves room for every quarrel about a single case.
+  all-gods-agree:
+    before: >-
+      Euthyphro has the death of the labourer in mind, and is sure of the gods. However much they quarrel, he says, no god would let a man go unpunished who has
+      killed another unjustly.
+    after: Euthyphro speaks for every god at once, and Socrates asks how he knows.
+  no-proof:
+    before: >-
+      Euthyphro may be right about what the gods think of his father. So far he has only said so. The labourer had killed a man himself, and he
+      died while the answer from Athens was on its way. One god might see an unjust killing in such a death, and another might not.
+    after: >-
+      Socrates does not insist on the proof, since a single case would not settle what piety is [^plato:nothing-more-known].
+  some-god-fails:
+    before: >-
+      The second answer can now be judged, at first with the gods as Euthyphro describes them, quarrelling with one another. An answer that tells what piety is should at least
+      never call the same act pious and impious.
+    after: The fault seems to lie in the disagreement, and one change of the answer would remove it.
+  act-before-state:
+    before: >-
+      Socrates proposes the change himself, and lets only what all the gods love count as pious. The quarrels of the gods no longer matter, and Euthyphro is content.
+      A new question then arises, the one for which the work is famous: do the gods love the pious because it is pious, or is it pious because they love it
+      [^plato:the-question]?
+
+
+      At first Euthyphro does not understand the question, which is indeed difficult. To make it clear, Socrates speaks of ordinary things, such as carrying. Suppose that a woman
+      carries a basket. The basket is then a carried basket, and the reason is that somebody carries it. Nobody would say the reverse, that the woman carries the basket because
+      it is a carried one.
+    after: The order of loving and being loved is settled for everything that anybody loves.
+  loved-because-pious:
+    before: >-
+      The question is what comes first when the gods love a pious act, their love or the piety of the act. A person may love a song because it is beautiful, and
+      then the beauty was there before the love. Socrates asks whether the love of the gods for a pious act is of the same kind.
+    after: A short answer of Euthyphro thus decides the rest of the discussion of what the gods love.
+  not-pious-because-loved:
+    before: >-
+      Of the two ways of joining piety and the love of the gods, Euthyphro has chosen one. The choice between the two is known as
+      [[d:dilemma|the Euthyphro dilemma]]: either what is pious, or right, is so because the gods love it, or the gods love it because it is so. In later philosophy the
+      question is asked about one God and about right and wrong in general [^burnet1924:scholastics], and is known to people who have never read the Euthyphro.
+
+
+      Socrates only draws the consequence for Euthyphro. A reason runs in one direction. If somebody admires a deed because it is brave, the deed is not brave because somebody admires it.
+    after: >-
+      The other way is closed, and with it goes the hope of explaining piety by the love of the gods.
+  not-what-makes-pious:
+    before: >-
+      Socrates asked at the start for the form that makes pious acts pious. Now Socrates separates two things that can be said of anything, its essence and an
+      [[d:attribute|attribute]]. The essence is what a thing is. An attribute is something that belongs to the thing or happens to it
+      [^plato:attribute-only][^burnet1924:ousia]. Suppose that everybody in a town admires an old bridge. To be admired is true of the bridge, and does not say what a bridge
+      is.
+    after: The love of the gods may belong to every pious act and still not say what piety is.
+  god-dear-because-loved:
+    before: >-
+      Socrates reaches the same result by a second way, a comparison of two names. If “pious” and “dear to the gods” were two names for one thing, whatever is said of the one
+      would hold of the other. Socrates therefore asks of each name separately what comes first.
+    after: For whatever is dear to the gods, their love comes first.
+  pious-not-god-dear:
+    before: With a pious act the order is the reverse, since its piety comes before the love.
+    after: >-
+      Two names with opposite explanations cannot mean one thing, however often both are true of the same act.
+  all-gods-fails:
+    before: >-
+      What was found about the love of the gods can be applied to the answer in its changed form. The change had removed the quarrels, so that nothing contradictory is left in the
+      answer. Something else is missing.
+    after: Even complete agreement among the gods does not save the answer.
+  dear-fails:
+    before: >-
+      The second answer has been taken in two senses, and each has been examined. Euthyphro no longer knows how to say what he has in mind. Whatever the two of them put forward, he
+      complains, walks around and will not stay in its place. Socrates is reminded of [[d:daedalus|Daedalus]], a craftsman of legend whose statues were said to
+      move by themselves, and whom he calls his ancestor [^plato:daedalus].
+    after: For the first time Euthyphro has no answer to give, and Socrates offers to help him find a third answer.
+
+  # Piety as a part of justice
+  fear-and-shame:
+    before: >-
+      Socrates suggests that piety has to do with justice. Euthyphro does not see at once how two such broad ideas can be related, and Socrates explains it by a line of verse about fear
+      and shame. The two feelings often come together, and still they are not the same.
+    after: The example shows in what sense one thing can be a part of another.
+  part-of-justice:
+    before: >-
+      The same relation is now looked for between piety and justice. Suppose that a man pays his debts and tells the truth to his neighbours. Such a man acts justly, and nobody would think of calling him pious on that account. Whether a man can act piously without acting justly is another question.
+    after: Euthyphro has to say which part of justice piety is.
+  care-improves:
+    before: >-
+      Euthyphro answers that piety is the part of justice that has to do with [[d:care|care for the gods]], and that the rest of justice is about people. The Greek word for care,
+      therapeia, is used of many things: the tending of animals and of the sick, the attendance on a great man and the worship of a god [^taylor1926:therapeia]. Jowett
+      translates it as “attention” [^plato:attends-to-gods]. Socrates begins with the plainest use, and asks what a groom does for his horses.
+    after: If the gods are cared for in the same sense, piety would have to do something for them.
+  no-god-better:
+    before: >-
+      A well-kept horse is a better horse. Neither speaker can accept that a god is improved by a human being in the same way.
+    after: Care for the gods must mean something else, or the answer fails.
+  care-fails:
+    before: What care does and what the gods are do not go together.
+    after: Euthyphro withdraws the word, and says that he means the service that slaves give their masters.
+  service-has-result:
+    before: >-
+      Service sounds more modest than care. A servant does not improve his master; he does what the master wants done. Socrates looks at how the word is used of helpers in a trade,
+      such as the people who assist a doctor or a shipbuilder.
+    after: >-
+      Helpers are explained by the work they help with, so that Socrates has to ask what work the gods do with human help.
+  service-unanswered:
+    before: >-
+      Socrates asks for the one great work that the gods bring about with people as their helpers. The question sounds like a small one about the meaning of a word. Many scholars think that here the conversation comes nearest to an answer.
+    after: Euthyphro turns to something that he knows better, prayers and sacrifices.
+  asking-and-giving:
+    before: >-
+      Euthyphro’s last answer about the part of justice that is piety speaks of rites. Every family in Athens prayed and offered animals, cakes or wine to the gods, and a seer was asked
+      for advice on how to do it properly. Whoever knows how to please the gods by word and deed, Euthyphro says, keeps families and cities safe
+      [^plato:please-by-sacrifice]. Socrates puts the answer into simpler words.
+    after: >-
+      Where one side asks and the other side gives, a comparison with trade suggests itself.
+  trade:
+    before: Socrates asks what a skill in asking and giving would look like if it were exercised well.
+    after: >-
+      A trade has to bring something to both sides, so that Socrates asks what the gods gain by it.
+  gods-gain-nothing:
+    before: >-
+      What people receive from the gods is plain to see, since everything good comes from them [^plato:no-good-thing]. What the gods receive from people is not. A god has no need of the meat of sacrificed animals.
+    after: Euthyphro is left with honour, thanks and what pleases the gods.
+  back-to-dear:
+    before: >-
+      If the gifts of people are of no use to the gods, there must be some other reason why they are pious. Suppose that a child gives its mother a drawing. The mother has no use for the drawing, and is pleased with it all the same. Euthyphro says something similar about the gods, and Socrates asks what the word “pleased” now adds.
+    after: The conversation has returned to a place where it has been before.
+  last-answer-fails:
+    before: What was found about the second answer now bears on the last one as well.
+    after: >-
+      Prayer and sacrifice were the last thing by which Euthyphro explained the part of justice that is piety.
+  justice-part-fails:
+    before: >-
+      Care, service, and prayer with sacrifice were three attempts at one task. Each began with a word that everybody uses, and each failed when Socrates asked what the word means where gods are
+      concerned.
+    after: >-
+      Socrates himself had suggested justice, and Euthyphro has not been able to use the suggestion. After the third attempt Euthyphro proposes nothing more, and the conversation comes to its end.
+
+  # Where the conversation ends
+  no-answer:
+    before: >-
+      All that Euthyphro has said about piety can now be looked at together, from the example of his own lawsuit to the discussion of prayers and gifts.
+    after: Socrates is ready to begin again, and Euthyphro is not.
+  does-not-know:
+    before: >-
+      Euthyphro began by claiming exact knowledge of what is pious. Without such knowledge, he had said himself, he would be no better than other people
+      [^plato:exact-knowledge].
+    after: >-
+      Such knowledge was the only thing that made Euthyphro so confident in front of the court.
+  prosecution-risk:
+    before: >-
+      Euthyphro is still standing at the office of the magistrate, with the charge against his father in hand. Failing to define a word is no crime. For somebody who is about to accuse his father of murder, however,
+      the failure has a practical consequence.
+    after: The two men part, and Plato does not tell what either of them does next.
+
+  # Questions about the whole work
+  hidden-answer:
+    before: >-
+      A reader may ask whether the search has really found nothing. Plato chose every word of the conversation, the mistakes of Euthyphro included, and could have
+      placed hints where Euthyphro does not notice them.
+    after: What the missing answer is depends in part on what Socrates was asking for.
+  forms-here:
+    before: >-
+      Socrates speaks of one form that makes pious acts pious, and the word “form” has a long history in Plato. A reader who comes from the later works hears a whole theory in it. A reader who
+      knows only the Euthyphro may hear no more than an ordinary word for a common feature.
+    after: How far the thought of the Euthyphro reaches is asked about its most famous question too.
+  gods-and-right:
+    before: >-
+      One question of Socrates has been discussed far beyond the study of Plato. Believers and unbelievers alike have asked whether murder is wrong because God forbids it, or
+      whether God forbids it because it is wrong. The first answer seems to make right and wrong a matter of command, and the second seems to set a standard above God.
+    after: The same question also touches the gods whom Athens worshipped.
+  whose-religion:
+    before: >-
+      Whether the work is about the faith of a whole city or of one unusual man depends on how Euthyphro is seen. If he speaks for the city, Socrates refutes the city along with him.
+    after: The answer matters for what Plato wants to say about the trial of Socrates.
+  defence-of-socrates:
+    before: >-
+      The charge against Socrates stands behind the whole conversation. Readers of Plato knew how the trial had ended, and saw a man talk calmly about piety who was soon to be put to
+      death for the lack of it.
+    after: A plain defence of Socrates would hardly end with a question left open.
+  why-no-end:
+    before: >-
+      Many readers find the end of the Euthyphro unsatisfying. A conversation that has tried so many answers might be expected to arrive somewhere, and Euthyphro says instead that he is in a hurry and has to go [^plato:in-a-hurry].
+    after: >-
+      Some of the explanations suit a young writer. Others suit the older Plato, who had founded a school.
+  when-written:
+    before: >-
+      The date of the Euthyphro is as uncertain as its purpose. The conversation is set shortly before the trial, but a work can be written long after the events that it describes.
+    after: Neither the language nor the facts in the work have settled the question for everybody.
+
+inside:
+  killed-unjustly:
+    objections:
+      - ~
+      - The family of Euthyphro disputes step 3. Burnet explains the plea of the family by the way in which the man died.
+  pollution-same:
+    questions:
+      - - To cleanse a killer is also to help the killer, so that the motive of Euthyphro can be read in two ways.
+        - Banicki goes by the reason that sounds most sincere.
+        - Gilley asks what else Euthyphro could have done.
+  zeus-example:
+    objections:
+      - The example of Zeus has been attacked for the story and for the use that Euthyphro makes of it.
+      - Socrates attacks step 1, the story itself.
+      - Rodríguez attacks step 2 and asks why Zeus should be the model.
+  euthyphro-case:
+    objections:
+      - Step 4, that Euthyphro has to prosecute, is attacked from two sides.
+      - The family of Euthyphro answers step 4 with the respect that a son owes his father.
+      - Adler and Vasiliou, whom Gilley reports, look at step 4 from another side, and ask how carefully Euthyphro has thought.
+  doubt-stories:
+    versions:
+      - Two scholars explain the doubt of Socrates in other ways.
+      - Cox, following McPherran, asks what the gods would quarrel about.
+      - Euthyphro is not the only one who tells such stories, for they were also shown on the stage. Egan looks at the people who tell the stories.
+  why-ask:
+    questions:
+      - - A pupil listens to his teacher. Whether Socrates does so has been questioned, since in the end hardly any statement of Euthyphro remains unrefuted.
+        - Rossetti, who partly follows Kohan, compares the beginning of the conversation with the rest.
+        - I U, an author from Hiroshima, looks at what the refutations of Socrates are made of.
+  example-fails:
+    questions:
+      - - An example can be given with a rule in mind. Somebody who says “do as I do” usually thinks that there is a reason why others should.
+        - Rodríguez, who follows Strauss, finds the rule in the story of Zeus.
+        - Burnet finds a sign of a rule in the way Euthyphro words his answer.
+  all-gods-agree:
+    objections:
+      - ~
+      - Socrates picks out step 2, about the father of Euthyphro.
+  some-god-fails:
+    versions:
+      - González Varela finds two further arguments in the same lines of the text.
+      - González Varela starts from the wars among the gods.
+      - The second argument that González Varela finds is about what an answer is for.
+    objections:
+      - The refutation rests on quarrels among the gods, and most of the objections begin there.
+      - Euthyphro himself disputes step 1 for the case that concerns him.
+      - Geach, whom Wallace reports, objects that Socrates may not use step 1.
+      - Taylor defends Socrates against such an objection.
+      - The philosopher Protagoras taught that things are for each person as they seem to that person. The scholar Adam imagines how Protagoras would reply to step 3.
+  act-before-state:
+    objections:
+      - The step from carrying to loving has been doubted. To carry a basket is something that a person does to the basket, and to love seems to be something else.
+      - Some interpreters, as Dottori reports, reject step 2 because love has reasons.
+      - Lorenz, who agrees with Sharvy, Wolfsdorf and Evans, answers that the word “because” has been misunderstood.
+  loved-because-pious:
+    questions:
+      - - Euthyphro agrees at once, although by agreeing he makes his own answer untenable.
+        - Glucker looks at what Euthyphro has in mind when he speaks of pious acts.
+  not-pious-because-loved:
+    versions:
+      - The same conclusion can be reached by asking what comes earlier.
+      - Cox puts the order in terms of before and after.
+    objections:
+      - Every step of the short argument has been questioned. Much has been built on it in later philosophy, so that critics have looked at it closely.
+      - Koehn attacks step 1, the rule about reasons, with an everyday example.
+      - Fanticelli attacks step 2 and thinks of what makes an apple good.
+      - Bolzani Filho warns against taking step 3 for the opinion of Socrates.
+  pious-not-god-dear:
+    versions:
+      - The argument has a second half, and has been put in another form.
+      - Socrates adds the second half in the same sentence.
+      - Lorenz puts the argument in terms of explanation.
+    objections:
+      - The best known doubt about the argument concerns the exchange of names.
+      - Koehn, who leaves the question open, raises a doubt about step 3, where one name is put for another.
+      - Dottori replies by asking what the word “because” means in the text.
+    questions:
+      - - Judgments on the argument as a whole differ widely.
+        - Heidel, and Adam in nearly the same words, put the argument into a form that leaves no gap.
+        - Grote is not content with the way in which the argument is made.
+  not-what-makes-pious:
+    objections:
+      - ~
+      - Koehn accepts step 4 and asks how much it rules out.
+  all-gods-fails:
+    versions:
+      - Two scholars find other reasons why the agreement of the gods is not enough.
+      - Burnet goes back to the single killing over which the gods were said to agree.
+      - Rodríguez asks why all the gods should agree at all.
+  part-of-justice:
+    objections:
+      - The place of piety within justice has been doubted by means of what Socrates says elsewhere.
+      - Taylor questions step 2 with the teaching of Socrates that virtue is knowledge.
+      - Grote asks whether step 4 brings the search any further.
+  care-improves:
+    objections:
+      - ~
+      - Taylor and Dottori object to step 2 that the Greek word has more than one use.
+  service-has-result:
+    objections:
+      - ~
+      - Weiss, whom Cox reports, sees in step 2 two kinds of service taken for one.
+  trade:
+    objections:
+      - The word “trade” sounds like a reproach, and two scholars reject the reproach in different ways.
+      - Cox attacks step 3 with the example of a present.
+      - Taylor accepts the trade, and asks what gift the gods want.
+  gods-gain-nothing:
+    objections:
+      - ~
+      - Cox looks at step 3 again and thinks of something that even a god cannot do alone.
+  back-to-dear:
+    objections:
+      - ~
+      - Cox raises an objection to step 1, that Euthyphro had another way out, and sets it aside again.
+  last-answer-fails:
+    versions:
+      - The last answer can also be compared with the earlier one without the talk of a circle.
+      - Cox asks what the two answers have in common.
+    objections:
+      - ~
+      - Glucker doubts that step 2 can be carried over to prayer and sacrifice.
+  does-not-know:
+    objections:
+      - ~
+      - Geach, as Wallace and Woodruff report him, denies step 2.
+  prosecution-risk:
+    questions:
+      - - Plato leaves open whether the conversation has changed the mind of Euthyphro. At the end Euthyphro leaves the court in a hurry, and may be going home or only going away.
+        - Diogenes Laertius, an ancient writer whom Heidel cites, has a sentence about the case.
+        - Wallace doubts that the question has an answer, and asks what kind of work the Euthyphro is.
+  hidden-answer:
+    versions:
+      - ~
+      - Heidel looks for the answer that is left standing.
+      - Cox, who follows C. C. W. Taylor and Vlastos, reads the Euthyphro together with Plato’s Apology.
+      - Burnet takes the question about the great work of the gods as a lesson about skills.
+      - Taylor, and many scholars whom Woodruff reports, start from the unity of the virtues.
+      - Dottori goes back to the last answer, about what pleases the gods.
+      - Grote takes Socrates at his word.
+  forms-here:
+    versions:
+      - ~
+      - Burnet goes by the words.
+      - Zeller, and Heidel with him, go by what the work does not say.
+      - Adam places the Euthyphro between Socrates and the later works of Plato.
+  gods-and-right:
+    versions:
+      - ~
+      - Heidel draws the widest conclusion.
+      - Vlastos, as Motta reports him, speaks of what Socrates believed.
+      - Koehn holds that much less has been shown.
+      - Burnet asks whether anything depends on there being many gods.
+      - Søvik, who writes about the one God of later religion, questions the choice itself.
+  whose-religion:
+    versions:
+      - ~
+      - Adam, Grote and Heidel compare what Euthyphro believes with what his neighbours believe.
+      - Burnet, and Taylor with him, look at how the neighbours treat Euthyphro.
+      - Boháček looks at the fear that moves Euthyphro.
+  defence-of-socrates:
+    versions:
+      - ~
+      - Grote compares the Euthyphro with the comedy that had ridiculed Socrates.
+      - Heidel thinks of the jury.
+      - Burnet, as Taylor reports and follows him, thinks of the company in which Socrates was seen.
+      - Wallace finds the portrait of Socrates unflattering.
+      - Motta and Cunha notice what a mere advocate would have left out.
+  why-no-end:
+    versions:
+      - ~
+      - Grote asks what can be gained from questions alone.
+      - I U asks what Socrates wants from Euthyphro.
+      - Sales de Lima connects the open end with violence in the name of religion.
+      - De Bravo Delorme finds piety in the conduct of Socrates.
+      - Egan compares the work with the tragedies.
+  when-written:
+    versions:
+      - ~
+      - Adam and Burnet judge by language and form.
+      - Heidel judges by the dates in the story.
+      - Soloviev judges by the questions that the work discusses.

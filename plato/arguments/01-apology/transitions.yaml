@@ -1,0 +1,467 @@
+# The running text that leads into every argument and out of it, in the order of
+# the page of the work; the rules are explained in ../02-crito/transitions.yaml.
+
+arguments:
+  # What Socrates answers to the charges
+  true-speaker:
+    before: >-
+      The accusers have just spoken, and have warned the jurors not to be deceived by the eloquence of Socrates. An Athenian trial was largely a contest of
+      speakers. Both sides had to speak for themselves, many bought their speeches from professional writers, and the jurors voted without discussing the case with one another.
+
+
+      Socrates is seventy, and says that he stands before a court for the first time [^plato:stranger]. Before he answers any charge, he says how he wants to be heard.
+    after: >-
+      Truth and justice are thus the measure for everything that follows, and Socrates turns to what people say about him.
+  no-nature-study:
+    before: >-
+      Socrates begins with a charge that nobody has written down. People have repeated for years that he studies the sky and the earth and teaches others to make the weaker argument win. A comedy by the playwright Aristophanes had even put a man called Socrates on the stage, who swings about in the air and talks nonsense.
+
+
+      A rumour is hard to answer. Whoever spread it is not in court, and cannot be asked how he knows. Socrates takes the parts of the old charge one by one, and calls the jurors themselves as witnesses.
+    after: >-
+      Nobody in court bears out the first part of the old charge. The second part calls Socrates a teacher.
+  no-teacher:
+    before: >-
+      Many Athenians took Socrates for one of the [[d:sophists|sophists]], teachers who travelled from city to city and taught, for pay, above all the art of speaking
+      [^plato:sophists]. Rich families paid them well and mistrusted them at the same time.
+
+
+      Socrates tells how he once asked such a father who could make his sons good, as a trainer makes horses good. The father at once named a teacher and his fee. Socrates says that he would be proud if he had such knowledge himself, and that he does not have it.
+    after: A teacher lives by his fees, and the last part of the old charge speaks of money.
+  never-paid:
+    before: >-
+      Teachers of the art of speaking took high fees, and people reported that Socrates took fees too. Socrates spent his days talking to people in public places, asked nothing for it, and was poor [^plato:poverty-devotion].
+    after: With the fees, every part of the old charge has had its answer.
+  old-charge-untrue:
+    before: >-
+      The old charge has three parts, the study of nature, the teaching and the fees, and Socrates has answered them one by one.
+    after: >-
+      If Socrates neither studies nature nor teaches, his name for doing so must come from somewhere, and Socrates offers a strange explanation.
+  oracle-true:
+    before: >-
+      The explanation begins with a question that a friend once put to a god. [[d:chaerephon|Chaerephon]] had been a friend of Socrates since youth and was a supporter of the democracy. By the time of the trial Chaerephon had died, so that Socrates offers his brother as a witness [^plato:chaerephon].
+
+
+      Chaerephon went to [[d:delphi|Delphi]], in central Greece, where people put questions to the god Apollo in his temple and were answered by a priestess. Cities asked there about wars and
+      laws, and private persons about marriages and journeys. Chaerephon asked whether anybody was wiser than Socrates. In his speech Socrates only ever says “the god”, and never the name Apollo.
+    after: >-
+      Most people would have been flattered by such an answer. Socrates, who does not think himself wise at all, is puzzled by it.
+  riddle:
+    before: >-
+      Two things that Socrates is sure of do not seem to fit together, the word of the god and his own ignorance. Socrates could give up neither. A god does not lie, and Socrates knows of himself that he is
+      not wise.
+    after: >-
+      The true sense is still to be found, and Socrates looks for it by looking for somebody wiser.
+  poets-inspired:
+    before: >-
+      Socrates first visits a politician, and then the poets, from whom he hopes to learn something. Poems were to the Greeks more than entertainment. Children learned them by heart, and grown
+      men quoted them to settle a question of right and wrong. Socrates takes with him the finest passages and asks the authors what the passages mean.
+    after: Good poems are therefore no proof that their makers are wise.
+  nobody-wise:
+    before: >-
+      The visits to the poets are the second of three rounds, and all three end in the same way. The politicians came first, and the craftsmen come last. The craftsmen really know something, and Socrates admits that they know many things that he does not know.
+    after: >-
+      The people with the greatest reputation for wisdom have turned out not to have it, and Socrates compares them with himself.
+  wiser-by-little:
+    before: >-
+      Socrates had hoped to find somebody wiser. After the first politician he sees one small difference in his own favour. Neither of the two, he supposes, knows anything worth knowing, but only one of them is aware of it.
+    after: The small difference is all that the examining has shown.
+  oracle-meaning:
+    before: >-
+      The word of the god, the ignorance of Socrates and his small advantage can now be read together. Greek stories tell of oracles that were understood only later, and that meant something other than they had seemed to mean.
+    after: >-
+      What began as an attempt to refute an oracle has become an explanation of what human wisdom is.
+  slander-origin:
+    before: >-
+      The search for the meaning of the oracle had a price, since nobody likes to be shown that he is not wise. The talks took place in public, before listeners who enjoyed them. Some young men of leisure learned to ask such questions themselves, and tried them on others [^plato:young-imitate].
+    after: The explanation of the bad name completes the answer to the old charge.
+  old-charge-false:
+    before: >-
+      Socrates has shown that the old charge is false, and has said where the charge comes from. Falsehood alone does not make a slander, since people can be honestly mistaken.
+    after: >-
+      With the old charge answered, Socrates turns to the charge that has been written down.
+  nobody-harms-knowingly:
+    before: >-
+      The first count of the written charge is that Socrates corrupts the young. What the young had learned from him, the charge does not say. Socrates questions Meletus, the accuser, in front of the
+      jurors, as the law allowed.
+
+
+      Socrates begins with neighbours, since the young men whom he is said to have corrupted live around him. Suppose that a man has to live among neighbours. Good neighbours will do him good and bad ones will harm him, so that he has every reason to want good ones.
+    after: >-
+      If Socrates did any harm, he did it without meaning to.
+  not-for-a-court:
+    before: >-
+      Harm done without meaning to calls for another answer than harm done on purpose. Suppose that a cook makes his guests ill with mushrooms that he took for harmless ones. What the cook needs is instruction about mushrooms.
+    after: Whether Socrates did any harm at all is a question for those who knew him.
+  nobody-complains:
+    before: >-
+      Later in the speech Socrates looks round the court for people who could speak against him. The young men who listened to him years ago are grown up. If he had ruined them, they or their fathers and brothers
+      would have had time to find it out, and the trial is the moment to say so.
+    after: The witnesses whom the accuser needed are present and are silent.
+  corruption-fails:
+    before: >-
+      What Socrates says about harm done without meaning to and the silence of the families can be put together. Socrates might also have pointed to his own good life. In another account of the defence he does so. The account is by [[d:xenophon|Xenophon]], a soldier and writer and a younger contemporary of Socrates, who had left Athens two years before the trial and never lived
+      there again [^nails2022:xenophon].
+    after: What is left to examine is the accuser himself.
+  meletus-careless:
+    before: >-
+      Socrates wants to know whether Meletus has ever thought about the matter on which he accuses another man. Whoever takes a man to court for ruining the young should be able to say who makes them
+      better. Socrates asks him.
+    after: >-
+      An accuser who has not thought about his charge gives the jurors little reason to believe it. The second count of the charge concerns the gods. Impiety, wrongdoing in matters that concern the gods, could cost a man his life.
+  divine-things-gods:
+    before: >-
+      The charge speaks of new divine things that Socrates is said to believe in. The words probably aim at a voice that Socrates often mentioned, and that he took for a sign from a god.
+      Socrates does not explain the voice to the jurors yet, and asks what follows for a person who believes in divine things.
+    after: >-
+      Meletus has granted every step, and has not yet noticed what the steps imply for his charge.
+  atheism-contradiction:
+    before: >-
+      Socrates now sets what Meletus says in court beside what Meletus has sworn in writing. In court Meletus has been led to say more than the charge does. Asked whether he means
+      that Socrates believes in other gods or in none, he answers: in none at all [^plato:complete-atheist].
+    after: >-
+      The questioning of Meletus ends with the contradiction, and Socrates says that he need not defend himself at greater length.
+  written-charge-fails:
+    before: Both counts of the written charge have now been examined.
+    after: >-
+      The written charge was the newer of the two, and the old charge has been answered before it.
+  charges-fail:
+    before: >-
+      Socrates had set out to answer two sets of accusers, the old ones and Meletus. Both answers are now complete, and a court that judged by the charges alone would need to hear nothing more.
+    after: >-
+      Socrates does not expect the answer to save him. What he says next no longer concerns the charges but the life that has brought him before the court.
+
+  # Why Socrates will not give up philosophy
+  serving-the-god:
+    before: >-
+      The oracle spoke once, long ago, and Socrates has found out what it means. The examining goes on all the same. A riddle that has been solved needs no further search, so the examining must by now have another
+      purpose.
+    after: >-
+      A man may serve a god without having been told to. Socrates claims more, that he was sent.
+  beyond-human:
+    before: >-
+      Anybody can claim that a god has sent him, and an Athenian juror had every reason to be suspicious. Socrates points to something that everybody in Athens can see, the way he lives. People who neglect their own affairs usually gain something by it, and Socrates has gained nothing.
+    after: >-
+      The poverty of Socrates speaks for a task that he did not choose for his own gain.
+  god-ordered:
+    before: >-
+      Greeks believed that gods make their will known in many ways, by oracles, by dreams and by signs of other kinds. Socrates counts his questioning as obedience, and names the signs in which he finds the order.
+    after: If the god has given an order, Socrates cannot stop merely because he would like to live.
+  fear-of-death:
+    before: >-
+      A listener might say that Socrates should be ashamed of a life that may end in execution. Most people think that death is the worst that can happen, and arrange their lives accordingly. The answer has to do
+      with death itself, and with what people think they know about it.
+    after: >-
+      Death therefore cannot be counted as a danger, because nobody knows whether it is good or bad.
+  right-not-danger:
+    before: >-
+      Beside the ignorance about death Socrates sets something that he does know. A man who admits that he knows little is certain of one thing, that it is bad to do wrong.
+    after: >-
+      The rule holds for anybody. Socrates adds two examples, a hero and himself.
+  achilles:
+    before: >-
+      The first example is the greatest hero of the Greeks. [[d:homer|Homer]] is the poet of the Iliad, the poem about the war of the Greeks against Troy, which every Athenian knew. Hector, the best fighter of Troy, has killed Patroclus, the friend of the hero Achilles. Achilles learns from his divine mother that he will die soon after he takes revenge on Hector, and he kills Hector all the same [^plato:achilles].
+    after: Achilles belongs to a poem. The other example is a man whom the jurors have in front of them.
+  soldier-post:
+    before: >-
+      The second example is Socrates himself as a soldier. Socrates had served in three battles, at Potidaea, Amphipolis and Delium [^plato:battles]. Many of the jurors had stood in such a line themselves,
+      and knew what was expected of a man in it. A man who fled put the lives of the men beside him in danger.
+    after: The order of the god, the rule against doing wrong and the two examples point the same way.
+  keep-philosophising:
+    before: >-
+      Socrates imagines that the court lets him go, on condition that he stops questioning people. A prudent man would accept. The condition costs no money, hurts nobody and could be kept from one day to the next.
+    after: >-
+      The refusal is the centre of the speech, and the rest of the speech draws out what it costs, to Athens and to Socrates.
+
+  # What Socrates is to Athens
+  better-unharmed:
+    before: >-
+      Socrates asks the jurors not to shout, because he is about to say something that they will not like. The first part concerns what his accusers can do to him. The accusers can have him killed, exiled or stripped of his rights, and nobody in court would hesitate to call each of the three a harm.
+    after: >-
+      If Socrates cannot be harmed, somebody else stands to lose by his death.
+  killing-critics:
+    before: >-
+      The jurors who voted for death hoped, as Socrates sees it, for peace from questions. Socrates tells them after the sentence what they will get in its place.
+    after: >-
+      The jurors would gain nothing by the death of Socrates, and he goes on to what the city would lose.
+  soul-first:
+    before: >-
+      To see what Athens would lose, one has to know what Socrates says to the people he stops in the street. Socrates does not lecture on the gods or on the stars, but asks a citizen of the greatest and most
+      famous of cities whether he is not ashamed of what he spends his time on [^plato:not-ashamed-money].
+    after: Nobody pays Socrates to say so, and few people thank him.
+  gadfly:
+    before: >-
+      Socrates finds a comic picture for a man who does a city good by annoying it. A gadfly is a large fly that bites horses and cattle.
+    after: >-
+      Without Socrates, he warns the Athenians, they would sleep on for the rest of their lives [^plato:sleep-on].
+  city-loses:
+    before: >-
+      Everything that Socrates says about his accusers, his work and his city comes down to one comparison. On one side stands what he would lose by his death, and on the other what the Athenians would.
+    after: >-
+      The speech is therefore, as Socrates puts it, a defence of the Athenians and not of himself.
+  politics-deadly:
+    before: >-
+      A man who cared so much for his city might have been expected to speak in its assembly, where every citizen had a voice. Socrates explains why he did not with two stories. In both he had to do with public power.
+
+
+      The first story is [[d:generals|the trial of the generals]]. After the sea battle of Arginusae in 406 BC the generals of Athens were blamed for leaving the shipwrecked and the dead in the sea. The assembly
+      tried six of them together, against the law, and condemned them. Socrates was then on the committee that presided [^nails2022:arginusae].
+
+
+      Two years later Athens lost the long war with its rival Sparta, and for some months a government of thirty men ruled the city. [[d:thirty|The Thirty]] seized property and put many people to
+      death [^nails2022:thirty]. One of those whom they wanted to kill was [[d:leon|Leon of Salamis]], a democratic general. The Thirty ordered Socrates and four others to fetch him from the island of Salamis; the four went, and
+      Socrates went home [^plato:went-home]. When the democracy returned, an amnesty forbade prosecuting people for what they had done under the Thirty [^beys2010:amnesty].
+    after: >-
+      The two stories show what happens to an honest man in public life under any government that Athens had known.
+  private-life:
+    before: >-
+      From the two stories Socrates draws a lesson about where a man can do good. What first kept him out of politics was his [[d:divine-sign|divine sign]], a kind of voice that he says he has
+      heard since childhood, and that only ever holds him back from something and never tells him what to do [^plato:sign]. The accusers seem to mock the sign in the charge of new divinities.
+    after: >-
+      The work in private is what Socrates has been brought to court for, and the jurors now vote on it.
+
+  # The penalty, and the end of the speech
+  deserves-meals:
+    before: >-
+      The jurors have found Socrates guilty by a small majority. Meletus asks for death, and Socrates may propose another penalty. The first question is what he deserves.
+
+
+      Socrates thinks of an honour. In the Prytaneum, a public building, Athens fed its guests of honour, among them victors at the Olympic games [^plato:prytaneum]. Meals at the
+      [[d:public-table|public table]] were a mark of the highest esteem that the city had to give.
+    after: >-
+      The jurors can hardly have expected the proposal of a reward.
+  no-evil-due:
+    before: >-
+      The jurors expect a penalty, and a penalty is an evil. Convicted men usually named one that was hard enough to satisfy the court and mild enough to be borne. To do so is also to say: such an evil is what
+      I deserve.
+    after: >-
+      A man might also accept a penalty that he does not deserve, only to stay alive. Socrates therefore goes on to the penalties that the jurors may have in mind.
+  exile-pointless:
+    before: >-
+      The likeliest penalty short of death was exile. The jurors might well have accepted it, and in another city Socrates would at least have been alive.
+    after: >-
+      The trouble in every city would come from the conversations of Socrates, so somebody will ask why he cannot be silent.
+  unexamined-life:
+    before: >-
+      Silence would spare Socrates everything, and he refuses it with the sentence for which the speech is best known. The sentence stands in his speech without an explanation, and he says at once that the jurors will not believe him.
+    after: The sentence explains why Socrates counts silence among the evils.
+  no-silence:
+    before: Socrates has two reasons against silence, one from the god and one from what is good for a human being.
+    after: Silence fails like exile, and little is left to propose.
+  other-penalties:
+    before: Prison, exile and silence can now be weighed together.
+    after: Of death Socrates does not know that it is bad, and of the three other penalties he does.
+  no-penalty:
+    before: >-
+      Socrates has asked what he deserves, and what he might choose in order to escape death. Neither question gave him a reason to propose prison, exile or silence. Money is another matter, since he does not count its loss as an evil. The sums at
+      Athens were reckoned in drachmae and in [[d:minae|minae]], a mina being a hundred drachmae. Everything that Socrates owned came to about five minae [^nails2022:fine-size].
+    after: >-
+      The jurors vote for death. Socrates speaks once more, first to those who condemned him.
+  no-begging:
+    before: >-
+      Accused men often wept before the jurors and brought in their children. The custom was so common that a man who left it out could seem proud, and Socrates allows that some juror who once wept himself may vote against him out of anger. Before the first vote Socrates had told the jurors why he would do nothing of the kind.
+    after: >-
+      What might have saved Socrates was thus something that he thought wrong.
+  rather-die:
+    before: Socrates looks back on his defence, now that it has cost him his life.
+    after: >-
+      Socrates withdraws nothing, and leaves his accusers with their own sentence.
+  death-as-sleep:
+    before: >-
+      To the jurors who voted to acquit him Socrates speaks as to friends, while the officials are still busy and he has not yet been led away. Socrates asks them to consider what death can be. The poorer possibility comes first, that nothing at all is left of a person. Socrates compares it with a night, and mentions the Great King of Persia, whom Greeks thought of as the happiest of men.
+    after: Even the poorer possibility gives no reason for fear.
+  death-as-journey:
+    before: >-
+      The other possibility is the one that people tell in their stories. The dead go to another place, and everybody who has ever died is there.
+    after: >-
+      On the second possibility death would be a happiness such as life does not offer.
+  death-is-good:
+    before: >-
+      The two possibilities are put together in one argument. Whoever does not know which of two roads he will be sent on can still be content, if both lead to something good.
+    after: >-
+      The argument would hold for anybody. Socrates has a further reason that concerns himself alone.
+  sign-silent:
+    before: >-
+      Socrates noticed something during the day of the trial, a silence where he was used to a warning. The divine sign had often stopped him in the middle of a sentence. On the day on which he had most to lose, it had not stopped him
+      once.
+    after: The silence of the divine sign and the argument about death agree.
+  no-evil:
+    before: Socrates sums up what he wants his friends to keep.
+    after: >-
+      A man who is sure that no evil can reach him can part from his accusers without anger, and can even ask them for something.
+  sons-justice:
+    before: >-
+      The request concerns his three sons. A father who is about to die might be expected to ask that his children be spared, or helped with money. Socrates asks for the reverse.
+    after: >-
+      With the request Socrates ends his speech, and goes to prison to wait for his death.
+
+  # Questions about the work as a whole
+  knows-nothing:
+    before: >-
+      The speech leaves its readers with puzzles, the first of them about Socrates himself. A man famous for knowing nothing speaks with great certainty. Socrates is sure that a god does not lie, that wrongdoing is bad and that no
+      evil can come to a good man.
+    after: On most of the readings Socrates denies one kind of knowledge and keeps another.
+  law-and-obedience:
+    before: >-
+      The refusal to give up philosophy is hard to fit with what Socrates does next. In the Crito, the work that follows the Apology in time, he accepts an unjust sentence. A friend has arranged an escape for him, and he stays because the laws of his city command it.
+    after: >-
+      Whether the two works agree depends on what gives the city its right to be obeyed, a question that the Crito takes up.
+  old-more-dangerous:
+    before: >-
+      Socrates lost the vote, although he had an answer to every charge. Early in the speech he had said which accusers he feared most, and they were not the three who had brought him to court.
+    after: >-
+      The danger of the old charge is the beginning of an explanation of the verdict.
+  why-condemned:
+    before: >-
+      Socrates foretells what will condemn him, and scholars have asked whether he was right. No juror left a record of his reasons. Athens had lost a long war five years earlier and had lived through the rule of the Thirty since.
+    after: >-
+      The reasons do not exclude one another, and the text does not decide between them.
+  wanted-acquittal:
+    before: >-
+      The verdict might also be laid to Socrates himself, who did little to please the jurors. Socrates told them that he would disobey them, that he was a gift of the god to them, and, once they had found him guilty, that he deserved a public honour.
+    after: >-
+      What Socrates wanted can be asked only if the speech is his, and whether it is his has been doubted.
+  historical-speech:
+    before: >-
+      Everything above speaks of what Socrates says in the Apology. Whether Socrates himself said it is another question. Socrates wrote nothing. Plato was present at the trial, wrote the
+      speech down later, and was a great writer of invented conversations as well.
+    after: Whatever the answer, the arguments are those of the Socrates whom Plato shows.
+
+inside:
+  true-speaker:
+    versions:
+      - Socrates asks for the same thing on another ground as well.
+      - Ramírez González spells the ground out, and adds the step that Socrates leaves unsaid.
+    questions:
+      - - The speech does not sound like the work of a beginner, and readers have doubted the modesty of Socrates.
+        - García Dotto looks closely at how the speech opens.
+        - Mársico compares the speech with a famous display speech of the time. The orator and teacher Gorgias had written the [[d:palamedes|Defence of Palamedes]], a speech for a hero of myth who was put to death on a false charge. The two speeches begin almost alike [^marsico2021:palamedes], and at the end of the Apology Socrates hopes to meet Palamedes among the dead [^plato:palamedes].
+  no-nature-study:
+    objections:
+      - Two scholars find the answer to the old charge incomplete.
+      - Kondo sets step 4 beside what exactly Socrates denies.
+      - Matos Júnior asks what the silence of the hearers can prove, also against step 4.
+  no-teacher:
+    questions:
+      - - The teacher whom the rich father named was Evenus, and Socrates calls Evenus happy, “if he really has this wisdom”. How much doubt lies in the “if” has been asked.
+        - Bieda answers from the grammar of the sentence.
+  old-charge-untrue:
+    questions:
+      - - One phrase in the old charge may mean more than it seems to. A man who studies the sky looks up. What there is to study under the earth is less clear.
+        - Casadesús follows the phrase into the comedy that Socrates blames.
+  oracle-true:
+    questions:
+      - - The story sounds as if the oracle had made a philosopher of Socrates. But Chaerephon would hardly have asked about the wisdom of a man in whom nobody had noticed anything.
+        - Tymura and Matos Júnior ask why Chaerephon put his question at all.
+  riddle:
+    questions:
+      - - To look for a counterexample to the word of a god is a bold thing to do, above all for a man accused of impiety.
+        - Carvalho asks what exactly is put to the test.
+        - Hülsz looks at the Greek verb.
+        - Bolzani reads the story beside the tragedies staged in Athens.
+  nobody-harms-knowingly:
+    objections:
+      - Whether the conclusion clears Socrates has been doubted.
+      - Pacewicz, citing Brickhouse and Smith, weighs what step 4 is worth to the jurors.
+    questions:
+      - - Step 2 allows that somebody may accept harm to himself for the sake of a greater gain. Elsewhere in Plato Socrates goes further, and holds that nobody ever does wrong knowingly.
+        - Beyschlag and Graham connect the argument with what Socrates thinks about knowledge and action.
+  atheism-contradiction:
+    objections:
+      - The refutation of Meletus is much disputed. Socrates shows that Meletus contradicts himself, and does not say in so many words that he believes in the gods of Athens.
+      - Adamidis, and an examiner whom Matos Júnior reports, compare step 1 with the words of the written charge.
+      - Brisson, as Matos Júnior reports him, and Matos Júnior himself defend Socrates by asking who gave the charge its meaning.
+      - Pascual grants the contradiction and still finds something true in the charge, against step 5.
+  keep-philosophising:
+    objections:
+      - The refusal puts the god above the laws, and one scholar asks whether the matter is so simple.
+      - Benéitez, following Kraut, sets a second duty beside the first, against step 3.
+    questions:
+      - - The offer to let Socrates go is made by nobody in the text, and scholars have asked whether a court could have made it.
+        - Brickhouse and Smith, as Sancho Rocher reports them, look at the procedure of the court.
+      - - Readers of both works meet a puzzle here. In the Apology Socrates announces that he will disobey, and in the Crito he obeys at the cost of his life.
+        - "Several scholars answer in different ways, under a question of its own:"
+  god-ordered:
+    questions:
+      - - The oracle said something about wisdom and gave no command.
+        - Hülsz looks at how the mission grows in the course of the speech.
+        - Tennant looks at what a speaker could say in an Athenian court.
+  better-unharmed:
+    versions:
+      - One scholar fills in the reason that Socrates leaves out.
+      - Beyschlag starts from what makes a man better.
+  gadfly:
+    objections:
+      - Not everybody thinks that a city is served by being stung. Socrates takes it for granted that the horse is better awake.
+      - Benéitez, following Burnyeat, looks at what the stings did to Athens, against step 3.
+  politics-deadly:
+    questions:
+      - - Both stories raise the question on what ground Socrates disobeys.
+        - Marcou and Bezus listen to what Socrates says about Leon.
+        - Lévystone looks at the law behind each of the two cases.
+  deserves-meals:
+    questions:
+      - - A convicted man who asks for a public honour is either joking, or provoking the court, or saying what he thinks. Readers disagree about the tone of the proposal.
+        - Cavallero finds two tones in the proposal at once.
+        - Adamidis thinks of the hearers.
+  unexamined-life:
+    versions:
+      - The sentence has also been read as a judgment about the law.
+      - Bezus compares the worth of a life under the law with the worth of examination.
+    objections:
+      - The sentence is much praised today, and would not have been received in the same way in Athens.
+      - Benéitez measures the conclusion, step 4, by the values of the city.
+  death-is-good:
+    questions:
+      - - Earlier in the speech Socrates called the fear of death a pretence of knowledge. Now he offers his friends an argument about it.
+        - Beyschlag answers Bamberg, who took the passage for the addition of a later hand.
+  death-as-sleep:
+    objections:
+      - The comparison with sleep has been attacked and defended.
+      - Roochnik, as Pacewicz reports him, asks what makes sleep pleasant, against step 3.
+      - Pacewicz answers by looking at what life is like.
+  sign-silent:
+    objections:
+      - Socrates is not the only person present, and the others hear no sign.
+      - Beyschlag, following Schanz, asks to whom step 4 applies.
+    questions:
+      - - Many Athenians had heard Socrates speak of the sign, and the speech does not say what the sign was.
+        - Tymura compares the sign with the oracle of Delphi.
+        - Pascual asks how the sign looked to other Athenians.
+  knows-nothing:
+    versions:
+      - Scholars remove the contradiction in several ways.
+      - Ohkusa asks what the knowledge of Socrates is being compared with.
+      - Silva, starting from Fine, looks at the Greek words one by one.
+      - Vlastos, as Ohkusa reports him, distinguishes two kinds of knowledge.
+      - Castelnérac reads Socrates as a doubter.
+  law-and-obedience:
+    versions:
+      - The answers given here are those that look at the puzzle from the side of the Apology.
+      - Sancho Rocher asks who gives the orders.
+      - Marcou asks on what ground the Crito demands obedience.
+      - Bezus does not try to remove the tension.
+      - Jedan looks at the religious side of the mission.
+      - Domaradzki puts the two works in their order in time.
+  why-condemned:
+    versions:
+      - Scholars look for reasons in the history of the city, in its religion and in the speech itself.
+      - Vlastos, as Jedan reports him, and Beys look at the friends of Socrates and at a law that forbade naming them.
+      - Pascual looks at the religion of a city that had just lost a war.
+      - Carvalho looks at what the jurors made of the oracle.
+      - Benéitez, following Burnyeat, asks how a careful juror would have had to vote.
+  wanted-acquittal:
+    versions:
+      - The answers range from a clear yes to a clear no.
+      - Serafim studies the questions and attacks of which the speech is full.
+      - Bowman collects what Socrates says about his own hopes.
+      - Kondo asks why Socrates begins with charges that nobody had made in court.
+      - Woodruff compares Socrates with other defendants.
+      - Citlak, citing Brickhouse and Smith, looks at what every other outcome would have meant for Socrates.
+  historical-speech:
+    versions:
+      - Some scholars trust the speech as a record in substance and others do not, and two look for another way to put the question.
+      - Burnet, and Taylor as Bowman reports him, think of the first readers of the Apology.
+      - Oldfather, as Bowman reports him, starts from the tone of the speech.
+      - Mársico places the Apology among other works of its kind.
+      - Hülsz, following Stokes, asks what can be known at all.

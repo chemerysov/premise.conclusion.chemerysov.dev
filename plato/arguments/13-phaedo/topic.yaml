@@ -1,0 +1,132 @@
+# What the page of Plato's Phaedo is made of, apart from the arguments; the
+# parts are explained in ../02-crito/topic.yaml.
+
+slug: phaedo
+philosopher: plato
+philosopherName: Plato
+short: "Phaedo"
+when: "The day of Socrates’ execution"
+passage: "Phaedo 57a–118a"
+summary: >-
+  Socrates tells his friends why a philosopher need not fear death, and tries
+  to prove that the soul never dies.
+primary: plato
+done: "2026-12-28"
+
+intro: >-
+  In 399 BC a court of Athens condemned the philosopher Socrates to death. What he said at the trial, Plato, a follower of Socrates, tells in [[d:apology-work|the Apology]]. The
+  sentence could not be carried out at once. Every year the city sent a ship to the island of Delos, to thank [[d:apollo|Apollo]], the god of prophecy and music, for the rescue of the hero
+  [[d:theseus|Theseus]] and fourteen young people from the Minotaur, a monster on Crete [^plato:ship-to-delos], and until the ship was back nobody might be put to death [^plato:holy-season].
+
+
+  A month later the ship is back, and the friends of Socrates come to the prison for the last time, because he has to drink poison at sunset. The work, written by Plato, lets one of the friends,
+  [[d:phaedo|Phaedo]], who was there [^plato:in-the-prison], tell what was said and done on that day. Phaedo tells the story some time later to [[d:echecrates|Echecrates]] of Phlius, a town in the south of
+  Greece where few travellers from Athens came [^plato:no-clear-account]. Socrates is so cheerful that his friends ask him to explain himself, and the explanation takes until evening.
+
+key: [no-suicide, absurd-to-fear, wisdom-after-death, true-virtue, souls-in-hades, before-and-after, soul-nearly-indissoluble, pleasure-nails-soul, cebes-demand, no-hatred-of-arguments, soul-no-attunement, beautiful-by-beauty, soul-imperishable, philosopher-cheerful, noble-risk, body-not-socrates, no-gain-in-delay]
+central: [philosopher-cheerful, soul-imperishable]
+disputes: [proofs-together, who-survives, socrates-or-plato, apology-or-phaedo, cock-for-asclepius]
+# Two objections of the friends, which are a premise of nothing.
+replies: [wise-should-grieve, good-masters-there]
+
+parts:
+  - title: "Why a philosopher is ready to die"
+    intro: >-
+      In the prison the friends find Socrates sitting on his bed and rubbing his leg, from which the chain has just been taken off, and talking about pleasure and pain. Nearly all the questions of the
+      day come from [[d:simmias-cebes|Simmias and Cebes]], two young men from Thebes, a city north of Athens. Both had heard [[d:philolaus|Philolaus]] there [^plato:disciples-of-philolaus], a philosopher of the school of Pythagoras.
+
+
+      The [[d:pythagoreans|Pythagoreans]], as the members of the school were called, gave much thought to numbers, to music and to the purity of the soul, and seem to have added to older religious ideas that science purifies
+      [^burnet1911:purification]. Burnet supposes that Phaedo tells the whole story in the meeting house of the Pythagoreans at Phlius [^burnet1911:meeting-house]. Ordinary Greeks expected less of death. For
+      them the dead go to [[d:hades|Hades]], the world below, named after the god who rules it, and few looked forward to it.
+    sections:
+      - title: "Whether a person may end his own life"
+        until: good-masters-there
+      - title: "What death is, and what a philosopher does all his life"
+        until: absurd-to-fear
+      - title: "What a philosopher wants and cannot have in life"
+        until: wisdom-after-death
+      - title: "True and false virtue"
+        until: true-virtue
+  - title: "The first three proofs"
+    intro: >-
+      The hope of Socrates holds only if the soul outlives the body. Cebes says so openly. Most people, he says, fear that the soul leaves the body like breath or smoke, and is scattered and lost on the very day of death [^plato:like-smoke]. Socrates offers to discuss the matter, since nobody, he thinks, could say that a man in his position is talking idly about things that do not concern him.
+
+
+      Three proofs follow. The first starts from nature and the second from learning. The third asks what kind of thing the soul is.
+    sections:
+      - title: "Life and death as a circle"
+        until: souls-in-hades
+      - title: "To learn is to remember"
+        until: before-and-after
+      - title: "The soul is like what never changes"
+        until: soul-nearly-indissoluble
+      - title: "What becomes of the souls of the dead"
+        until: pleasure-nails-soul
+  - title: "The doubts of Simmias and Cebes"
+    intro: >-
+      After the third proof everybody is silent for a while. Socrates sees the two young men whispering and asks what is missing. Both hesitate, because they do not want to trouble him on such a day. Socrates laughs, and tells them to say
+      whatever they think.
+
+
+      The two doubts that come out now are stronger than anything said before, and the friends who had just been convinced lose heart. Before Socrates answers, he has a warning for them.
+    sections:
+      - title: "Two doubts"
+        until: cebes-demand
+      - title: "A warning"
+        until: no-hatred-of-arguments
+      - title: "The answer to Simmias"
+        until: soul-no-attunement
+  - title: "The answer to Cebes"
+    intro: >-
+      Cebes has asked for a proof that the soul can never perish. Socrates is silent for a long time. The question, he says, is no small one, since an answer must say why anything at all comes to be and perishes
+      [^plato:tremendous-question]. The answer is the longest and most difficult part of the conversation. Socrates begins with his own youth, goes on to the forms, and only at the end comes back to the soul.
+    sections:
+      - title: "What explains why things are as they are"
+        until: bones-not-cause
+      - title: "The forms as causes"
+        until: beautiful-by-beauty
+      - title: "The last proof"
+        until: soul-imperishable
+      - title: "The defence of Socrates is complete"
+        until: philosopher-cheerful
+  - title: "How to live, and how Socrates dies"
+    intro: >-
+      The proofs are over, and some hours of the day are left. Socrates asks what follows for a person’s life if the soul never dies, and tells a story about the earth and the places of the dead. Then the time comes
+      to bathe, to say goodbye to the children and to drink the poison.
+    sections:
+      - title: "The care of the soul and the story of the earth"
+        until: noble-risk
+      - title: "The last hour"
+        until: no-gain-in-delay
+  - title: "Questions about the work as a whole"
+    intro: >-
+      The Phaedo has been read as a proof, as a consolation, as a report and as a drama. Readers who admire the calm of Socrates are often not convinced by his proofs, and have asked what the proofs were meant to do, whose
+      they are, and what the strange last words mean.
+    sections:
+      - title: "What the proofs achieve"
+        until: who-survives
+      - title: "Socrates, Plato and the Apology"
+        until: apology-or-phaedo
+      - title: "The last words"
+        until: cock-for-asclepius
+
+gaps:
+  - >-
+    The books that scholars cite most often on the Phaedo were not read: the commentaries of Hackforth, Bluck,
+    Gallop, Bostock, Rowe and Dixsaut, and the studies of Dorter and Burger. None of them could be read under the
+    conditions of the site, so their views appear only as other works report them.
+  - >-
+    Of the old commentaries, by Burnet, Archer-Hind and Taylor, some views have been overtaken by later research,
+    above all the view that the whole conversation is a report about the real Socrates.
+  - >-
+    The works read say little about a few passages: the wickedness of souls, the steps by which Socrates answers
+    Simmias, and the meaning of “immortal” in the last proof rest mainly on one or two works each.
+  - >-
+    The Meno, the Phaedrus and the Republic, in which Plato gives other proofs of immortality or speaks of a soul
+    with parts, were not read for this page.
+  - >-
+    Several studies were not read, because their sites exclude AI, place a robot check in front of the text or did
+    not answer.
+  - >-
+    Of two entries in the Stanford Encyclopedia of Philosophy only the parts on the Phaedo were read.

@@ -1,0 +1,2334 @@
+true-speaker:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Speech 0) ; things that are said
+    (declare-sort Act 0) ; things a judge may do
+    (declare-const socrates-speech Speech) ; what Socrates says
+    (declare-fun juror (Person) Bool) ; the person is a juror
+    (declare-fun ask-only-whether-just (Speech) Act) ; to ask only whether what is said is just, and not how it is said
+    (declare-fun makes-judge-good (Act) Bool) ; doing this is what makes a judge good
+    (declare-fun ought (Person Act) Bool) ; the person ought to do this
+  steps:
+    - says: What makes a judge good is to ask only whether what is said is just, and not how it is said.
+      means: (forall ((s Speech)) (makes-judge-good (ask-only-whether-just s)))
+    - says: Jurors ought to do what makes a judge good.
+      means: (forall ((p Person) (a Act)) (=> (and (juror p) (makes-judge-good a)) (ought p a)))
+    - says: The jurors ought to ask only whether what Socrates says is just, and not how he says it.
+      means: (forall ((p Person)) (=> (juror p) (ought p (ask-only-whether-just socrates-speech))))
+true-speaker > A foreigner may speak in his own way:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Fault 0) ; things that may be excused
+    (declare-const socrates Person) ; Socrates
+    (declare-const own-way Fault) ; speaking in one's own way
+    (declare-fun would-excuse-in-foreigner (Fault) Bool) ; the jurors would excuse this in a foreigner in court
+    (declare-fun first-time-in-court (Person) Bool) ; the person is in court for the first time
+    (declare-fun age (Person) Int) ; the person's age in years
+    (declare-fun stranger-in-court (Person) Bool) ; the person is as much a stranger in court as a foreigner
+    (declare-fun ought-to-excuse (Fault Person) Bool) ; the jurors ought to excuse this in the person
+  steps:
+    - says: The jurors would excuse a foreigner in court for speaking in his own way.
+      means: (would-excuse-in-foreigner own-way)
+    - says: Socrates, in court for the first time at seventy, is as much a stranger there as a foreigner.
+      means: (and (first-time-in-court socrates) (= (age socrates) 70) (stranger-in-court socrates))
+    - says: What the jurors would excuse in a foreigner they ought to excuse in anybody who is as much a stranger in court.
+      means: (forall ((f Fault) (p Person)) (=> (and (would-excuse-in-foreigner f) (stranger-in-court p)) (ought-to-excuse f p)))
+    - says: The jurors ought to excuse Socrates for speaking in his own way.
+      means: (ought-to-excuse own-way socrates)
+true-speaker > Socrates refuses only a skill that ignores the truth:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Sense 0) ; senses of the name "skilled speaker"
+    (declare-const socrates Person) ; Socrates
+    (declare-const persuader-without-truth Sense) ; the sense of somebody who persuades without regard to truth
+    (declare-fun uses-balanced-phrases (Person) Bool) ; the person uses balanced phrases in the opening
+    (declare-fun uses-contrasts (Person) Bool) ; the person uses contrasts in the opening
+    (declare-fun uses-set-themes (Person) Bool) ; the person uses set themes in the opening
+    (declare-fun uses-means-of-speakers (Person) Bool) ; the person uses the means of skilled speakers
+    (declare-fun has-skill-in-speaking (Person) Bool) ; the person has skill in speaking
+    (declare-fun refuses-name (Person Sense) Bool) ; the person refuses the name "skilled speaker" in the sense
+  steps:
+    - says: In the opening Socrates uses balanced phrases, contrasts and set themes, the means of skilled speakers.
+      means: (and (uses-balanced-phrases socrates) (uses-contrasts socrates) (uses-set-themes socrates) (uses-means-of-speakers socrates))
+    - says: Whoever uses the means of skilled speakers has skill in speaking.
+      means: (forall ((p Person)) (=> (uses-means-of-speakers p) (has-skill-in-speaking p)))
+    - says: Socrates has skill in speaking.
+      means: (has-skill-in-speaking socrates)
+    - says: Socrates refuses the name “skilled speaker” only in the sense of somebody who persuades without regard to truth.
+      means: (and (refuses-name socrates persuader-without-truth) (forall ((s Sense)) (=> (refuses-name socrates s) (= s persuader-without-truth))))
+    - says: Socrates has skill in speaking, and refuses the name “skilled speaker” only in the sense of somebody who persuades without regard to truth.
+      means: (and (has-skill-in-speaking socrates) (refuses-name socrates persuader-without-truth) (forall ((s Sense)) (=> (refuses-name socrates s) (= s persuader-without-truth))))
+true-speaker > The likeness is a reply to an orator:
+  declare: |
+    (declare-sort Work 0) ; written works
+    (declare-sort Person 0) ; people
+    (declare-const apology Work) ; the Apology
+    (declare-const defence Work) ; the Defence of Palamedes
+    (declare-const gorgias Person) ; Gorgias
+    (declare-fun speaker-of (Work) Person) ; the speaker of the work
+    (declare-fun orator (Person) Bool) ; the person is an orator
+    (declare-fun written-by (Work Person) Bool) ; the work is by the person
+    (declare-fun shares-opening (Work Work) Bool) ; the first work shares its opening with the second
+    (declare-fun shares-several-themes (Work Work) Bool) ; the first work shares several themes with the second
+    (declare-fun does-opposite (Person Person) Bool) ; the first person does the opposite of the second
+    (declare-fun sets-out-facts (Person) Bool) ; the person sets out facts
+    (declare-fun sets-out-probable-arguments (Person) Bool) ; the person sets out probable arguments
+    (declare-fun probably-reply (Work Work) Bool) ; the first work is probably a reply to the second
+  steps:
+    - says: The Apology shares its opening and several themes with the Defence of Palamedes, by the orator Gorgias.
+      means: (and (distinct apology defence) (shares-opening apology defence) (shares-several-themes apology defence) (written-by defence gorgias) (orator gorgias))
+    - says: "The speaker of the Apology does the opposite of the speaker of the Defence: he sets out facts, not probable arguments."
+      means: (and (does-opposite (speaker-of apology) (speaker-of defence)) (sets-out-facts (speaker-of apology)) (not (sets-out-probable-arguments (speaker-of apology))))
+    - says: A work that shares several themes with another, and whose speaker does the opposite of the other’s speaker, is probably a reply to it.
+      means: (forall ((w Work) (v Work)) (=> (and (distinct w v) (shares-several-themes w v) (does-opposite (speaker-of w) (speaker-of v))) (probably-reply w v)))
+    - says: The Apology is probably a reply to the Defence of Palamedes.
+      means: (probably-reply apology defence)
+written-charge-fails:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Charge 0) ; written charges
+    (declare-sort Count 0) ; counts of a charge
+    (declare-const socrates Person) ; Socrates
+    (declare-const written-charge Charge) ; the written charge against Socrates
+    (declare-const corrupting Count) ; the count that Socrates corrupts the young
+    (declare-const no-gods Count) ; the count that Socrates does not believe in the gods
+    (declare-fun count-of (Count Charge) Bool) ; it is a count of the charge
+    (declare-fun made-good (Count) Bool) ; the count has been made good
+    (declare-fun contradicts-itself (Count) Bool) ; the count contradicts itself
+    (declare-fun ground-for-convicting (Charge Person) Bool) ; the charge is a ground for convicting the person
+  steps:
+    - says: "The written charge has two counts: that Socrates corrupts the young, and that he does not believe in the gods."
+      means: (and (distinct corrupting no-gods) (forall ((c Count)) (= (count-of c written-charge) (or (= c corrupting) (= c no-gods)))))
+    - says: The charge of corrupting the young has not been made good.
+      means: (not (made-good corrupting))
+    - says: The charge of not believing in the gods contradicts itself.
+      means: (contradicts-itself no-gods)
+    - says: A written charge is no ground for a conviction if each of its counts has not been made good or contradicts itself.
+      means: (forall ((w Charge)) (=> (forall ((c Count)) (=> (count-of c w) (or (not (made-good c)) (contradicts-itself c)))) (forall ((p Person)) (not (ground-for-convicting w p)))))
+    - says: The written charge is no ground for convicting Socrates.
+      means: (not (ground-for-convicting written-charge socrates))
+charges-fail:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Charge 0) ; charges
+    (declare-const socrates Person) ; Socrates
+    (declare-const old-charge Charge) ; the old charge
+    (declare-const written-charge Charge) ; the written charge
+    (declare-fun charged-with (Person Charge) Bool) ; the person is charged with it
+    (declare-fun slander (Charge) Bool) ; the charge is a slander
+    (declare-fun ground-for-convicting (Charge Person) Bool) ; the charge is a ground for convicting the person
+  steps:
+    - says: Socrates is charged with nothing but the old charge and the written charge.
+      means: (forall ((c Charge)) (= (charged-with socrates c) (or (= c old-charge) (= c written-charge))))
+    - says: The old charge is a slander.
+      means: (slander old-charge)
+    - says: A slander is no ground for convicting anybody.
+      means: (forall ((c Charge) (p Person)) (=> (slander c) (not (ground-for-convicting c p))))
+    - says: The written charge is no ground for convicting Socrates.
+      means: (not (ground-for-convicting written-charge socrates))
+    - says: Nothing with which Socrates is charged is a ground for convicting him.
+      means: (forall ((c Charge)) (=> (charged-with socrates c) (not (ground-for-convicting c socrates))))
+old-charge-false:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Charge 0) ; charges
+    (declare-sort Claim 0) ; things that a charge says
+    (declare-const socrates Person) ; Socrates
+    (declare-const old-charge Charge) ; the old charge
+    (declare-const studies-sky-and-earth Claim) ; that Socrates studies the sky and the earth
+    (declare-const teaches Claim) ; that Socrates teaches
+    (declare-const takes-money Claim) ; that Socrates takes money for his talk
+    (declare-fun says-falsely (Charge Claim) Bool) ; the charge says the thing, and says it falsely
+    (declare-fun young-imitator (Person Person) Bool) ; the first person is a young imitator of the second
+    (declare-fun has-shown-ignorance (Person Person) Bool) ; the first person has shown the ignorance of the second
+    (declare-fun comes-from-anger-of (Charge Person) Bool) ; the charge comes from the anger of the person
+    (declare-fun slander (Charge) Bool) ; the charge is a slander
+  steps:
+    - says: The old charge says falsely that Socrates studies the sky and the earth, that he teaches, and that he takes money for his talk.
+      means: (and (says-falsely old-charge studies-sky-and-earth) (says-falsely old-charge teaches) (says-falsely old-charge takes-money))
+    - says: The old charge comes from the anger of people whose ignorance Socrates or his young imitators have shown.
+      means: (exists ((p Person)) (and (or (has-shown-ignorance socrates p) (exists ((y Person)) (and (young-imitator y socrates) (has-shown-ignorance y p)))) (comes-from-anger-of old-charge p)))
+    - says: A charge that says something falsely and comes from people’s anger is a slander.
+      means: (forall ((c Charge)) (=> (and (exists ((x Claim)) (says-falsely c x)) (exists ((p Person)) (comes-from-anger-of c p))) (slander c)))
+    - says: The old charge is a slander.
+      means: (slander old-charge)
+no-nature-study:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Thing 0) ; things one may study or talk about
+    (declare-const socrates Person) ; Socrates
+    (declare-const sky Thing) ; the sky
+    (declare-const earth Thing) ; the earth
+    (declare-fun juror (Person) Bool) ; the person is a juror
+    (declare-fun heard (Person Person) Bool) ; the first has heard the second talk
+    (declare-fun many-jurors-heard (Person) Bool) ; many of the jurors have heard the person talk, in the marketplace and elsewhere
+    (declare-fun talks-before-many (Person) Bool) ; the person talks before many
+    (declare-fun studies (Person Thing) Bool) ; the person studies the thing
+    (declare-fun says-when-asked (Person Person Thing) Bool) ; asked, the first says that the second talks about the thing ("would say, when asked", "asked, says")
+  steps:
+    - says: Many of the jurors have heard Socrates talk, in the marketplace and elsewhere.
+      means: (and (many-jurors-heard socrates) (exists ((p Person)) (and (juror p) (heard p socrates))) (talks-before-many socrates))
+    - says: Of a man who studies a thing and talks before many, some hearers would say, when asked, that he talks about it.
+      means: (forall ((m Person) (t Thing)) (=> (and (studies m t) (talks-before-many m)) (exists ((h Person)) (and (heard h m) (says-when-asked h m t)))))
+    - says: Asked by Socrates, none of his hearers says that he talks about the sky or the earth.
+      means: (forall ((h Person)) (=> (heard h socrates) (and (not (says-when-asked h socrates sky)) (not (says-when-asked h socrates earth)))))
+    - says: Socrates does not study the sky and the earth.
+      means: (and (not (studies socrates sky)) (not (studies socrates earth)))
+no-nature-study > Socrates denies something else:
+  declare: |
+    (declare-sort Charge 0) ; charges
+    (declare-sort Claim 0) ; things that can be true of a person in regard to nature
+    (declare-sort Person 0) ; people
+    (declare-const socrates Person) ; Socrates
+    (declare-const old-charge Charge) ; the old charge
+    (declare-const searches Claim) ; searching into nature
+    (declare-const understands Claim) ; understanding nature
+    (declare-const has-share Claim) ; having a share in the knowledge of nature
+    (declare-fun says-of (Charge Person Claim) Bool) ; the charge says this of the person
+    (declare-fun denies (Person Claim) Bool) ; the person denies this of himself, about nature
+    (declare-fun denies-only-knowing (Person) Bool) ; about nature, the person denies only that he understands it or has a share in the knowledge of it
+    (declare-fun leaves-open (Person Claim) Bool) ; the person leaves open whether this is true of him
+  steps:
+    - says: The old charge says that Socrates searches into nature.
+      means: (says-of old-charge socrates searches)
+    - says: About nature, Socrates denies only that he understands it or has a share in the knowledge of it.
+      means: (denies-only-knowing socrates)
+    - says: Whoever denies only that he understands nature or has a share in the knowledge of it leaves open whether he searches into nature.
+      means: (forall ((p Person)) (=> (denies-only-knowing p) (leaves-open p searches)))
+    - says: Socrates leaves open whether he searches into nature, as the old charge says he does.
+      means: (and (leaves-open socrates searches) (says-of old-charge socrates searches))
+no-nature-study > An appeal to the hearers proves too little:
+  declare: |
+    (declare-sort Reply 0) ; replies
+    (declare-const only-direct-reply Reply) ; the only direct reply that Socrates gives to the old charge
+    (declare-fun direct-reply (Reply) Bool) ; it is a direct reply that Socrates gives to the old charge
+    (declare-fun appeal-to-witnessed (Reply) Bool) ; the reply is an appeal to what his hearers have witnessed
+    (declare-fun leaves-open-absent (Reply) Bool) ; the reply leaves open what Socrates did when his hearers were not there
+  steps:
+    - says: The only direct reply that Socrates gives to the old charge is an appeal to what his hearers have witnessed.
+      means: (and (forall ((r Reply)) (= (direct-reply r) (= r only-direct-reply))) (appeal-to-witnessed only-direct-reply))
+    - says: An appeal to what his hearers have witnessed leaves open what Socrates did when they were not there.
+      means: (forall ((r Reply)) (=> (appeal-to-witnessed r) (leaves-open-absent r)))
+    - says: The only direct reply that Socrates gives to the old charge leaves open what he did when his hearers were not there.
+      means: (leaves-open-absent only-direct-reply)
+no-teacher:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const socrates Person) ; Socrates
+    (declare-fun knows-good-as-trainer (Person) Bool) ; the person knows what makes a human being good as a trainer knows what makes a horse good
+    (declare-fun knows-good (Person) Bool) ; the person knows what makes a human being good
+    (declare-fun teaches (Person Person) Bool) ; the first person teaches the second
+  steps:
+    - says: Whoever does not know what makes a human being good, as a trainer knows what makes a horse good, teaches nobody.
+      means: (forall ((p Person)) (=> (not (knows-good-as-trainer p)) (forall ((q Person)) (not (teaches p q)))))
+    - says: Socrates does not know what makes a human being good.
+      means: (not (knows-good socrates))
+    - says: Socrates teaches nobody.
+      means: (forall ((q Person)) (not (teaches socrates q)))
+  truths:
+    - says: Whoever knows what makes a human being good as a trainer knows what makes a horse good, knows what makes a human being good.
+      means: (forall ((p Person)) (=> (knows-good-as-trainer p) (knows-good p)))
+"no-teacher > No: the Greek marks a doubt":
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Claim 0) ; things that can be said, doubted or accepted
+    (declare-sort Sentence 0) ; sentences that somebody speaks
+    (declare-const socrates Person) ; Socrates
+    (declare-const evenus Person) ; Evenus
+    (declare-const the-sentence Sentence) ; the sentence in which Socrates speaks of Evenus
+    (declare-fun has-the-skill (Person) Claim) ; the claim that the person has the skill
+    (declare-fun teaches-for-fee (Person) Claim) ; the claim that the person teaches for a fee
+    (declare-fun says-in-doubt-form (Person Claim Sentence) Bool) ; the person says the claim in a verb form of doubt in the sentence
+    (declare-fun says-in-acceptance-form (Person Claim Sentence) Bool) ; the person says the claim in a verb form of acceptance in the sentence
+    (declare-fun doubts (Person Claim) Bool) ; the person doubts the claim
+    (declare-fun accepts (Person Claim) Bool) ; the person accepts the claim
+  steps:
+    - says: Socrates says in a verb form of doubt that Evenus has the skill.
+      means: (says-in-doubt-form socrates (has-the-skill evenus) the-sentence)
+    - says: Socrates says in a verb form of acceptance, in the same sentence, that Evenus teaches for a fee.
+      means: (says-in-acceptance-form socrates (teaches-for-fee evenus) the-sentence)
+    - says: What a man says in a verb form of doubt he doubts, and what he says in a verb form of acceptance he accepts.
+      means: (forall ((p Person) (c Claim) (s Sentence)) (and (=> (says-in-doubt-form p c s) (doubts p c)) (=> (says-in-acceptance-form p c s) (accepts p c))))
+    - says: Socrates doubts that Evenus has the skill, and accepts that Evenus teaches for a fee.
+      means: (and (doubts socrates (has-the-skill evenus)) (accepts socrates (teaches-for-fee evenus)))
+never-paid:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const socrates Person) ; Socrates
+    (declare-fun took-money (Person) Bool) ; the person has at some time taken money for his talk
+    (declare-fun accuser (Person) Bool) ; the person is an accuser of Socrates
+    (declare-fun says-took-money (Person) Bool) ; the person says that Socrates took money
+    (declare-fun dares-say-took-money (Person) Bool) ; the person dares to say that Socrates took money
+    (declare-fun brings-witness (Person) Bool) ; the person brings a witness to it
+    (declare-fun accuses-of-much-else (Person) Bool) ; the person accuses Socrates of much else
+  steps:
+    - says: If Socrates had ever taken money for his talk, his accusers would say so and bring a witness.
+      means: (=> (took-money socrates) (exists ((a Person)) (and (accuser a) (says-took-money a) (brings-witness a))))
+    - says: None of the accusers, who accuse Socrates of much else, dares to say that he took money.
+      means: (forall ((a Person)) (=> (accuser a) (and (accuses-of-much-else a) (not (dares-say-took-money a)))))
+    - says: Socrates has never taken money for his talk.
+      means: (not (took-money socrates))
+  truths:
+    - says: Whoever says a thing dares to say it.
+      means: (forall ((p Person)) (=> (says-took-money p) (dares-say-took-money p)))
+oracle-true:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort God 0) ; gods
+    (declare-sort Saying 0) ; sayings
+    (declare-const socrates Person) ; Socrates
+    (declare-const chaerephon Person) ; Chaerephon
+    (declare-const the-god God) ; the god of Delphi
+    (declare-const nobody-wiser Saying) ; the saying that nobody is wiser than Socrates
+    (declare-fun friend-of (Person Person) Bool) ; the first person is a friend of the second
+    (declare-fun asked-oracle (Person) Bool) ; the person asked the oracle of Delphi
+    (declare-fun oracle-says (Saying) Bool) ; the oracle of Delphi says or said it
+    (declare-fun word-of (Saying God) Bool) ; the saying is the word of the god
+    (declare-fun lies (God) Bool) ; the god lies
+    (declare-fun lying-against-nature (God) Bool) ; lying would be against the god's nature
+    (declare-const nature-is-why-no-lie Bool) ; the god does not lie for the reason that lying would be against his nature
+    (declare-fun means-something-true (Saying) Bool) ; the saying means something true
+  steps:
+    - says: Asked by Chaerephon, a friend of Socrates, the oracle of Delphi said that nobody was wiser than Socrates.
+      means: (and (friend-of chaerephon socrates) (asked-oracle chaerephon) (oracle-says nobody-wiser))
+    - says: What the oracle says is the word of the god.
+      means: (forall ((s Saying)) (=> (oracle-says s) (word-of s the-god)))
+    - says: The god does not lie, since lying would be against his nature.
+      means: (and (not (lies the-god)) (lying-against-nature the-god) nature-is-why-no-lie)
+    - says: The word of a god who does not lie means something true.
+      means: (forall ((s Saying) (g God)) (=> (and (word-of s g) (not (lies g))) (means-something-true s)))
+    - says: The saying of the oracle, that nobody is wiser than Socrates, means something true.
+      means: (means-something-true nobody-wiser)
+"oracle-true > Probably not: the oracle widened what he already did":
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Circle 0) ; circles of people among whom one practises philosophy
+    (declare-const socrates Person) ; Socrates
+    (declare-const chaerephon Person) ; Chaerephon
+    (declare-const small-circle Circle) ; a small circle
+    (declare-const wider-circle Circle) ; a wider circle
+    (declare-fun asked-whether-anyone-wiser (Person Person) Bool) ; the first asked whether anybody was wiser than the second
+    (declare-fun probably-practised-before (Person) Bool) ; the person had probably practised philosophy before the oracle
+    (declare-fun probably-practised-in-before (Person Circle) Bool) ; the person had probably practised philosophy in the circle before the oracle
+    (declare-fun probably-oracle-moved-to (Person Circle) Bool) ; the oracle probably moved the person to practise philosophy in the circle
+  steps:
+    - says: Chaerephon asked whether anybody was wiser than Socrates.
+      means: (asked-whether-anyone-wiser chaerephon socrates)
+    - says: If Chaerephon asked whether anybody was wiser than Socrates, Socrates had probably already practised philosophy before the oracle.
+      means: (=> (asked-whether-anyone-wiser chaerephon socrates) (probably-practised-before socrates))
+    - says: Socrates had probably practised philosophy before the oracle.
+      means: (probably-practised-before socrates)
+    - says: If Socrates had probably practised philosophy before the oracle, he had probably practised philosophy in a small circle before the oracle.
+      means: (=> (probably-practised-before socrates) (probably-practised-in-before socrates small-circle))
+    - says: The oracle probably moved Socrates to practise philosophy in a wider circle.
+      means: (probably-oracle-moved-to socrates wider-circle)
+    - says: Socrates had probably practised philosophy in a small circle before the oracle, and the oracle probably moved him to a wider circle.
+      means: (and (probably-practised-in-before socrates small-circle) (probably-oracle-moved-to socrates wider-circle))
+riddle:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Saying 0) ; sayings
+    (declare-sort Meaning 0) ; things that a saying can mean
+    (declare-const socrates Person) ; Socrates
+    (declare-const nobody-wiser Saying) ; the saying of the oracle, that nobody is wiser than Socrates
+    (declare-fun seeming-meaning (Saying) Meaning) ; what the saying seems to mean
+    (declare-fun means (Saying Meaning) Bool) ; the saying means it
+    (declare-fun is-true (Meaning) Bool) ; what is meant is true
+    (declare-fun wise (Person) Bool) ; the person is a wise man
+    (declare-fun aware-of-not-being-wise (Person) Bool) ; the person is aware of not being a wise man
+  steps:
+    - says: The saying of the oracle, that nobody is wiser than Socrates, means something true.
+      means: (exists ((m Meaning)) (and (means nobody-wiser m) (is-true m)))
+    - says: If the saying of the oracle means what it seems to mean, Socrates is a wise man.
+      means: (=> (means nobody-wiser (seeming-meaning nobody-wiser)) (wise socrates))
+    - says: Socrates is not a wise man, and is aware of it.
+      means: (and (not (wise socrates)) (aware-of-not-being-wise socrates))
+    - says: The saying of the oracle does not mean what it seems to mean, but something else that is true.
+      means: (and (not (means nobody-wiser (seeming-meaning nobody-wiser))) (exists ((m Meaning)) (and (distinct m (seeming-meaning nobody-wiser)) (means nobody-wiser m) (is-true m))))
+"riddle > No: Socrates tests his own belief about what the god means":
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const socrates Person) ; Socrates
+    (declare-fun trusts-no-lie (Person) Bool) ; the person trusts that the god does not lie
+    (declare-fun sets-out-to-refute (Person) Bool) ; the person sets out to refute the god
+    (declare-fun tests-own-belief (Person) Bool) ; the person tests his own belief about what the god means
+    (declare-fun impious (Person) Bool) ; the person is impious
+  steps:
+    - says: Socrates trusts that the god does not lie.
+      means: (trusts-no-lie socrates)
+    - says: When Socrates sets out to refute the god, what he tests is his own belief about what the god means.
+      means: (=> (sets-out-to-refute socrates) (tests-own-belief socrates))
+    - says: Nobody is impious who trusts that the god does not lie and tests his own belief about what the god means.
+      means: (forall ((p Person)) (=> (and (trusts-no-lie p) (tests-own-belief p)) (not (impious p))))
+    - says: When Socrates sets out to refute the god, he is not impious.
+      means: (=> (sets-out-to-refute socrates) (not (impious socrates)))
+"riddle > No: the Greek word also means to examine":
+  declare: |
+    (declare-sort Verb 0) ; verbs
+    (declare-sort Act 0) ; acts
+    (declare-const greek-verb Verb) ; the Greek verb used when Socrates sets out to "refute" the oracle
+    (declare-const refuting Act) ; refuting the oracle
+    (declare-const examining Act) ; examining the oracle for its deeper sense
+    (declare-fun can-mean (Verb Act) Bool) ; the verb can mean the act
+    (declare-fun then-done (Act) Bool) ; the act is what Socrates then does with the oracle
+    (declare-fun probably-means (Verb Act) Bool) ; the verb probably means the act
+    (declare-fun impious (Act) Bool) ; the act is impious
+  steps:
+    - says: When Socrates sets out to “refute” the oracle, the Greek verb can mean refuting it or examining it for its deeper sense.
+      means: (and (can-mean greek-verb refuting) (can-mean greek-verb examining))
+    - says: What Socrates then does with the oracle is examining it for its deeper sense, and not refuting it.
+      means: (and (then-done examining) (not (then-done refuting)))
+    - says: A verb that can mean either of two acts probably means the one that is then done.
+      means: (forall ((v Verb) (a Act) (b Act)) (=> (and (can-mean v a) (can-mean v b) (then-done a) (not (then-done b))) (probably-means v a)))
+    - says: To examine an oracle for its deeper sense is not impious.
+      means: (not (impious examining))
+    - says: The Greek verb probably means examining the oracle for its deeper sense, which is not impious.
+      means: (and (probably-means greek-verb examining) (not (impious examining)))
+riddle > Yes, at first, as in a tragedy:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Act 0) ; acts
+    (declare-sort Search 0) ; searches
+    (declare-const socrates Person) ; Socrates
+    (declare-const search Search) ; the search of Socrates
+    (declare-fun challenge-to-god (Act) Bool) ; the act is a challenge to the word of a god
+    (declare-fun impious-by-tragedy (Act) Bool) ; by the measure of the tragedies staged at Athens the act is impious
+    (declare-fun sets-out-to-refute-oracle (Person) Bool) ; the person sets out to refute the oracle
+    (declare-fun begins-with (Search Act) Bool) ; the search begins with the act
+  steps:
+    - says: By the measure of the tragedies staged at Athens, every challenge to the word of a god is impious.
+      means: (forall ((a Act)) (=> (challenge-to-god a) (impious-by-tragedy a)))
+    - says: The search of Socrates, who sets out to refute the oracle, begins with a challenge to the word of a god.
+      means: (and (sets-out-to-refute-oracle socrates) (exists ((a Act)) (and (begins-with search a) (challenge-to-god a))))
+    - says: By the measure of the tragedies staged at Athens, the search of Socrates begins with something impious.
+      means: (exists ((a Act)) (and (begins-with search a) (impious-by-tragedy a)))
+nobody-wise:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const socrates Person) ; Socrates
+    (declare-fun politician (Person) Bool) ; the person is a politician
+    (declare-fun poet (Person) Bool) ; the person is a poet
+    (declare-fun craftsman (Person) Bool) ; the person is a craftsman
+    (declare-fun examined (Person Person) Bool) ; the first person examined the second
+    (declare-fun thinks-knows-unknown (Person) Bool) ; the person thought that he knew what he did not know
+    (declare-fun knows-own-craft (Person) Bool) ; the person knew his craft
+  steps:
+    - says: The politicians whom Socrates examined thought that they knew what they did not know.
+      means: (forall ((p Person)) (=> (and (politician p) (examined socrates p)) (thinks-knows-unknown p)))
+    - says: The poets whom Socrates examined thought that they knew what they did not know.
+      means: (forall ((p Person)) (=> (and (poet p) (examined socrates p)) (thinks-knows-unknown p)))
+    - says: The craftsmen whom Socrates examined thought that they knew what they did not know, although they knew their crafts.
+      means: (forall ((p Person)) (=> (and (craftsman p) (examined socrates p)) (and (thinks-knows-unknown p) (knows-own-craft p))))
+    - says: The politicians, the poets and the craftsmen whom Socrates examined all thought that they knew what they did not know.
+      means: (forall ((p Person)) (=> (and (or (politician p) (poet p) (craftsman p)) (examined socrates p)) (thinks-knows-unknown p)))
+poets-inspired:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-fun examined-poet (Person) Bool) ; a poet whom Socrates examined
+    (declare-fun can-explain (Person) Bool) ; the person can explain his poems
+    (declare-fun others-could-talk-better (Person) Bool) ; almost anybody present could have talked about the person's poems better
+    (declare-fun from-knowledge (Person) Bool) ; the person writes his poems from knowledge
+    (declare-fun thinks-poems-make-wise (Person) Bool) ; the person thinks that his poems make him wise in other things
+    (declare-fun thinks-knows-unknown (Person) Bool) ; the person thinks that he knows what he does not know
+  steps:
+    - says: The poets whom Socrates examined could not explain their own poems, though almost anybody present could have talked about the poems better.
+      means: (forall ((p Person)) (=> (examined-poet p) (and (not (can-explain p)) (others-could-talk-better p))))
+    - says: Whoever writes his poems from knowledge can explain his poems.
+      means: (forall ((p Person)) (=> (from-knowledge p) (can-explain p)))
+    - says: The poets whom Socrates examined did not write their poems from knowledge.
+      means: (forall ((p Person)) (=> (examined-poet p) (not (from-knowledge p))))
+    - says: The poets whom Socrates examined thought that their poems made them wise in other things as well.
+      means: (forall ((p Person)) (=> (examined-poet p) (thinks-poems-make-wise p)))
+    - says: Whoever thinks that poems not written from knowledge make him wise in other things thinks that he knows what he does not know.
+      means: (forall ((p Person)) (=> (and (not (from-knowledge p)) (thinks-poems-make-wise p)) (thinks-knows-unknown p)))
+    - says: The poets whom Socrates examined thought that they knew what they did not know.
+      means: (forall ((p Person)) (=> (examined-poet p) (thinks-knows-unknown p)))
+wiser-by-little:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const socrates Person) ; Socrates
+    (declare-fun politician (Person) Bool) ; the person is a politician
+    (declare-fun poet (Person) Bool) ; the person is a poet
+    (declare-fun craftsman (Person) Bool) ; the person is a craftsman
+    (declare-fun examined (Person Person) Bool) ; the first person examined the second
+    (declare-fun thinks-knows-unknown (Person) Bool) ; the person thinks that he knows what he does not know
+    (declare-fun wiser-by-a-little (Person Person) Bool) ; the first person is wiser, by a little, than the second
+  steps:
+    - says: The politicians, the poets and the craftsmen whom Socrates examined all thought that they knew what they did not know.
+      means: (forall ((p Person)) (=> (and (or (politician p) (poet p) (craftsman p)) (examined socrates p)) (thinks-knows-unknown p)))
+    - says: Socrates does not think that he knows what he does not know.
+      means: (not (thinks-knows-unknown socrates))
+    - says: Whoever does not think that he knows what he does not know is wiser, by a little, than whoever does.
+      means: (forall ((p Person) (q Person)) (=> (and (not (thinks-knows-unknown p)) (thinks-knows-unknown q)) (wiser-by-a-little p q)))
+    - says: Socrates is wiser, by a little, than the politicians, the poets and the craftsmen whom he examined.
+      means: (forall ((q Person)) (=> (and (or (politician q) (poet q) (craftsman q)) (examined socrates q)) (wiser-by-a-little socrates q)))
+oracle-meaning:
+  declare: |
+    (declare-const means-what-it-seems Bool) ; the saying of the oracle means what it seems to mean
+    (declare-const means-something-true Bool) ; the saying means something true (something else that is true)
+    (declare-const means-something-else Bool) ; the saying means something else than what it seems to mean
+    (declare-const wiser-than-examined Bool) ; Socrates is wiser, by a little, than the politicians, poets and craftsmen whom he examined
+    (declare-const probably-wisdom-little Bool) ; human wisdom is probably worth little
+    (declare-const probably-god-means-little Bool) ; the god probably means that human wisdom is worth little
+  steps:
+    - says: The saying of the oracle does not mean what it seems to mean, but something else that is true.
+      means: (and (not means-what-it-seems) means-something-else means-something-true)
+    - says: Socrates is wiser, by a little, than the politicians, the poets and the craftsmen whom he examined.
+      means: wiser-than-examined
+    - says: If Socrates is wiser, by a little, than the politicians, the poets and the craftsmen whom he examined, human wisdom is probably worth little.
+      means: (=> wiser-than-examined probably-wisdom-little)
+    - says: Human wisdom is probably worth little.
+      means: probably-wisdom-little
+    - says: If the saying means something true and human wisdom is probably worth little, the god probably means that human wisdom is worth little.
+      means: (=> (and means-something-true probably-wisdom-little) probably-god-means-little)
+    - says: The god probably means that human wisdom is worth little.
+      means: probably-god-means-little
+old-charge-untrue:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const socrates Person) ; Socrates
+    (declare-const charge-says-studies Bool) ; the old charge says that Socrates studies the sky and the earth
+    (declare-const charge-says-teaches Bool) ; the old charge says that Socrates teaches
+    (declare-const charge-says-takes-money Bool) ; the old charge says that Socrates takes money for his talk
+    (declare-fun studies-sky-and-earth (Person) Bool) ; the person studies the sky and the earth
+    (declare-fun teaches (Person Person) Bool) ; the first person teaches the second
+    (declare-fun takes-money (Person) Bool) ; the person takes money for his talk
+    (declare-fun has-ever-taken-money (Person) Bool) ; the person has at some time taken money for his talk
+  steps:
+    - says: The old charge says that Socrates studies the sky and the earth, that he teaches, and that he takes money for his talk.
+      means: (and charge-says-studies charge-says-teaches charge-says-takes-money)
+    - says: Socrates does not study the sky and the earth.
+      means: (not (studies-sky-and-earth socrates))
+    - says: Socrates teaches nobody.
+      means: (forall ((q Person)) (not (teaches socrates q)))
+    - says: Socrates has never taken money for his talk.
+      means: (not (has-ever-taken-money socrates))
+    - says: The old charge says falsely that Socrates studies the sky and the earth, that he teaches, and that he takes money for his talk.
+      means: (and charge-says-studies (not (studies-sky-and-earth socrates)) charge-says-teaches (not (exists ((q Person)) (teaches socrates q))) charge-says-takes-money (not (takes-money socrates)))
+  truths:
+    - says: Whoever takes money for his talk has at some time taken money for his talk.
+      means: (forall ((p Person)) (=> (takes-money p) (has-ever-taken-money p)))
+old-charge-untrue > The world of the dead:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Text 0) ; charges and plays
+    (declare-sort Phrase 0) ; phrases
+    (declare-sort Thing 0) ; things that a phrase can mean
+    (declare-const socrates Person) ; Socrates
+    (declare-const old-charge Text) ; the old charge
+    (declare-const aristophanes-comedy Text) ; the comedy of Aristophanes
+    (declare-const under-the-earth Phrase) ; the phrase "things under the earth"
+    (declare-const world-of-the-dead Thing) ; the world of the dead
+    (declare-fun comedy (Text) Bool) ; the text is a comedy
+    (declare-fun means-in (Text Phrase Thing) Bool) ; in the text the phrase means the thing
+    (declare-fun pupil-of (Person Person) Bool) ; the first person is a pupil of the second
+    (declare-fun searches-in (Text Person Thing) Bool) ; in the text the person searches the thing
+    (declare-fun probably-takes-from (Text Phrase Text) Bool) ; the first text probably takes the phrase from the second
+    (declare-fun probably-means-in (Text Phrase Thing) Bool) ; in the text the phrase probably means the thing
+  steps:
+    - says: In the comedy of Aristophanes “things under the earth” means the world of the dead, which the pupils of Socrates search.
+      means: (and (comedy aristophanes-comedy) (means-in aristophanes-comedy under-the-earth world-of-the-dead) (forall ((p Person)) (=> (pupil-of p socrates) (searches-in aristophanes-comedy p world-of-the-dead))))
+    - says: The old charge probably takes the phrase “things under the earth” from the comedy of Aristophanes.
+      means: (probably-takes-from old-charge under-the-earth aristophanes-comedy)
+    - says: A phrase that is probably taken from a comedy probably means what it means in the comedy.
+      means: (forall ((c Text) (f Phrase) (w Text) (m Thing)) (=> (and (comedy w) (probably-takes-from c f w) (means-in w f m)) (probably-means-in c f m)))
+    - says: In the old charge “things under the earth” probably means the world of the dead.
+      means: (probably-means-in old-charge under-the-earth world-of-the-dead)
+slander-origin:
+  declare: |
+    (declare-sort Charge 0) ; charges
+    (declare-sort People 0) ; groups of people
+    (declare-const shown-ignorant People) ; the people whose ignorance Socrates or his young imitators have shown
+    (declare-fun always-against-philosophers (Charge) Bool) ; a charge always made against philosophers
+    (declare-fun in-old-charge (Charge) Bool) ; the charge is part of the old charge
+    (declare-fun repeat-from-anger (People Charge) Bool) ; the people repeat the charge out of anger
+    (declare-fun from-anger-of (Charge People) Bool) ; the charge comes from the anger of the people
+  steps:
+    - says: Out of anger with Socrates, the people whose ignorance he or his young imitators have shown repeat the charges always made against philosophers.
+      means: (forall ((c Charge)) (=> (always-against-philosophers c) (repeat-from-anger shown-ignorant c)))
+    - says: The old charge consists of the charges always made against philosophers.
+      means: (forall ((c Charge)) (= (in-old-charge c) (always-against-philosophers c)))
+    - says: A charge that people repeat out of anger comes from their anger.
+      means: (forall ((p People) (c Charge)) (=> (repeat-from-anger p c) (from-anger-of c p)))
+    - says: The old charge comes from the anger of people whose ignorance Socrates or his young imitators have shown.
+      means: (forall ((c Charge)) (=> (in-old-charge c) (from-anger-of c shown-ignorant)))
+not-for-a-court:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const socrates Person) ; Socrates
+    (declare-fun corrupts-on-purpose (Person) Bool) ; the person corrupts the young on purpose
+    (declare-fun ought-not-be-tried (Person) Bool) ; the person ought not to be tried for corrupting the young
+  steps:
+    - says: Socrates does not corrupt the young on purpose.
+      means: (not (corrupts-on-purpose socrates))
+    - says: Whoever does not corrupt the young on purpose ought not to be tried for corrupting the young.
+      means: (forall ((p Person)) (=> (not (corrupts-on-purpose p)) (ought-not-be-tried p)))
+    - says: Socrates ought not to be tried for corrupting the young.
+      means: (ought-not-be-tried socrates)
+corruption-fails:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const socrates Person) ; Socrates
+    (declare-fun ought-not-be-tried (Person) Bool) ; the person ought not to be tried for corrupting the young
+    (declare-fun probably-corrupted-nobody (Person) Bool) ; the person has probably corrupted nobody
+    (declare-const charge-made-good Bool) ; the charge of corrupting the young has been made good
+  steps:
+    - says: Socrates ought not to be tried for corrupting the young.
+      means: (ought-not-be-tried socrates)
+    - says: Socrates has probably corrupted nobody.
+      means: (probably-corrupted-nobody socrates)
+    - says: If Socrates has probably corrupted nobody, and ought not to be tried for corrupting the young, the charge has not been made good.
+      means: (=> (and (probably-corrupted-nobody socrates) (ought-not-be-tried socrates)) (not charge-made-good))
+    - says: The charge of corrupting the young has not been made good.
+      means: (not charge-made-good)
+meletus-careless:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const meletus Person) ; Meletus
+    (declare-fun says-all-but-socrates-improve (Person) Bool) ; the person says that every Athenian but Socrates makes the young better
+    (declare-const few-improve-animals Bool) ; few people make horses and other animals better
+    (declare-fun improves-animals (Person) Bool) ; the person makes horses and other animals better
+    (declare-fun trainer (Person) Bool) ; the person is a trainer
+    (declare-const few-improve-young Bool) ; few people make the young better
+    (declare-fun has-thought-about-young (Person) Bool) ; the person has at some time thought about the young
+  steps:
+    - says: Meletus says that every Athenian but Socrates makes the young better.
+      means: (says-all-but-socrates-improve meletus)
+    - says: Few people, only the trainers, make horses and other animals better.
+      means: (and few-improve-animals (forall ((p Person)) (=> (improves-animals p) (trainer p))))
+    - says: If few people make horses and other animals better, few people make the young better.
+      means: (=> few-improve-animals few-improve-young)
+    - says: Few people make the young better.
+      means: few-improve-young
+    - says: If few people make the young better, nobody who has thought about the young says that every Athenian but Socrates makes them better.
+      means: (=> few-improve-young (forall ((p Person)) (=> (has-thought-about-young p) (not (says-all-but-socrates-improve p)))))
+    - says: Meletus has never thought about the young.
+      means: (not (has-thought-about-young meletus))
+nobody-harms-knowingly:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Act 0) ; acts
+    (declare-const socrates Person) ; Socrates
+    (declare-const meletus Person) ; Meletus
+    (declare-const corrupting Act) ; corrupting the young
+    (declare-fun knows-likely-harm (Person Act) Bool) ; the person knows that the act would very likely bring harm on himself
+    (declare-fun does-on-purpose (Person Act) Bool) ; the person does the act on purpose
+    (declare-fun sees-greater-gain (Person Act) Bool) ; the person sees a greater gain in the act
+  steps:
+    - says: Socrates knows, just as Meletus does, that corrupting the young would very likely bring harm on Socrates himself.
+      means: (and (knows-likely-harm socrates corrupting) (knows-likely-harm meletus corrupting))
+    - says: Nobody does on purpose what he knows would very likely bring harm on himself, unless he sees a greater gain in it.
+      means: (forall ((p Person) (a Act)) (=> (and (knows-likely-harm p a) (not (sees-greater-gain p a))) (not (does-on-purpose p a))))
+    - says: Socrates sees no greater gain in corrupting the young.
+      means: (not (sees-greater-gain socrates corrupting))
+    - says: Socrates does not corrupt the young on purpose.
+      means: (not (does-on-purpose socrates corrupting))
+nobody-harms-knowingly > The argument traps Meletus and does not clear Socrates:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Argument 0) ; arguments
+    (declare-sort Charge 0) ; charges
+    (declare-const meletus Person) ; Meletus
+    (declare-const the-argument Argument) ; the argument
+    (declare-fun charge-of (Person) Charge) ; the charge of the person
+    (declare-fun accuser (Person) Bool) ; the person is the accuser
+    (declare-fun traps-more-than-refutes (Argument Person) Bool) ; the argument traps the person more than it refutes his charge
+    (declare-fun leaves-open-whether-true (Argument Charge) Bool) ; the argument leaves open whether the charge is true
+  steps:
+    - says: The argument traps the accuser, Meletus, more than it refutes his charge.
+      means: (and (accuser meletus) (traps-more-than-refutes the-argument meletus))
+    - says: An argument that traps an accuser more than it refutes his charge leaves open whether the charge is true.
+      means: (forall ((a Argument) (p Person)) (=> (and (accuser p) (traps-more-than-refutes a p)) (leaves-open-whether-true a (charge-of p))))
+    - says: The argument leaves open whether the charge of Meletus is true.
+      means: (leaves-open-whether-true the-argument (charge-of meletus))
+"nobody-harms-knowingly > Yes: for Socrates nobody does wrong on purpose":
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Act 0) ; acts
+    (declare-const socrates Person) ; Socrates
+    (declare-const corrupting Act) ; corrupting the young
+    (declare-fun believes-no-wrong-on-purpose (Person) Bool) ; the person believes that nobody does wrong on purpose
+    (declare-fun believes-wrong (Person Act) Bool) ; the person believes that the act is wrong ("to do the act is to do wrong")
+    (declare-fun believes-nobody-does-on-purpose (Person Act) Bool) ; the person believes that nobody does the act on purpose
+  steps:
+    - says: Socrates believes that nobody does wrong on purpose.
+      means: (believes-no-wrong-on-purpose socrates)
+    - says: Socrates believes that to corrupt the young is to do wrong.
+      means: (believes-wrong socrates corrupting)
+    - says: Whoever believes that nobody does wrong on purpose, and that an act is wrong, believes that nobody does the act on purpose.
+      means: (forall ((p Person) (a Act)) (=> (and (believes-no-wrong-on-purpose p) (believes-wrong p a)) (believes-nobody-does-on-purpose p a)))
+    - says: Socrates believes that nobody corrupts the young on purpose.
+      means: (believes-nobody-does-on-purpose socrates corrupting)
+nobody-complains:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const socrates Person) ; Socrates
+    (declare-fun young-man-known-to (Person Person) Bool) ; the first person is a young man whom the second knew
+    (declare-fun family-of (Person Person) Bool) ; the first person is in the family of the second
+    (declare-fun accuses (Person Person) Bool) ; the first person accuses the second
+    (declare-fun probably-corrupted-nobody (Person) Bool) ; the person has probably corrupted nobody
+  steps:
+    - says: If nobody among the young men whom Socrates knew, or among their families, accuses him, Socrates has probably corrupted nobody.
+      means: (=> (forall ((p Person)) (=> (or (young-man-known-to p socrates) (exists ((y Person)) (and (young-man-known-to y socrates) (family-of p y)))) (not (accuses p socrates)))) (probably-corrupted-nobody socrates))
+    - says: Nobody among the young men whom Socrates knew, or among their families, accuses him.
+      means: (forall ((p Person)) (=> (or (young-man-known-to p socrates) (exists ((y Person)) (and (young-man-known-to y socrates) (family-of p y)))) (not (accuses p socrates))))
+    - says: Socrates has probably corrupted nobody.
+      means: (probably-corrupted-nobody socrates)
+atheism-contradiction:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Charge 0) ; charges
+    (declare-const socrates Person) ; Socrates
+    (declare-const meletus Person) ; Meletus
+    (declare-const godless-charge Charge) ; the charge of not believing in the gods
+    (declare-fun says-no-gods (Charge Person) Bool) ; the charge says that the person believes in no gods
+    (declare-fun says-divine-things (Charge Person) Bool) ; the charge says that the person believes in divine things
+    (declare-fun so-explains-in-court (Person Charge) Bool) ; the person explains the charge in court as saying this
+    (declare-fun says-in-sworn-words (Charge) Bool) ; the charge says this in its sworn words
+    (declare-fun believes-in-divine-things (Person) Bool) ; the person believes in divine things
+    (declare-fun believes-in-gods (Person) Bool) ; the person believes in gods
+    (declare-fun contradicts-itself (Charge) Bool) ; the charge contradicts itself
+  steps:
+    - says: The charge of not believing in the gods says, as Meletus explains it in court, that Socrates believes in no gods.
+      means: (and (says-no-gods godless-charge socrates) (so-explains-in-court meletus godless-charge))
+    - says: The charge of not believing in the gods says, in its sworn words, that Socrates believes in divine things.
+      means: (and (says-divine-things godless-charge socrates) (says-in-sworn-words godless-charge))
+    - says: Whoever believes in divine things believes in gods.
+      means: (forall ((p Person)) (=> (believes-in-divine-things p) (believes-in-gods p)))
+    - says: If whoever believes in divine things believes in gods, a charge saying that a man believes in divine things and no gods contradicts itself.
+      means: (=> (forall ((p Person)) (=> (believes-in-divine-things p) (believes-in-gods p))) (forall ((c Charge) (p Person)) (=> (and (says-divine-things c p) (says-no-gods c p)) (contradicts-itself c))))
+    - says: The charge of not believing in the gods contradicts itself.
+      means: (contradicts-itself godless-charge)
+atheism-contradiction > Socrates answers a charge that was not made:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Charge 0) ; charges
+    (declare-sort Questions 0) ; sets of questions
+    (declare-sort Subject 0) ; what a charge is about
+    (declare-const socrates Person) ; Socrates
+    (declare-const written-charge Charge) ; the written charge
+    (declare-const questions-to-meletus Questions) ; the questions to Meletus
+    (declare-const gods-of-the-city Subject) ; the gods of the city
+    (declare-const new-divinities Subject) ; new divinities
+    (declare-const gods-in-general Subject) ; gods in general
+    (declare-fun about (Charge Subject) Bool) ; the charge is about the subject
+    (declare-fun show-only-some-gods (Questions Person) Bool) ; the questions show only that the person believes in some gods
+    (declare-fun leave-unanswered (Questions Charge) Bool) ; the questions leave the charge unanswered
+  steps:
+    - says: The written charge is about the gods of the city and new divinities, and not about gods in general.
+      means: (and (about written-charge gods-of-the-city) (about written-charge new-divinities) (not (about written-charge gods-in-general)))
+    - says: The questions to Meletus show only that Socrates believes in some gods.
+      means: (show-only-some-gods questions-to-meletus socrates)
+    - says: Questions that show only that a man believes in some gods leave unanswered a charge about the gods of the city and new divinities.
+      means: (forall ((q Questions) (p Person) (c Charge)) (=> (and (show-only-some-gods q p) (about c gods-of-the-city) (about c new-divinities)) (leave-unanswered q c)))
+    - says: The questions to Meletus leave the written charge unanswered.
+      means: (leave-unanswered questions-to-meletus written-charge)
+"atheism-contradiction > Reply: Meletus himself chose the meaning":
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Claim 0) ; claims
+    (declare-const socrates Person) ; Socrates
+    (declare-const meletus-meaning Claim) ; what Meletus means by the written charge
+    (declare-const written-wording Claim) ; the wording of the written charge
+    (declare-const to-be-refuted Claim) ; what Socrates has to refute
+    (declare-fun denies-all-gods (Person) Claim) ; the claim that the person denies all gods
+    (declare-fun refutes (Person Claim) Bool) ; the person refutes the claim
+  steps:
+    - says: What Meletus means by the written charge is that Socrates denies all gods.
+      means: (= meletus-meaning (denies-all-gods socrates))
+    - says: What Socrates has to refute is what Meletus means, and not the wording of the written charge.
+      means: (and (= to-be-refuted meletus-meaning) (not (= to-be-refuted written-wording)))
+    - says: Socrates refutes the claim that he denies all gods.
+      means: (refutes socrates (denies-all-gods socrates))
+    - says: Socrates refutes what he has to refute.
+      means: (refutes socrates to-be-refuted)
+atheism-contradiction > In one sense the charge is true:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort God 0) ; gods as somebody may conceive them
+    (declare-sort View 0) ; views
+    (declare-const socrates Person) ; Socrates
+    (declare-const gods-are-traders View) ; the view that the gods are partners in a trade, won over by sacrifices
+    (declare-fun city-conceived (God) Bool) ; the god is one of the gods as the city conceived them
+    (declare-fun trade-partner (God) Bool) ; the god, as conceived, is a partner in a trade
+    (declare-fun won-by-sacrifices (God) Bool) ; the god, as conceived, is won over by sacrifices
+    (declare-fun rejected (Person View) Bool) ; the person rejected the view
+    (declare-fun believed-in (Person God) Bool) ; the person believed in the god
+  steps:
+    - says: The gods as the city conceived them were partners in a trade, won over by sacrifices.
+      means: (forall ((g God)) (=> (city-conceived g) (and (trade-partner g) (won-by-sacrifices g))))
+    - says: Socrates rejected the view that the gods are partners in a trade, won over by sacrifices.
+      means: (rejected socrates gods-are-traders)
+    - says: Whoever rejected the view that the gods are partners in a trade did not believe in gods who are partners in a trade.
+      means: (forall ((p Person)) (=> (rejected p gods-are-traders) (forall ((g God)) (=> (trade-partner g) (not (believed-in p g))))))
+    - says: Socrates did not believe in the gods as the city conceived them.
+      means: (forall ((g God)) (=> (city-conceived g) (not (believed-in socrates g))))
+divine-things-gods:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Thing 0) ; things that belong to a kind of being
+    (declare-sort Kind 0) ; kinds of being
+    (declare-sort Being 0) ; beings
+    (declare-const divine-things Thing) ; divine things
+    (declare-const horsemanship Thing) ; horsemanship
+    (declare-const spirits Kind) ; spirits
+    (declare-const gods Kind) ; gods
+    (declare-const children-of-gods Kind) ; children of gods
+    (declare-const horses Kind) ; horses
+    (declare-const asses Kind) ; asses
+    (declare-const mules Kind) ; mules
+    (declare-fun belongs-to (Thing Kind) Bool) ; the thing belongs to the kind of being
+    (declare-fun of-kind (Being Kind) Bool) ; the being is of the kind
+    (declare-fun believes-in-thing (Person Thing) Bool) ; the person believes in the thing
+    (declare-fun believes-in (Person Being) Bool) ; the person believes in the being
+  steps:
+    - says: Nobody believes in what belongs to a kind of being and not in the beings, as nobody believes in horsemanship without horses.
+      means: (and (forall ((p Person) (x Thing) (k Kind)) (=> (and (belongs-to x k) (believes-in-thing p x)) (exists ((b Being)) (and (of-kind b k) (believes-in p b))))) (forall ((p Person)) (=> (believes-in-thing p horsemanship) (exists ((b Being)) (and (of-kind b horses) (believes-in p b))))))
+    - says: Divine things belong to spirits, as horsemanship belongs to horses.
+      means: (and (belongs-to divine-things spirits) (belongs-to horsemanship horses))
+    - says: Whoever believes in divine things believes in spirits.
+      means: (forall ((p Person)) (=> (believes-in-thing p divine-things) (exists ((b Being)) (and (of-kind b spirits) (believes-in p b)))))
+    - says: Spirits are gods or children of gods.
+      means: (forall ((b Being)) (=> (of-kind b spirits) (or (of-kind b gods) (of-kind b children-of-gods))))
+    - says: Whoever believes in children of gods believes in gods, as whoever believes in mules believes in horses and asses.
+      means: (and (forall ((p Person)) (=> (exists ((b Being)) (and (of-kind b children-of-gods) (believes-in p b))) (exists ((g Being)) (and (of-kind g gods) (believes-in p g))))) (forall ((p Person)) (=> (exists ((m Being)) (and (of-kind m mules) (believes-in p m))) (and (exists ((h Being)) (and (of-kind h horses) (believes-in p h))) (exists ((a Being)) (and (of-kind a asses) (believes-in p a)))))))
+    - says: Whoever believes in divine things believes in gods.
+      means: (forall ((p Person)) (=> (believes-in-thing p divine-things) (exists ((g Being)) (and (of-kind g gods) (believes-in p g)))))
+keep-philosophising:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Practice 0) ; things that are practised
+    (declare-sort Act 0) ; acts
+    (declare-const socrates Person) ; Socrates
+    (declare-const philosophy Practice) ; philosophy
+    (declare-fun god-ordered-to-practise (Person Practice) Bool) ; the god has ordered the person to practise it
+    (declare-fun give-up (Practice) Act) ; the act of giving up the practice
+    (declare-fun is-wrongdoing (Person Act Bool) Bool) ; for the person to do the act is to do wrong, where the Bool says whether a court orders the act
+    (declare-fun ought-to-escape-death-by (Person Act Bool) Bool) ; the person ought to do the act in order to escape death, where the Bool says whether a court orders the act
+  steps:
+    - says: The god has ordered Socrates to practise philosophy.
+      means: (god-ordered-to-practise socrates philosophy)
+    - says: To give up what the god has ordered one to practise is to do wrong, even on the order of a court.
+      means: (forall ((p Person) (x Practice) (court Bool)) (=> (god-ordered-to-practise p x) (is-wrongdoing p (give-up x) court)))
+    - says: For Socrates, to give up philosophy is to do wrong, even on the order of a court.
+      means: (forall ((court Bool)) (is-wrongdoing socrates (give-up philosophy) court))
+    - says: Nobody ought to do wrong in order to escape death.
+      means: (forall ((p Person) (a Act) (court Bool)) (=> (is-wrongdoing p a court) (not (ought-to-escape-death-by p a court))))
+    - says: Socrates ought not to give up philosophy in order to escape death, even on the order of a court.
+      means: (forall ((court Bool)) (not (ought-to-escape-death-by socrates (give-up philosophy) court)))
+keep-philosophising > The order of the god does not settle the matter:
+  declare: |
+    (declare-sort Agent 0) ; those who give orders or receive them
+    (declare-sort Practice 0) ; things that are practised or done
+    (declare-const socrates Agent) ; Socrates
+    (declare-const god Agent) ; the god
+    (declare-const socratic-philosophy Practice) ; philosophy as Socrates practises it
+    (declare-fun overturns-shared-ways (Practice) Bool) ; it overturns the shared ways of Athens
+    (declare-fun counts-as-impiety (Practice) Bool) ; it counts as impiety
+    (declare-fun laws-forbid (Practice) Bool) ; the laws of Athens forbid it
+    (declare-fun forbidden-as-impiety (Practice) Bool) ; the reason why the laws forbid it is that it counts as impiety
+    (declare-fun ordered (Agent Agent Practice) Bool) ; the first orders the second to do the thing
+    (declare-fun ought-to-weigh-laws-and-order (Agent Agent Practice) Bool) ; the person ought to weigh the laws as well as the order that the second gave to do the thing
+  steps:
+    - says: Philosophy, as Socrates practises it, overturns the shared ways of Athens.
+      means: (overturns-shared-ways socratic-philosophy)
+    - says: The laws of Athens forbid whatever overturns the shared ways of Athens, since it counts as impiety.
+      means: (forall ((x Practice)) (=> (overturns-shared-ways x) (and (laws-forbid x) (counts-as-impiety x) (forbidden-as-impiety x))))
+    - says: The laws of Athens forbid philosophy as Socrates practises it.
+      means: (laws-forbid socratic-philosophy)
+    - says: Whoever is ordered to do what the laws forbid ought to weigh the laws as well as the order.
+      means: (forall ((p Agent) (g Agent) (x Practice)) (=> (and (ordered g p x) (laws-forbid x)) (ought-to-weigh-laws-and-order p g x)))
+    - says: If the god ordered Socrates to practise philosophy as he practises it, Socrates ought to weigh the laws as well as the order.
+      means: (=> (ordered god socrates socratic-philosophy) (ought-to-weigh-laws-and-order socrates god socratic-philosophy))
+"keep-philosophising > No: the law gave nobody but Socrates a way to propose the ban":
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Penalty 0) ; penalties
+    (declare-const socrates Person) ; Socrates
+    (declare-const accuser Person) ; the accuser
+    (declare-const ban Penalty) ; a ban on philosophy
+    (declare-fun proposed (Person Penalty) Bool) ; the person has proposed the penalty
+    (declare-fun can-have-proposed (Person Penalty) Bool) ; the person could have proposed the penalty
+    (declare-fun jurors-can-impose (Penalty) Bool) ; the jurors at the trial of Socrates can impose the penalty
+  steps:
+    - says: The jurors at the trial of Socrates can impose only a penalty that the accuser or Socrates has proposed.
+      means: (forall ((x Penalty)) (=> (jurors-can-impose x) (or (proposed accuser x) (proposed socrates x))))
+    - says: The accuser has not proposed a ban on philosophy, and neither has Socrates, who alone could have.
+      means: (and (not (proposed accuser ban)) (not (proposed socrates ban)) (forall ((p Person)) (= (can-have-proposed p ban) (= p socrates))))
+    - says: The jurors at the trial of Socrates cannot impose a ban on philosophy as the penalty.
+      means: (not (jurors-can-impose ban))
+serving-the-god:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Claim 0) ; things that can be shown
+    (declare-sort Act 0) ; ways of acting by which something is done
+    (declare-const socrates Person) ; Socrates
+    (declare-const examining Act) ; examining people
+    (declare-const seeming-wise-not-wise Claim) ; that those who seem wise are not wise
+    (declare-const wisdom-worth-little Claim) ; that human wisdom is worth little
+    (declare-const god-probably-means-little Bool) ; the god probably means that human wisdom is worth little
+    (declare-fun shows-repeatedly (Person Claim Act) Bool) ; by the act the person shows the thing again and again
+    (declare-fun shows (Person Claim Act) Bool) ; by the act the person shows the thing
+    (declare-fun probably-serves-god (Person Act) Bool) ; by the act the person probably serves the god
+  steps:
+    - says: The god probably means that human wisdom is worth little.
+      means: god-probably-means-little
+    - says: By examining people Socrates shows again and again that those who seem wise are not wise.
+      means: (shows-repeatedly socrates seeming-wise-not-wise examining)
+    - says: Whoever shows again and again that those who seem wise are not wise shows that human wisdom is worth little.
+      means: (forall ((p Person) (a Act)) (=> (shows-repeatedly p seeming-wise-not-wise a) (shows p wisdom-worth-little a)))
+    - says: If the god probably means that human wisdom is worth little, whoever shows that human wisdom is worth little probably serves the god.
+      means: (=> god-probably-means-little (forall ((p Person) (a Act)) (=> (shows p wisdom-worth-little a) (probably-serves-god p a))))
+    - says: By examining people Socrates probably serves the god.
+      means: (probably-serves-god socrates examining)
+god-ordered:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Act 0) ; things to do
+    (declare-const socrates Person) ; Socrates
+    (declare-const examine Act) ; to examine oneself and others
+    (declare-const philosophise Act) ; to practise philosophy, as Socrates understands the word
+    (declare-fun directed-by-signs (Person Act) Bool) ; the god has directed the person by signs of every kind, such as oracles and dreams, to do it
+    (declare-fun ordered (Person Act) Bool) ; the god has ordered the person to do it
+  steps:
+    - says: By signs of every kind, such as oracles and dreams, the god has directed Socrates to examine himself and others.
+      means: (directed-by-signs socrates examine)
+    - says: Whatever the god has directed somebody to do by signs of every kind, the god has ordered him to do.
+      means: (forall ((p Person) (a Act)) (=> (directed-by-signs p a) (ordered p a)))
+    - says: To practise philosophy, as Socrates understands the word, is to examine oneself and others.
+      means: (= philosophise examine)
+    - says: The god has ordered Socrates to practise philosophy.
+      means: (ordered socrates philosophise)
+god-ordered > By a call that Socrates accepts of his own will:
+  declare: |
+    (declare-sort Duty 0) ; duties and missions
+    (declare-const mission Duty) ; the mission of Socrates in the Apology
+    (declare-fun god-imposes (Duty) Bool) ; a god imposes the duty on the one who has it
+    (declare-fun freely-accepts (Duty) Bool) ; the one who has the duty freely accepts it
+    (declare-fun vocation (Duty) Bool) ; it is what is now called a vocation
+  steps:
+    - says: In the Apology the mission of Socrates is a duty that the god imposes on him and that he freely accepts.
+      means: (and (god-imposes mission) (freely-accepts mission))
+    - says: A duty that a god imposes on somebody and that he freely accepts is what is now called a vocation.
+      means: (forall ((d Duty)) (=> (and (god-imposes d) (freely-accepts d)) (vocation d)))
+    - says: In the Apology the mission of Socrates is what is now called a vocation.
+      means: (vocation mission)
+god-ordered > By an order that only the courtroom needed:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Thing 0) ; things that can be given a form
+    (declare-sort Form 0) ; forms
+    (declare-const plato Person) ; Plato
+    (declare-const questioning Thing) ; the questioning of citizens
+    (declare-const order-form Form) ; the form of an order from on high
+    (declare-fun laugh-at-praise (Thing) Bool) ; jurors would laugh at plain praise of the thing
+    (declare-fun known-to-jurors (Form) Bool) ; the form is known to jurors
+    (declare-fun gives (Person Thing Form) Bool) ; the person gives the thing the form
+    (declare-fun probably-to-be-serious (Person Thing Form) Bool) ; the person probably gives the thing the form to have it taken seriously
+  steps:
+    - says: Jurors would laugh at plain praise of the questioning of citizens.
+      means: (laugh-at-praise questioning)
+    - says: Plato gives the questioning of citizens a form known to jurors, the form of an order from on high.
+      means: (and (gives plato questioning order-form) (known-to-jurors order-form))
+    - says: Whoever gives something a form known to jurors, who would laugh at plain praise of it, probably does so to have it taken seriously.
+      means: (forall ((p Person) (x Thing) (f Form)) (=> (and (gives p x f) (known-to-jurors f) (laugh-at-praise x)) (probably-to-be-serious p x f)))
+    - says: Plato probably gives the questioning of citizens the form of an order from on high to have it taken seriously.
+      means: (probably-to-be-serious plato questioning order-form)
+beyond-human:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const socrates Person) ; Socrates
+    (declare-fun neglects-affairs-to-urge-virtue (Person) Bool) ; the person neglects his own affairs to urge virtue on others
+    (declare-fun has-done-so-for-years (Person) Bool) ; the person has for years neglected his own affairs to urge virtue on others
+    (declare-fun urges-like-father-or-brother (Person) Bool) ; the person urges virtue on others like a father or an elder brother
+    (declare-fun never-took-money-for-talk (Person) Bool) ; the person has never taken money for his talk
+    (declare-fun probably-sent-by-a-god (Person) Bool) ; the person is probably sent by a god
+  steps:
+    - says: For years Socrates has neglected his own affairs to urge virtue on others, like a father or an elder brother.
+      means: (and (neglects-affairs-to-urge-virtue socrates) (has-done-so-for-years socrates) (urges-like-father-or-brother socrates))
+    - says: Socrates has never taken money for his talk.
+      means: (never-took-money-for-talk socrates)
+    - says: Whoever neglects his own affairs to urge virtue on others, and has never taken money for his talk, is probably sent by a god.
+      means: (forall ((p Person)) (=> (and (neglects-affairs-to-urge-virtue p) (never-took-money-for-talk p)) (probably-sent-by-a-god p)))
+    - says: Socrates is probably sent by a god.
+      means: (probably-sent-by-a-god socrates)
+right-not-danger:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Thing 0) ; things that may be evils
+    (declare-sort Matter 0) ; things that may be known
+    (declare-sort Act 0) ; acts
+    (declare-const death Thing) ; death
+    (declare-fun knows-whether-evil (Person Thing) Bool) ; the person knows whether the thing is an evil
+    (declare-fun fears (Person Thing) Bool) ; the person fears the thing
+    (declare-fun knows (Person Matter) Bool) ; the person knows the matter
+    (declare-fun thinks-he-knows (Person Matter) Bool) ; the person thinks that they know the matter
+    (declare-fun wrong (Act) Bool) ; doing the act is doing wrong
+    (declare-fun known-evil (Act) Bool) ; doing the act is doing a known evil
+    (declare-fun ought-not-to-escape (Person Act Thing) Bool) ; the person ought not to do the act in order to escape the thing
+  steps:
+    - says: Nobody knows whether death is an evil, and whoever fears death thinks that he knows what he does not know.
+      means: (and (forall ((p Person)) (not (knows-whether-evil p death))) (forall ((p Person)) (=> (fears p death) (exists ((m Matter)) (and (thinks-he-knows p m) (not (knows p m)))))))
+    - says: To do wrong is to do a known evil.
+      means: (forall ((a Act)) (=> (wrong a) (known-evil a)))
+    - says: Nobody ought to do a known evil in order to escape a thing of which nobody knows whether it is an evil.
+      means: (forall ((p Person) (a Act) (x Thing)) (=> (and (known-evil a) (forall ((q Person)) (not (knows-whether-evil q x)))) (ought-not-to-escape p a x)))
+    - says: Nobody ought to do wrong in order to escape death.
+      means: (forall ((p Person) (a Act)) (=> (wrong a) (ought-not-to-escape p a death)))
+achilles:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const achilles Person) ; Achilles
+    (declare-const hector Person) ; Hector
+    (declare-fun knew-would-die-if-killed (Person Person) Bool) ; the first person knew that they would die if they killed the second
+    (declare-fun chooses-death-over-disgrace (Person) Bool) ; the person chooses to die rather than live in disgrace
+    (declare-fun fears-disgrace-more (Person) Bool) ; the person fears disgrace more than death
+    (declare-fun man-of-worth (Person) Bool) ; the person is a man of any worth
+    (declare-fun ought-to-fear-disgrace-more (Person) Bool) ; the person ought to fear disgrace more than death
+  steps:
+    - says: Achilles knew that he would die if he killed Hector, and chose to die rather than live in disgrace.
+      means: (and (knew-would-die-if-killed achilles hector) (chooses-death-over-disgrace achilles))
+    - says: Whoever chooses to die rather than live in disgrace fears disgrace more than death.
+      means: (forall ((p Person)) (=> (chooses-death-over-disgrace p) (fears-disgrace-more p)))
+    - says: Achilles feared disgrace more than death.
+      means: (fears-disgrace-more achilles)
+    - says: If Achilles feared disgrace more than death, every man of any worth ought to fear disgrace more than death.
+      means: (=> (fears-disgrace-more achilles) (forall ((p Person)) (=> (man-of-worth p) (ought-to-fear-disgrace-more p))))
+    - says: Every man of any worth ought to fear disgrace more than death.
+      means: (forall ((p Person)) (=> (man-of-worth p) (ought-to-fear-disgrace-more p)))
+fear-of-death:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Matter 0) ; things that can be known
+    (declare-const death-is-evil Matter) ; that death is an evil
+    (declare-fun knows-whether (Person Matter) Bool) ; the person knows whether it is so
+    (declare-const death-may-be-greatest-good Bool) ; for all anybody knows, death may be the greatest good
+    (declare-fun fears-death (Person) Bool) ; the person fears death
+    (declare-fun thinks-knows (Person Matter) Bool) ; the person thinks that he knows it
+    (declare-fun thinks-knows-unknown (Person) Bool) ; the person thinks that he knows what he does not know
+  steps:
+    - says: Nobody knows whether death is an evil; for all anybody knows, death may be the greatest good.
+      means: (and (forall ((p Person)) (not (knows-whether p death-is-evil))) death-may-be-greatest-good)
+    - says: Whoever fears death thinks that he knows that death is an evil.
+      means: (forall ((p Person)) (=> (fears-death p) (thinks-knows p death-is-evil)))
+    - says: Whoever thinks that he knows what nobody knows thinks that he knows what he does not know.
+      means: (forall ((p Person) (m Matter)) (=> (and (thinks-knows p m) (forall ((q Person)) (not (knows-whether q m)))) (thinks-knows-unknown p)))
+    - says: Nobody knows whether death is an evil, and whoever fears death thinks that he knows what he does not know.
+      means: (and (forall ((p Person)) (not (knows-whether p death-is-evil))) (forall ((p Person)) (=> (fears-death p) (thinks-knows-unknown p))))
+soldier-post:
+  declare: |
+    (declare-sort Post 0) ; posts
+    (declare-sort Commander 0) ; those who give posts
+    (declare-const god Commander) ; the god
+    (declare-const generals Commander) ; the generals of Athens
+    (declare-const philosophy Post) ; philosophy
+    (declare-const army-post Post) ; the post that the generals of Athens gave Socrates
+    (declare-const faced-death-three Bool) ; in three battles Socrates faced death
+    (declare-fun left (Post) Bool) ; Socrates left the post
+    (declare-fun gave (Commander Post) Bool) ; the commander gave the post to Socrates
+    (declare-fun higher (Commander Commander) Bool) ; the first is a higher commander than the second
+    (declare-fun worse-to-leave (Post Post) Bool) ; to leave the first post is (would be) worse than to leave the second
+  steps:
+    - says: In three battles Socrates faced death and never left the post that the generals of Athens gave him.
+      means: (and faced-death-three (gave generals army-post) (not (left army-post)))
+    - says: Philosophy is the post that the god gave Socrates.
+      means: (gave god philosophy)
+    - says: The god is a higher commander than the generals of Athens.
+      means: (higher god generals)
+    - says: To leave the post that a higher commander gave is worse than to leave the post that a lower commander gave.
+      means: (forall ((a Commander) (b Commander) (x Post) (y Post)) (=> (and (higher a b) (gave a x) (gave b y)) (worse-to-leave x y)))
+    - says: To leave philosophy would be worse than to leave the post that the generals of Athens gave Socrates, which he never left.
+      means: (and (worse-to-leave philosophy army-post) (not (left army-post)))
+city-loses:
+  declare: |
+    (declare-sort Agent 0) ; people and bodies of people who act
+    (declare-sort City 0) ; cities
+    (declare-const socrates Agent) ; Socrates
+    (declare-const accusers Agent) ; the accusers
+    (declare-const jurors Agent) ; the jurors
+    (declare-const athens City) ; Athens
+    (declare-const jurors-put-socrates-to-death Bool) ; the jurors put Socrates to death
+    (declare-fun can-harm (Agent Agent) Bool) ; the first can harm the second
+    (declare-fun does-great-evil-to (Agent Agent) Bool) ; the first does the second a great evil
+    (declare-fun does-wrong (Agent) Bool) ; the agent does wrong
+    (declare-fun does-itself-evil-by-wrong (Agent) Bool) ; it is by doing wrong that the agent does itself a great evil
+    (declare-fun loses-hardly-replaceable-benefactor (City) Bool) ; the city loses a benefactor whom it cannot easily replace
+    (declare-fun makes-lose-such-benefactor (Agent City) Bool) ; the first makes the city lose a benefactor whom it cannot easily replace
+    (declare-fun harms-city (Agent City) Bool) ; the first harms the city
+  steps:
+    - says: The accusers and the jurors cannot harm Socrates.
+      means: (and (not (can-harm accusers socrates)) (not (can-harm jurors socrates)))
+    - says: If the jurors put Socrates to death, they do themselves a great evil by doing wrong.
+      means: (=> jurors-put-socrates-to-death (and (does-great-evil-to jurors jurors) (does-wrong jurors) (does-itself-evil-by-wrong jurors)))
+    - says: If the jurors put Socrates to death, Athens loses a benefactor whom it cannot easily replace.
+      means: (=> jurors-put-socrates-to-death (and (loses-hardly-replaceable-benefactor athens) (makes-lose-such-benefactor jurors athens)))
+    - says: Whatever makes a city lose a benefactor whom it cannot easily replace harms the city.
+      means: (forall ((x Agent) (c City)) (=> (makes-lose-such-benefactor x c) (harms-city x c)))
+    - says: If the jurors put Socrates to death, they do themselves a great evil and harm Athens, and they cannot harm Socrates.
+      means: (=> jurors-put-socrates-to-death (and (does-great-evil-to jurors jurors) (harms-city jurors athens) (not (can-harm jurors socrates))))
+better-unharmed:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Ill 0) ; things that can be brought on a person
+    (declare-const socrates Person) ; Socrates
+    (declare-const death Ill) ; death
+    (declare-const exile Ill) ; exile
+    (declare-const loss-of-rights Ill) ; the loss of civic rights
+    (declare-fun accuser (Person) Bool) ; the person is one of the accusers
+    (declare-fun juror (Person) Bool) ; the person is one of the jurors
+    (declare-fun lesser (Ill) Bool) ; the thing is something less than death, exile and the loss of civic rights
+    (declare-fun can-bring (Person Person Ill) Bool) ; the first can bring the thing on the second
+    (declare-fun can-harm (Person Person) Bool) ; the first can harm the second
+    (declare-fun makes-worse (Ill Person) Bool) ; the thing makes the person a worse man
+  steps:
+    - says: Whatever the accusers and the jurors can bring on Socrates is death, exile, the loss of civic rights or something less.
+      means: (forall ((p Person) (x Ill)) (=> (and (or (accuser p) (juror p)) (can-bring p socrates x)) (or (= x death) (= x exile) (= x loss-of-rights) (lesser x))))
+    - says: Whoever can harm a man can bring on him something that makes him a worse man.
+      means: (forall ((p Person) (m Person)) (=> (can-harm p m) (exists ((x Ill)) (and (can-bring p m x) (makes-worse x m)))))
+    - says: Death, exile, the loss of civic rights and anything less do not make a man a worse man.
+      means: (forall ((m Person)) (and (not (makes-worse death m)) (not (makes-worse exile m)) (not (makes-worse loss-of-rights m)) (forall ((x Ill)) (=> (lesser x) (not (makes-worse x m))))))
+    - says: The accusers and the jurors cannot harm Socrates.
+      means: (forall ((p Person)) (=> (or (accuser p) (juror p)) (not (can-harm p socrates))))
+better-unharmed > Virtue is out of reach for an enemy:
+  declare: |
+    (declare-sort Thing 0) ; things that a man has
+    (declare-fun core (Thing) Bool) ; the core of a better man
+    (declare-fun virtue-on-knowledge (Thing) Bool) ; virtue that rests on knowledge
+    (declare-fun outward (Thing) Bool) ; an outward thing
+    (declare-fun can-take (Thing) Bool) ; a worse man can take the thing away
+    (declare-fun matters-little (Thing) Bool) ; the thing matters little beside virtue
+  steps:
+    - says: The core of a better man is virtue that rests on knowledge.
+      means: (forall ((x Thing)) (=> (core x) (virtue-on-knowledge x)))
+    - says: A worse man can take away only outward things, and never virtue that rests on knowledge.
+      means: (and (forall ((x Thing)) (=> (can-take x) (outward x))) (forall ((x Thing)) (=> (virtue-on-knowledge x) (not (can-take x)))))
+    - says: Outward things matter little beside virtue.
+      means: (forall ((x Thing)) (=> (outward x) (matters-little x)))
+    - says: A worse man can take away only things that matter little beside virtue, and never the core of a better man.
+      means: (and (forall ((x Thing)) (=> (can-take x) (matters-little x))) (forall ((x Thing)) (=> (core x) (not (can-take x)))))
+gadfly:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort City 0) ; cities
+    (declare-sort Object 0) ; things that can be cared for
+    (declare-const socrates Person) ; Socrates
+    (declare-const athens City) ; Athens
+    (declare-const what-matters-most Object) ; what matters most
+    (declare-const souls Object) ; the souls of the people
+    (declare-const jurors-put-socrates-to-death Bool) ; the jurors put Socrates to death
+    (declare-fun sluggish (City) Bool) ; the city is sluggish
+    (declare-fun needs-stirring (City) Bool) ; the city needs to be stirred
+    (declare-fun like-large-noble-horse (City) Bool) ; the city is in this like a large and noble horse
+    (declare-fun stirs-to-care-for (Person City Object) Bool) ; the person stirs the people of the city to care for the thing
+    (declare-fun benefactor (Person City) Bool) ; the person is a benefactor of the city
+    (declare-fun loses (City Person) Bool) ; the city loses the person
+    (declare-fun can-easily-replace (City Person) Bool) ; the city can easily replace the person
+  steps:
+    - says: Athens is a sluggish city that needs to be stirred, like a large and noble horse.
+      means: (and (sluggish athens) (needs-stirring athens) (like-large-noble-horse athens))
+    - says: Socrates stirs the Athenians to care for what matters most, their souls.
+      means: (and (stirs-to-care-for socrates athens what-matters-most) (= what-matters-most souls))
+    - says: If a city is sluggish and needs to be stirred, whoever stirs its people to care for what matters most is its benefactor.
+      means: (forall ((c City) (p Person)) (=> (and (sluggish c) (needs-stirring c) (stirs-to-care-for p c what-matters-most)) (benefactor p c)))
+    - says: If the jurors put Socrates to death, Athens loses him and cannot easily replace him.
+      means: (=> jurors-put-socrates-to-death (and (loses athens socrates) (not (can-easily-replace athens socrates))))
+    - says: If the jurors put Socrates to death, Athens loses a benefactor whom it cannot easily replace.
+      means: (=> jurors-put-socrates-to-death (exists ((p Person)) (and (benefactor p athens) (loses athens p) (not (can-easily-replace athens p)))))
+gadfly > A gadfly shakes what holds the city together:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort City 0) ; cities
+    (declare-sort Citizens 0) ; bodies of citizens
+    (declare-sort Means 0) ; what somebody does a thing by
+    (declare-sort Thing 0) ; what lives and values can rest on
+    (declare-const socrates Person) ; Socrates
+    (declare-const athens City) ; Athens
+    (declare-const stinging Means) ; stinging his fellow citizens as a gadfly
+    (declare-const shared-ways Thing) ; shared ways of living
+    (declare-fun citizens-of (City) Citizens) ; the citizens of the city ("the Athenians")
+    (declare-fun lives-rest-on (Citizens Thing) Bool) ; the lives of the citizens rest on the thing
+    (declare-fun values-rest-on (Citizens Thing) Bool) ; the values of the citizens rest on the thing
+    (declare-fun shakes (Person Means Thing) Bool) ; the person, by those means, shakes the thing
+    (declare-fun harms (Person Means City) Bool) ; the person, by those means, harms the city
+    (declare-fun benefactor (Person City) Bool) ; the person is a benefactor of the city
+  steps:
+    - says: The lives and values of the Athenians rested on shared ways of living.
+      means: (and (lives-rest-on (citizens-of athens) shared-ways) (values-rest-on (citizens-of athens) shared-ways))
+    - says: By stinging his fellow citizens as a gadfly, Socrates shook the shared ways of living.
+      means: (shakes socrates stinging shared-ways)
+    - says: Whoever shakes what the lives of the citizens rest on harms the city, and is not its benefactor.
+      means: (forall ((p Person) (m Means) (x Thing) (c City)) (=> (and (shakes p m x) (lives-rest-on (citizens-of c) x)) (and (harms p m c) (not (benefactor p c)))))
+    - says: By stinging his fellow citizens as a gadfly, Socrates harmed the city and was not its benefactor.
+      means: (and (harms socrates stinging athens) (not (benefactor socrates athens)))
+soul-first:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Thing 0) ; things that can be cared for
+    (declare-const socrates Person) ; Socrates
+    (declare-const soul Thing) ; the soul
+    (declare-const body Thing) ; the body
+    (declare-const money Thing) ; money
+    (declare-const honour Thing) ; honour
+    (declare-fun athenian (Person) Bool) ; an Athenian, young or old
+    (declare-fun matters-most (Thing) Bool) ; it is what matters most
+    (declare-fun above (Thing Thing) Bool) ; the first matters more than the second
+    (declare-fun reproaches (Person Person Thing) Bool) ; the first reproaches the second for caring more for money and honour than for the thing
+    (declare-fun stirs (Person Person Thing) Bool) ; the first stirs the second to care for the thing
+  steps:
+    - says: The soul is what matters most, above the body, money and honour.
+      means: (and (matters-most soul) (above soul body) (above soul money) (above soul honour))
+    - says: Socrates reproaches the Athenians, young and old, for caring more for money and honour than for their souls.
+      means: (forall ((a Person)) (=> (athenian a) (reproaches socrates a soul)))
+    - says: Whoever reproaches people for caring more for money and honour than for what matters most stirs them to care for what matters most.
+      means: (forall ((p Person) (q Person) (x Thing)) (=> (and (reproaches p q x) (matters-most x)) (stirs p q x)))
+    - says: Socrates stirs the Athenians to care for what matters most, their souls.
+      means: (and (forall ((a Person)) (=> (athenian a) (stirs socrates a soul))) (matters-most soul))
+killing-critics:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Group 0) ; bodies of people
+    (declare-sort Aim 0) ; things that can be wanted
+    (declare-const socrates Person) ; Socrates
+    (declare-const jurors Group) ; the jurors
+    (declare-const escape-giving-account Aim) ; to escape giving an account of their lives
+    (declare-fun wants-from-death (Group Aim) Bool) ; the people want this from the death of Socrates
+    (declare-fun younger-man (Person) Bool) ; the person is a younger man
+    (declare-fun held-back (Person Person) Bool) ; the first has held the second back
+    (declare-fun will-make-give-account-after-death (Person Group) Bool) ; after the death of Socrates the person will make the people give an account of their lives
+    (declare-fun will-have-to-give-account (Group) Bool) ; after the death of Socrates the people will be made to give an account of their lives
+    (declare-fun will-get (Group Aim) Bool) ; the people will get this
+  steps:
+    - says: What the jurors want from the death of Socrates is to escape giving an account of their lives.
+      means: (forall ((a Aim)) (= (wants-from-death jurors a) (= a escape-giving-account)))
+    - says: After the death of Socrates, younger men whom he has held back will make the jurors give an account of their lives.
+      means: (exists ((y Person)) (and (younger-man y) (held-back socrates y) (will-make-give-account-after-death y jurors)))
+    - says: The jurors will not get what they want from the death of Socrates.
+      means: (forall ((a Aim)) (=> (wants-from-death jurors a) (not (will-get jurors a))))
+  truths:
+    - says: Those whom somebody will make give an account will have to give it.
+      means: (forall ((y Person) (g Group)) (=> (will-make-give-account-after-death y g) (will-have-to-give-account g)))
+    - says: Those who will have to give an account will not escape giving it.
+      means: (forall ((g Group)) (=> (will-have-to-give-account g) (not (will-get g escape-giving-account))))
+private-life:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const socrates Person) ; Socrates
+    (declare-fun openly-opposes-in-public (Person) Bool) ; the person openly opposes the wrongs of his city in public life
+    (declare-fun in-public-life (Person) Bool) ; the person is in public life
+    (declare-fun probably-not-live-long (Person) Bool) ; the person will probably not live long
+    (declare-fun can-do-greatest-good-private (Person) Bool) ; in private the person can do the citizens the greatest good
+    (declare-fun ought-live-privately (Person) Bool) ; the person ought to live privately
+  steps:
+    - says: Whoever openly opposes the wrongs of a city in public life will probably not live long.
+      means: (forall ((p Person)) (=> (openly-opposes-in-public p) (probably-not-live-long p)))
+    - says: In public life Socrates would openly oppose the wrongs of Athens, his city.
+      means: (=> (in-public-life socrates) (openly-opposes-in-public socrates))
+    - says: In public life Socrates would probably not live long.
+      means: (=> (in-public-life socrates) (probably-not-live-long socrates))
+    - says: In private Socrates can do the citizens the greatest good.
+      means: (can-do-greatest-good-private socrates)
+    - says: Whoever can do the citizens the greatest good in private, and would probably not live long in public life, ought to live privately.
+      means: (forall ((p Person)) (=> (and (can-do-greatest-good-private p) (=> (in-public-life p) (probably-not-live-long p))) (ought-live-privately p)))
+    - says: Socrates ought to live privately.
+      means: (ought-live-privately socrates)
+politics-deadly:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Occasion 0) ; occasions in public life
+    (declare-const socrates Person) ; Socrates
+    (declare-const leon Person) ; Leon
+    (declare-const trial-of-generals Occasion) ; the trial of the six generals, under the democracy
+    (declare-const arrest-of-leon Occasion) ; the order to arrest Leon, under the Thirty
+    (declare-fun opposed-in-public (Person Occasion) Bool) ; the person opposed it in public
+    (declare-fun unlawful (Occasion) Bool) ; it was unlawful
+    (declare-fun risked-prison (Person Occasion) Bool) ; the person risked prison on that occasion
+    (declare-fun openly-refused-to-arrest (Person Person) Bool) ; the first openly refused to arrest the second
+    (declare-fun innocent (Person) Bool) ; the person is innocent
+    (declare-fun would-perhaps-have-died (Person Occasion) Bool) ; the person would perhaps have died over it had the Thirty not fallen
+    (declare-fun took-almost-no-other-part (Person) Bool) ; apart from the two refusals the person took almost no part in public life ("so small a part")
+    (declare-fun death-near (Person Occasion) Bool) ; on that occasion death was brought near to the person ("risked death")
+    (declare-fun openly-opposes-in-public (Person) Bool) ; the person openly opposes the wrongs of a city in public life
+    (declare-fun probably-not-live-long (Person) Bool) ; the person will probably not live long
+  steps:
+    - says: Under the democracy Socrates alone opposed an unlawful trial of six generals in public, and risked prison and death.
+      means: (and (opposed-in-public socrates trial-of-generals) (forall ((p Person)) (=> (opposed-in-public p trial-of-generals) (= p socrates))) (unlawful trial-of-generals) (risked-prison socrates trial-of-generals) (death-near socrates trial-of-generals))
+    - says: Under the Thirty Socrates openly refused to arrest an innocent man, Leon, and would perhaps have died had the Thirty not fallen.
+      means: (and (openly-refused-to-arrest socrates leon) (innocent leon) (would-perhaps-have-died socrates arrest-of-leon))
+    - says: Apart from the two refusals Socrates took almost no part in public life.
+      means: (took-almost-no-other-part socrates)
+    - says: If so small a part in public life brings death near twice, whoever openly opposes wrongs there will probably not live long.
+      means: (=> (and (took-almost-no-other-part socrates) (exists ((a Occasion) (b Occasion)) (and (distinct a b) (death-near socrates a) (death-near socrates b)))) (forall ((p Person)) (=> (openly-opposes-in-public p) (probably-not-live-long p))))
+    - says: Whoever openly opposes the wrongs of a city in public life will probably not live long.
+      means: (forall ((p Person)) (=> (openly-opposes-in-public p) (probably-not-live-long p)))
+  truths:
+    - says: Whoever would perhaps have died on an occasion had death brought near on it.
+      means: (forall ((p Person) (o Occasion)) (=> (would-perhaps-have-died p o) (death-near p o)))
+    - says: The trial under the democracy and the arrest under the Thirty are two occasions.
+      means: (distinct trial-of-generals arrest-of-leon)
+politics-deadly > Because they were unjust:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Order 0) ; orders
+    (declare-const socrates Person) ; Socrates
+    (declare-const arrest-leon Order) ; the order to arrest Leon
+    (declare-fun refused (Person Order) Bool) ; the person refuses the order
+    (declare-fun caring-only-to-do-nothing-unjust (Person Order) Bool) ; in refusing the order the person cares only about doing nothing unjust or impious
+    (declare-fun refused-because-held-unjust (Person Order) Bool) ; the person refuses the order because he holds it to be unjust or impious
+  steps:
+    - says: Socrates refused the order to arrest Leon, caring only about doing nothing unjust or impious.
+      means: (and (refused socrates arrest-leon) (caring-only-to-do-nothing-unjust socrates arrest-leon))
+    - says: Whoever refuses an order, caring only about doing nothing unjust or impious, refuses it because he holds it to be unjust or impious.
+      means: (forall ((p Person) (o Order)) (=> (and (refused p o) (caring-only-to-do-nothing-unjust p o)) (refused-because-held-unjust p o)))
+    - says: Socrates refused the order to arrest Leon because he held it to be unjust or impious.
+      means: (refused-because-held-unjust socrates arrest-leon)
+politics-deadly > Because they were unlawful:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Order 0) ; demands and orders
+    (declare-const socrates Person) ; Socrates
+    (declare-const try-generals-together Order) ; the demand to try the generals together
+    (declare-const arrest-leon Order) ; the order to arrest Leon
+    (declare-const law-requires-separate-trials Bool) ; by law each man was to be tried separately
+    (declare-const thirty-governed-without-law Bool) ; the Thirty governed without law
+    (declare-fun lawful (Order) Bool) ; it is lawful
+    (declare-fun unlawful-since-separate-trials (Order) Bool) ; the reason why it is unlawful is that by law each man was to be tried separately
+    (declare-fun unlawful-since-no-law (Order) Bool) ; the reason why it is unlawful is that the Thirty governed without law
+    (declare-fun submits-to (Person Order) Bool) ; the person submits to it
+    (declare-fun refuses-because-unlawful (Person Order) Bool) ; the person refuses it because it is unlawful
+  steps:
+    - says: The demand to try the generals together was unlawful, since by law each man was to be tried separately.
+      means: (and (not (lawful try-generals-together)) law-requires-separate-trials (unlawful-since-separate-trials try-generals-together))
+    - says: The order to arrest Leon was unlawful, since the Thirty governed without law.
+      means: (and (not (lawful arrest-leon)) thirty-governed-without-law (unlawful-since-no-law arrest-leon))
+    - says: Socrates submits only to what is lawful.
+      means: (forall ((o Order)) (=> (submits-to socrates o) (lawful o)))
+    - says: Whoever submits only to what is lawful refuses whatever is unlawful because it is unlawful.
+      means: (forall ((p Person)) (=> (forall ((o Order)) (=> (submits-to p o) (lawful o))) (forall ((u Order)) (=> (not (lawful u)) (refuses-because-unlawful p u)))))
+    - says: Socrates refused the demand to try the generals together and the order to arrest Leon because they were unlawful.
+      means: (and (refuses-because-unlawful socrates try-generals-together) (refuses-because-unlawful socrates arrest-leon))
+no-penalty:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Thing 0) ; penalties, death and other things
+    (declare-sort Act 0) ; acts of proposing
+    (declare-const socrates Person) ; Socrates
+    (declare-const prison Thing) ; prison
+    (declare-const exile Thing) ; exile
+    (declare-const silence Thing) ; silence
+    (declare-const death Thing) ; death
+    (declare-fun propose-as-due (Thing) Act) ; to propose the thing as one's due
+    (declare-fun propose-to-escape (Thing Thing) Act) ; to propose the first thing in order to escape the second
+    (declare-fun ought-not (Person Act) Bool) ; the person ought not to do the act
+    (declare-fun evil-for (Thing Person) Bool) ; the thing is an evil for the person ("an evil", "would be an evil for him")
+    (declare-fun certainly-evil-for (Thing Person) Bool) ; the thing would certainly be an evil for the person
+    (declare-fun knows-evil (Person Thing) Bool) ; the person knows that the thing is an evil
+    (declare-fun knows-not-evil (Person Thing) Bool) ; the person knows that the thing is not an evil
+    (declare-fun fears-death (Person) Bool) ; the person fears death
+    (declare-fun thinks-knows-unknown (Person) Bool) ; the person thinks that he knows what he does not know
+  steps:
+    - says: Socrates ought not to propose an evil as his due.
+      means: (forall ((x Thing)) (=> (evil-for x socrates) (ought-not socrates (propose-as-due x))))
+    - says: Prison, exile and silence would certainly be evils for Socrates.
+      means: (and (certainly-evil-for prison socrates) (certainly-evil-for exile socrates) (certainly-evil-for silence socrates))
+    - says: Nobody knows whether death is an evil, and whoever fears death thinks that he knows what he does not know.
+      means: (and (forall ((p Person)) (and (not (knows-evil p death)) (not (knows-not-evil p death)))) (forall ((p Person)) (=> (fears-death p) (thinks-knows-unknown p))))
+    - says: Nobody ought to propose what would certainly be an evil for him in order to escape what nobody knows to be an evil.
+      means: (forall ((p Person) (x Thing) (y Thing)) (=> (and (certainly-evil-for x p) (forall ((q Person)) (not (knows-evil q y)))) (ought-not p (propose-to-escape x y))))
+    - says: Socrates ought not to propose prison, exile or silence, either as his due or in order to escape death.
+      means: (and (ought-not socrates (propose-as-due prison)) (ought-not socrates (propose-as-due exile)) (ought-not socrates (propose-as-due silence)) (ought-not socrates (propose-to-escape prison death)) (ought-not socrates (propose-to-escape exile death)) (ought-not socrates (propose-to-escape silence death)))
+  truths:
+    - says: What would certainly be an evil for someone would be an evil for him.
+      means: (forall ((x Thing) (p Person)) (=> (certainly-evil-for x p) (evil-for x p)))
+no-evil-due:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Thing 0) ; things that may be evils
+    (declare-sort Act 0) ; things that people do
+    (declare-const socrates Person) ; Socrates
+    (declare-fun has-wronged (Person Person) Bool) ; the first has wronged the second
+    (declare-fun evil (Thing) Bool) ; the thing is an evil
+    (declare-fun deserves (Person Thing) Bool) ; the person deserves it
+    (declare-fun propose-as-due (Thing) Act) ; proposing the thing as one's due
+    (declare-fun wrongs (Act Person Person) Bool) ; in doing the act the first wrongs the second
+    (declare-fun ought-not (Person Act) Bool) ; the person ought not to do the act
+  steps:
+    - says: Socrates has wronged nobody.
+      means: (forall ((q Person)) (not (has-wronged socrates q)))
+    - says: Whoever has wronged nobody deserves no evil.
+      means: (forall ((p Person)) (=> (forall ((q Person)) (not (has-wronged p q))) (forall ((x Thing)) (=> (evil x) (not (deserves p x))))))
+    - says: To propose as one’s due an evil that one does not deserve is to wrong oneself.
+      means: (forall ((p Person) (x Thing)) (=> (and (evil x) (not (deserves p x))) (wrongs (propose-as-due x) p p)))
+    - says: Nobody ought to wrong anybody, himself included.
+      means: (forall ((p Person) (q Person) (a Act)) (=> (wrongs a p q) (ought-not p a)))
+    - says: Socrates ought not to propose an evil as his due.
+      means: (forall ((x Thing)) (=> (evil x) (ought-not socrates (propose-as-due x))))
+deserves-meals:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort City 0) ; cities
+    (declare-sort Gift 0) ; things that a city gives
+    (declare-const socrates Person) ; Socrates
+    (declare-const athens City) ; Athens
+    (declare-const meals Gift) ; meals at the public table
+    (declare-fun man (Person) Bool) ; the person is a man
+    (declare-fun poor (Person) Bool) ; the person is poor
+    (declare-fun sought-good (Person City) Bool) ; the person sought the greatest good of each citizen of the city
+    (declare-fun lesser-benefactor (Person) Bool) ; the person is a lesser benefactor, such as a winner of a chariot race
+    (declare-fun gives (City Person Gift) Bool) ; the city gives the thing to the person
+    (declare-fun deserves (Person Gift) Bool) ; the person deserves the thing
+  steps:
+    - says: Socrates is a poor man who sought the greatest good of each citizen of Athens.
+      means: (and (man socrates) (poor socrates) (sought-good socrates athens))
+    - says: Athens gives meals at the public table to some lesser benefactors who are not poor, such as winners of chariot races at Olympia.
+      means: (exists ((b Person)) (and (lesser-benefactor b) (not (poor b)) (gives athens b meals)))
+    - says: What a city gives to lesser benefactors who are not poor, a poor man who sought the greatest good of each citizen deserves.
+      means: (forall ((c City) (g Gift) (p Person)) (=> (and (exists ((b Person)) (and (lesser-benefactor b) (not (poor b)) (gives c b g))) (man p) (poor p) (sought-good p c)) (deserves p g)))
+    - says: Socrates deserves meals at the public table.
+      means: (deserves socrates meals)
+deserves-meals > Yes, though with sarcasm:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Claim 0) ; claims that somebody makes
+    (declare-sort Reason 0) ; reasons
+    (declare-const socrates Person) ; Socrates
+    (declare-const claim-to-honour Claim) ; the claim of Socrates to a public honour
+    (declare-const good-done-the-city Reason) ; the good that Socrates has done the city
+    (declare-fun sarcastic (Claim) Bool) ; the claim is sarcastic
+    (declare-fun answers-demand-for-death (Claim) Bool) ; the claim answers a demand for the death of Socrates
+    (declare-fun backs-with (Person Claim Reason) Bool) ; the person backs the claim with the reason
+    (declare-fun believes-in (Person Reason) Bool) ; the person believes in the reason
+    (declare-fun means-claim (Person Claim) Bool) ; the person means the claim
+  steps:
+    - says: The claim of Socrates to a public honour, which answers a demand for his death, is sarcastic.
+      means: (and (sarcastic claim-to-honour) (answers-demand-for-death claim-to-honour))
+    - says: Socrates backs his claim to a public honour with a reason in which he believes, the good that he has done the city.
+      means: (and (backs-with socrates claim-to-honour good-done-the-city) (believes-in socrates good-done-the-city))
+    - says: Whoever backs a claim with a reason in which he believes means the claim.
+      means: (forall ((p Person) (c Claim) (r Reason)) (=> (and (backs-with p c r) (believes-in p r)) (means-claim p c)))
+    - says: The claim of Socrates to a public honour is sarcastic, and he means it.
+      means: (and (sarcastic claim-to-honour) (means-claim socrates claim-to-honour))
+deserves-meals > Whatever he meant, the jurors heard a provocation:
+  declare: |
+    (declare-sort Party 0) ; people and bodies of people
+    (declare-const socrates Party) ; Socrates
+    (declare-const jurors Party) ; the jurors
+    (declare-fun found-guilty (Party Party) Bool) ; the first have found the second guilty of a crime
+    (declare-fun claims-public-honour-as-due (Party) Bool) ; the man claims a public honour as his due
+    (declare-fun claims-it-as-benefactor (Party) Bool) ; the man makes the claim as a benefactor of the city
+    (declare-fun provokes (Party Party) Bool) ; the first provokes the second
+  steps:
+    - says: The jurors had just found Socrates guilty of a crime.
+      means: (found-guilty jurors socrates)
+    - says: Socrates claimed a public honour as his due, as a benefactor of the city.
+      means: (and (claims-public-honour-as-due socrates) (claims-it-as-benefactor socrates))
+    - says: A man found guilty who claims a public honour as his due provokes those who found him guilty.
+      means: (forall ((m Party) (j Party)) (=> (and (found-guilty j m) (claims-public-honour-as-due m)) (provokes m j)))
+    - says: Socrates provoked the jurors.
+      means: (provokes socrates jurors)
+other-penalties:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Thing 0) ; what can befall a man
+    (declare-sort Body 0) ; bodies of people
+    (declare-const socrates Person) ; Socrates
+    (declare-const officials Body) ; the officials in charge
+    (declare-const prison Thing) ; prison
+    (declare-const exile Thing) ; exile
+    (declare-const silence Thing) ; silence
+    (declare-fun enslaves (Thing Person) Bool) ; the thing would enslave the man
+    (declare-fun enslaves-to (Thing Person Body) Bool) ; the thing would enslave the man to these people
+    (declare-fun drives-from-city-to-city (Thing Person) Bool) ; the thing would drive the man from city to city
+    (declare-fun makes-disobey-god (Thing Person) Bool) ; the thing would make the man disobey the god
+    (declare-fun makes-life-not-worth-living (Thing Person) Bool) ; the thing would make the man's life not worth living
+    (declare-fun certainly-evil-for (Thing Person) Bool) ; the thing would certainly be an evil for the man
+  steps:
+    - says: Prison would enslave Socrates to the officials in charge.
+      means: (and (enslaves prison socrates) (enslaves-to prison socrates officials))
+    - says: Exile would drive Socrates from city to city.
+      means: (drives-from-city-to-city exile socrates)
+    - says: Silence would make Socrates disobey the god and make his life not worth living.
+      means: (and (makes-disobey-god silence socrates) (makes-life-not-worth-living silence socrates))
+    - says: Whatever enslaves a man, drives him from city to city or makes his life not worth living is certainly an evil for him.
+      means: (forall ((x Thing) (m Person)) (=> (or (enslaves x m) (drives-from-city-to-city x m) (makes-life-not-worth-living x m)) (certainly-evil-for x m)))
+    - says: Prison, exile and silence would certainly be evils for Socrates.
+      means: (and (certainly-evil-for prison socrates) (certainly-evil-for exile socrates) (certainly-evil-for silence socrates))
+exile-pointless:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort City 0) ; cities
+    (declare-sort Penalty 0) ; penalties
+    (declare-const socrates Person) ; Socrates
+    (declare-const exile Penalty) ; exile
+    (declare-fun takes-to (Penalty Person City) Bool) ; the penalty would take the man to the city
+    (declare-fun young-come-to-listen (City Person) Bool) ; in the city the young would come to listen to the man
+    (declare-fun driven-out-of (Person City) Bool) ; the man would be driven out of the city
+    (declare-fun drives-from-city-to-city (Penalty Person) Bool) ; the penalty drives the man from city to city
+  steps:
+    - says: In every city to which exile would take Socrates, the young would come to listen to him.
+      means: (forall ((c City)) (=> (takes-to exile socrates c) (young-come-to-listen c socrates)))
+    - says: Socrates would be driven out of every city in which the young came to listen to him.
+      means: (forall ((c City)) (=> (young-come-to-listen c socrates) (driven-out-of socrates c)))
+    - says: Exile drives a man from city to city if he is driven out of every city to which it takes him.
+      means: (forall ((m Person)) (=> (forall ((c City)) (=> (takes-to exile m c) (driven-out-of m c))) (drives-from-city-to-city exile m)))
+    - says: Exile would drive Socrates from city to city.
+      means: (drives-from-city-to-city exile socrates)
+no-silence:
+  declare: |
+    (declare-sort Person 0) ; people, human beings
+    (declare-sort Thing 0) ; what can befall a person
+    (declare-sort Life 0) ; lives
+    (declare-const socrates Person) ; Socrates
+    (declare-const silence Thing) ; silence
+    (declare-fun life-with (Thing Person) Life) ; the life that the person would have with the thing
+    (declare-fun life-of (Life Person) Bool) ; it is the life of the person
+    (declare-fun makes-disobey-god (Thing Person) Bool) ; the thing would make the person disobey the god
+    (declare-fun without-examination (Life) Bool) ; it is a life without examination
+    (declare-fun examines-by-talking (Person) Bool) ; the person examines by talking with others
+    (declare-fun unexamined-for-lack-of-talk (Thing Person) Bool) ; the reason why the thing would leave the person's life without examination is that he examines by talking with others
+    (declare-fun worth-living (Life Person) Bool) ; the life is worth living for the person
+  steps:
+    - says: Silence would make Socrates disobey the god.
+      means: (makes-disobey-god silence socrates)
+    - says: Silence would make the life of Socrates a life without examination, since he examines by talking with others.
+      means: (and (life-of (life-with silence socrates) socrates) (without-examination (life-with silence socrates)) (examines-by-talking socrates) (unexamined-for-lack-of-talk silence socrates))
+    - says: A life without examination is not worth living for a human being.
+      means: (forall ((l Life) (p Person)) (=> (without-examination l) (not (worth-living l p))))
+    - says: Silence would make Socrates disobey the god and make his life not worth living.
+      means: (and (makes-disobey-god silence socrates) (not (worth-living (life-with silence socrates) socrates)))
+unexamined-life:
+  declare: |
+    (declare-sort Person 0) ; people, each taken with the life that the person lives
+    (declare-fun unexamined (Person) Bool) ; the person lives without examination; the person's life is a life without examination
+    (declare-fun contradictory-beliefs (Person) Bool) ; the person keeps beliefs that contradict one another
+    (declare-fun acts-without-reason (Person) Bool) ; the person acts without reason
+    (declare-fun worth-living (Person) Bool) ; the life of the person is worth living for a human being
+  steps:
+    - says: Whoever lives without examination keeps beliefs that contradict one another.
+      means: (forall ((p Person)) (=> (unexamined p) (contradictory-beliefs p)))
+    - says: Whoever keeps beliefs that contradict one another acts without reason.
+      means: (forall ((p Person)) (=> (contradictory-beliefs p) (acts-without-reason p)))
+    - says: A life in which one acts without reason is not worth living for a human being.
+      means: (forall ((p Person)) (=> (acts-without-reason p) (not (worth-living p))))
+    - says: A life without examination is not worth living for a human being.
+      means: (forall ((p Person)) (=> (unexamined p) (not (worth-living p))))
+unexamined-life > The life of examination is worth more than life under the law:
+  declare: |
+    (declare-sort Life 0) ; kinds of life
+    (declare-sort Law 0) ; laws
+    (declare-const life-of-examination Life) ; the life of examination
+    (declare-fun worth-living (Life) Bool) ; the life is worth living
+    (declare-fun prevents (Law Life) Bool) ; the law prevents the life
+    (declare-fun perhaps-not-good-to-live-under (Law) Bool) ; the law is perhaps not good to live under
+  steps:
+    - says: The one life worth living is the life of examination.
+      means: (forall ((l Life)) (= (worth-living l) (= l life-of-examination)))
+    - says: A law that prevents the one life worth living is perhaps not good to live under.
+      means: (forall ((w Law) (l Life)) (=> (and (prevents w l) (forall ((k Life)) (= (worth-living k) (= k l)))) (perhaps-not-good-to-live-under w)))
+    - says: A law that prevents the life of examination is perhaps not good to live under.
+      means: (forall ((w Law)) (=> (prevents w life-of-examination) (perhaps-not-good-to-live-under w)))
+unexamined-life > In Athens the saying was out of place:
+  declare: |
+    (declare-sort Saying 0) ; sayings and views
+    (declare-const unexamined-saying Saying) ; the saying about the unexamined life
+    (declare-fun seeks-good-in-single (Saying) Bool) ; the saying looks for the good of a life in the single person and not in the city
+    (declare-fun wrong-by-athens (Saying) Bool) ; by the standards of Athens the saying is wrong
+  steps:
+    - says: The saying about the unexamined life looks for the good of a life in the single person, and not in the city.
+      means: (seeks-good-in-single unexamined-saying)
+    - says: By the standards of Athens, whatever looks for the good of a life in the single person, and not in the city, is wrong.
+      means: (forall ((s Saying)) (=> (seeks-good-in-single s) (wrong-by-athens s)))
+    - says: By the standards of Athens, the saying about the unexamined life is wrong.
+      means: (wrong-by-athens unexamined-saying)
+rather-die:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Act 0) ; acts
+    (declare-const socrates Person) ; Socrates
+    (declare-const beg Act) ; to beg the jurors with tears
+    (declare-const die Act) ; to die
+    (declare-const wickedness Act) ; wickedness
+    (declare-fun to-escape-death (Act) Act) ; to do the act in order to escape death
+    (declare-fun wrongdoing (Person Act) Bool) ; for the person, to do the act is to do wrong
+    (declare-fun worse (Person Act Act) Bool) ; for the person, the first is worse than the second
+    (declare-const wickedness-worse-than-death Bool) ; wickedness is worse than death
+    (declare-const that-is-the-reason Bool) ; wickedness being worse than death is why doing wrong to escape death is worse than dying
+  steps:
+    - says: For Socrates, to beg the jurors with tears would have been to do wrong.
+      means: (wrongdoing socrates beg)
+    - says: To do wrong in order to escape death is worse than to die, since wickedness is worse than death.
+      means: (and (forall ((p Person) (a Act)) (=> (wrongdoing p a) (worse p (to-escape-death a) die))) wickedness-worse-than-death that-is-the-reason)
+    - says: For Socrates, to beg the jurors with tears in order to escape death would have been worse than to die.
+      means: (worse socrates (to-escape-death beg) die)
+no-begging:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Act 0) ; acts
+    (declare-const socrates Person) ; Socrates
+    (declare-const beg-with-tears Act) ; begging the jurors with tears
+    (declare-fun has-reputation-for-wisdom (Person) Bool) ; the person has a reputation for wisdom
+    (declare-fun would-shame-athens (Person Act) Bool) ; the person doing the act brings, or would have brought, shame on Athens
+    (declare-fun impious (Act) Bool) ; the act is impious
+    (declare-fun urges-jurors-to-break-oath (Act) Bool) ; the act urges the jurors to break their oath to judge by the laws
+    (declare-fun because (Bool Bool) Bool) ; the first is the reason for the second
+    (declare-fun would-do-wrong (Person Act) Bool) ; for the person, doing the act is, or would have been, doing wrong
+  steps:
+    - says: For Socrates, who has a reputation for wisdom, to beg the jurors with tears would have brought shame on Athens.
+      means: (and (has-reputation-for-wisdom socrates) (would-shame-athens socrates beg-with-tears))
+    - says: To beg jurors with tears is impious, since it urges them to break their oath to judge by the laws.
+      means: (and (impious beg-with-tears) (urges-jurors-to-break-oath beg-with-tears) (because (urges-jurors-to-break-oath beg-with-tears) (impious beg-with-tears)))
+    - says: To do what is impious and brings shame on Athens is to do wrong.
+      means: (forall ((p Person) (a Act)) (=> (and (impious a) (would-shame-athens p a)) (would-do-wrong p a)))
+    - says: For Socrates, to beg the jurors with tears would have been to do wrong.
+      means: (would-do-wrong socrates beg-with-tears)
+no-evil:
+  declare: |
+    (declare-sort Thing 0) ; death and other things
+    (declare-sort Person 0) ; people
+    (declare-const death Thing) ; death
+    (declare-fun good-man (Person) Bool) ; the person is a good man
+    (declare-fun neglected-in-life (Person) Bool) ; the gods neglect the person in life
+    (declare-fun neglected-after-death (Person) Bool) ; the gods neglect the person after death
+    (declare-fun evil-in-life (Person) Bool) ; the person suffers an evil in life
+    (declare-fun evil-after-death (Person) Bool) ; the person suffers an evil after death
+    (declare-fun probably-good (Thing) Bool) ; the thing is probably a good
+    (declare-fun probably-no-evil (Thing) Bool) ; the thing is probably no evil
+  steps:
+    - says: The gods neglect a good man neither in life nor after death.
+      means: (forall ((p Person)) (=> (good-man p) (and (not (neglected-in-life p)) (not (neglected-after-death p)))))
+    - says: Whoever the gods neglect neither in life nor after death suffers no evil in life or after death.
+      means: (forall ((p Person)) (=> (and (not (neglected-in-life p)) (not (neglected-after-death p))) (and (not (evil-in-life p)) (not (evil-after-death p)))))
+    - says: Death is probably a good.
+      means: (probably-good death)
+    - says: What is probably a good is probably no evil.
+      means: (forall ((x Thing)) (=> (probably-good x) (probably-no-evil x)))
+    - says: A good man suffers no evil in life or after death, and death is probably no evil.
+      means: (and (forall ((p Person)) (=> (good-man p) (and (not (evil-in-life p)) (not (evil-after-death p))))) (probably-no-evil death))
+death-is-good:
+  declare: |
+    (declare-const end-of-awareness Bool) ; death is the end of all awareness
+    (declare-const move-elsewhere Bool) ; death is a move to another place
+    (declare-const probably-end-or-move Bool) ; death is probably either the end of all awareness or a move to another place
+    (declare-const death-good Bool) ; death is a good
+    (declare-const probably-death-good Bool) ; death is probably a good
+  steps:
+    - says: Death is probably either the end of all awareness or a move to another place.
+      means: probably-end-or-move
+    - says: If death is the end of all awareness, death is a good.
+      means: (=> end-of-awareness death-good)
+    - says: If death is a move to another place, death is a good.
+      means: (=> move-elsewhere death-good)
+    - says: If death is a good in both cases, and is probably one or the other, death is probably a good.
+      means: (=> (and (=> end-of-awareness death-good) (=> move-elsewhere death-good) probably-end-or-move) probably-death-good)
+    - says: Death is probably a good.
+      means: probably-death-good
+death-is-good > Socrates tells a story and claims no knowledge:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Saying 0) ; things that somebody says
+    (declare-const socrates Person) ; Socrates
+    (declare-const of-the-dead Saying) ; what Socrates says of the dead
+    (declare-const of-ignorance Saying) ; what Socrates says of his ignorance about death
+    (declare-fun tells-as-story (Person Saying) Bool) ; the person tells the saying as a story
+    (declare-fun takes-from-others (Person Saying) Bool) ; the person takes the saying from what others say
+    (declare-fun claim-to-knowledge (Saying) Bool) ; the saying is a claim to knowledge
+    (declare-fun contradicts (Saying Saying) Bool) ; the first saying contradicts the second
+  steps:
+    - says: What Socrates says of the dead he tells as a story, and takes from what others say.
+      means: (and (tells-as-story socrates of-the-dead) (takes-from-others socrates of-the-dead))
+    - says: What a speaker tells as a story, and takes from what others say, is no claim to knowledge.
+      means: (forall ((p Person) (s Saying)) (=> (and (tells-as-story p s) (takes-from-others p s)) (not (claim-to-knowledge s))))
+    - says: Only a claim to knowledge contradicts what Socrates says of his ignorance about death.
+      means: (forall ((s Saying)) (=> (contradicts s of-ignorance) (claim-to-knowledge s)))
+    - says: What Socrates says of the dead does not contradict what he says of his ignorance about death.
+      means: (not (contradicts of-the-dead of-ignorance))
+death-as-sleep:
+  declare: |
+    (declare-sort Thing 0) ; things that can be a good or be like a night
+    (declare-sort Night 0) ; nights
+    (declare-sort Life 0) ; lives of people
+    (declare-const death Thing) ; death
+    (declare-const great-king-life Life) ; the life of the Great King of Persia
+    (declare-const end-of-awareness Bool) ; death is the end of all awareness
+    (declare-fun dreamless (Night) Bool) ; the night is without dreams
+    (declare-fun never-ends (Night) Bool) ; the night never ends
+    (declare-fun like (Thing Night) Bool) ; the thing is like the night
+    (declare-fun few-better-than-dreamless-night (Life) Bool) ; few days and nights of the life are better than a night without dreams
+    (declare-fun good (Thing) Bool) ; the thing is a good
+  steps:
+    - says: If death is the end of all awareness, death is like a night without dreams, one that never ends.
+      means: (=> end-of-awareness (exists ((n Night)) (and (dreamless n) (never-ends n) (like death n))))
+    - says: Few days and nights of any life, even that of the Great King of Persia, are better than a night without dreams.
+      means: (and (forall ((l Life)) (few-better-than-dreamless-night l)) (few-better-than-dreamless-night great-king-life))
+    - says: If few days and nights of any life are better than a night without dreams, whatever is like such a night is a good.
+      means: (=> (forall ((l Life)) (few-better-than-dreamless-night l)) (forall ((x Thing) (n Night)) (=> (and (dreamless n) (like x n)) (good x))))
+    - says: If death is the end of all awareness, death is a good.
+      means: (=> end-of-awareness (good death))
+death-as-sleep > Sleep is pleasant only for a person who wakes up:
+  declare: |
+    (declare-sort Thing 0) ; deaths, nights and the like
+    (declare-sort Feature 0) ; what something may bring with it
+    (declare-const waking-up Feature) ; waking up
+    (declare-const waking-refreshed Feature) ; waking up refreshed
+    (declare-fun death (Thing) Bool) ; it is a death
+    (declare-fun without-awareness (Thing) Bool) ; it is without awareness
+    (declare-fun dreamless-night (Thing) Bool) ; it is a night without dreams
+    (declare-fun has (Thing Feature) Bool) ; it has the feature
+    (declare-fun makes-pleasant (Feature Thing) Bool) ; the feature is what makes the thing pleasant
+  steps:
+    - says: A night without dreams is pleasant only because the sleeper wakes up refreshed.
+      means: (forall ((n Thing)) (=> (dreamless-night n) (and (has n waking-refreshed) (forall ((f Feature)) (= (makes-pleasant f n) (= f waking-refreshed))))))
+    - says: Nobody wakes up from death.
+      means: (forall ((d Thing)) (=> (death d) (not (has d waking-up))))
+    - says: A death without awareness lacks what makes a night without dreams pleasant.
+      means: (forall ((d Thing) (n Thing) (f Feature)) (=> (and (death d) (without-awareness d) (dreamless-night n) (makes-pleasant f n)) (not (has d f))))
+  truths:
+    - says: Whoever wakes up refreshed wakes up.
+      means: (forall ((x Thing)) (=> (has x waking-refreshed) (has x waking-up)))
+"death-as-sleep > Reply: a state without desire is free of hardship":
+  declare: |
+    (declare-sort State 0) ; states of a being: a life, a death
+    (declare-const earthly-life State) ; life on earth
+    (declare-const desires-need-effort Bool) ; desires are satisfied only with effort
+    (declare-fun because (Bool Bool) Bool) ; the first is the reason for the second
+    (declare-fun has-good (State) Bool) ; there is good in the state
+    (declare-fun has-hardship (State) Bool) ; there is hardship in the state
+    (declare-fun has-desire (State) Bool) ; there is desire in the state
+    (declare-fun unaware-death (State) Bool) ; the state is a death without awareness
+    (declare-fun better (State State) Bool) ; the first is better than the second
+  steps:
+    - says: Life on earth always mixes good with hardship, because desires are satisfied only with effort.
+      means: (and (has-good earthly-life) (has-hardship earthly-life) desires-need-effort (because desires-need-effort (and (has-good earthly-life) (has-hardship earthly-life))))
+    - says: In a death without awareness there is no desire, and so no hardship.
+      means: (forall ((s State)) (=> (unaware-death s) (and (not (has-desire s)) (not (has-hardship s)) (because (not (has-desire s)) (not (has-hardship s))))))
+    - says: A state without hardship is better than a mixture of good and hardship.
+      means: (forall ((a State) (b State)) (=> (and (not (has-hardship a)) (has-good b) (has-hardship b)) (better a b)))
+    - says: A death without awareness is better than life on earth.
+      means: (forall ((s State)) (=> (unaware-death s) (better s earthly-life)))
+death-as-journey:
+  declare: |
+    (declare-sort Person 0) ; people, living or dead
+    (declare-const move-elsewhere Bool) ; death is a move to another place
+    (declare-const death-good Bool) ; death is a good
+    (declare-fun dead (Person) Bool) ; the person is one of the dead
+    (declare-fun lives-with-judges-poets-heroes (Person) Bool) ; the person lives with true judges, great poets and heroes
+    (declare-fun can-examine-them-safely (Person) Bool) ; the person can examine those judges, poets and heroes in safety
+    (declare-fun greatest-happiness (Person) Bool) ; the person has the greatest happiness
+  steps:
+    - says: If death is a move to another place, the dead live with true judges, great poets and heroes, and can examine them in safety.
+      means: (=> move-elsewhere (forall ((p Person)) (=> (dead p) (and (lives-with-judges-poets-heroes p) (can-examine-them-safely p)))))
+    - says: Whoever lives with true judges, great poets and heroes, and can examine them in safety, has the greatest happiness.
+      means: (forall ((p Person)) (=> (and (lives-with-judges-poets-heroes p) (can-examine-them-safely p)) (greatest-happiness p)))
+    - says: If the dead have the greatest happiness, death is a good.
+      means: (=> (forall ((p Person)) (=> (dead p) (greatest-happiness p))) death-good)
+    - says: If death is a move to another place, death is a good.
+      means: (=> move-elsewhere death-good)
+sign-silent:
+  declare: |
+    (declare-sort Time 0) ; times
+    (declare-sort Thing 0) ; things that can lie ahead
+    (declare-const trial-day Time) ; the day of the trial
+    (declare-const way-to-court Time) ; the way to court on that day
+    (declare-const speech Time) ; the speech of Socrates on that day
+    (declare-const death-sentence Thing) ; the sentence of death
+    (declare-fun sign-opposes (Time) Bool) ; the divine sign opposes Socrates at the time
+    (declare-fun lies-ahead (Thing Time) Bool) ; at the time the thing lies ahead of Socrates
+    (declare-fun good-for-socrates (Thing) Bool) ; the thing is good for Socrates
+  steps:
+    - says: The divine sign has always opposed Socrates, even in small things, when something that was not good for him lay ahead.
+      means: (forall ((t Time) (x Thing)) (=> (and (lies-ahead x t) (not (good-for-socrates x))) (sign-opposes t)))
+    - says: The divine sign never opposed Socrates on the day of the trial, on his way to court or during his speech.
+      means: (and (not (sign-opposes trial-day)) (not (sign-opposes way-to-court)) (not (sign-opposes speech)))
+    - says: On the day of the trial the sentence of death lay ahead of Socrates.
+      means: (lies-ahead death-sentence trial-day)
+    - says: The sentence of death was good for Socrates.
+      means: (good-for-socrates death-sentence)
+sign-silent > The silence proves something to Socrates alone:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Sign 0) ; signs
+    (declare-sort Claim 0) ; things that may hold and be proved
+    (declare-const socrates Person) ; Socrates
+    (declare-const sign Sign) ; the divine sign
+    (declare-fun hears (Person Sign) Bool) ; the person hears the sign
+    (declare-fun knows-silence (Person Sign) Bool) ; the person knows when the sign is silent
+    (declare-fun rests-on (Claim Sign) Bool) ; it rests on the sign
+    (declare-fun rests-on-silence (Claim Sign) Bool) ; it rests on the silence of the sign
+    (declare-fun holds-for (Claim Person) Bool) ; it holds for the person
+    (declare-fun needs-other-proof (Person Claim) Bool) ; the person needs a proof of it of another kind
+    (declare-fun hearer (Person) Bool) ; the person is one of the hearers of Socrates
+  steps:
+    - says: Only Socrates hears the sign and knows when it is silent.
+      means: (forall ((p Person)) (and (= (hears p sign) (= p socrates)) (= (knows-silence p sign) (= p socrates))))
+    - says: What rests on a sign that only one man hears holds for that man, and other people need a proof of another kind.
+      means: (forall ((c Claim) (s Sign) (m Person)) (=> (and (rests-on c s) (forall ((p Person)) (= (hears p s) (= p m)))) (and (holds-for c m) (forall ((p Person)) (=> (distinct p m) (needs-other-proof p c))))))
+    - says: What rests on the silence of the sign holds for Socrates, and his hearers need a proof of another kind.
+      means: (forall ((c Claim)) (=> (rests-on-silence c sign) (and (holds-for c socrates) (forall ((p Person)) (=> (hearer p) (needs-other-proof p c))))))
+  truths:
+    - says: What rests on the silence of a sign rests on the sign.
+      means: (forall ((c Claim) (s Sign)) (=> (rests-on-silence c s) (rests-on c s)))
+    - says: The hearers of a man are other people than the man.
+      means: (forall ((p Person)) (=> (hearer p) (distinct p socrates)))
+sign-silent > An oracle of his own, perhaps the voice of Apollo:
+  declare: |
+    (declare-sort Person 0) ; people and gods
+    (declare-sort Sign 0) ; signs
+    (declare-const socrates Person) ; Socrates
+    (declare-const apollo Person) ; Apollo
+    (declare-const greatest-prophet Person) ; the god held to have the greatest power of prophecy
+    (declare-const divine-sign Sign) ; the divine sign
+    (declare-fun called-prophetic (Person Sign) Bool) ; the person called the sign prophetic
+    (declare-fun may-have-taken-for-voice (Person Sign Person) Bool) ; the person may have taken the sign for the voice of the god
+  steps:
+    - says: Socrates called the divine sign prophetic.
+      means: (called-prophetic socrates divine-sign)
+    - says: The god held to have the greatest power of prophecy was Apollo, the god of Delphi.
+      means: (= greatest-prophet apollo)
+    - says: Whoever called a sign prophetic may have taken it for the voice of the god held to have the greatest power of prophecy.
+      means: (forall ((p Person) (s Sign)) (=> (called-prophetic p s) (may-have-taken-for-voice p s greatest-prophet)))
+    - says: Socrates may have taken the divine sign for the voice of Apollo.
+      means: (may-have-taken-for-voice socrates divine-sign apollo)
+sign-silent > Whatever he took it to be, others could take it for a new god:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Thing 0) ; signs and powers
+    (declare-const socrates Person) ; Socrates
+    (declare-const sign Thing) ; the divine sign
+    (declare-fun says-guides-alone (Person Thing) Bool) ; the person says that the thing is a divine power guiding him alone
+    (declare-fun says-guides-directly (Person Thing) Bool) ; the person says that the thing is a divine power guiding him directly
+    (declare-fun can-turn-against (Thing Person) Bool) ; the thing can turn the person against his community
+    (declare-fun can-look-new-god (Thing) Bool) ; the thing can look like a new god
+  steps:
+    - says: Socrates says that the divine sign is a divine power guiding him alone, and guiding him directly.
+      means: (and (says-guides-alone socrates sign) (says-guides-directly socrates sign))
+    - says: Whatever a man says is a divine power guiding him directly can turn him against his community.
+      means: (forall ((p Person) (x Thing)) (=> (says-guides-directly p x) (can-turn-against x p)))
+    - says: Whatever a man says is a divine power guiding him alone, and can turn him against his community, can look like a new god.
+      means: (forall ((p Person) (x Thing)) (=> (and (says-guides-alone p x) (can-turn-against x p)) (can-look-new-god x)))
+    - says: The divine sign can look like a new god.
+      means: (can-look-new-god sign)
+sons-justice:
+  declare: |
+    (declare-sort Agent 0) ; people and groups of people
+    (declare-sort Act 0) ; kinds of things done to people
+    (declare-const socrates Agent) ; Socrates
+    (declare-const reproaching Act) ; reproaching those who care more for money than for virtue, or think too much of themselves
+    (declare-const sons-go-wrong Bool) ; the sons of Socrates go wrong in the same way
+    (declare-fun athenian (Agent) Bool) ; an Athenian
+    (declare-fun sons-of (Agent) Agent) ; the sons of the man
+    (declare-fun does-good (Agent Agent) Bool) ; the first does or has done the second good
+    (declare-fun good-for-athenians (Act) Bool) ; it does the Athenians good
+    (declare-fun good-for-sons (Act) Bool) ; it does the sons of Socrates good
+    (declare-fun does-to-sons (Agent Act) Bool) ; the person does it to the sons of Socrates ("reproach them")
+    (declare-fun treats-justly (Agent Agent) Bool) ; the first treats the second justly
+  steps:
+    - says: Socrates did the Athenians good by reproaching those who cared more for money than for virtue, or thought too much of themselves.
+      means: (and (forall ((a Agent)) (=> (athenian a) (does-good socrates a))) (good-for-athenians reproaching))
+    - says: What does the Athenians good would do the sons of Socrates good, if they went wrong in the same way.
+      means: (forall ((k Act)) (=> (good-for-athenians k) (=> sons-go-wrong (good-for-sons k))))
+    - says: Whoever does good to the sons of a man who has done him good treats the man and his sons justly.
+      means: (forall ((w Agent) (m Agent)) (=> (and (does-good w (sons-of m)) (does-good m w)) (and (treats-justly w m) (treats-justly w (sons-of m)))))
+    - says: If the sons go wrong in the same way, the Athenians who reproach them treat Socrates and his sons justly.
+      means: (=> sons-go-wrong (forall ((a Agent)) (=> (and (athenian a) (does-to-sons a reproaching)) (and (treats-justly a socrates) (treats-justly a (sons-of socrates))))))
+  truths:
+    - says: Whoever does to a man's sons what does them good does his sons good.
+      means: (forall ((a Agent) (k Act)) (=> (and (does-to-sons a k) (good-for-sons k)) (does-good a (sons-of socrates))))
+knows-nothing:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const socrates Person) ; Socrates
+    (declare-fun says-not-wise-in-anything (Person) Bool) ; the person says that he is not wise in anything
+    (declare-fun says-knows-wrong-bad (Person) Bool) ; the person says that he knows that it is bad to do wrong
+    (declare-fun seems-to-contradict-himself (Person) Bool) ; the person seems to contradict himself
+  steps:
+    - says: Socrates says that he is not wise in anything.
+      means: (says-not-wise-in-anything socrates)
+    - says: Socrates says that he knows that it is bad to do wrong.
+      means: (says-knows-wrong-bad socrates)
+    - says: Whoever says that he is not wise in anything and that he knows that it is bad to do wrong seems to contradict himself.
+      means: (forall ((p Person)) (=> (and (says-not-wise-in-anything p) (says-knows-wrong-bad p)) (seems-to-contradict-himself p)))
+    - says: Socrates seems to contradict himself.
+      means: (seems-to-contradict-himself socrates)
+knows-nothing > Beside the god, a little knowledge is nothing:
+  declare: |
+    (declare-sort Saying 0) ; sayings
+    (declare-sort Knowledge 0) ; pieces of knowledge
+    (declare-const not-wise Saying) ; the saying of Socrates that he is not wise
+    (declare-const bad-to-wrong Knowledge) ; the knowledge that it is bad to do wrong
+    (declare-fun may-mean-nothing (Saying) Bool) ; the saying may mean that human knowledge is practically nothing beside that of the god
+    (declare-fun necessarily-denies (Saying Knowledge) Bool) ; the saying necessarily denies the knowledge
+    (declare-fun human-part (Knowledge) Bool) ; it is a part of human knowledge
+    (declare-fun search-only-starts (Knowledge) Bool) ; the search for justice only starts from it
+  steps:
+    - says: The saying of Socrates that he is not wise may mean that human knowledge is practically nothing beside that of the god.
+      means: (may-mean-nothing not-wise)
+    - says: A saying that may mean that human knowledge is practically nothing beside the god’s does not necessarily deny any part of human knowledge.
+      means: (forall ((s Saying)) (=> (may-mean-nothing s) (forall ((k Knowledge)) (=> (human-part k) (not (necessarily-denies s k))))))
+    - says: The knowledge that it is bad to do wrong is a part of human knowledge, from which the search for justice only starts.
+      means: (and (human-part bad-to-wrong) (search-only-starts bad-to-wrong))
+    - says: The saying of Socrates that he is not wise does not necessarily deny the knowledge that it is bad to do wrong.
+      means: (not (necessarily-denies not-wise bad-to-wrong))
+knows-nothing > Different words for different states of mind:
+  declare: |
+    (declare-sort State 0) ; states of mind
+    (declare-const expert-knowledge State) ; expert knowledge
+    (declare-const awareness-of-ignorance State) ; awareness of ignorance
+    (declare-const knowledge-wrongdoing-bad State) ; the knowledge that wrongdoing is bad
+    (declare-fun probably-denies (State) Bool) ; when Socrates, hearing of the oracle, denies being wise, he probably denies the state
+    (declare-fun probably-does-not-deny (State) Bool) ; when Socrates, hearing of the oracle, denies being wise, he probably does not deny the state
+    (declare-fun slander-claimed (State) Bool) ; slander claimed the state for Socrates
+    (declare-fun state-of-its-own (State) Bool) ; the state is a state of mind of its own
+  steps:
+    - says: When Socrates, hearing of the oracle, denies being wise, he probably denies only expert knowledge, which slander claimed for him.
+      means: (and (probably-denies expert-knowledge) (forall ((s State)) (=> (distinct s expert-knowledge) (probably-does-not-deny s))) (slander-claimed expert-knowledge))
+    - says: Awareness of ignorance is a state of mind of its own, and no expert knowledge.
+      means: (and (state-of-its-own awareness-of-ignorance) (distinct awareness-of-ignorance expert-knowledge))
+    - says: The knowledge that wrongdoing is bad is a state of mind of its own, and no expert knowledge.
+      means: (and (state-of-its-own knowledge-wrongdoing-bad) (distinct knowledge-wrongdoing-bad expert-knowledge))
+    - says: When Socrates, hearing of the oracle, denies being wise, he probably denies neither awareness of ignorance nor the knowledge that wrongdoing is bad.
+      means: (and (probably-does-not-deny awareness-of-ignorance) (probably-does-not-deny knowledge-wrongdoing-bad))
+knows-nothing > Two kinds of knowledge:
+  declare: |
+    (declare-sort Knower 0) ; people and gods
+    (declare-sort Kind 0) ; kinds of knowledge
+    (declare-const socrates Knower) ; Socrates
+    (declare-const god Knower) ; the god
+    (declare-const first-kind Kind) ; the one kind of knowledge
+    (declare-const second-kind Kind) ; the other kind of knowledge
+    (declare-fun can-be-mistaken (Kind) Bool) ; knowledge of this kind can be mistaken
+    (declare-fun has (Knower Kind) Bool) ; the knower has knowledge of this kind
+    (declare-fun won-by-questioning (Kind) Bool) ; it is won by questioning
+    (declare-fun denies (Knower Kind) Bool) ; the knower denies having this kind
+    (declare-fun claims (Knower Kind) Bool) ; the knower claims to have this kind
+    (declare-fun contradicts-self (Knower) Bool) ; the knower contradicts himself
+    (declare-fun contradicts-about-knowledge (Knower) Bool) ; the knower contradicts himself about what he knows
+  steps:
+    - says: One kind of knowledge cannot be mistaken, and only the god has it; another is won by questioning, and can be mistaken.
+      means: (and (distinct first-kind second-kind) (not (can-be-mistaken first-kind)) (forall ((k Knower)) (= (has k first-kind) (= k god))) (won-by-questioning second-kind) (can-be-mistaken second-kind))
+    - says: Socrates denies having the first kind of knowledge and claims to have the second.
+      means: (and (denies socrates first-kind) (claims socrates second-kind))
+    - says: Whoever denies one kind of knowledge and claims another does not contradict himself.
+      means: (forall ((p Knower) (a Kind) (b Kind)) (=> (and (distinct a b) (denies p a) (claims p b)) (not (contradicts-self p))))
+    - says: Socrates does not contradict himself about what he knows.
+      means: (not (contradicts-about-knowledge socrates))
+  truths:
+    - says: Whoever contradicts himself about something contradicts himself.
+      means: (forall ((p Knower)) (=> (contradicts-about-knowledge p) (contradicts-self p)))
+knows-nothing > Socrates doubts every claim beyond human powers:
+  declare: |
+    (declare-sort Ignorance 0) ; kinds of ignorance
+    (declare-sort Knowledge 0) ; pieces of knowledge
+    (declare-const socratic-ignorance Ignorance) ; the ignorance of Socrates
+    (declare-const bad-to-do-wrong Knowledge) ; the knowledge that it is bad to do wrong
+    (declare-fun doubts-beyond-human (Ignorance) Bool) ; the ignorance consists in doubting every claim to knowledge beyond human powers
+    (declare-fun within-human-powers (Knowledge) Bool) ; the knowledge is within human powers
+    (declare-fun leaves-room (Ignorance Knowledge) Bool) ; the ignorance leaves room for the knowledge
+  steps:
+    - says: The ignorance of Socrates consists in doubting every claim to knowledge beyond human powers.
+      means: (doubts-beyond-human socratic-ignorance)
+    - says: An ignorance that consists in doubting every claim to knowledge beyond human powers leaves room for all knowledge within human powers.
+      means: (forall ((i Ignorance)) (=> (doubts-beyond-human i) (forall ((k Knowledge)) (=> (within-human-powers k) (leaves-room i k)))))
+    - says: The knowledge that it is bad to do wrong is within human powers.
+      means: (within-human-powers bad-to-do-wrong)
+    - says: The ignorance of Socrates leaves room for the knowledge that it is bad to do wrong.
+      means: (leaves-room socratic-ignorance bad-to-do-wrong)
+law-and-obedience:
+  declare: |
+    (declare-sort Case 0) ; possible cases
+    (declare-sort Person 0) ; people
+    (declare-sort Act 0) ; acts
+    (declare-const socrates Person) ; Socrates
+    (declare-const give-up Act) ; to give up philosophy
+    (declare-fun court-orders (Case Person Act) Bool) ; in the case a court of the city orders the person to do the act
+    (declare-fun fails-to-persuade (Case Person) Bool) ; in the case the person fails to persuade the city
+    (declare-fun apology-ought-not (Case Person Act) Bool) ; according to the Apology, in the case the person ought not to do the act
+    (declare-fun crito-ought (Case Person Act) Bool) ; according to the Crito, in the case the person ought to do the act
+  steps:
+    - says: According to the Apology, Socrates ought not to give up philosophy, even if a court orders him to.
+      means: (forall ((c Case)) (apology-ought-not c socrates give-up))
+    - says: According to the Crito, whoever fails to persuade the city ought to do whatever its court orders him to do.
+      means: (forall ((c Case) (p Person) (a Act)) (=> (and (fails-to-persuade c p) (court-orders c p a)) (crito-ought c p a)))
+    - says: In one possible case a court of the city orders Socrates to give up philosophy, and he fails to persuade the city.
+      means: (exists ((c Case)) (and (court-orders c socrates give-up) (fails-to-persuade c socrates)))
+    - says: In one possible case Socrates ought not to give up philosophy according to the Apology, and ought to according to the Crito.
+      means: (exists ((c Case)) (and (apology-ought-not c socrates give-up) (crito-ought c socrates give-up)))
+law-and-obedience > The god ranks above the city:
+  declare: |
+    (declare-sort Order 0) ; orders and bans
+    (declare-const ban Order) ; a ban on philosophy
+    (declare-const death-sentence Order) ; the sentence of death
+    (declare-fun city-order (Order) Bool) ; it is an order of the city
+    (declare-fun against-god (Order) Bool) ; it is against an order of the god
+    (declare-fun makes-do-wrong (Order) Bool) ; it makes Socrates do wrong
+    (declare-fun ought-obey (Order) Bool) ; Socrates ought to obey it
+    (declare-fun ought-disobey (Order) Bool) ; Socrates ought to disobey it
+    (declare-const god-is-better Bool) ; the god is better than the city
+    (declare-const that-is-the-reason Bool) ; the god being better is why Socrates ought to disobey such orders
+  steps:
+    - says: Socrates ought to disobey every order of the city that is against an order of the god, since the god is better.
+      means: (and (forall ((o Order)) (=> (and (city-order o) (against-god o)) (ought-disobey o))) god-is-better that-is-the-reason)
+    - says: A ban on philosophy would be an order of the city against an order of the god.
+      means: (and (city-order ban) (against-god ban))
+    - says: The sentence of death is an order of the city that is against no order of the god and makes Socrates do no wrong.
+      means: (and (city-order death-sentence) (not (against-god death-sentence)) (not (makes-do-wrong death-sentence)))
+    - says: Socrates ought to obey every order of the city that is against no order of the god and makes him do no wrong.
+      means: (forall ((o Order)) (=> (and (city-order o) (not (against-god o)) (not (makes-do-wrong o))) (ought-obey o)))
+    - says: Socrates ought to disobey a ban on philosophy and ought to obey the sentence of death.
+      means: (and (ought-disobey ban) (ought-obey death-sentence))
+law-and-obedience > Without philosophy Socrates would be no citizen:
+  declare: |
+    (declare-sort Thing 0) ; things that Socrates has, and reasons
+    (declare-const part Thing) ; the part of Socrates in the life of Athens
+    (declare-fun crito-reason (Thing) Bool) ; according to the Crito, it is the reason why Socrates ought to obey Athens
+    (declare-fun can-persuade-in (Thing) Bool) ; according to the Crito, Socrates can persuade Athens in it
+    (declare-fun only-through-philosophy (Thing) Bool) ; Socrates has it only through philosophy in public
+    (declare-fun ban-takes-away (Thing) Bool) ; a ban on philosophy would take it away
+  steps:
+    - says: According to the Crito, the reason why Socrates ought to obey Athens is his part in its life, in which he can persuade it.
+      means: (and (crito-reason part) (forall ((x Thing)) (=> (crito-reason x) (= x part))) (can-persuade-in part))
+    - says: Socrates has his part in the life of Athens only through philosophy in public.
+      means: (only-through-philosophy part)
+    - says: A ban on philosophy would take away whatever Socrates has only through philosophy in public.
+      means: (forall ((x Thing)) (=> (only-through-philosophy x) (ban-takes-away x)))
+    - says: A ban on philosophy would take away the reason why, according to the Crito, Socrates ought to obey Athens.
+      means: (forall ((x Thing)) (=> (crito-reason x) (ban-takes-away x)))
+law-and-obedience > In the Apology his own judgment prevails:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Work 0) ; dialogues
+    (declare-sort Order 0) ; orders
+    (declare-sort Act 0) ; things that can be done or demanded
+    (declare-const socrates Person) ; Socrates
+    (declare-const apology Work) ; the Apology
+    (declare-const crito-dialogue Work) ; the Crito
+    (declare-const recognise-authority Act) ; to recognise the authority of the city
+    (declare-fun city-order (Order) Bool) ; the order is an order of the city
+    (declare-fun finds-unjust (Person Order Work) Bool) ; in the work the person finds the order unjust on their own examination
+    (declare-fun refuses (Person Order Work) Bool) ; in the work the person refuses the order
+    (declare-fun does (Person Act Work) Bool) ; in the work the person does the act
+    (declare-fun laws-demand (Person Act Work) Bool) ; in the work the laws demand the act of the person
+  steps:
+    - says: In the Apology Socrates refuses every order of the city that he finds unjust on his own examination.
+      means: (forall ((o Order)) (=> (and (city-order o) (finds-unjust socrates o apology)) (refuses socrates o apology)))
+    - says: Whoever refuses every order of the city that he finds unjust on his own examination does not recognise the authority of the city.
+      means: (forall ((p Person) (w Work)) (=> (forall ((o Order)) (=> (and (city-order o) (finds-unjust p o w)) (refuses p o w))) (not (does p recognise-authority w))))
+    - says: What the laws demand of Socrates in the Crito is to recognise the authority of the city.
+      means: (forall ((a Act)) (= (laws-demand socrates a crito-dialogue) (= a recognise-authority)))
+    - says: In the Apology Socrates does not do what the laws demand of him in the Crito.
+      means: (forall ((a Act)) (=> (laws-demand socrates a crito-dialogue) (not (does socrates a apology))))
+law-and-obedience > The mission stands above the people:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Item 0) ; missions, judgments and statutes
+    (declare-sort Act 0) ; acts
+    (declare-const socrates Person) ; Socrates
+    (declare-const mission Item) ; the mission of Socrates from the god
+    (declare-const accept-release Act) ; to accept a release on condition that he stopped
+    (declare-fun judgment (Item) Bool) ; it is a judgment of Athens
+    (declare-fun statute (Item) Bool) ; it is a statute of Athens
+    (declare-fun places-above (Person Item Item) Bool) ; the person places the first above the second
+    (declare-fun act-places-above (Act Item Item) Bool) ; to do the act would be to place the first above the second
+    (declare-fun goes-against (Act Person Item Item) Bool) ; the act would go against the order in which the person places the two
+  steps:
+    - says: Socrates places his mission from the god above the judgments and statutes of Athens.
+      means: (forall ((x Item)) (=> (or (judgment x) (statute x)) (places-above socrates mission x)))
+    - says: To accept a release on condition that he stopped would be to place a judgment of Athens above his mission.
+      means: (exists ((j Item)) (and (judgment j) (act-places-above accept-release j mission)))
+    - says: To accept a release on condition that he stopped would go against the order in which Socrates places the two.
+      means: (exists ((j Item)) (and (judgment j) (goes-against accept-release socrates j mission)))
+  truths:
+    - says: To place the second of two above the first goes against an order that places the first above the second.
+      means: (forall ((a Act) (p Person) (x Item) (y Item)) (=> (and (places-above p x y) (act-places-above a y x)) (goes-against a p y x)))
+law-and-obedience > At the trial he could still persuade:
+  declare: |
+    (declare-sort Time 0) ; times
+    (declare-sort Person 0) ; people
+    (declare-sort Course 0) ; courses of action
+    (declare-const crito-time Time) ; the time of the Crito ("in the Crito", "by the time of the Crito")
+    (declare-const socrates Person) ; Socrates
+    (declare-const persuade Course) ; to persuade the city
+    (declare-const obey Course) ; to obey the city
+    (declare-fun under-sentence (Time Person) Bool) ; at the time the person is a citizen under sentence
+    (declare-fun tried-at-trial (Time Person) Bool) ; by the time the person has tried to persuade the city at his trial
+    (declare-fun failed (Time Person) Bool) ; by the time the person has failed in that attempt
+    (declare-fun open-to (Time Person Course) Bool) ; at the time the course is open to the person
+  steps:
+    - says: In the Crito no course is open to a citizen under sentence except to persuade the city or to obey it.
+      means: (forall ((p Person) (c Course)) (=> (and (under-sentence crito-time p) (open-to crito-time p c)) (or (= c persuade) (= c obey))))
+    - says: By the time of the Crito Socrates, a citizen under sentence, has tried to persuade the city at his trial, and has failed.
+      means: (and (under-sentence crito-time socrates) (tried-at-trial crito-time socrates) (failed crito-time socrates))
+    - says: To persuade the city is no longer open to a citizen under sentence who has tried it at his trial and has failed.
+      means: (forall ((t Time) (p Person)) (=> (and (under-sentence t p) (tried-at-trial t p) (failed t p)) (not (open-to t p persuade))))
+    - says: In the Crito no course is open to Socrates except to obey the city.
+      means: (forall ((c Course)) (=> (open-to crito-time socrates c) (= c obey)))
+why-condemned:
+  declare: |
+    (declare-sort Charge 0) ; charges
+    (declare-sort Person 0) ; people
+    (declare-const old-charge Charge) ; the old charge
+    (declare-const written-charge Charge) ; the written charge
+    (declare-const condemned Bool) ; Socrates is condemned
+    (declare-fun more-dangerous (Charge Charge) Bool) ; the first charge is more dangerous than the second
+    (declare-fun condemned-most-for (Charge) Bool) ; Socrates is condemned most of all for the charge
+    (declare-fun comes-from-anger-of (Charge Person) Bool) ; the charge comes from the anger of the person
+    (declare-fun ignorance-shown-by-socrates (Person) Bool) ; Socrates has shown the ignorance of the person
+    (declare-fun ignorance-shown-by-imitators (Person) Bool) ; the young imitators of Socrates have shown the ignorance of the person
+  steps:
+    - says: The old charge is more dangerous than the written charge.
+      means: (more-dangerous old-charge written-charge)
+    - says: If Socrates is condemned, he is condemned most of all for the more dangerous charge, the old one or the written one.
+      means: (=> condemned (and (=> (more-dangerous old-charge written-charge) (condemned-most-for old-charge)) (=> (more-dangerous written-charge old-charge) (condemned-most-for written-charge))))
+    - says: The old charge comes from the anger of people whose ignorance Socrates or his young imitators have shown.
+      means: (exists ((p Person)) (and (comes-from-anger-of old-charge p) (or (ignorance-shown-by-socrates p) (ignorance-shown-by-imitators p))))
+    - says: If Socrates is condemned, he is condemned most of all for a charge that comes from people’s anger.
+      means: (=> condemned (exists ((c Charge) (p Person)) (and (condemned-most-for c) (comes-from-anger-of c p))))
+why-condemned > The jurors hated a friend of tyrants:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Deed 0) ; deeds
+    (declare-const socrates Person) ; Socrates
+    (declare-const critias Person) ; Critias
+    (declare-const alcibiades Person) ; Alcibiades
+    (declare-const companions-deeds Deed) ; what Critias and Alcibiades had done against the democracy
+    (declare-const probably-charge-stood-in Bool) ; the charge of impiety probably stood in for the hatred of many against Socrates
+    (declare-fun companion-of (Person Person) Bool) ; the first person was a companion of the second
+    (declare-fun done-by (Deed Person) Bool) ; the person had a part in doing the deed
+    (declare-fun done-against-democracy (Deed) Bool) ; the deed was done against the democracy
+    (declare-fun many-hated-socrates-for (Deed) Bool) ; many hated Socrates for the deed
+    (declare-fun amnesty-forbade-naming (Deed) Bool) ; an amnesty forbade naming the deed in court
+  steps:
+    - says: Many hated Socrates for what his companions Critias and Alcibiades had done against the democracy.
+      means: (and (companion-of critias socrates) (companion-of alcibiades socrates) (done-by companions-deeds critias) (done-by companions-deeds alcibiades) (done-against-democracy companions-deeds) (many-hated-socrates-for companions-deeds))
+    - says: An amnesty forbade naming in court anything done against the democracy.
+      means: (forall ((d Deed)) (=> (done-against-democracy d) (amnesty-forbade-naming d)))
+    - says: If many hated Socrates for something that an amnesty forbade naming in court, the charge of impiety probably stood in for their hatred.
+      means: (=> (exists ((d Deed)) (and (many-hated-socrates-for d) (amnesty-forbade-naming d))) probably-charge-stood-in)
+    - says: The charge of impiety probably stood in for the hatred of many against Socrates.
+      means: probably-charge-stood-in
+why-condemned > The jurors feared the gods:
+  declare: |
+    (declare-const many-probably-wanted-cleansing Bool) ; after war, plague and civil war many probably wanted to cleanse Athens of offenders against the gods
+    (declare-const could-look-offender Bool) ; Socrates, with a divine guidance of his own, could look like an offender against the gods
+    (declare-const probably-serious Bool) ; the charge against Socrates was probably meant seriously
+  steps:
+    - says: After war, plague and civil war, many probably wanted to cleanse Athens of offenders against the gods.
+      means: many-probably-wanted-cleansing
+    - says: Socrates, with a divine guidance of his own, could look like an offender against the gods.
+      means: could-look-offender
+    - says: If many probably wanted to cleanse Athens of offenders against the gods, and Socrates could look like one, the charge was probably meant seriously.
+      means: (=> (and many-probably-wanted-cleansing could-look-offender) probably-serious)
+    - says: The charge against Socrates was probably meant seriously.
+      means: probably-serious
+why-condemned > The jurors went no further than the surface of the oracle:
+  declare: |
+    (declare-sort Person 0) ; people and bodies of people
+    (declare-const socrates Person) ; Socrates
+    (declare-const jurors Person) ; the jurors
+    (declare-fun seems-take-for-pretence (Person Person) Bool) ; the first seems to take the second's denial of knowledge for a pretence
+    (declare-const oracle-seems-call-wise Bool) ; the oracle seems to call Socrates wise
+    (declare-fun because (Bool Bool) Bool) ; the second is the reason for the first
+    (declare-fun seems-hold-answerable (Person Person) Bool) ; the first seems to hold the second answerable for the second's supposed knowledge
+  steps:
+    - says: The jurors seem to take the denial of knowledge by Socrates for a pretence, since the oracle seems to call him wise.
+      means: (and (seems-take-for-pretence jurors socrates) oracle-seems-call-wise (because (seems-take-for-pretence jurors socrates) oracle-seems-call-wise))
+    - says: Whoever seems to take a man’s denial of knowledge for a pretence seems to hold him answerable for his supposed knowledge.
+      means: (forall ((p Person) (m Person)) (=> (seems-take-for-pretence p m) (seems-hold-answerable p m)))
+    - says: The jurors seem to hold Socrates answerable for his supposed knowledge.
+      means: (seems-hold-answerable jurors socrates)
+why-condemned > By the standards of Athens Socrates was guilty:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Deed 0) ; kinds of deed
+    (declare-const socrates Person) ; Socrates
+    (declare-const shaking-shared-ways Deed) ; shaking the shared ways of the citizens
+    (declare-fun charge-amounts-to (Person Deed) Bool) ; by the standards of Athens, what the person is charged with amounts to the deed
+    (declare-fun admits (Person Deed) Bool) ; by the standards of Athens, the person admits doing the deed
+    (declare-fun calls-himself-gadfly (Person) Bool) ; the person calls himself a gadfly
+    (declare-fun admits-in-calling-gadfly (Person Deed) Bool) ; the person admits the deed when calling himself a gadfly
+    (declare-fun guilty (Person) Bool) ; by the standards of Athens, the person is guilty
+  steps:
+    - says: By the standards of Athens, what Socrates is charged with amounts to shaking the shared ways of the citizens.
+      means: (charge-amounts-to socrates shaking-shared-ways)
+    - says: By the standards of Athens, Socrates admits shaking the shared ways of the citizens, when he calls himself a gadfly.
+      means: (and (admits socrates shaking-shared-ways) (calls-himself-gadfly socrates) (admits-in-calling-gadfly socrates shaking-shared-ways))
+    - says: By the standards of Athens, whoever admits doing what his charge amounts to is guilty.
+      means: (forall ((p Person) (d Deed)) (=> (and (charge-amounts-to p d) (admits p d)) (guilty p)))
+    - says: By the standards of Athens, Socrates is guilty.
+      means: (guilty socrates)
+old-more-dangerous:
+  declare: |
+    (declare-sort Charge 0) ; charges
+    (declare-sort Group 0) ; groups of hearers
+    (declare-const many-jurors Group) ; many of the jurors
+    (declare-const old-charge Charge) ; the old charge
+    (declare-const written-charge Charge) ; the written charge
+    (declare-fun heard-unanswered-from-youth (Group Charge) Bool) ; the group has heard the charge unanswered from their youth
+    (declare-fun from-unquestionable (Charge) Bool) ; the charge comes from people who cannot be questioned
+    (declare-fun from-questionable-man (Charge) Bool) ; the charge comes from a man who can be questioned
+    (declare-const youth-believes-easily Bool) ; in youth people believe most easily
+    (declare-const meletus-is-that-man Bool) ; the man who can be questioned, from whom the written charge comes, is Meletus
+    (declare-fun more-dangerous (Charge Charge) Bool) ; the first charge is more dangerous than the second
+  steps:
+    - says: Many jurors have heard the old charge unanswered from their youth, when people believe most easily.
+      means: (and (heard-unanswered-from-youth many-jurors old-charge) youth-believes-easily)
+    - says: The old charge comes from people who cannot be questioned, and the written charge from a man who can, Meletus.
+      means: (and (from-unquestionable old-charge) (from-questionable-man written-charge) meletus-is-that-man)
+    - says: A charge heard unanswered from youth, from people who cannot be questioned, is more dangerous than one from a man who can.
+      means: (forall ((a Charge) (b Charge)) (=> (and (exists ((g Group)) (heard-unanswered-from-youth g a)) (from-unquestionable a) (from-questionable-man b)) (more-dangerous a b)))
+    - says: The old charge is more dangerous than the written charge.
+      means: (more-dangerous old-charge written-charge)
+"wanted-acquittal > Yes: he worked hard to persuade the jurors":
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const socrates Person) ; Socrates
+    (declare-const from-opening-to-end Bool) ; Socrates builds his questions so from the opening to the end
+    (declare-fun builds-questions-to-win-jurors (Person) Bool) ; the person builds his questions with care to win the jurors over
+    (declare-fun probably-wants-acquittal (Person) Bool) ; the person probably wants to be acquitted
+  steps:
+    - says: From the opening to the end, Socrates builds his questions with care to win the jurors over.
+      means: (and (builds-questions-to-win-jurors socrates) from-opening-to-end)
+    - says: Whoever builds his questions with care to win the jurors over probably wants to be acquitted.
+      means: (forall ((p Person)) (=> (builds-questions-to-win-jurors p) (probably-wants-acquittal p)))
+    - says: Socrates probably wants to be acquitted.
+      means: (probably-wants-acquittal socrates)
+wanted-acquittal > Yes, but not at the price of the truth:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Statement 0) ; things that can be said
+    (declare-const socrates Person) ; Socrates
+    (declare-fun on-trial-for-life (Person) Bool) ; the person was on trial for his life
+    (declare-fun wants-to-live (Person) Bool) ; the person wanted to live
+    (declare-fun wants-to-serve-as-gadfly (Person) Bool) ; the person wanted to go on serving Athens as its gadfly
+    (declare-fun wants-acquittal (Person) Bool) ; the person wanted to be acquitted
+    (declare-fun against-truth (Statement) Bool) ; the statement is against the truth
+    (declare-fun would-say-for-acquittal (Person Statement) Bool) ; the person would say the statement in order to be acquitted
+  steps:
+    - says: Socrates, who was on trial for his life, wanted to live and to go on serving Athens as its gadfly.
+      means: (and (on-trial-for-life socrates) (wants-to-live socrates) (wants-to-serve-as-gadfly socrates))
+    - says: Socrates would not say anything against the truth in order to be acquitted.
+      means: (forall ((s Statement)) (=> (against-truth s) (not (would-say-for-acquittal socrates s))))
+    - says: Whoever is on trial for his life and wants to live wants to be acquitted.
+      means: (forall ((p Person)) (=> (and (on-trial-for-life p) (wants-to-live p)) (wants-acquittal p)))
+    - says: Socrates wanted to be acquitted, but would not say anything against the truth in order to be acquitted.
+      means: (and (wants-acquittal socrates) (forall ((s Statement)) (=> (against-truth s) (not (would-say-for-acquittal socrates s)))))
+"wanted-acquittal > Not first of all: his name and philosophy mattered more":
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Use 0) ; things that time is used for
+    (declare-sort Aim 0) ; aims
+    (declare-const socrates Person) ; Socrates
+    (declare-const answer-old Use) ; to answer old charges that nobody had brought to court
+    (declare-const name Aim) ; the name of Socrates
+    (declare-const philosophy-future Aim) ; the future of philosophy
+    (declare-const acquittal Aim) ; the acquittal of Socrates
+    (declare-fun uses-time-knowingly (Person Use) Bool) ; the person knowingly uses his short time for it
+    (declare-fun serves (Use Aim) Bool) ; it serves the aim
+    (declare-fun probably-puts-before (Person Aim Aim) Bool) ; the person probably puts the first aim before the second
+  steps:
+    - says: Socrates knowingly uses his short time to answer old charges that nobody had brought to court.
+      means: (uses-time-knowingly socrates answer-old)
+    - says: To answer old charges that nobody had brought to court serves the name of Socrates and the future of philosophy, and not his acquittal.
+      means: (and (serves answer-old name) (serves answer-old philosophy-future) (not (serves answer-old acquittal)))
+    - says: Whoever knowingly uses his short time for what serves one aim and not another probably puts the one aim before the other.
+      means: (forall ((p Person) (u Use) (a Aim) (b Aim)) (=> (and (uses-time-knowingly p u) (serves u a) (not (serves u b))) (probably-puts-before p a b)))
+    - says: Socrates probably puts his name and the future of philosophy before his acquittal.
+      means: (and (probably-puts-before socrates name acquittal) (probably-puts-before socrates philosophy-future acquittal))
+"wanted-acquittal > No: he wanted to bring out the truth of his life":
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Act 0) ; things that somebody can do
+    (declare-const socrates Person) ; Socrates
+    (declare-const bring-out-truth Act) ; bringing out the truth of the life of Socrates
+    (declare-fun seems-to-do-without-regard (Person Act) Bool) ; the person seems to do the act without regard to the effect on the jurors
+    (declare-fun probably-aims-at-it-not-acquittal (Person Act) Bool) ; the person probably aims at the act itself, and not at an acquittal
+  steps:
+    - says: Socrates seems to bring out the truth of his life without regard to the effect on the jurors.
+      means: (seems-to-do-without-regard socrates bring-out-truth)
+    - says: Whoever seems to do something without regard to the effect on the jurors probably aims at the thing itself, and not at an acquittal.
+      means: (forall ((p Person) (a Act)) (=> (seems-to-do-without-regard p a) (probably-aims-at-it-not-acquittal p a)))
+    - says: Socrates probably aims at bringing out the truth of his life, and not at an acquittal.
+      means: (probably-aims-at-it-not-acquittal socrates bring-out-truth)
+"wanted-acquittal > No: he steered the trial towards his death":
+  declare: |
+    (declare-sort Time 0) ; times
+    (declare-sort Person 0) ; people
+    (declare-const socrates Person) ; Socrates
+    (declare-fun refuses-shame (Person) Bool) ; the person refuses to live in shame
+    (declare-fun once-guilty (Time Person) Bool) ; at the time the person has been found guilty
+    (declare-fun only-shame-or-death (Time Person) Bool) ; at the time only shame or death is left to the person
+    (declare-fun probably-speaks-for-death (Time Person) Bool) ; at the time the person probably speaks so as to be sentenced to death
+  steps:
+    - says: Socrates refuses to live in shame.
+      means: (refuses-shame socrates)
+    - says: Once Socrates is found guilty, only shame or death is left to him.
+      means: (forall ((t Time)) (=> (once-guilty t socrates) (only-shame-or-death t socrates)))
+    - says: Once only shame or death is left to him, whoever refuses to live in shame probably speaks so as to be sentenced to death.
+      means: (forall ((t Time) (p Person)) (=> (and (only-shame-or-death t p) (refuses-shame p)) (probably-speaks-for-death t p)))
+    - says: Once Socrates is found guilty, he probably speaks so as to be sentenced to death.
+      means: (forall ((t Time)) (=> (once-guilty t socrates) (probably-speaks-for-death t socrates)))
+"historical-speech > In substance yes: too many witnesses were alive":
+  declare: |
+    (declare-const many-hearers-alive Bool) ; many hearers of the trial were alive to read the Apology
+    (declare-const invention-would-have-defeated-defence Bool) ; an invented speech would have defeated Plato's defence of Socrates
+    (declare-const probably-not-invented Bool) ; the speech in the Apology is probably not invented
+  steps:
+    - says: Many hearers of the trial were alive to read the Apology.
+      means: many-hearers-alive
+    - says: If many hearers of the trial were alive to read the Apology, an invented speech would have defeated Plato’s defence of Socrates.
+      means: (=> many-hearers-alive invention-would-have-defeated-defence)
+    - says: If an invented speech would have defeated Plato’s defence of Socrates, the speech in the Apology is probably not invented.
+      means: (=> invention-would-have-defeated-defence probably-not-invented)
+    - says: The speech in the Apology is probably not invented.
+      means: probably-not-invented
+"historical-speech > No: a man who wants to live does not speak so":
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Speech 0) ; speeches
+    (declare-const socrates Person) ; Socrates
+    (declare-const given-speech Speech) ; the speech that Socrates gave
+    (declare-const apology-speech Speech) ; the speech in the Apology
+    (declare-fun wanted-to-die (Person) Bool) ; the person wanted to die
+    (declare-fun tries-to-win-acquittal (Speech) Bool) ; the speech tries, or tried, to win an acquittal
+    (declare-fun defiant (Speech) Bool) ; the speech is defiant
+  steps:
+    - says: Unless Socrates wanted to die, the speech that he gave tried to win an acquittal.
+      means: (=> (not (wanted-to-die socrates)) (tries-to-win-acquittal given-speech))
+    - says: The speech in the Apology is defiant and does not try to win an acquittal.
+      means: (and (defiant apology-speech) (not (tries-to-win-acquittal apology-speech)))
+    - says: Unless Socrates wanted to die, the speech in the Apology is not the speech that he gave.
+      means: (=> (not (wanted-to-die socrates)) (not (= apology-speech given-speech)))
+historical-speech > No record, but an answer to the orators:
+  declare: |
+    (declare-sort Work 0) ; written works
+    (declare-const apology Work) ; the Apology
+    (declare-fun resembles-too-closely (Work) Bool) ; the work resembles an earlier written speech too closely for chance
+    (declare-fun probably-composition-no-record (Work) Bool) ; the work is probably a composition of its writer and no record
+  steps:
+    - says: The Apology resembles an earlier written speech, an orator’s defence of a mythical hero, too closely for chance.
+      means: (resembles-too-closely apology)
+    - says: A work that resembles an earlier written speech too closely for chance is probably a composition of its writer and no record.
+      means: (forall ((w Work)) (=> (resembles-too-closely w) (probably-composition-no-record w)))
+    - says: The Apology is probably a composition of its writer and no record.
+      means: (probably-composition-no-record apology)
+historical-speech > The question can stay open:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Work 0) ; works
+    (declare-sort Claim 0) ; things that can be the case or not
+    (declare-const apology Work) ; the Apology
+    (declare-const gave-it Claim) ; that Socrates gave the speech in the Apology
+    (declare-const did-not-give-it Claim) ; that Socrates did not give the speech in the Apology
+    (declare-const plato-is-author Claim) ; that Plato is the author of the Apology
+    (declare-fun may-take-for-granted (Person Claim) Bool) ; the person may take the claim for granted
+    (declare-fun certain-about (Claim Work) Bool) ; the claim is certain about the work
+    (declare-fun reader-of (Person Work) Bool) ; the person is a reader of the work
+    (declare-fun ought-to-start-from (Person Claim) Bool) ; the person ought to start from the claim
+    (declare-fun ought-to-leave-open (Person Claim) Bool) ; the person ought to leave open whether the claim is so
+  steps:
+    - says: Nobody may take it for granted that Socrates gave the speech in the Apology, or that he did not.
+      means: (forall ((p Person)) (and (not (may-take-for-granted p gave-it)) (not (may-take-for-granted p did-not-give-it))))
+    - says: What is certain about the Apology is that Plato is its author.
+      means: (and (certain-about plato-is-author apology) (forall ((c Claim)) (=> (certain-about c apology) (= c plato-is-author))))
+    - says: Readers of a work ought to start from what is certain about it and to leave open what nobody may take for granted.
+      means: (forall ((r Person) (w Work)) (=> (reader-of r w) (and (forall ((c Claim)) (=> (certain-about c w) (ought-to-start-from r c))) (forall ((c Claim)) (=> (forall ((p Person)) (not (may-take-for-granted p c))) (ought-to-leave-open r c))))))
+    - says: Readers of the Apology ought to start from the fact that Plato is its author, and to leave open whether Socrates gave the speech.
+      means: (forall ((r Person)) (=> (reader-of r apology) (and (ought-to-start-from r plato-is-author) (ought-to-leave-open r gave-it))))

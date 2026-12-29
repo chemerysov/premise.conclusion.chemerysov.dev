@@ -1,0 +1,2421 @@
+no-suicide:
+  declare: |
+    (declare-sort Being 0) ; beings that may be possessed
+    (declare-sort Owner 0) ; owners
+    (declare-sort Act 0) ; acts
+    (declare-const gods Owner) ; the gods
+    (declare-fun human (Being) Bool) ; the being is a human being
+    (declare-fun possession-of (Being Owner) Bool) ; the being is a possession of the owner
+    (declare-fun kill-self-before-sign (Owner) Act) ; the act of killing oneself before the owner gives a sign
+    (declare-fun makes-justly-angry (Being Act Owner) Bool) ; the being's doing the act makes the owner justly angry
+    (declare-fun may (Being Act) Bool) ; the being may do the act
+  steps:
+    - says: Human beings are possessions of the gods.
+      means: (forall ((h Being)) (=> (human h) (possession-of h gods)))
+    - says: A possession that kills itself before its owner gives a sign makes its owner justly angry.
+      means: (forall ((x Being) (o Owner)) (=> (possession-of x o) (makes-justly-angry x (kill-self-before-sign o) o)))
+    - says: Nobody may do what makes the gods justly angry.
+      means: (forall ((x Being) (a Act)) (=> (makes-justly-angry x a gods) (not (may x a))))
+    - says: No human being may kill himself before the gods give a sign.
+      means: (forall ((h Being)) (=> (human h) (not (may h (kill-self-before-sign gods)))))
+no-suicide > In a prison:
+  declare: |
+    (declare-sort Writer 0) ; writers
+    (declare-sort Word 0) ; words
+    (declare-sort Meaning 0) ; meanings
+    (declare-const plato Writer) ; Plato
+    (declare-const place-word Word) ; the Greek word that Plato uses for the place
+    (declare-const guard Meaning) ; a guard
+    (declare-const prison Meaning) ; a prison
+    (declare-fun uses-word (Writer Word) Bool) ; the writer uses the word
+    (declare-fun can-mean (Word Meaning) Bool) ; the word can mean this
+    (declare-fun school-later-uses-such (Writer Word Meaning) Bool) ; on the same subject, the writer's school later uses such a word as this one in the meaning
+    (declare-fun probably-means (Writer Word Meaning) Bool) ; the word as the writer uses it probably has the meaning
+  steps:
+    - says: The Greek word that Plato uses for the place can mean a guard and can mean a prison.
+      means: (and (uses-word plato place-word) (can-mean place-word guard) (can-mean place-word prison))
+    - says: On the same subject, Plato’s school later uses such a word in the meaning of a prison.
+      means: (school-later-uses-such plato place-word prison)
+    - says: A word with two meanings probably has the meaning in which the writer’s school later uses such a word on the same subject.
+      means: (forall ((a Writer) (w Word) (m Meaning)) (=> (and (uses-word a w) (exists ((m1 Meaning) (m2 Meaning)) (and (distinct m1 m2) (can-mean w m1) (can-mean w m2))) (school-later-uses-such a w m)) (probably-means a w m)))
+    - says: The Greek word that Plato uses for the place probably means a prison.
+      means: (probably-means plato place-word prison)
+  truths:
+    - says: A guard is not a prison.
+      means: (distinct guard prison)
+no-suicide > At a guard post:
+  declare: |
+    (declare-sort Human 0) ; human beings
+    (declare-sort Place 0) ; places
+    (declare-const keeping-place Place) ; the place in which human beings are kept
+    (declare-fun prison (Place) Bool) ; the place is a prison
+    (declare-fun guard-post (Place) Bool) ; the place is a guard post
+    (declare-fun serves-gods-in (Human Place) Bool) ; the human being serves the gods in the place
+    (declare-fun prisoner (Human) Bool) ; the person is a prisoner
+    (declare-fun guards (Human Human) Bool) ; the first person guards the second
+    (declare-fun owes-something (Human Human) Bool) ; the first person owes something to the second
+    (declare-fun is-reason-for (Bool Bool) Bool) ; the first is the reason for the second
+  steps:
+    - says: The place in which human beings are kept is either a prison or a guard post.
+      means: (or (prison keeping-place) (guard-post keeping-place))
+    - says: In the place in which human beings are kept, human beings serve the gods.
+      means: (forall ((h Human)) (serves-gods-in h keeping-place))
+    - says: Nobody serves the gods in a prison, because a prisoner owes nothing to the one who guards him.
+      means: (and (forall ((h Human) (p Place)) (=> (prison p) (not (serves-gods-in h p)))) (forall ((x Human) (g Human)) (=> (and (prisoner x) (guards g x)) (not (owes-something x g)))) (is-reason-for (forall ((x Human) (g Human)) (=> (and (prisoner x) (guards g x)) (not (owes-something x g)))) (forall ((h Human) (p Place)) (=> (prison p) (not (serves-gods-in h p))))))
+    - says: The place in which human beings are kept is a guard post.
+      means: (guard-post keeping-place)
+no-suicide > In an enclosure, like a flock:
+  declare: |
+    (declare-sort Tender 0) ; those who tend
+    (declare-sort Human 0) ; human beings
+    (declare-sort Place 0) ; places
+    (declare-const gods Tender) ; the gods
+    (declare-const keeping-place Place) ; the place in which human beings are kept
+    (declare-fun tends-as-flock (Tender Human Place) Bool) ; the tender tends the human being in the place as a herdsman tends a flock
+    (declare-fun enclosure (Place) Bool) ; the place is an enclosure
+    (declare-fun prison (Place) Bool) ; the place is a prison
+    (declare-fun guard-post (Place) Bool) ; the place is a guard post
+  steps:
+    - says: The gods tend human beings in the place in which human beings are kept as a herdsman tends a flock.
+      means: (forall ((h Human)) (tends-as-flock gods h keeping-place))
+    - says: A place in which somebody is tended as a herdsman tends a flock is an enclosure, and neither a prison nor a guard post.
+      means: (forall ((p Place)) (=> (exists ((t Tender) (h Human)) (tends-as-flock t h p)) (and (enclosure p) (not (prison p)) (not (guard-post p)))))
+    - says: The place in which human beings are kept is an enclosure, and neither a prison nor a guard post.
+      means: (and (enclosure keeping-place) (not (prison keeping-place)) (not (guard-post keeping-place)))
+wise-should-grieve:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Act 0) ; things that a person does
+    (declare-sort Master 0) ; those who are served as masters
+    (declare-const dying Act) ; dying
+    (declare-const gods Master) ; the gods
+    (declare-fun takes-out-of-service (Act Master) Bool) ; the act takes a person out of the service of the masters
+    (declare-fun best-masters (Master) Bool) ; they are the best masters that there are
+    (declare-fun wise (Person) Bool) ; the person is wise
+    (declare-fun sorry-to (Person Act) Bool) ; the person is sorry to do the act
+  steps:
+    - says: Dying takes a person out of the service of the gods.
+      means: (takes-out-of-service dying gods)
+    - says: The gods are the best masters that there are.
+      means: (best-masters gods)
+    - says: Whoever is wise is sorry to do what takes a person out of the service of the best masters that there are.
+      means: (forall ((p Person) (a Act) (m Master)) (=> (and (wise p) (takes-out-of-service a m) (best-masters m)) (sorry-to p a)))
+    - says: Whoever is wise is sorry to die.
+      means: (forall ((p Person)) (=> (wise p) (sorry-to p dying)))
+good-masters-there:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const socrates Person) ; Socrates
+    (declare-fun persuaded-goes-to-good-gods (Person) Bool) ; the person is persuaded that by dying the person goes to other gods who are wise and good
+    (declare-fun has-reason-to-grieve-at-dying (Person) Bool) ; the person has reason to grieve at dying
+  steps:
+    - says: Socrates is persuaded that he goes, by dying, to other gods who are wise and good.
+      means: (persuaded-goes-to-good-gods socrates)
+    - says: Whoever is persuaded that he goes, by dying, to other gods who are wise and good has no reason to grieve at dying.
+      means: (forall ((p Person)) (=> (persuaded-goes-to-good-gods p) (not (has-reason-to-grieve-at-dying p))))
+    - says: Socrates has no reason to grieve at dying.
+      means: (not (has-reason-to-grieve-at-dying socrates))
+death-separation:
+  declare: |
+    (declare-sort Thing 0) ; things
+    (declare-sort Event 0) ; events
+    (declare-const death Event) ; death
+    (declare-const soul Thing) ; the soul
+    (declare-const body Thing) ; the body
+    (declare-fun separation-of (Event Thing Thing) Bool) ; the event is the separation of the first thing from the second
+    (declare-fun joined-before (Thing Thing Event) Bool) ; the first thing is joined to the second before the event
+    (declare-fun exists-after (Thing Event) Bool) ; the thing still exists after the event
+    (declare-fun apart-after (Thing Thing Event) Bool) ; the first thing is apart from the second after the event
+  steps:
+    - says: Death is the separation of the soul from the body.
+      means: (separation-of death soul body)
+    - says: Whatever is separated from something was joined to it before, and is apart from it afterwards if it still exists.
+      means: (forall ((e Event) (x Thing) (y Thing)) (=> (separation-of e x y) (and (joined-before x y e) (=> (exists-after x e) (apart-after x y e)))))
+    - says: Before death the soul is joined to the body, and after death the soul, if it still exists, is apart from the body.
+      means: (and (joined-before soul body death) (=> (exists-after soul death) (apart-after soul body death)))
+death-separation > The definition assumes what has to be proved:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Thing 0) ; things
+    (declare-sort Event 0) ; events
+    (declare-const socrates Person) ; Socrates
+    (declare-const death Event) ; death
+    (declare-const soul Thing) ; the soul
+    (declare-const body Thing) ; the body
+    (declare-fun calls-separation (Person Event Thing Thing) Bool) ; the person calls the event the separation of the first thing from the second
+    (declare-fun assumes-exists-after (Person Thing Event) Bool) ; the person assumes that the thing exists after the event
+  steps:
+    - says: Socrates calls death the separation of the soul from the body.
+      means: (calls-separation socrates death soul body)
+    - says: Whoever calls an event the separation of one thing from another assumes that both things exist after the event.
+      means: (forall ((p Person) (e Event) (x Thing) (y Thing)) (=> (calls-separation p e x y) (and (assumes-exists-after p x e) (assumes-exists-after p y e))))
+    - says: Socrates assumes that the soul exists after death.
+      means: (assumes-exists-after socrates soul death)
+soul-over-body:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Time 0) ; times
+    (declare-fun true-philosopher (Person) Bool) ; the person is a true philosopher
+    (declare-fun in-life (Time Person) Bool) ; the time is within the person's life
+    (declare-fun separates-soul-from-body (Person Time) Bool) ; the person at the time separates the soul from the body as far as the person can
+    (declare-fun cares-for-soul (Person Time) Bool) ; the person at the time cares for the soul
+    (declare-fun gives-body-only-needs (Person Time) Bool) ; the person at the time gives the body only what nature needs
+  steps:
+    - says: All his life, a true philosopher cares for the soul, and gives the body only what nature needs.
+      means: (forall ((p Person) (t Time)) (=> (and (true-philosopher p) (in-life t p)) (and (cares-for-soul p t) (gives-body-only-needs p t))))
+    - says: Whoever cares for the soul, and gives the body only what nature needs, separates the soul from the body as far as he can.
+      means: (forall ((p Person) (t Time)) (=> (and (cares-for-soul p t) (gives-body-only-needs p t)) (separates-soul-from-body p t)))
+    - says: All his life, a true philosopher separates the soul from the body as far as he can.
+      means: (forall ((p Person) (t Time)) (=> (and (true-philosopher p) (in-life t p)) (separates-soul-from-body p t)))
+"soul-over-body > No: Socrates does not refuse a pleasure himself":
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Pleasure 0) ; pleasures
+    (declare-sort World 0) ; ways things can be
+    (declare-const actual World) ; the way things are
+    (declare-const socrates Person) ; Socrates
+    (declare-const chain-pleasure Pleasure) ; the pleasure that Socrates feels when the chain is taken off his leg
+    (declare-fun refuses (Person Pleasure World) Bool) ; the person refuses the pleasure
+    (declare-fun of-body (Pleasure) Bool) ; the pleasure is a pleasure of the body
+    (declare-fun true-philosopher (Person World) Bool) ; the person is a true philosopher
+  steps:
+    - says: Socrates does not refuse the pleasure that he feels when the chain is taken off his leg.
+      means: (not (refuses socrates chain-pleasure actual))
+    - says: The pleasure that Socrates feels when the chain is taken off his leg is a pleasure of the body.
+      means: (of-body chain-pleasure)
+    - says: Socrates is a true philosopher.
+      means: (true-philosopher socrates actual)
+    - says: A person can be a true philosopher and not refuse every pleasure of the body.
+      means: (exists ((p Person) (w World)) (and (true-philosopher p w) (not (forall ((x Pleasure)) (=> (of-body x) (refuses p x w))))))
+"soul-over-body > No: what changes is what takes precedence":
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Act 0) ; things to do
+    (declare-const dispense-with-needs Act) ; to dispense with the basic needs of the body
+    (declare-const put-thinking-first Act) ; to put thinking before the body
+    (declare-fun alive (Person) Bool) ; the person is alive
+    (declare-fun can-do (Person Act) Bool) ; the person can do the thing
+    (declare-fun asks-philosopher (Act) Bool) ; Socrates asks a philosopher to do the thing
+  steps:
+    - says: Nobody who is alive can dispense with the basic needs of the body.
+      means: (forall ((p Person)) (=> (alive p) (not (can-do p dispense-with-needs))))
+    - says: Socrates does not ask a philosopher to do what nobody who is alive can do.
+      means: (forall ((a Act)) (=> (forall ((p Person)) (=> (alive p) (not (can-do p a)))) (not (asks-philosopher a))))
+    - says: Socrates asks a philosopher either to dispense with the basic needs of the body or to put thinking before the body.
+      means: (or (asks-philosopher dispense-with-needs) (asks-philosopher put-thinking-first))
+    - says: Socrates asks a philosopher to put thinking before the body.
+      means: (asks-philosopher put-thinking-first)
+practises-dying:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Time 0) ; times
+    (declare-fun true-philosopher (Person) Bool) ; the person is a true philosopher
+    (declare-fun in-life (Time Person) Bool) ; the time is within the person's life
+    (declare-fun separates-soul-from-body (Person Time) Bool) ; the person at the time separates the soul from the body as far as the person can
+    (declare-sort Practice 0) ; things that can be practised
+    (declare-const death Practice) ; death
+    (declare-const soul-body-separation Practice) ; the separation of the soul from the body
+    (declare-fun practises (Person Practice Time) Bool) ; the person at the time practises it
+  steps:
+    - says: Death is the separation of the soul from the body.
+      means: (= death soul-body-separation)
+    - says: All his life, a true philosopher separates the soul from the body as far as he can.
+      means: (forall ((p Person) (t Time)) (=> (and (true-philosopher p) (in-life t p)) (separates-soul-from-body p t)))
+    - says: Whoever separates the soul from the body as far as he can practises the separation of the soul from the body.
+      means: (forall ((p Person) (t Time)) (=> (separates-soul-from-body p t) (practises p soul-body-separation t)))
+    - says: All his life, a true philosopher practises death.
+      means: (forall ((p Person) (t Time)) (=> (and (true-philosopher p) (in-life t p)) (practises p death t)))
+practises-dying > Two kinds of separation are confused:
+  declare: |
+    (declare-sort Separation 0) ; separations
+    (declare-const practised-separation Separation) ; the separation that a philosopher practises
+    (declare-const death-separation Separation) ; the separation that is death
+    (declare-fun state-of-soul-in-life (Separation) Bool) ; the separation is a state of the soul in life
+    (declare-fun soul-gathers-itself-to-think (Separation) Bool) ; in the separation the soul gathers itself in order to think
+  steps:
+    - says: "The separation that a philosopher practises is a state of the soul in life: the soul gathers itself in order to think."
+      means: (and (state-of-soul-in-life practised-separation) (soul-gathers-itself-to-think practised-separation))
+    - says: The separation that is death is no state of the soul in life.
+      means: (not (state-of-soul-in-life death-separation))
+    - says: The separation that a philosopher practises is not the separation that is death.
+      means: (distinct practised-separation death-separation)
+"practises-dying > No: the separation stands for the search for truth":
+  declare: |
+    (declare-sort Speaker 0) ; those who speak or write
+    (declare-const lovers-of-learning Speaker) ; the lovers of learning who speak later in the work
+    (declare-const plato Speaker) ; Plato
+    (declare-fun symbol-of-truth-search-for (Speaker) Bool) ; for them the separation is a symbol of the search for truth ("make the separation a symbol")
+    (declare-fun speaks-for (Speaker Speaker) Bool) ; the first speaks for the second
+  steps:
+    - says: The lovers of learning, who speak later in the work, make the separation a symbol of the search for truth.
+      means: (symbol-of-truth-search-for lovers-of-learning)
+    - says: The lovers of learning, who speak later in the work, speak for Plato.
+      means: (speaks-for lovers-of-learning plato)
+    - says: For Plato the separation is a symbol of the search for truth.
+      means: (symbol-of-truth-search-for plato)
+  truths:
+    - says: Whoever speaks for another says what holds for the other.
+      means: (forall ((a Speaker) (b Speaker)) (=> (and (speaks-for a b) (symbol-of-truth-search-for a)) (symbol-of-truth-search-for b)))
+"practises-dying > Both: death has two meanings that lie side by side":
+  declare: |
+    (declare-sort Text 0) ; written works
+    (declare-sort Name 0) ; names that are given
+    (declare-sort State 0) ; states and relations of the soul
+    (declare-const phaedo Text) ; the Phaedo
+    (declare-const death Name) ; death
+    (declare-const living-apart State) ; the state in which the soul lives apart from the body
+    (declare-const keeping-distance State) ; the distance that the soul of a living philosopher keeps from the body
+    (declare-fun calls (Text Name State) Bool) ; the work calls the state by the name
+    (declare-fun separation (State) Bool) ; it is a separation
+    (declare-fun literal (State) Bool) ; the separation is literal
+  steps:
+    - says: The Phaedo calls death the state in which the soul lives apart from the body.
+      means: (calls phaedo death living-apart)
+    - says: The Phaedo also calls death the distance that the soul of a living philosopher keeps from the body.
+      means: (calls phaedo death keeping-distance)
+    - says: To live apart from the body is a literal separation, and to keep a distance from it is a separation that is not literal.
+      means: (and (separation living-apart) (literal living-apart) (separation keeping-distance) (not (literal keeping-distance)))
+    - says: The Phaedo calls death both a literal separation and a separation that is not literal.
+      means: (and (exists ((x State)) (and (calls phaedo death x) (separation x) (literal x))) (exists ((y State)) (and (calls phaedo death y) (separation y) (not (literal y)))))
+practises-dying > The dead are those who look at what cannot be seen:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Thing 0) ; things
+    (declare-fun philosopher (Person) Bool) ; the person is a philosopher
+    (declare-fun practises-death (Person) Bool) ; the person practises death
+    (declare-fun unseeable (Thing) Bool) ; the thing cannot be seen
+    (declare-fun turns-to (Person Thing) Bool) ; the person turns to the thing
+    (declare-fun form (Thing) Bool) ; the thing is a form
+    (declare-fun thinks (Person) Bool) ; the person thinks
+  steps:
+    - says: To practise death is to turn to what cannot be seen.
+      means: (forall ((p Person)) (= (practises-death p) (exists ((x Thing)) (and (unseeable x) (turns-to p x)))))
+    - says: What cannot be seen, and what a philosopher turns to, are the forms.
+      means: (and (forall ((x Thing)) (= (unseeable x) (form x))) (forall ((p Person) (x Thing)) (=> (and (philosopher p) (turns-to p x)) (form x))))
+    - says: To turn to the forms is to think.
+      means: (forall ((p Person)) (= (exists ((x Thing)) (and (form x) (turns-to p x))) (thinks p)))
+    - says: For a philosopher, to practise death is to think.
+      means: (forall ((p Person)) (=> (philosopher p) (= (practises-death p) (thinks p))))
+absurd-to-fear:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Thing 0) ; what can be practised and feared
+    (declare-const death Thing) ; death
+    (declare-fun true-philosopher (Person) Bool) ; the person is a true philosopher
+    (declare-fun practises-all-life (Person Thing) Bool) ; the person practises it all his life ("has practised all his life")
+    (declare-fun fears-when-comes (Person Thing) Bool) ; the person fears it when it comes
+    (declare-fun absurd (Person) Bool) ; the person is absurd
+  steps:
+    - says: All his life, a true philosopher practises death.
+      means: (forall ((p Person)) (=> (true-philosopher p) (practises-all-life p death)))
+    - says: Whoever fears, when it comes, what he has practised all his life is absurd.
+      means: (forall ((p Person) (x Thing)) (=> (and (practises-all-life p x) (fears-when-comes p x)) (absurd p)))
+    - says: A true philosopher who fears death when it comes is absurd.
+      means: (forall ((p Person)) (=> (and (true-philosopher p) (fears-when-comes p death)) (absurd p)))
+absurd-to-fear > Everything depends on death not being the end:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Claim 0) ; what can be shown
+    (declare-sort Defence 0) ; defences
+    (declare-const socrates Person) ; Socrates
+    (declare-const the-defence Defence) ; the defence of Socrates
+    (declare-const soul-survives Claim) ; that the soul still exists after death
+    (declare-fun holds-claim (Defence) Claim) ; that the defence holds
+    (declare-fun has-condition (Defence Claim) Bool) ; the defence has this as a condition
+    (declare-fun has-shown (Person Claim) Bool) ; the person has shown it (up to now)
+  steps:
+    - says: The defence of Socrates has the condition that the soul still exists after death.
+      means: (has-condition the-defence soul-survives)
+    - says: Socrates has not shown yet that the soul still exists after death.
+      means: (not (has-shown socrates soul-survives))
+    - says: Whoever has not shown a condition of a defence has not shown that the defence holds.
+      means: (forall ((p Person) (d Defence) (c Claim)) (=> (and (has-condition d c) (not (has-shown p c))) (not (has-shown p (holds-claim d)))))
+    - says: Socrates has not shown yet that the defence of Socrates holds.
+      means: (not (has-shown socrates (holds-claim the-defence)))
+absurd-to-fear > A philosopher praises his own choice:
+  declare: |
+    (declare-sort Source 0) ; what can show a claim
+    (declare-sort Claim 0) ; claims
+    (declare-const philosophy Source) ; philosophy itself
+    (declare-const best-preparation Claim) ; a life of philosophy is the best preparation for death
+    (declare-fun shows (Source Claim) Bool) ; the source shows the claim
+    (declare-fun about-philosophy (Claim) Bool) ; the claim is about philosophy
+    (declare-fun shown-in-circle (Claim) Bool) ; the claim is shown in a circle
+  steps:
+    - says: Only philosophy itself shows that a life of philosophy is the best preparation for death.
+      means: (and (shows philosophy best-preparation) (forall ((s Source)) (=> (shows s best-preparation) (= s philosophy))))
+    - says: What only philosophy itself shows about philosophy is shown in a circle.
+      means: (forall ((c Claim)) (=> (and (about-philosophy c) (shows philosophy c) (forall ((s Source)) (=> (shows s c) (= s philosophy)))) (shown-in-circle c)))
+    - says: The claim that a life of philosophy is the best preparation for death is shown in a circle.
+      means: (shown-in-circle best-preparation)
+  truths:
+    - says: A claim about a life of philosophy is a claim about philosophy.
+      means: (about-philosophy best-preparation)
+"absurd-to-fear > Yes: a possible great good is enough for hope":
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Thing 0) ; what can be hoped for
+    (declare-const life-alone Thing) ; a life of the soul by itself after death
+    (declare-fun possible (Thing) Bool) ; it is possible
+    (declare-fun philosopher (Person) Bool) ; the person is a philosopher
+    (declare-fun would-be-great-good (Thing Person) Bool) ; it would be a great good for the person
+    (declare-fun hopes-for (Person Thing) Bool) ; the person hopes for it
+    (declare-fun hopes-reasonably (Person Thing) Bool) ; the person hopes reasonably for it
+  steps:
+    - says: A life of the soul by itself after death is possible.
+      means: (possible life-alone)
+    - says: For a philosopher, a life of the soul by itself after death would be a great good.
+      means: (forall ((p Person)) (=> (philosopher p) (would-be-great-good life-alone p)))
+    - says: Whoever hopes for something possible that would be a great good for him hopes reasonably.
+      means: (forall ((p Person) (x Thing)) (=> (and (hopes-for p x) (possible x) (would-be-great-good x p)) (hopes-reasonably p x)))
+    - says: A philosopher who hopes for a life of the soul by itself after death hopes reasonably.
+      means: (forall ((p Person)) (=> (and (philosopher p) (hopes-for p life-alone)) (hopes-reasonably p life-alone)))
+absurd-to-fear > A love of the body and not of wisdom:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-fun lover-of-wisdom (Person) Bool) ; the person is a lover of wisdom
+    (declare-fun lover-of-body (Person) Bool) ; the person is a lover of the body
+    (declare-fun grieves-at-death (Person) Bool) ; the person grieves at the approach of death
+  steps:
+    - says: A lover of wisdom does not grieve at the approach of death.
+      means: (forall ((p Person)) (=> (lover-of-wisdom p) (not (grieves-at-death p))))
+    - says: Whoever is not a lover of wisdom is a lover of the body.
+      means: (forall ((p Person)) (=> (not (lover-of-wisdom p)) (lover-of-body p)))
+    - says: Whoever grieves at the approach of death is a lover of the body and not a lover of wisdom.
+      means: (forall ((p Person)) (=> (grieves-at-death p) (and (lover-of-body p) (not (lover-of-wisdom p)))))
+body-hinders:
+  declare: |
+    (declare-sort Part 0) ; things of the body
+    (declare-const senses Part) ; the senses of the body
+    (declare-const needs Part) ; the needs of the body
+    (declare-const pains Part) ; the pains of the body
+    (declare-const pleasures Part) ; the pleasures of the body
+    (declare-fun deceives (Part) Bool) ; it deceives the soul in the search for truth
+    (declare-fun disturbs (Part) Bool) ; it disturbs the soul in the search for truth
+    (declare-fun hinders (Part) Bool) ; it hinders the soul in the search for truth
+  steps:
+    - says: The senses of the body deceive the soul in the search for truth.
+      means: (deceives senses)
+    - says: The needs, pains and pleasures of the body disturb the soul in the search for truth.
+      means: (and (disturbs needs) (disturbs pains) (disturbs pleasures))
+    - says: Whatever deceives or disturbs the soul in the search for truth hinders the soul in the search for truth.
+      means: (forall ((x Part)) (=> (or (deceives x) (disturbs x)) (hinders x)))
+    - says: The senses, needs, pains and pleasures of the body hinder the soul in the search for truth.
+      means: (and (hinders senses) (hinders needs) (hinders pains) (hinders pleasures))
+body-hinders > Leaving the body does not bring anybody nearer to the truth:
+  declare: |
+    (declare-const truth-better-reached-by-leaving Bool) ; truth is better reached by leaving the body
+    (declare-const whole-body-hinders Bool) ; the body as a whole hinders the soul in the search for truth
+  steps:
+    - says: Truth is not better reached by leaving the body.
+      means: (not truth-better-reached-by-leaving)
+    - says: If the body as a whole hindered the soul in the search for truth, truth would be better reached by leaving the body.
+      means: (=> whole-body-hinders truth-better-reached-by-leaving)
+    - says: The body as a whole does not hinder the soul in the search for truth.
+      means: (not whole-body-hinders)
+forms-by-thought:
+  declare: |
+    (declare-sort Object 0) ; things that may be known
+    (declare-sort Person 0) ; people
+    (declare-sort Sense 0) ; senses of the body
+    (declare-const justice Object) ; justice itself
+    (declare-const beauty Object) ; beauty itself
+    (declare-const good Object) ; the good itself
+    (declare-fun there-is (Object) Bool) ; there is such a thing
+    (declare-fun has-reached (Person Object Sense) Bool) ; the person has reached the thing with the sense
+    (declare-fun can-be-reached (Object Sense) Bool) ; the thing can be reached with the sense
+    (declare-fun knows (Person Object) Bool) ; the person knows the thing
+    (declare-fun by-thought-alone (Person Object) Bool) ; the person's knowing of the thing is by thought alone
+  steps:
+    - says: There are such things as justice itself, beauty itself and the good itself.
+      means: (and (there-is justice) (there-is beauty) (there-is good))
+    - says: Nobody has reached justice itself, beauty itself or the good itself with any sense of the body.
+      means: (and (forall ((p Person) (s Sense)) (not (has-reached p justice s))) (forall ((p Person) (s Sense)) (not (has-reached p beauty s))) (forall ((p Person) (s Sense)) (not (has-reached p good s))))
+    - says: Whatever exists and cannot be reached with any sense of the body is known by thought alone, if at all.
+      means: (forall ((x Object)) (=> (and (there-is x) (forall ((s Sense)) (not (can-be-reached x s)))) (forall ((p Person)) (=> (knows p x) (by-thought-alone p x)))))
+    - says: What nobody has reached with any sense of the body cannot be reached with any sense of the body.
+      means: (forall ((x Object)) (=> (forall ((p Person) (s Sense)) (not (has-reached p x s))) (forall ((s Sense)) (not (can-be-reached x s)))))
+    - says: Justice itself, beauty itself and the good itself are known by thought alone, if at all.
+      means: (and (forall ((p Person)) (=> (knows p justice) (by-thought-alone p justice))) (forall ((p Person)) (=> (knows p beauty) (by-thought-alone p beauty))) (forall ((p Person)) (=> (knows p good) (by-thought-alone p good))))
+no-pure-knowledge:
+  declare: |
+    (declare-sort Soul 0) ; souls
+    (declare-sort Hindrance 0) ; things that can hinder
+    (declare-sort Time 0) ; times
+    (declare-const senses Hindrance) ; the senses of the body
+    (declare-const needs Hindrance) ; the needs of the body
+    (declare-const pains Hindrance) ; the pains of the body
+    (declare-const pleasures Hindrance) ; the pleasures of the body
+    (declare-fun hinders (Hindrance Soul) Bool) ; it hinders the soul in the search for truth
+    (declare-fun joined (Soul Time) Bool) ; the soul is joined to the body at the time
+    (declare-fun can-wholly-escape (Soul Hindrance Time) Bool) ; the soul can wholly escape it at the time
+    (declare-fun can-have-pure-knowledge (Soul Time) Bool) ; the soul can have pure knowledge at the time
+  steps:
+    - says: The senses, needs, pains and pleasures of the body hinder the soul in the search for truth.
+      means: (forall ((s Soul)) (and (hinders senses s) (hinders needs s) (hinders pains s) (hinders pleasures s)))
+    - says: As long as the soul is joined to the body, the soul cannot wholly escape the senses, needs, pains and pleasures of the body.
+      means: (forall ((s Soul) (t Time)) (=> (joined s t) (and (not (can-wholly-escape s senses t)) (not (can-wholly-escape s needs t)) (not (can-wholly-escape s pains t)) (not (can-wholly-escape s pleasures t)))))
+    - says: Whoever cannot wholly escape what hinders the soul in the search for truth can have no pure knowledge.
+      means: (forall ((s Soul) (t Time)) (=> (exists ((h Hindrance)) (and (hinders h s) (not (can-wholly-escape s h t)))) (not (can-have-pure-knowledge s t))))
+    - says: As long as the soul is joined to the body, the soul can have no pure knowledge.
+      means: (forall ((s Soul) (t Time)) (=> (joined s t) (not (can-have-pure-knowledge s t))))
+wisdom-after-death:
+  declare: |
+    (declare-sort Soul 0) ; souls
+    (declare-sort Time 0) ; times
+    (declare-fun joined (Soul Time) Bool) ; the soul is joined to the body at the time
+    (declare-fun apart (Soul Time) Bool) ; the soul is apart from the body at the time
+    (declare-fun can-know-purely (Soul Time) Bool) ; the soul can have pure knowledge at the time
+    (declare-fun before-death (Soul Time) Bool) ; the time is before death, for this soul
+    (declare-fun after-death (Soul Time) Bool) ; the time is after death, for this soul
+    (declare-fun exists-at (Soul Time) Bool) ; the soul exists at the time
+    (declare-fun philosopher-soul (Soul) Bool) ; the soul is the soul of a true philosopher
+    (declare-fun may-hope-for-knowledge (Soul Time) Bool) ; at the time the soul may hope for pure knowledge
+  steps:
+    - says: As long as the soul is joined to the body, the soul can have no pure knowledge.
+      means: (forall ((s Soul) (t Time)) (=> (joined s t) (not (can-know-purely s t))))
+    - says: Before death the soul is joined to the body, and after death the soul, if it still exists, is apart from the body.
+      means: (forall ((s Soul) (t Time)) (and (=> (before-death s t) (joined s t)) (=> (and (after-death s t) (exists-at s t)) (apart s t))))
+    - says: The soul of a true philosopher may hope for pure knowledge when the soul is apart from the body.
+      means: (forall ((s Soul) (t Time)) (=> (and (philosopher-soul s) (apart s t)) (may-hope-for-knowledge s t)))
+    - says: The soul of a true philosopher can have no pure knowledge before death, and may hope for it afterwards if the soul still exists.
+      means: (forall ((s Soul) (t Time)) (=> (philosopher-soul s) (and (=> (before-death s t) (not (can-know-purely s t))) (=> (and (after-death s t) (exists-at s t)) (may-hope-for-knowledge s t)))))
+ordinary-virtue:
+  declare: |
+    (declare-sort Quality 0) ; qualities that people have
+    (declare-sort Source 0) ; what a quality can come from
+    (declare-const fear-of-worse Source) ; fear of something worse
+    (declare-const ruled-by-pleasures Source) ; being ruled by pleasures
+    (declare-fun courage (Quality) Bool) ; the quality is courage
+    (declare-fun temperance (Quality) Bool) ; the quality is temperance
+    (declare-fun of-unwise (Quality) Bool) ; it is a quality of people without wisdom
+    (declare-fun comes-only-from (Quality Source) Bool) ; the quality comes only from the source
+    (declare-fun contradicts-itself (Quality) Bool) ; the quality contradicts itself
+  steps:
+    - says: The courage of people without wisdom comes only from fear of something worse.
+      means: (forall ((q Quality)) (=> (and (courage q) (of-unwise q)) (comes-only-from q fear-of-worse)))
+    - says: The temperance of people without wisdom comes only from being ruled by pleasures.
+      means: (forall ((q Quality)) (=> (and (temperance q) (of-unwise q)) (comes-only-from q ruled-by-pleasures)))
+    - says: Courage that comes only from fear of something worse, and temperance that comes only from being ruled by pleasures, contradict themselves.
+      means: (forall ((q Quality)) (and (=> (and (courage q) (comes-only-from q fear-of-worse)) (contradicts-itself q)) (=> (and (temperance q) (comes-only-from q ruled-by-pleasures)) (contradicts-itself q))))
+    - says: The courage and the temperance of people without wisdom contradict themselves.
+      means: (forall ((q Quality)) (=> (and (or (courage q) (temperance q)) (of-unwise q)) (contradicts-itself q)))
+true-virtue:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-fun wise (Person) Bool) ; the person has wisdom
+    (declare-fun courage-contradicts-itself (Person) Bool) ; the person's courage contradicts itself
+    (declare-fun temperance-contradicts-itself (Person) Bool) ; the person's temperance contradicts itself
+    (declare-fun courage-only-shadow (Person) Bool) ; the person's courage is only a shadow of virtue
+    (declare-fun temperance-only-shadow (Person) Bool) ; the person's temperance is only a shadow of virtue
+  steps:
+    - says: The courage and the temperance of people without wisdom contradict themselves.
+      means: (forall ((p Person)) (=> (not (wise p)) (and (courage-contradicts-itself p) (temperance-contradicts-itself p))))
+    - says: Courage or temperance that contradicts itself is only a shadow of virtue.
+      means: (forall ((p Person)) (and (=> (courage-contradicts-itself p) (courage-only-shadow p)) (=> (temperance-contradicts-itself p) (temperance-only-shadow p))))
+    - says: The courage and the temperance of people without wisdom are only a shadow of virtue.
+      means: (forall ((p Person)) (=> (not (wise p)) (and (courage-only-shadow p) (temperance-only-shadow p))))
+true-virtue > Wisdom selects and purifies pleasures instead of adding them up:
+  declare: |
+    (declare-sort Agent 0) ; whatever can reject and keep pleasures
+    (declare-sort Pleasure 0) ; pleasures
+    (declare-const wisdom Agent) ; wisdom
+    (declare-const adornments Pleasure) ; the pleasure of adornments
+    (declare-const learning Pleasure) ; the pleasure of learning
+    (declare-fun in-good-life (Pleasure) Bool) ; the pleasure belongs to a good life
+    (declare-fun rejects (Agent Pleasure) Bool) ; the agent rejects the pleasure
+    (declare-fun keeps (Agent Pleasure) Bool) ; the agent keeps the pleasure
+    (declare-fun rejects-for-what-it-is (Agent Pleasure) Bool) ; the agent rejects the pleasure because of what the pleasure is
+    (declare-fun keeps-for-what-it-is (Agent Pleasure) Bool) ; the agent keeps the pleasure because of what the pleasure is
+    (declare-fun more-than-measures (Agent) Bool) ; the agent does more than measure amounts of pleasure
+  steps:
+    - says: Wisdom rejects the pleasures that do not belong to a good life, such as adornments, and keeps pleasures such as learning.
+      means: (and (forall ((x Pleasure)) (=> (not (in-good-life x)) (rejects wisdom x))) (not (in-good-life adornments)) (rejects wisdom adornments) (keeps wisdom learning))
+    - says: Whatever rejects some pleasures and keeps others because of what the pleasures are does more than measure amounts of pleasure.
+      means: (forall ((w Agent)) (=> (and (exists ((x Pleasure)) (rejects-for-what-it-is w x)) (exists ((y Pleasure)) (keeps-for-what-it-is w y))) (more-than-measures w)))
+    - says: Wisdom rejects or keeps a pleasure because of what the pleasure is.
+      means: (forall ((x Pleasure)) (and (=> (rejects wisdom x) (rejects-for-what-it-is wisdom x)) (=> (keeps wisdom x) (keeps-for-what-it-is wisdom x))))
+    - says: Wisdom does more than measure amounts of pleasure.
+      means: (more-than-measures wisdom)
+opposites-from-opposites:
+  declare: |
+    (declare-sort Thing 0) ; whatever can be in a state
+    (declare-sort State 0) ; states
+    (declare-sort Time 0) ; times
+    (declare-fun just-before (Time) Time) ; the time before the given time
+    (declare-fun opposite (State State) Bool) ; the two are two opposite states
+    (declare-fun is-in (Thing State Time) Bool) ; the thing is in the state at the time
+    (declare-fun comes-to-be-in (Thing State Time) Bool) ; the thing comes to be in the state at the time
+  steps:
+    - says: Whatever comes to be in one of two opposite states was not in that state before.
+      means: (forall ((x Thing) (a State) (b State) (t Time)) (=> (and (opposite a b) (comes-to-be-in x a t)) (not (is-in x a (just-before t)))))
+    - says: Whatever is not in one of two opposite states is in the other.
+      means: (forall ((x Thing) (a State) (b State) (t Time)) (=> (and (opposite a b) (not (is-in x a t))) (is-in x b t)))
+    - says: Whatever comes to be in one of two opposite states was in the other before.
+      means: (forall ((x Thing) (a State) (b State) (t Time)) (=> (and (opposite a b) (comes-to-be-in x a t)) (is-in x b (just-before t))))
+opposites-from-opposites > Something may be in neither of two opposite states:
+  declare: |
+    (declare-sort Pair 0) ; pairs of opposites
+    (declare-sort Thing 0) ; things
+    (declare-sort World 0) ; ways things can be at a time
+    (declare-fun both-absent (Pair Thing World) Bool) ; both opposites are absent from the thing
+    (declare-fun in-neither (Thing Pair World) Bool) ; the thing is in neither of the two opposite states
+  steps:
+    - says: Some opposites may both be absent from a thing at the same time.
+      means: (exists ((o Pair) (x Thing) (w World)) (both-absent o x w))
+    - says: If two opposites are both absent from a thing, the thing is in neither of two opposite states.
+      means: (forall ((o Pair) (x Thing) (w World)) (=> (both-absent o x w) (in-neither x o w)))
+    - says: Some things may be in neither of two opposite states.
+      means: (exists ((x Thing) (o Pair) (w World)) (in-neither x o w))
+opposites-from-opposites > “Out of” has two meanings:
+  declare: |
+    (declare-sort Thing 0) ; things
+    (declare-const cooled-thing Thing) ; a thing that becomes cold, any one whatever
+    (declare-fun becomes-cold (Thing) Bool) ; the thing becomes cold
+    (declare-fun made-of-heat (Thing) Bool) ; the thing is made of heat
+    (declare-const cold-out-of-hot-as-material Bool) ; the cold comes out of the hot as out of a material
+  steps:
+    - says: A thing that becomes cold is not made of heat.
+      means: (and (becomes-cold cooled-thing) (not (made-of-heat cooled-thing)))
+    - says: If the cold came out of the hot as out of a material, a thing that becomes cold would be made of heat.
+      means: (=> cold-out-of-hot-as-material (forall ((x Thing)) (=> (becomes-cold x) (made-of-heat x))))
+    - says: The cold does not come out of the hot as out of a material.
+      means: (not cold-out-of-hot-as-material)
+living-from-dead:
+  declare: |
+    (declare-sort Thing 0) ; whatever can be in a state
+    (declare-sort State 0) ; states
+    (declare-sort Time 0) ; times
+    (declare-fun just-before (Time) Time) ; the time before the given time
+    (declare-fun opposite (State State) Bool) ; the two are two opposite states
+    (declare-fun is-in (Thing State Time) Bool) ; the thing is in the state at the time
+    (declare-fun comes-to-be-in (Thing State Time) Bool) ; the thing comes to be in the state at the time
+    (declare-const alive State) ; being alive
+    (declare-const dead State) ; being dead
+    (declare-const now Time) ; the present
+  steps:
+    - says: Whatever comes to be in one of two opposite states was in the other before.
+      means: (forall ((x Thing) (a State) (b State) (t Time)) (=> (and (opposite a b) (comes-to-be-in x a t)) (is-in x b (just-before t))))
+    - says: Being alive and being dead are two opposite states.
+      means: (and (opposite alive dead) (opposite dead alive))
+    - says: Whoever is alive came to be alive at some time.
+      means: (forall ((x Thing)) (=> (is-in x alive now) (exists ((t Time)) (comes-to-be-in x alive t))))
+    - says: Whoever is alive was dead before he came to be alive.
+      means: (forall ((x Thing)) (=> (is-in x alive now) (exists ((t Time)) (and (comes-to-be-in x alive t) (is-in x dead (just-before t))))))
+living-from-dead > The number of the living grows:
+  declare: |
+    (declare-const living-only-from-dead Bool) ; the living come only from the dead
+    (declare-const humans-stay-same Bool) ; the number of human beings stays the same
+    (declare-const humans-grow Bool) ; the number of human beings grows
+  steps:
+    - says: If the living came only from the dead, the number of human beings would stay the same.
+      means: (=> living-only-from-dead humans-stay-same)
+    - says: The number of human beings grows.
+      means: humans-grow
+    - says: The living do not come only from the dead.
+      means: (not living-only-from-dead)
+  truths:
+    - says: A number that grows does not stay the same.
+      means: (=> humans-grow (not humans-stay-same))
+living-from-dead > The likeness of death and sleep proves nothing:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-fun sleeps (Person) Bool) ; the person sleeps
+    (declare-fun wakes-again (Person) Bool) ; the person wakes up again
+    (declare-const shown-dead-revive Bool) ; somebody has shown that whoever is dead comes to life again
+    (declare-const likeness-proves-something Bool) ; the likeness of death and sleep proves something about the dead
+  steps:
+    - says: Whoever sleeps wakes up again, and nobody has shown that whoever is dead comes to life again.
+      means: (and (forall ((p Person)) (=> (sleeps p) (wakes-again p))) (not shown-dead-revive))
+    - says: If nobody has shown that whoever is dead comes to life again, the likeness of death and sleep proves nothing about the dead.
+      means: (=> (not shown-dead-revive) (not likeness-proves-something))
+    - says: The likeness of death and sleep proves nothing about the dead.
+      means: (not likeness-proves-something)
+without-circle:
+  declare: |
+    (declare-sort Thing 0) ; things
+    (declare-fun lives (Thing) Bool) ; the thing lives
+    (declare-fun dies (Thing) Bool) ; the thing dies
+    (declare-fun is-dead (Thing) Bool) ; the thing is dead
+    (declare-fun comes-to-life-again (Thing) Bool) ; the thing comes to life again
+    (declare-fun dead-in-the-end (Thing) Bool) ; the thing is dead in the end
+  steps:
+    - says: Everything that lives dies.
+      means: (forall ((x Thing)) (=> (lives x) (dies x)))
+    - says: If everything that lives dies, and nothing that is dead comes to life again, everything is dead in the end.
+      means: (=> (and (forall ((x Thing)) (=> (lives x) (dies x))) (forall ((x Thing)) (=> (is-dead x) (not (comes-to-life-again x))))) (forall ((x Thing)) (dead-in-the-end x)))
+    - says: Not everything is dead in the end.
+      means: (not (forall ((x Thing)) (dead-in-the-end x)))
+    - says: Something that is dead comes to life again.
+      means: (exists ((x Thing)) (and (is-dead x) (comes-to-life-again x)))
+without-circle > Nature does not walk on one leg:
+  declare: |
+    (declare-sort State 0) ; states of being
+    (declare-sort Change 0) ; changes
+    (declare-const alive State) ; being alive
+    (declare-const dead State) ; being dead
+    (declare-const dying Change) ; dying
+    (declare-fun in-nature (Change) Bool) ; it is a change in nature
+    (declare-fun from-to (Change State State) Bool) ; the change is from the first state to the second
+    (declare-fun opposite (State State) Bool) ; the second state is the opposite of the first
+  steps:
+    - says: Dying is a change in nature from being alive to being dead, which is the opposite.
+      means: (and (in-nature dying) (from-to dying alive dead) (opposite alive dead))
+    - says: Every change in nature from one opposite to the other has a change back in nature.
+      means: (forall ((c Change) (a State) (b State)) (=> (and (in-nature c) (from-to c a b) (opposite a b)) (exists ((d Change)) (and (in-nature d) (from-to d b a)))))
+    - says: In nature there is a change from being dead to being alive.
+      means: (exists ((d Change)) (and (in-nature d) (from-to d dead alive)))
+without-circle > The living hand life on before they die:
+  declare: |
+    (declare-sort Thing 0) ; things
+    (declare-fun lives (Thing) Bool) ; the thing lives
+    (declare-fun dies (Thing) Bool) ; the thing dies
+    (declare-fun is-dead (Thing) Bool) ; the thing is dead
+    (declare-fun comes-to-life-again (Thing) Bool) ; the thing comes to life again
+    (declare-fun dead-in-the-end (Thing) Bool) ; the thing is dead in the end
+    (declare-fun passes-life-on-before-dying (Thing) Bool) ; the thing passes life on to new living beings before it dies
+  steps:
+    - says: Living beings pass life on to new living beings before they die.
+      means: (forall ((x Thing)) (=> (lives x) (passes-life-on-before-dying x)))
+    - says: If living beings pass life on before they die, not everything is dead in the end, even if nothing dead comes to life again.
+      means: (=> (forall ((x Thing)) (=> (lives x) (passes-life-on-before-dying x))) (not (forall ((x Thing)) (dead-in-the-end x))))
+    - says: Not everything is dead in the end, even if nothing dead comes to life again.
+      means: (not (forall ((x Thing)) (dead-in-the-end x)))
+without-circle > Some changes never go back:
+  declare: |
+    (declare-sort State 0) ; states
+    (declare-const sight State) ; sight
+    (declare-const blindness State) ; blindness
+    (declare-fun turns-into (State State) Bool) ; there is a change from the first to the second ("turns into", "turns back into", "has a change back")
+    (declare-fun opposite (State State) Bool) ; the two are opposites
+  steps:
+    - says: Sight turns into blindness, and blindness does not turn back into sight.
+      means: (and (turns-into sight blindness) (not (turns-into blindness sight)))
+    - says: Sight and blindness are opposites.
+      means: (and (opposite sight blindness) (opposite blindness sight))
+    - says: Not every change from one opposite to the other has a change back.
+      means: (not (forall ((a State) (b State)) (=> (and (opposite a b) (turns-into a b)) (turns-into b a))))
+souls-in-hades:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Soul 0) ; souls
+    (declare-const now Int) ; the present time
+    (declare-fun alive (Person Int) Bool) ; the person is alive at the time
+    (declare-fun dead (Person Int) Bool) ; the person is dead at the time
+    (declare-fun soul-of (Soul Person) Bool) ; the soul is a soul of the person
+    (declare-fun soul-exists (Soul Int) Bool) ; the soul exists at the time
+  steps:
+    - says: Whoever is alive was dead before he came to be alive.
+      means: (forall ((p Person)) (=> (alive p now) (exists ((u Int)) (and (< u now) (dead p u)))))
+    - says: Whoever is dead first and alive later has a soul that exists while he is dead.
+      means: (forall ((p Person) (u Int) (t Int)) (=> (and (dead p u) (alive p t) (< u t)) (exists ((s Soul)) (and (soul-of s p) (soul-exists s u)))))
+    - says: Whoever is alive had a soul that existed while he was dead.
+      means: (forall ((p Person)) (=> (alive p now) (exists ((u Int) (s Soul)) (and (< u now) (dead p u) (soul-of s p) (soul-exists s u)))))
+souls-in-hades > Only life in general comes back:
+  declare: |
+    (declare-sort Ground 0) ; what can show something
+    (declare-sort Claim 0) ; what can be shown
+    (declare-const circle Ground) ; the circle in nature
+    (declare-const kind-comes-back Claim) ; that the kind of living being comes back
+    (declare-const living-was-dead Claim) ; that anybody who is alive was dead before
+    (declare-fun shows-only (Ground Claim) Bool) ; it shows only this
+    (declare-fun shows (Ground Claim) Bool) ; it shows this
+  steps:
+    - says: The circle in nature shows only that the kind of living being comes back.
+      means: (shows-only circle kind-comes-back)
+    - says: If the circle shows only that the kind comes back, it does not show that anybody who is alive was dead before.
+      means: (=> (shows-only circle kind-comes-back) (not (shows circle living-was-dead)))
+    - says: The circle in nature does not show that anybody who is alive was dead before.
+      means: (not (shows circle living-was-dead))
+souls-in-hades > Yes, as a statement of what follows if the soul gives life:
+  declare: |
+    (declare-sort Saying 0) ; whatever says something, such as a proof
+    (declare-sort Assumption 0) ; assumptions
+    (declare-const first-proof Saying) ; the first proof
+    (declare-const soul-gives-life Assumption) ; the soul is above all what makes a body alive
+    (declare-fun says-only-what-follows (Saying Assumption) Bool) ; it says only what follows from the assumption
+    (declare-fun takes-result-for-granted (Saying) Bool) ; it takes its own result for granted
+  steps:
+    - says: The first proof says only what follows if the soul is above all what makes a body alive.
+      means: (says-only-what-follows first-proof soul-gives-life)
+    - says: Whatever says only what follows from an assumption does not take its own result for granted.
+      means: (forall ((s Saying) (a Assumption)) (=> (says-only-what-follows s a) (not (takes-result-for-granted s))))
+    - says: The first proof does not take its own result for granted.
+      means: (not (takes-result-for-granted first-proof))
+equal-itself-other:
+  declare: |
+    (declare-sort Thing 0) ; things, a set of pieces counting as one
+    (declare-const equal-itself Thing) ; the equal itself
+    (declare-fun equal-pieces (Thing) Bool) ; the thing is equal pieces of wood or stone
+    (declare-fun can-appear-unequal (Thing) Bool) ; the thing can appear unequal
+  steps:
+    - says: Any equal pieces of wood or stone can appear unequal.
+      means: (forall ((x Thing)) (=> (equal-pieces x) (can-appear-unequal x)))
+    - says: The equal itself can never appear unequal.
+      means: (not (can-appear-unequal equal-itself))
+    - says: No equal pieces of wood or stone are the same as the equal itself.
+      means: (forall ((x Thing)) (=> (equal-pieces x) (not (= x equal-itself))))
+known-before-senses:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Thing 0) ; things perceived, or something they fall short of
+    (declare-const equal-itself Thing) ; the equal itself
+    (declare-fun equal-things (Thing) Bool) ; they are equal things
+    (declare-fun notices-falling-short (Person Thing Thing) Bool) ; the person notices, on perceiving the first things, that they fall short of the second
+    (declare-fun knew-before-perceiving (Person Thing Thing) Bool) ; the person knew the first before he perceived the second
+  steps:
+    - says: Whoever notices, on perceiving things, that the things fall short of something else knew the something else before he perceived the things.
+      means: (forall ((p Person) (g Thing) (e Thing)) (=> (notices-falling-short p g e) (knew-before-perceiving p e g)))
+    - says: Everybody notices, on perceiving equal things, that the equal things fall short of the equal itself.
+      means: (forall ((p Person) (g Thing)) (=> (equal-things g) (notices-falling-short p g equal-itself)))
+    - says: Everybody knew the equal itself before he perceived equal things.
+      means: (forall ((p Person) (g Thing)) (=> (equal-things g) (knew-before-perceiving p equal-itself g)))
+known-before-senses > The equal itself is no original that a copy could miss:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Thing 0) ; things and originals
+    (declare-const equal-itself Thing) ; the equal itself
+    (declare-fun notices-lack (Person Thing Thing) Bool) ; the person notices what the first thing lacks as a copy of the second, the original
+    (declare-fun knows-independently (Person Thing Thing) Bool) ; the person knows the first independently of the second
+    (declare-fun equal-thing (Thing) Bool) ; it is an equal thing
+    (declare-fun perceives (Person Thing) Bool) ; the person perceives it
+  steps:
+    - says: Whoever notices what a thing lacks as a copy of an original knows the original independently of the thing.
+      means: (forall ((p Person) (x Thing) (o Thing)) (=> (notices-lack p x o) (knows-independently p o x)))
+    - says: Nobody knows the equal itself independently of the equal things that he perceives.
+      means: (forall ((p Person) (x Thing)) (=> (and (equal-thing x) (perceives p x)) (not (knows-independently p equal-itself x))))
+    - says: Nobody notices what the equal things that he perceives lack as copies of the equal itself.
+      means: (forall ((p Person) (x Thing)) (=> (and (equal-thing x) (perceives p x)) (not (notices-lack p x equal-itself))))
+known-before-senses > The equal itself could be drawn from equal things:
+  declare: |
+    (declare-const equal-things-really-equal Bool) ; equal things are really equal in at least some respect
+    (declare-const could-learn-equality-from-them Bool) ; people could learn from equal things what equality is
+  steps:
+    - says: Equal things are really equal in at least some respect.
+      means: equal-things-really-equal
+    - says: If equal things are really equal in some respect, people could learn from equal things what equality is.
+      means: (=> equal-things-really-equal could-learn-equality-from-them)
+    - says: People could learn from equal things what equality is.
+      means: could-learn-equality-from-them
+known-before-senses > Nobody could compare things without knowing equality:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Group 0) ; groups of things
+    (declare-fun many-equal-things (Group) Bool) ; they are many equal things
+    (declare-fun draws-equality-from (Person Group) Bool) ; the person draws the idea of equality from the things
+    (declare-fun perceives-as-equal (Person Group) Bool) ; the person perceives the things as equal
+    (declare-fun knows-equal-itself (Person) Bool) ; the person already knows the equal itself
+  steps:
+    - says: Whoever draws the idea of equality from many equal things must first perceive the many things as equal.
+      means: (forall ((p Person) (g Group)) (=> (and (many-equal-things g) (draws-equality-from p g)) (perceives-as-equal p g)))
+    - says: Nobody perceives things as equal without already knowing the equal itself.
+      means: (forall ((p Person) (g Group)) (=> (perceives-as-equal p g) (knows-equal-itself p)))
+    - says: Whoever draws the idea of equality from many equal things already knows the equal itself.
+      means: (forall ((p Person) (g Group)) (=> (and (many-equal-things g) (draws-equality-from p g)) (knows-equal-itself p)))
+known-before-senses > Everybody:
+  declare: |
+    (declare-sort View 0) ; views
+    (declare-sort Demonstration 0) ; proofs
+    (declare-sort Claim 0) ; what can be shown
+    (declare-const only-philosophers View) ; the view that only philosophers recollect
+    (declare-const the-proof Demonstration) ; the proof
+    (declare-const all-souls-existed Claim) ; that the souls of all human beings existed before birth
+    (declare-fun would-show-on (View Demonstration Claim) Bool) ; on the view, the proof would show the claim
+    (declare-fun meant-to-show (Demonstration Claim) Bool) ; the proof is meant to show the claim
+    (declare-fun meant-to-rest-on (Demonstration View) Bool) ; the proof is meant to rest on the view
+  steps:
+    - says: On the view that only philosophers recollect, the proof would not show that the souls of all human beings existed before birth.
+      means: (not (would-show-on only-philosophers the-proof all-souls-existed))
+    - says: The proof is meant to show that the souls of all human beings existed before birth.
+      means: (meant-to-show the-proof all-souls-existed)
+    - says: No proof is meant to rest on a view on which it would not show what it is meant to show.
+      means: (forall ((d Demonstration) (v View) (c Claim)) (=> (and (meant-to-show d c) (not (would-show-on v d c))) (not (meant-to-rest-on d v))))
+    - says: The proof is not meant to rest on the view that only philosophers recollect.
+      means: (not (meant-to-rest-on the-proof only-philosophers))
+known-before-birth:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Form 0) ; what is itself by itself
+    (declare-sort Time 0) ; times
+    (declare-const equal-itself Form) ; the equal itself
+    (declare-const beauty-itself Form) ; beauty itself
+    (declare-const good-itself Form) ; the good itself
+    (declare-const justice-itself Form) ; justice itself
+    (declare-fun birth (Person) Time) ; the moment of the person's birth
+    (declare-fun earlier (Time Time) Bool) ; the first time is before the second
+    (declare-fun knew (Person Form Time) Bool) ; the person knew it at the time
+    (declare-fun perceives-things (Person Time) Bool) ; the person perceives things with his senses at the time
+    (declare-fun perceives-equals (Person Time) Bool) ; the person perceives equal things at the time
+  steps:
+    - says: Everybody knew the equal itself before he perceived equal things.
+      means: (forall ((p Person)) (exists ((t Time)) (and (knew p equal-itself t) (forall ((u Time)) (=> (perceives-equals p u) (earlier t u))))))
+    - says: At the moment of birth everybody already perceives things with his senses.
+      means: (forall ((p Person)) (perceives-things p (birth p)))
+    - says: Whoever perceives things with his senses perceives equal things among them.
+      means: (forall ((p Person) (t Time)) (=> (perceives-things p t) (perceives-equals p t)))
+    - says: What holds for the equal itself holds for beauty itself, the good itself and justice itself.
+      means: (forall ((p Person) (t Time)) (=> (knew p equal-itself t) (and (knew p beauty-itself t) (knew p good-itself t) (knew p justice-itself t))))
+    - says: Everybody knew the equal itself, beauty itself, the good itself and justice itself before birth.
+      means: (forall ((p Person)) (and (exists ((t Time)) (and (earlier t (birth p)) (knew p equal-itself t))) (exists ((t Time)) (and (earlier t (birth p)) (knew p beauty-itself t))) (exists ((t Time)) (and (earlier t (birth p)) (knew p good-itself t))) (exists ((t Time)) (and (earlier t (birth p)) (knew p justice-itself t)))))
+known-before-birth > Knowledge might be given and lost at birth:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Claim 0) ; what can be shown
+    (declare-const socrates Person) ; Socrates
+    (declare-const received-at-birth Claim) ; that the knowledge was received at the moment of birth
+    (declare-const received-before-birth Claim) ; that the knowledge was received before birth
+    (declare-fun might-be-so (Claim) Bool) ; it might have been so
+    (declare-fun has-shown (Person Claim) Bool) ; the person has shown it (up to now)
+  steps:
+    - says: The knowledge might have been received at the moment of birth.
+      means: (might-be-so received-at-birth)
+    - says: If the knowledge might have been received at the moment of birth, Socrates has not yet shown that it was received before birth.
+      means: (=> (might-be-so received-at-birth) (not (has-shown socrates received-before-birth)))
+    - says: Socrates has not yet shown that the knowledge was received before birth.
+      means: (not (has-shown socrates received-before-birth))
+learning-is-recollecting:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Form 0) ; what can be known and learned
+    (declare-const equal-itself Form) ; the equal itself
+    (declare-const beauty-itself Form) ; beauty itself
+    (declare-const good-itself Form) ; the good itself
+    (declare-const justice-itself Form) ; justice itself
+    (declare-fun knew-before-birth (Person Form) Bool) ; the person knew it before birth
+    (declare-fun learns (Person Form) Bool) ; the person learns it in this life
+    (declare-fun recollects (Person Form) Bool) ; the person recollects it
+  steps:
+    - says: Everybody knew the equal itself, beauty itself, the good itself and justice itself before birth.
+      means: (forall ((p Person)) (and (knew-before-birth p equal-itself) (knew-before-birth p beauty-itself) (knew-before-birth p good-itself) (knew-before-birth p justice-itself)))
+    - says: To learn in this life what one knew before birth is to recollect it.
+      means: (forall ((p Person) (x Form)) (=> (and (knew-before-birth p x) (learns p x)) (recollects p x)))
+    - says: To learn in this life the equal itself, beauty itself, the good itself or justice itself is to recollect it.
+      means: (forall ((p Person) (x Form)) (=> (and (or (= x equal-itself) (= x beauty-itself) (= x good-itself) (= x justice-itself)) (learns p x)) (recollects p x)))
+learning-is-recollecting > Learning would have to go back for ever:
+  declare: |
+    (declare-sort Learning 0) ; cases of learning
+    (declare-const goes-back-for-ever Bool) ; learning goes back for ever
+    (declare-fun recollecting (Learning) Bool) ; the learning is recollecting
+    (declare-fun earlier (Learning Learning) Bool) ; the first learning is earlier than the second
+    (declare-fun repeats (Learning Learning) Bool) ; the first learning repeats the second
+  steps:
+    - says: If all learning is recollecting, every learning repeats an earlier learning.
+      means: (=> (forall ((l Learning)) (recollecting l)) (forall ((l Learning)) (exists ((m Learning)) (and (earlier m l) (repeats l m)))))
+    - says: If every learning repeats an earlier learning, learning goes back for ever.
+      means: (=> (forall ((l Learning)) (exists ((m Learning)) (and (earlier m l) (repeats l m)))) goes-back-for-ever)
+    - says: If all learning is recollecting, learning goes back for ever.
+      means: (=> (forall ((l Learning)) (recollecting l)) goes-back-for-ever)
+learning-is-recollecting > A soul like Plato’s could not forget anything:
+  declare: |
+    (declare-sort Thing 0) ; things
+    (declare-const platos-soul Thing) ; the soul as Plato describes it
+    (declare-fun divine (Thing) Bool) ; it is divine
+    (declare-fun perfect (Thing) Bool) ; it is perfect
+    (declare-fun ever-forgets (Thing) Bool) ; it forgets at some time
+    (declare-fun ever-learns-again (Thing) Bool) ; it at some time learns again what it knew
+  steps:
+    - says: The soul, as Plato describes it, is divine and perfect.
+      means: (and (divine platos-soul) (perfect platos-soul))
+    - says: Nothing that is perfect forgets.
+      means: (forall ((x Thing)) (=> (perfect x) (not (ever-forgets x))))
+    - says: Whatever never forgets never learns again what it knew.
+      means: (forall ((x Thing)) (=> (not (ever-forgets x)) (not (ever-learns-again x))))
+    - says: The soul, as Plato describes it, never learns again what it knew.
+      means: (not (ever-learns-again platos-soul))
+soul-before-birth:
+  declare: |
+    (declare-sort Thing 0) ; whatever may know something
+    (declare-sort Form 0) ; what is known, such as the equal itself
+    (declare-const equal-itself Form) ; the equal itself
+    (declare-const beauty-itself Form) ; beauty itself
+    (declare-const good-itself Form) ; the good itself
+    (declare-const justice-itself Form) ; justice itself
+    (declare-fun human (Thing) Bool) ; it is a human being
+    (declare-fun soul (Thing) Thing) ; the soul of the human being
+    (declare-fun birth (Thing) Int) ; the time of the human being's birth
+    (declare-fun knows (Thing Form Int) Bool) ; it knows the thing known at the time
+    (declare-fun exists-at (Thing Int) Bool) ; it exists at the time
+    (declare-fun understands (Thing Int) Bool) ; it has understanding at the time
+    (declare-fun without-body (Thing Int) Bool) ; it is without a body at the time
+  steps:
+    - says: Everybody knew the equal itself, beauty itself, the good itself and justice itself before birth.
+      means: (forall ((p Thing)) (=> (human p) (and (exists ((t Int)) (and (< t (birth p)) (knows p equal-itself t))) (exists ((t Int)) (and (< t (birth p)) (knows p beauty-itself t))) (exists ((t Int)) (and (< t (birth p)) (knows p good-itself t))) (exists ((t Int)) (and (< t (birth p)) (knows p justice-itself t))))))
+    - says: What somebody knew before birth was known by his soul without a body.
+      means: (forall ((p Thing) (f Form) (t Int)) (=> (and (human p) (< t (birth p)) (knows p f t)) (and (knows (soul p) f t) (without-body (soul p) t))))
+    - says: Whatever knows something exists and has understanding.
+      means: (forall ((k Thing) (f Form) (t Int)) (=> (knows k f t) (and (exists-at k t) (understands k t))))
+    - says: The soul of every human being existed without a body before birth and had understanding.
+      means: (forall ((p Thing)) (=> (human p) (exists ((t Int)) (and (< t (birth p)) (exists-at (soul p) t) (without-body (soul p) t) (understands (soul p) t)))))
+soul-before-birth > Learning is recollecting, so the soul was there before:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Soul 0) ; souls
+    (declare-sort Matter 0) ; what may be learned
+    (declare-fun soul-of (Person) Soul) ; the person's soul
+    (declare-fun human-from (Person) Int) ; the time from which the person was a human being
+    (declare-fun learns (Person Matter Int) Bool) ; the person learns it at the time
+    (declare-fun recollects (Person Matter Int) Bool) ; the person recollects it at the time
+    (declare-fun soul-exists (Soul Int) Bool) ; the soul exists at the time
+  steps:
+    - says: To learn is to recollect what one has learned at an earlier time, before one was a human being.
+      means: (forall ((p Person) (x Matter) (t Int)) (=> (learns p x t) (and (recollects p x t) (exists ((u Int)) (and (< u t) (< u (human-from p)) (learns p x u))))))
+    - says: Nobody can have learned something at a time when his soul did not exist.
+      means: (forall ((p Person) (x Matter) (t Int)) (=> (learns p x t) (soul-exists (soul-of p) t)))
+    - says: The soul of whoever learns existed before he was a human being.
+      means: (forall ((p Person)) (=> (exists ((x Matter) (t Int)) (learns p x t)) (exists ((u Int)) (and (< u (human-from p)) (soul-exists (soul-of p) u)))))
+soul-before-birth > Knowledge might be born in us without an earlier life:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Explanation 0) ; explanations
+    (declare-const plato Person) ; Plato
+    (declare-const descartes Person) ; Descartes
+    (declare-const leibniz Person) ; Leibniz
+    (declare-const innate Explanation) ; that the knowledge is innate
+    (declare-const had-before-birth Explanation) ; that the soul had the knowledge before birth
+    (declare-fun explanation-of (Person Explanation) Bool) ; it is the person's explanation
+    (declare-fun possible-explanation (Explanation) Bool) ; it is a possible explanation
+    (declare-fun holds (Person Explanation) Bool) ; the person holds it
+    (declare-fun has-excluded (Person Explanation) Bool) ; the person has excluded it
+    (declare-fun has-proved (Person Explanation) Bool) ; the person has proved it
+  steps:
+    - says: Another possible explanation than Plato’s is that the knowledge is innate, as Descartes and Leibniz hold.
+      means: (and (possible-explanation innate) (forall ((e Explanation)) (=> (explanation-of plato e) (distinct innate e))) (holds descartes innate) (holds leibniz innate))
+    - says: Plato has not excluded that the knowledge is innate.
+      means: (not (has-excluded plato innate))
+    - says: Plato’s explanation is that the soul had the knowledge before birth.
+      means: (explanation-of plato had-before-birth)
+    - says: Whoever has not excluded another possible explanation has not proved his own explanation.
+      means: (forall ((p Person) (e Explanation) (o Explanation)) (=> (and (explanation-of p e) (possible-explanation o) (distinct o e) (not (has-excluded p o))) (not (has-proved p e))))
+    - says: Plato has not proved that the soul had the knowledge before birth.
+      means: (not (has-proved plato had-before-birth))
+soul-before-birth > Whoever had an earlier life would remember it:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const soul-lived-before-birth Bool) ; the soul has lived before birth ("had lived before birth")
+    (declare-fun remembers-before-birth (Person) Bool) ; the person remembers something of the time before birth
+  steps:
+    - says: If the soul had lived before birth, people would remember something of the time before birth.
+      means: (=> soul-lived-before-birth (forall ((p Person)) (remembers-before-birth p)))
+    - says: Nobody remembers anything of the time before birth.
+      means: (forall ((p Person)) (not (remembers-before-birth p)))
+    - says: The soul has not lived before birth.
+      means: (not soul-lived-before-birth)
+soul-before-birth > Thought is shown to be eternal, and a person is not:
+  declare: |
+    (declare-sort Act 0) ; things that are done
+    (declare-sort Claim 0) ; what can be shown
+    (declare-const learning Act) ; to learn
+    (declare-const becoming-aware Act) ; to become aware of what the soul already has in it
+    (declare-const rests-outside-time Claim) ; that knowledge rests on something outside time
+    (declare-fun shows-only (Act Claim) Bool) ; it shows only this
+  steps:
+    - says: To learn is to become aware of what the soul already has in it.
+      means: (= learning becoming-aware)
+    - says: To become aware of what the soul already has in it shows only that knowledge rests on something outside time.
+      means: (shows-only becoming-aware rests-outside-time)
+    - says: To learn shows only that knowledge rests on something outside time.
+      means: (shows-only learning rests-outside-time)
+before-and-after:
+  declare: |
+    (declare-sort Thing 0) ; human beings, souls and other things
+    (declare-fun human (Thing) Bool) ; the thing is a human being
+    (declare-fun soul-of (Thing) Thing) ; the soul of the human being
+    (declare-fun existed-before-birth (Thing) Bool) ; the thing existed before birth
+    (declare-fun without-body-before-birth (Thing) Bool) ; the thing was without a body before birth
+    (declare-fun had-understanding-before-birth (Thing) Bool) ; the thing had understanding before birth
+    (declare-fun must-be-born-again (Thing) Bool) ; the thing has to be born again after death
+    (declare-fun exists-after-death (Thing) Bool) ; the thing exists after death
+  steps:
+    - says: The soul of every human being existed without a body before birth and had understanding.
+      means: (forall ((h Thing)) (=> (human h) (and (existed-before-birth (soul-of h)) (without-body-before-birth (soul-of h)) (had-understanding-before-birth (soul-of h)))))
+    - says: The soul of every human being has to be born again after death.
+      means: (forall ((h Thing)) (=> (human h) (must-be-born-again (soul-of h))))
+    - says: Whatever has to be born again after death exists after death.
+      means: (forall ((x Thing)) (=> (must-be-born-again x) (exists-after-death x)))
+    - says: The soul of every human being existed before birth and exists after death.
+      means: (forall ((h Thing)) (=> (human h) (and (existed-before-birth (soul-of h)) (exists-after-death (soul-of h)))))
+before-and-after > Nothing says that every soul comes back again and again:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Claim 0) ; claims
+    (declare-const socrates Person) ; Socrates
+    (declare-const every-soul-reborn Claim) ; that every soul has to be born again after death
+    (declare-const circle-without-end Claim) ; that the circle goes on without end
+    (declare-fun has-condition (Claim Claim) Bool) ; the first claim has the second as a condition
+    (declare-fun has-shown (Person Claim) Bool) ; the person has shown it
+  steps:
+    - says: The claim that every soul has to be born again after death has the condition that the circle goes on without end.
+      means: (has-condition every-soul-reborn circle-without-end)
+    - says: Socrates has not shown that the circle goes on without end.
+      means: (not (has-shown socrates circle-without-end))
+    - says: Whoever has not shown a condition of a claim has not shown the claim.
+      means: (forall ((p Person) (c Claim) (d Claim)) (=> (and (has-condition c d) (not (has-shown p d))) (not (has-shown p c))))
+    - says: Socrates has not shown that every soul has to be born again after death.
+      means: (not (has-shown socrates every-soul-reborn))
+soul-like-unseen:
+  declare: |
+    (declare-sort Thing 0) ; things
+    (declare-const soul Thing) ; the soul
+    (declare-const body Thing) ; the body
+    (declare-fun never-changes (Thing) Bool) ; the thing never changes
+    (declare-fun can-be-seen (Thing) Bool) ; the thing can be seen
+    (declare-fun more-like (Thing Thing Thing) Bool) ; the first thing is more like the third than the second is
+  steps:
+    - says: Whatever never changes cannot be seen.
+      means: (forall ((x Thing)) (=> (never-changes x) (not (can-be-seen x))))
+    - says: The soul cannot be seen, and the body can be seen.
+      means: (and (not (can-be-seen soul)) (can-be-seen body))
+    - says: Of two things, only one of which can be seen, the other one is more like everything that cannot be seen.
+      means: (forall ((x Thing) (y Thing)) (=> (and (distinct x y) (can-be-seen x) (not (can-be-seen y))) (forall ((z Thing)) (=> (not (can-be-seen z)) (more-like y x z)))))
+    - says: The soul is more like everything that never changes than the body is.
+      means: (forall ((z Thing)) (=> (never-changes z) (more-like soul body z)))
+soul-like-unseen > Not everything that cannot be seen lasts for ever:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Claim 0) ; facts and claims
+    (declare-const socrates Person) ; Socrates
+    (declare-const eternal-is-unseen Claim) ; that everything eternal is unseen
+    (declare-const unseen-is-eternal Claim) ; that everything unseen is eternal
+    (declare-fun has-shown (Person Claim) Bool) ; the person has shown it
+    (declare-fun follows-from (Claim Claim) Bool) ; the first follows from the second
+  steps:
+    - says: Socrates has shown only what follows from the fact that everything eternal is unseen.
+      means: (forall ((c Claim)) (=> (has-shown socrates c) (follows-from c eternal-is-unseen)))
+    - says: From the fact that everything eternal is unseen, it does not follow that everything unseen is eternal.
+      means: (not (follows-from unseen-is-eternal eternal-is-unseen))
+    - says: Socrates has not shown that everything unseen is eternal.
+      means: (not (has-shown socrates unseen-is-eternal))
+soul-steady:
+  declare: |
+    (declare-sort Being 0) ; what can be confused and come to rest
+    (declare-sort Kind 0) ; kinds of things
+    (declare-const soul Being) ; the soul
+    (declare-const changing Kind) ; what changes
+    (declare-const unchanging Kind) ; what never changes
+    (declare-fun meets-through-senses (Being Kind) Bool) ; it meets them through the senses
+    (declare-fun meets-thinking-by-itself (Being Kind) Bool) ; it meets them when it thinks by itself
+    (declare-fun confused-among (Being Kind) Bool) ; it is confused among them, like a drunken man
+    (declare-fun rests-among (Being Kind) Bool) ; it comes to rest among them
+    (declare-fun akin (Being Kind) Bool) ; it is akin to them
+  steps:
+    - says: Among what changes, which it meets through the senses, the soul is confused like a drunken man.
+      means: (and (meets-through-senses soul changing) (confused-among soul changing))
+    - says: Among what never changes, which it meets when it thinks by itself, the soul comes to rest.
+      means: (and (meets-thinking-by-itself soul unchanging) (rests-among soul unchanging))
+    - says: Whatever is confused among things of one kind and comes to rest among things of another kind is akin to the second kind.
+      means: (forall ((x Being) (j Kind) (k Kind)) (=> (and (distinct j k) (confused-among x j) (rests-among x k)) (akin x k)))
+    - says: The soul is akin to what never changes.
+      means: (akin soul unchanging)
+  truths:
+    - says: What changes is not the same kind as what never changes.
+      means: (distinct changing unchanging)
+soul-steady > The soul changes as its company changes:
+  declare: |
+    (declare-sort Thing 0) ; things
+    (declare-sort Time 0) ; times
+    (declare-const soul Thing) ; the soul
+    (declare-fun confused (Thing Time) Bool) ; the thing is confused at the time
+    (declare-fun at-rest (Thing Time) Bool) ; the thing is at rest at the time
+    (declare-fun changes (Thing) Bool) ; the thing changes
+  steps:
+    - says: The soul is confused at one time and at rest at another.
+      means: (exists ((t Time) (u Time)) (and (distinct t u) (confused soul t) (at-rest soul u)))
+    - says: Whatever is confused at one time and at rest at another changes.
+      means: (forall ((x Thing)) (=> (exists ((t Time) (u Time)) (and (distinct t u) (confused x t) (at-rest x u))) (changes x)))
+    - says: The soul changes.
+      means: (changes soul)
+soul-rules-body:
+  declare: |
+    (declare-sort Being 0) ; what rules or serves
+    (declare-sort Work 0) ; kinds of work
+    (declare-sort Kind 0) ; kinds of being
+    (declare-const soul Being) ; the soul
+    (declare-const body Being) ; the body
+    (declare-const ruling Work) ; to rule
+    (declare-const serving Work) ; to serve
+    (declare-const divine Kind) ; the divine
+    (declare-const mortal Kind) ; the mortal
+    (declare-fun rules-by-nature (Being Being) Bool) ; by nature the first rules the second
+    (declare-fun does-by-nature (Being Work) Bool) ; by nature it does this work
+    (declare-fun work-of (Work Kind) Bool) ; this is by nature the work of the kind
+    (declare-fun like (Being Kind) Bool) ; it is like the kind
+  steps:
+    - says: By nature the soul rules the body, and the body serves.
+      means: (and (rules-by-nature soul body) (does-by-nature soul ruling) (does-by-nature body serving))
+    - says: To rule is by nature the work of the divine, and to serve is the work of the mortal.
+      means: (and (work-of ruling divine) (work-of serving mortal))
+    - says: Whatever by nature does the work of the divine is like the divine.
+      means: (forall ((x Being) (a Work)) (=> (and (work-of a divine) (does-by-nature x a)) (like x divine)))
+    - says: The soul is like the divine.
+      means: (like soul divine)
+soul-rules-body > Ruling is one divine quality, and being eternal is another:
+  declare: |
+    (declare-sort Thing 0) ; things
+    (declare-fun may-have-divine-without-eternity (Thing) Bool) ; the thing may have many divine qualities without being eternal
+    (declare-const likeness-shows-soul-eternal Bool) ; being like the divine shows that the soul is eternal
+  steps:
+    - says: Something may have many divine qualities without being eternal.
+      means: (exists ((x Thing)) (may-have-divine-without-eternity x))
+    - says: If something may have many divine qualities without being eternal, being like the divine does not show that the soul is eternal.
+      means: (=> (exists ((x Thing)) (may-have-divine-without-eternity x)) (not likeness-shows-soul-eternal))
+    - says: Being like the divine does not show that the soul is eternal.
+      means: (not likeness-shows-soul-eternal)
+soul-nearly-indissoluble:
+  declare: |
+    (declare-sort Thing 0) ; things
+    (declare-const soul Thing) ; the soul
+    (declare-fun changes (Thing) Bool) ; the thing changes
+    (declare-fun has-parts (Thing) Bool) ; the thing has parts
+    (declare-fun can-fall-apart (Thing) Bool) ; the thing can fall apart
+    (declare-fun almost-cannot-fall-apart (Thing) Bool) ; the thing almost cannot fall apart
+    (declare-fun akin (Thing Thing) Bool) ; the first thing is akin to the second
+  steps:
+    - says: Whatever never changes has no parts.
+      means: (forall ((x Thing)) (=> (not (changes x)) (not (has-parts x))))
+    - says: What has no parts cannot fall apart.
+      means: (forall ((x Thing)) (=> (not (has-parts x)) (not (can-fall-apart x))))
+    - says: Whatever never changes cannot fall apart.
+      means: (forall ((x Thing)) (=> (not (changes x)) (not (can-fall-apart x))))
+    - says: The soul is akin to what never changes.
+      means: (exists ((y Thing)) (and (not (changes y)) (akin soul y)))
+    - says: Whatever is akin to things that cannot fall apart cannot fall apart itself, or almost cannot.
+      means: (forall ((x Thing)) (=> (exists ((y Thing)) (and (not (can-fall-apart y)) (akin x y))) (or (not (can-fall-apart x)) (almost-cannot-fall-apart x))))
+    - says: The soul cannot fall apart, or almost cannot.
+      means: (or (not (can-fall-apart soul)) (almost-cannot-fall-apart soul))
+soul-nearly-indissoluble > Even the body lasts a long time:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Thing 0) ; souls, bodies and their parts
+    (declare-fun body-of (Person) Thing) ; the body of the person
+    (declare-fun soul-of (Person) Thing) ; the soul of the person
+    (declare-fun part-of (Thing Thing) Bool) ; the first is a part of the second
+    (declare-fun lasts-almost-for-ever (Thing) Bool) ; it lasts almost for ever
+    (declare-fun falls-apart-at-once (Thing Person) Bool) ; it falls apart at once when the person dies
+    (declare-fun falls-apart-less-easily (Thing Thing) Bool) ; the first falls apart less easily than the second
+  steps:
+    - says: When a person dies, the body does not fall apart at once, and some of its parts last almost for ever.
+      means: (forall ((p Person)) (and (not (falls-apart-at-once (body-of p) p)) (exists ((x Thing)) (and (part-of x (body-of p)) (lasts-almost-for-ever x)))))
+    - says: The soul falls apart less easily than the body.
+      means: (forall ((p Person)) (falls-apart-less-easily (soul-of p) (body-of p)))
+    - says: What falls apart less easily than something that does not fall apart at once does not fall apart at once itself.
+      means: (forall ((x Thing) (y Thing) (p Person)) (=> (and (falls-apart-less-easily x y) (not (falls-apart-at-once y p))) (not (falls-apart-at-once x p))))
+    - says: When a person dies, the soul does not fall apart at once.
+      means: (forall ((p Person)) (not (falls-apart-at-once (soul-of p) p)))
+soul-nearly-indissoluble > “Almost” is not enough:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Claim 0) ; things that may be so
+    (declare-const socrates Person) ; Socrates
+    (declare-const soul-almost-cannot-fall-apart Claim) ; that the soul almost cannot fall apart
+    (declare-const soul-can-fall-apart Claim) ; that the soul can fall apart
+    (declare-fun said-implies (Claim Claim) Bool) ; to say the first implies the second
+    (declare-fun leaves-open (Person Claim) Bool) ; the person leaves the claim open
+  steps:
+    - says: To say that the soul almost cannot fall apart implies that the soul can fall apart.
+      means: (said-implies soul-almost-cannot-fall-apart soul-can-fall-apart)
+    - says: Socrates leaves it open that the soul almost cannot fall apart.
+      means: (leaves-open socrates soul-almost-cannot-fall-apart)
+    - says: Whoever leaves something open leaves open whatever it implies.
+      means: (forall ((p Person) (x Claim) (y Claim)) (=> (and (leaves-open p x) (said-implies x y)) (leaves-open p y)))
+    - says: Socrates leaves it open that the soul can fall apart.
+      means: (leaves-open socrates soul-can-fall-apart)
+soul-nearly-indissoluble > Things that are alike can still differ:
+  declare: |
+    (declare-sort Thing 0) ; things
+    (declare-fun alike (Thing Thing) Bool) ; the two things are alike
+    (declare-fun may-differ-otherwise (Thing Thing) Bool) ; the two things may differ in other respects
+    (declare-const twins-differ-in-talents Bool) ; twins differ in their talents
+    (declare-fun akin (Thing Thing) Bool) ; the first thing is akin to the second
+    (declare-fun may-fall-apart (Thing) Bool) ; the thing may fall apart
+  steps:
+    - says: Two things that are alike may differ in other respects, as twins differ in their talents.
+      means: (and (forall ((x Thing) (y Thing)) (=> (and (distinct x y) (alike x y)) (may-differ-otherwise x y))) twins-differ-in-talents)
+    - says: If things that are alike may differ in other respects, something akin to things that cannot fall apart may itself fall apart.
+      means: (=> (forall ((x Thing) (y Thing)) (=> (and (distinct x y) (alike x y)) (may-differ-otherwise x y))) (exists ((z Thing)) (and (exists ((w Thing)) (and (not (may-fall-apart w)) (akin z w))) (may-fall-apart z))))
+    - says: Something akin to things that cannot fall apart may itself fall apart.
+      means: (exists ((z Thing)) (and (exists ((w Thing)) (and (not (may-fall-apart w)) (akin z w))) (may-fall-apart z)))
+soul-nearly-indissoluble > What has no parts may still perish:
+  declare: |
+    (declare-sort Thing 0) ; things
+    (declare-sort Demonstration 0) ; proofs
+    (declare-const soul Thing) ; the soul
+    (declare-const the-proof Demonstration) ; the proof
+    (declare-fun cannot-be-divided (Thing) Bool) ; the thing cannot be divided
+    (declare-fun may-perish (Thing) Bool) ; the thing may perish
+    (declare-fun shows-only-indivisible (Demonstration Thing) Bool) ; the proof shows of the thing only that it cannot be divided
+    (declare-fun shows-imperishable (Demonstration Thing) Bool) ; the proof shows that the thing cannot perish
+  steps:
+    - says: The proof shows of the soul only that the soul cannot be divided.
+      means: (shows-only-indivisible the-proof soul)
+    - says: If things that cannot be divided may perish, showing only that a thing cannot be divided does not show that it cannot perish.
+      means: (=> (forall ((x Thing)) (=> (cannot-be-divided x) (may-perish x))) (forall ((d Demonstration) (x Thing)) (=> (shows-only-indivisible d x) (not (shows-imperishable d x)))))
+    - says: If things that cannot be divided may perish, the proof does not show that the soul cannot perish.
+      means: (=> (forall ((x Thing)) (=> (cannot-be-divided x) (may-perish x))) (not (shows-imperishable the-proof soul)))
+soul-nearly-indissoluble > To show how the soul becomes free from the body:
+  declare: |
+    (declare-sort Thing 0) ; proofs and other things
+    (declare-const third-proof Thing) ; the third proof
+    (declare-fun says-how-soul-becomes-like (Thing) Bool) ; the thing says how the soul comes to be like what never changes
+    (declare-fun says-by-living-as-philosopher (Thing) Bool) ; the thing says that the soul comes to be so by living as a philosopher
+    (declare-fun probably-meant-to-purify (Thing) Bool) ; the thing is probably meant to make souls purer
+  steps:
+    - says: "The third proof says how a soul comes to be like what never changes: by living as a philosopher."
+      means: (and (says-how-soul-becomes-like third-proof) (says-by-living-as-philosopher third-proof))
+    - says: Whatever says how the soul comes to be like what never changes is probably meant to make souls purer.
+      means: (forall ((x Thing)) (=> (says-how-soul-becomes-like x) (probably-meant-to-purify x)))
+    - says: The third proof is probably meant to make souls purer.
+      means: (probably-meant-to-purify third-proof)
+soul-nearly-indissoluble > To persuade by pictures and not to prove:
+  declare: |
+    (declare-sort Thing 0) ; proofs and other things
+    (declare-const third-proof Thing) ; the third proof
+    (declare-fun states-soul-like-unseen (Thing) Bool) ; the thing states that the soul is like the unseen
+    (declare-fun illustrates-soul-like-unseen (Thing) Bool) ; the thing illustrates that the soul is like the unseen
+    (declare-fun gives-grounds (Thing) Bool) ; the thing gives grounds
+    (declare-fun proves-something (Thing) Bool) ; the thing proves something
+  steps:
+    - says: The third proof states and illustrates that the soul is like the unseen, and gives no grounds.
+      means: (and (states-soul-like-unseen third-proof) (illustrates-soul-like-unseen third-proof) (not (gives-grounds third-proof)))
+    - says: What gives no grounds proves nothing.
+      means: (forall ((x Thing)) (=> (not (gives-grounds x)) (not (proves-something x))))
+    - says: The third proof proves nothing.
+      means: (not (proves-something third-proof))
+soul-nearly-indissoluble > To show that what lives for the eternal is not merely mortal:
+  declare: |
+    (declare-sort Thing 0) ; souls and other things
+    (declare-sort Time 0) ; times
+    (declare-const soul Thing) ; the soul
+    (declare-fun lives-well (Thing Time) Bool) ; the thing lives well at the time
+    (declare-fun lives-for-eternal-good (Thing Time) Bool) ; the thing lives for an eternal good at the time
+    (declare-fun merely-of-time-and-change (Thing) Bool) ; the thing is merely a thing of time and change
+  steps:
+    - says: The soul lives well only when it lives for an eternal good.
+      means: (forall ((t Time)) (=> (lives-well soul t) (lives-for-eternal-good soul t)))
+    - says: Whatever lives well only when it lives for an eternal good is not merely a thing of time and change.
+      means: (forall ((x Thing)) (=> (forall ((t Time)) (=> (lives-well x t) (lives-for-eternal-good x t))) (not (merely-of-time-and-change x))))
+    - says: The soul is not merely a thing of time and change.
+      means: (not (merely-of-time-and-change soul))
+impure-soul-returns:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Soul 0) ; souls
+    (declare-fun soul-of (Person) Soul) ; the person's soul
+    (declare-fun lived-for-body (Person) Bool) ; the person has lived for the desires and pleasures of the body
+    (declare-fun full-of-bodily (Soul) Bool) ; the soul is full of the bodily when it leaves
+    (declare-fun longs-for-bodily-until-bound (Soul) Bool) ; the soul longs for the bodily until it is bound to a body again
+    (declare-fun bound-again (Soul) Bool) ; the soul is bound to a body again
+  steps:
+    - says: Whoever has lived for the desires and pleasures of the body has a soul that is full of the bodily when it leaves.
+      means: (forall ((p Person)) (=> (lived-for-body p) (full-of-bodily (soul-of p))))
+    - says: A soul that is full of the bodily longs for the bodily until it is bound to a body again.
+      means: (forall ((s Soul)) (=> (full-of-bodily s) (and (longs-for-bodily-until-bound s) (bound-again s))))
+    - says: Whoever has lived for the desires and pleasures of the body has a soul that is bound to a body again.
+      means: (forall ((p Person)) (=> (lived-for-body p) (bound-again (soul-of p))))
+impure-soul-returns > A human soul in an animal would be another soul:
+  declare: |
+    (declare-sort Soul 0) ; souls
+    (declare-fun human (Soul) Bool) ; the soul is a human soul
+    (declare-fun fits-animal-body (Soul) Bool) ; the soul comes to fit the body of an animal
+    (declare-fun becomes-another-kind (Soul) Bool) ; the soul becomes another kind of thing
+    (declare-fun still-same-soul (Soul) Bool) ; the soul is still the same soul
+  steps:
+    - says: A human soul would have to become another kind of thing to fit the body of an animal.
+      means: (forall ((s Soul)) (=> (and (human s) (fits-animal-body s)) (becomes-another-kind s)))
+    - says: A soul that becomes another kind of thing is no longer the same soul.
+      means: (forall ((s Soul)) (=> (becomes-another-kind s) (not (still-same-soul s))))
+    - says: A human soul that came to fit the body of an animal would no longer be the same soul.
+      means: (forall ((s Soul)) (=> (and (human s) (fits-animal-body s)) (not (still-same-soul s))))
+pleasure-nails-soul:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Soul 0) ; souls
+    (declare-sort Feeling 0) ; pleasures and pains
+    (declare-sort Thing 0) ; causes of feelings and other things
+    (declare-sort Ill 0) ; what can be brought on a soul
+    (declare-fun soul-of (Person) Soul) ; the person's soul
+    (declare-fun strong (Feeling) Bool) ; the pleasure or pain is strong
+    (declare-fun cause-of (Feeling) Thing) ; what causes the pleasure or pain
+    (declare-fun most-real (Thing) Bool) ; the thing is what is most real
+    (declare-fun belief-most-real (Thing) Ill) ; believing that the thing is most real
+    (declare-const false-belief Ill) ; believing something false about what is most real
+    (declare-const greatest-evil Ill) ; the greatest evil for the soul
+    (declare-fun brings (Feeling Soul Ill) Bool) ; the feeling brings this on the soul ("makes the soul believe", "brings on his soul")
+    (declare-fun philosopher (Person) Bool) ; the person is a philosopher
+    (declare-fun keeps-away (Person Feeling) Bool) ; the person keeps away from it as far as he can
+  steps:
+    - says: Every strong pleasure or pain makes the soul believe that what causes it is most real.
+      means: (forall ((f Feeling) (p Person)) (=> (strong f) (brings f (soul-of p) (belief-most-real (cause-of f)))))
+    - says: What causes strong pleasures and pains is not what is most real.
+      means: (forall ((f Feeling)) (=> (strong f) (not (most-real (cause-of f)))))
+    - says: Every strong pleasure or pain makes the soul believe something false about what is most real.
+      means: (forall ((f Feeling) (p Person)) (=> (strong f) (brings f (soul-of p) false-belief)))
+    - says: To believe something false about what is most real is the greatest evil for the soul.
+      means: (= false-belief greatest-evil)
+    - says: A philosopher keeps away as far as he can from whatever brings the greatest evil on his soul.
+      means: (forall ((p Person) (f Feeling)) (=> (and (philosopher p) (brings f (soul-of p) greatest-evil)) (keeps-away p f)))
+    - says: A philosopher keeps away as far as he can from every strong pleasure and pain.
+      means: (forall ((p Person) (f Feeling)) (=> (and (philosopher p) (strong f)) (keeps-away p f)))
+  truths:
+    - says: To believe that a thing is most real, when it is not, is to believe something false about what is most real.
+      means: (forall ((f Feeling) (s Soul) (x Thing)) (=> (and (brings f s (belief-most-real x)) (not (most-real x))) (brings f s false-belief)))
+pleasure-nails-soul > Some pleasures of the body belong to every human life:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-fun has-body (Person) Bool) ; the person has a body
+    (declare-fun must-feel-bodily-pleasures (Person) Bool) ; the person must feel some pleasures of the body, such as those of eating
+    (declare-fun philosopher (Person) Bool) ; the person is a philosopher
+  steps:
+    - says: Whoever has a body must feel some pleasures of the body, such as those of eating.
+      means: (forall ((p Person)) (=> (has-body p) (must-feel-bodily-pleasures p)))
+    - says: A philosopher has a body.
+      means: (forall ((p Person)) (=> (philosopher p) (has-body p)))
+    - says: A philosopher must feel some pleasures of the body, such as those of eating.
+      means: (forall ((p Person)) (=> (philosopher p) (must-feel-bodily-pleasures p)))
+pleasure-nails-soul > Because habit has shaped what people believe:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-fun too-accustomed (Person) Bool) ; the person is too accustomed to the pleasures of the body
+    (declare-fun only-bodily-real (Person) Bool) ; the person takes only bodily things for real
+    (declare-fun convinced (Person) Bool) ; the person is convinced by arguments about a soul without a body
+  steps:
+    - says: Whoever is too accustomed to the pleasures of the body takes only bodily things for real.
+      means: (forall ((p Person)) (=> (too-accustomed p) (only-bodily-real p)))
+    - says: Whoever takes only bodily things for real is not convinced by arguments about a soul without a body.
+      means: (forall ((p Person)) (=> (only-bodily-real p) (not (convinced p))))
+    - says: Whoever is too accustomed to the pleasures of the body is not convinced by arguments about a soul without a body.
+      means: (forall ((p Person)) (=> (too-accustomed p) (not (convinced p))))
+simmias-lyre:
+  declare: |
+    (declare-sort Thing 0) ; things
+    (declare-const soul Thing) ; the soul
+    (declare-const body-mixture Thing) ; the hot and cold, wet and dry in the body
+    (declare-fun attunement-of (Thing Thing) Bool) ; the first thing is the attunement of the second
+    (declare-fun perishes-when-disordered (Thing Thing) Bool) ; the first thing perishes as soon as the second is badly out of order
+  steps:
+    - says: The soul is the attunement of the hot and cold, wet and dry in the body.
+      means: (attunement-of soul body-mixture)
+    - says: Every attunement perishes as soon as the thing of which it is the attunement is badly out of order.
+      means: (forall ((a Thing) (x Thing)) (=> (attunement-of a x) (perishes-when-disordered a x)))
+    - says: The soul perishes as soon as the hot and cold, wet and dry in the body are badly out of order.
+      means: (perishes-when-disordered soul body-mixture)
+simmias-lyre > The third proof would make the attunement of a lyre immortal:
+  declare: |
+    (declare-sort Thing 0) ; things
+    (declare-const lyre Thing) ; a lyre
+    (declare-const attunement Thing) ; the attunement of a lyre
+    (declare-fun unseen (Thing) Bool) ; the thing is unseen
+    (declare-fun bodiless (Thing) Bool) ; the thing is bodiless
+    (declare-fun divine (Thing) Bool) ; the thing is divine
+    (declare-fun bodily (Thing) Bool) ; the thing is bodily
+    (declare-fun has-parts (Thing) Bool) ; the thing has parts
+    (declare-fun belongs-to (Thing Thing) Bool) ; the first thing belongs to the second ("the attunement of a lyre")
+    (declare-fun outlasts (Thing Thing) Bool) ; the first thing outlasts the second
+  steps:
+    - says: The attunement of a lyre is unseen, bodiless and divine, and the lyre is bodily and has parts.
+      means: (and (belongs-to attunement lyre) (unseen attunement) (bodiless attunement) (divine attunement) (bodily lyre) (has-parts lyre))
+    - says: The attunement of a lyre does not outlast the lyre.
+      means: (not (outlasts attunement lyre))
+    - says: Something unseen, bodiless and divine does not always outlast the bodily thing to which it belongs.
+      means: (exists ((x Thing) (y Thing)) (and (unseen x) (bodiless x) (divine x) (bodily y) (belongs-to x y) (not (outlasts x y))))
+cebes-cloak:
+  declare: |
+    (declare-sort Happening 0) ; what may happen to someone
+    (declare-const end-before-last Happening) ; ending before the last of what one wears out is worn out ("die before his last cloak", "perish before its last body")
+    (declare-const soul-as-weaver Bool) ; the soul is to the bodies that it wears out as a weaver is to his cloaks
+    (declare-fun may-happen-to-weaver (Happening) Bool) ; it may happen to a weaver who has worn out many cloaks
+    (declare-fun may-happen-to-soul (Happening) Bool) ; it may happen to a soul that has worn out many bodies
+  steps:
+    - says: A weaver who has worn out many cloaks may die before his last cloak is worn out.
+      means: (may-happen-to-weaver end-before-last)
+    - says: The soul is to the bodies that it wears out as a weaver is to the cloaks that he wears out.
+      means: soul-as-weaver
+    - says: If the soul is to its bodies as a weaver to his cloaks, what may happen to a weaver may happen to the soul.
+      means: (=> soul-as-weaver (forall ((h Happening)) (=> (may-happen-to-weaver h) (may-happen-to-soul h))))
+    - says: A soul that has worn out many bodies may perish before its last body.
+      means: (may-happen-to-soul end-before-last)
+cebes-demand:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const now Int) ; the present time ("so far")
+    (declare-fun has-shown-immortal (Person Int) Bool) ; by the time the person has shown that the soul is wholly immortal and imperishable
+    (declare-fun confident (Person Int) Bool) ; the person is confident about death at the time
+    (declare-fun foolish (Person Int) Bool) ; the person is foolish at the time
+  steps:
+    - says: Nobody has shown so far that the soul is wholly immortal and imperishable.
+      means: (forall ((p Person)) (not (has-shown-immortal p now)))
+    - says: As long as nobody has shown that the soul is wholly immortal and imperishable, whoever is confident about death is foolish.
+      means: (forall ((t Int)) (=> (forall ((p Person)) (not (has-shown-immortal p t))) (forall ((q Person)) (=> (confident q t) (foolish q t)))))
+    - says: Whoever is confident about death is foolish so far.
+      means: (forall ((q Person)) (=> (confident q now) (foolish q now)))
+no-hatred-of-arguments:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Act 0) ; things a person may do
+    (declare-const blaming-arguments-instead Act) ; blaming arguments instead of one's own lack of skill
+    (declare-fun does (Person Act) Bool) ; the person does the thing
+    (declare-fun comes-to-hate-all-arguments (Person) Bool) ; the person comes to hate all arguments
+    (declare-fun hates-all-arguments (Person) Bool) ; the person hates all arguments
+    (declare-fun loses-truth (Person) Bool) ; the person loses the truth about what there is
+    (declare-fun should-not (Person Act) Bool) ; the person should not do the thing
+  steps:
+    - says: Whoever blames arguments instead of his own lack of skill comes to hate all arguments.
+      means: (forall ((p Person)) (=> (does p blaming-arguments-instead) (comes-to-hate-all-arguments p)))
+    - says: Whoever hates all arguments loses the truth about what there is.
+      means: (forall ((p Person)) (=> (hates-all-arguments p) (loses-truth p)))
+    - says: Whoever blames arguments instead of his own lack of skill loses the truth about what there is.
+      means: (forall ((p Person)) (=> (does p blaming-arguments-instead) (loses-truth p)))
+    - says: If whoever does a thing loses the truth about what there is, nobody should do the thing.
+      means: (forall ((a Act)) (=> (forall ((p Person)) (=> (does p a) (loses-truth p))) (forall ((q Person)) (should-not q a))))
+    - says: Nobody should blame arguments instead of his own lack of skill.
+      means: (forall ((p Person)) (should-not p blaming-arguments-instead))
+  truths:
+    - says: Whoever comes to hate all arguments hates all arguments.
+      means: (forall ((p Person)) (=> (comes-to-hate-all-arguments p) (hates-all-arguments p)))
+no-hatred-of-arguments > From the wish to be rid of a pain:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-fun often-wrong (Person) Bool) ; the person has often been wrong
+    (declare-fun wants-rid-of-pain (Person) Bool) ; the person wants to be rid of the pain
+    (declare-fun blames-arguments (Person) Bool) ; the person blames the arguments
+    (declare-fun comes-to-hate-arguments (Person) Bool) ; the person comes to hate the arguments
+  steps:
+    - says: Whoever has often been wrong, and wants to be rid of the pain, blames the arguments.
+      means: (forall ((p Person)) (=> (and (often-wrong p) (wants-rid-of-pain p)) (blames-arguments p)))
+    - says: Whoever blames the arguments comes to hate them.
+      means: (forall ((p Person)) (=> (blames-arguments p) (comes-to-hate-arguments p)))
+    - says: Whoever has often been wrong, and wants to be rid of the pain, comes to hate the arguments.
+      means: (forall ((p Person)) (=> (and (often-wrong p) (wants-rid-of-pain p)) (comes-to-hate-arguments p)))
+no-hatred-of-arguments > From blind trust, against which stories can help:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Thing 0) ; things that may be believed, such as stories
+    (declare-sort Case 0) ; ways things can go
+    (declare-fun story (Thing) Bool) ; the thing is a story
+    (declare-fun untrue (Thing Case) Bool) ; the thing turns out untrue in the case
+    (declare-fun makes-hate-arguments (Thing Person Case) Bool) ; the thing makes the person hate arguments in the case
+    (declare-fun betrays-trust (Thing Person Case) Bool) ; the thing betrays the person's trust in the case
+  steps:
+    - says: What makes people hate arguments when it turns out untrue has betrayed their trust.
+      means: (forall ((x Thing) (p Person) (c Case)) (=> (and (untrue x c) (makes-hate-arguments x p c)) (betrays-trust x p c)))
+    - says: A story can turn out untrue without betraying anybody’s trust.
+      means: (exists ((s Thing) (c Case)) (and (story s) (untrue s c) (forall ((p Person)) (not (betrays-trust s p c)))))
+    - says: A story can turn out untrue without making people hate arguments.
+      means: (exists ((s Thing) (c Case)) (and (story s) (untrue s c) (forall ((p Person)) (not (makes-hate-arguments s p c)))))
+no-hatred-of-arguments > Yes, since he loses nothing if he is wrong:
+  declare: |
+    (declare-const soul-lives-on Bool) ; the soul lives on after death
+    (declare-const does-well-to-believe Bool) ; Socrates does well to believe that the soul lives on after death
+    (declare-const makes-mistake Bool) ; Socrates makes a mistake
+    (declare-const mistake-harmless Bool) ; the mistake of Socrates does no harm
+  steps:
+    - says: If the soul lives on after death, Socrates does well to believe that it does.
+      means: (=> soul-lives-on does-well-to-believe)
+    - says: If the soul does not live on after death, the mistake of Socrates does no harm.
+      means: (=> (not soul-lives-on) (and makes-mistake mistake-harmless))
+    - says: Socrates either does well to believe that the soul lives on, or makes a mistake that does no harm.
+      means: (or does-well-to-believe (and makes-mistake mistake-harmless))
+attunement-against-recollection:
+  declare: |
+    (declare-sort Thing 0) ; human beings, souls, bodies, attunements
+    (declare-sort Time 0) ; times
+    (declare-fun human (Thing) Bool) ; the thing is a human being
+    (declare-fun body (Thing) Bool) ; the thing is a body
+    (declare-fun soul-of (Thing) Thing) ; the soul of the human being
+    (declare-fun body-of (Thing) Thing) ; the body of the human being
+    (declare-fun before-birth (Thing) Time) ; the time before the birth of the human being
+    (declare-fun exists-without (Thing Thing Time) Bool) ; the first thing exists without the second at the time
+    (declare-fun had-understanding (Thing Time) Bool) ; the thing had understanding at the time
+    (declare-fun attunement-of (Thing Thing) Bool) ; the first thing is the attunement of the second
+  steps:
+    - says: The soul of every human being existed without a body before birth and had understanding.
+      means: (forall ((h Thing)) (=> (human h) (and (forall ((b Thing)) (=> (body b) (exists-without (soul-of h) b (before-birth h)))) (had-understanding (soul-of h) (before-birth h)))))
+    - says: No attunement exists without the thing of which it is the attunement.
+      means: (forall ((x Thing) (y Thing) (t Time)) (=> (attunement-of x y) (not (exists-without x y t))))
+    - says: The soul is not the attunement of the body.
+      means: (forall ((h Thing)) (=> (human h) (not (attunement-of (soul-of h) (body-of h)))))
+  truths:
+    - says: The body of a human being is a body.
+      means: (forall ((h Thing)) (=> (human h) (body (body-of h))))
+attunement-no-vice:
+  declare: |
+    (declare-sort Soul 0) ; souls
+    (declare-fun more-a-soul (Soul Soul) Bool) ; the first soul is more a soul than the second
+    (declare-fun better (Soul Soul) Bool) ; the first soul is better than the second
+    (declare-const soul-is-attunement Bool) ; the soul is the attunement of the body
+  steps:
+    - says: No soul is more or less a soul than another.
+      means: (forall ((a Soul) (b Soul)) (not (more-a-soul a b)))
+    - says: If the soul were the attunement of the body, no soul would be better than another without being more a soul.
+      means: (=> soul-is-attunement (forall ((a Soul) (b Soul)) (=> (better a b) (more-a-soul a b))))
+    - says: Some souls are better than others.
+      means: (exists ((a Soul) (b Soul)) (better a b))
+    - says: The soul is not the attunement of the body.
+      means: (not soul-is-attunement)
+attunement-no-vice > What holds for souls could hold for attunements:
+  declare: |
+    (declare-sort Soul 0) ; souls
+    (declare-sort Attunement 0) ; attunements
+    (declare-fun can-be-good-without-more-soul (Soul) Bool) ; the soul can be good without being more a soul
+    (declare-fun can-be-better-without-more-attunement (Attunement) Bool) ; the attunement can be better without being more an attunement
+  steps:
+    - says: A soul can be good without being more a soul.
+      means: (exists ((s Soul)) (can-be-good-without-more-soul s))
+    - says: If a soul can be good without being more a soul, an attunement can be better without being more an attunement.
+      means: (=> (exists ((s Soul)) (can-be-good-without-more-soul s)) (exists ((a Attunement)) (can-be-better-without-more-attunement a)))
+    - says: An attunement can be better without being more an attunement.
+      means: (exists ((a Attunement)) (can-be-better-without-more-attunement a))
+soul-opposes-body:
+  declare: |
+    (declare-sort Thing 0) ; souls, bodies, attunements and what they are attunements of
+    (declare-sort Time 0) ; times
+    (declare-const soul Thing) ; the soul
+    (declare-const body Thing) ; the body
+    (declare-fun attunement-of (Thing Thing) Bool) ; the first thing is the attunement of the second
+    (declare-fun opposes (Thing Thing Time) Bool) ; the first thing opposes the second at the time
+    (declare-fun often-opposes (Thing Thing) Bool) ; the first thing often opposes the second
+  steps:
+    - says: An attunement never opposes the things of which it is the attunement.
+      means: (forall ((a Thing) (x Thing)) (=> (attunement-of a x) (forall ((t Time)) (not (opposes a x t)))))
+    - says: The soul often opposes the body.
+      means: (often-opposes soul body)
+    - says: The soul is not the attunement of the body.
+      means: (not (attunement-of soul body))
+  truths:
+    - says: What often opposes a thing opposes it at some time.
+      means: (forall ((x Thing) (y Thing)) (=> (often-opposes x y) (exists ((t Time)) (opposes x y t))))
+soul-opposes-body > Thirst and anger may belong to the soul itself:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Urge 0) ; thirst, hunger, anger and the like
+    (declare-sort Part 0) ; parts
+    (declare-const thirst Urge) ; thirst
+    (declare-const hunger Urge) ; hunger
+    (declare-const anger Urge) ; anger
+    (declare-fun part-of-soul (Part) Bool) ; the part is a part of the soul
+    (declare-fun lower (Part) Bool) ; the part is a lower part
+    (declare-fun belongs-to (Urge Part) Bool) ; the urge belongs to the part
+    (declare-const republic-says-so Bool) ; the Republic of Plato says that thirst, hunger and anger belong to lower parts of the soul
+    (declare-fun resists (Person Urge) Bool) ; the person resists the urge
+    (declare-fun shows-only-parts-oppose (Person Urge) Bool) ; by resisting the urge the person shows only that one part of the soul opposes another
+  steps:
+    - says: Thirst, hunger and anger belong to lower parts of the soul, as Plato’s Republic says.
+      means: (and (exists ((q Part)) (and (part-of-soul q) (lower q) (belongs-to thirst q))) (exists ((q Part)) (and (part-of-soul q) (lower q) (belongs-to hunger q))) (exists ((q Part)) (and (part-of-soul q) (lower q) (belongs-to anger q))) republic-says-so)
+    - says: Whoever resists what belongs to a part of the soul shows only that one part of the soul opposes another.
+      means: (forall ((p Person) (u Urge) (q Part)) (=> (and (resists p u) (part-of-soul q) (belongs-to u q)) (shows-only-parts-oppose p u)))
+    - says: Whoever resists thirst, hunger or anger shows only that one part of the soul opposes another.
+      means: (forall ((p Person) (u Urge)) (=> (and (or (= u thirst) (= u hunger) (= u anger)) (resists p u)) (shows-only-parts-oppose p u)))
+soul-no-attunement:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Matter 0) ; things that can be feared
+    (declare-sort Reason 0) ; reasons for fearing
+    (declare-const simmias Person) ; Simmias
+    (declare-const perishes-first Matter) ; that the soul perishes before the body
+    (declare-const attunement-reason Reason) ; the reason that the soul is the attunement of the body
+    (declare-const soul-is-attunement Bool) ; the soul is the attunement of the body
+    (declare-fun has-reason (Person Reason Matter) Bool) ; the person has the reason to fear the matter
+    (declare-fun true-reason (Reason) Bool) ; the reason is true and not false
+    (declare-fun good-reason (Reason) Bool) ; the reason is a good one
+  steps:
+    - says: The soul is not the attunement of the body.
+      means: (not soul-is-attunement)
+    - says: "Simmias has only one reason to fear that the soul perishes before the body: that the soul is the attunement of the body."
+      means: (and (has-reason simmias attunement-reason perishes-first) (forall ((r Reason)) (=> (has-reason simmias r perishes-first) (= r attunement-reason))) (= (true-reason attunement-reason) soul-is-attunement))
+    - says: Whoever has only one reason to fear something, and that reason is false, has no good reason left to fear it.
+      means: (forall ((p Person) (m Matter) (r Reason)) (=> (and (has-reason p r m) (forall ((s Reason)) (=> (has-reason p s m) (= s r))) (not (true-reason r))) (not (exists ((s Reason)) (and (has-reason p s m) (good-reason s))))))
+    - says: Simmias has no good reason left to fear that the soul perishes before the body.
+      means: (not (exists ((s Reason)) (and (has-reason simmias s perishes-first) (good-reason s))))
+natural-causes-fail:
+  declare: |
+    (declare-sort Thing 0) ; processes and facts
+    (declare-const adding Thing) ; adding
+    (declare-const dividing Thing) ; dividing
+    (declare-const there-being-two Thing) ; there being two things
+    (declare-fun explains-equally-well (Thing Thing Thing) Bool) ; the first explains the third just as well as the second does
+    (declare-fun opposite (Thing Thing) Bool) ; the first is an opposite of the second
+    (declare-fun real-cause (Thing Thing) Bool) ; the first is the real cause of the second
+  steps:
+    - says: Adding explains why there are two things just as well as dividing does.
+      means: (explains-equally-well adding dividing there-being-two)
+    - says: Adding and dividing are opposites.
+      means: (and (opposite adding dividing) (opposite dividing adding))
+    - says: The real cause of a thing never has an opposite that explains the same thing equally well.
+      means: (forall ((c Thing) (e Thing) (o Thing)) (=> (real-cause c e) (not (and (opposite o c) (explains-equally-well o c e)))))
+    - says: Neither adding nor dividing is the real cause of there being two things.
+      means: (and (not (real-cause adding there-being-two)) (not (real-cause dividing there-being-two)))
+  truths:
+    - says: If one thing explains something just as well as another does, the other explains it just as well as the one does.
+      means: (forall ((a Thing) (b Thing) (e Thing)) (=> (explains-equally-well a b e) (explains-equally-well b a e)))
+mind-orders-for-best:
+  declare: |
+    (declare-sort Thing 0) ; things
+    (declare-sort Person 0) ; people
+    (declare-fun mind-orders (Thing) Bool) ; mind orders the thing
+    (declare-fun mind-orders-for-best (Thing) Bool) ; mind orders the thing for the best
+    (declare-fun ordered-for-best (Thing) Bool) ; the thing is ordered for the best
+    (declare-fun wants-to-know-cause (Person Thing) Bool) ; the person wants to know the cause of the thing
+    (declare-fun must-find-how-best (Person Thing) Bool) ; the person must find out how the thing is best
+  steps:
+    - says: Mind orders everything.
+      means: (forall ((x Thing)) (mind-orders x))
+    - says: Whatever mind orders, mind orders for the best.
+      means: (forall ((x Thing)) (=> (mind-orders x) (mind-orders-for-best x)))
+    - says: Everything is ordered for the best.
+      means: (forall ((x Thing)) (ordered-for-best x))
+    - says: If everything is ordered for the best, whoever wants to know the cause of a thing must find out how the thing is best.
+      means: (=> (forall ((x Thing)) (ordered-for-best x)) (forall ((p Person) (x Thing)) (=> (wants-to-know-cause p x) (must-find-how-best p x))))
+    - says: Whoever wants to know the cause of a thing must find out how the thing is best.
+      means: (forall ((p Person) (x Thing)) (=> (wants-to-know-cause p x) (must-find-how-best p x)))
+  truths:
+    - says: What mind orders for the best is ordered for the best.
+      means: (forall ((x Thing)) (=> (mind-orders-for-best x) (ordered-for-best x)))
+bones-not-cause:
+  declare: |
+    (declare-sort Thing 0) ; things that may be a cause
+    (declare-const bones-and-sinews Thing) ; the bones and sinews of Socrates
+    (declare-const judgement Thing) ; his judgement that it is better and more just to stay ("he judges it better and more just to stay")
+    (declare-fun same-had-he-fled (Thing) Bool) ; the thing would have been the same if Socrates had fled to another city
+    (declare-fun cause-of-staying (Thing) Bool) ; the thing is the cause of his staying in prison ("he stays because of it")
+    (declare-const socrates-stays Bool) ; Socrates stays in prison
+    (declare-const socrates-judges-staying-better Bool) ; Socrates judges it better and more just to stay
+  steps:
+    - says: If Socrates had fled to another city, his bones and sinews would have been the same.
+      means: (same-had-he-fled bones-and-sinews)
+    - says: What would have been the same if Socrates had fled to another city is not the cause of his staying in prison.
+      means: (forall ((x Thing)) (=> (same-had-he-fled x) (not (cause-of-staying x))))
+    - says: The bones and sinews of Socrates are not the cause of his staying in prison.
+      means: (not (cause-of-staying bones-and-sinews))
+    - says: Socrates stays in prison because he judges it better and more just to stay.
+      means: (and socrates-stays socrates-judges-staying-better (cause-of-staying judgement))
+    - says: Socrates stays in prison because of his judgement, and not because of his bones and sinews.
+      means: (and socrates-stays (cause-of-staying judgement) (not (cause-of-staying bones-and-sinews)))
+look-in-what-is-said:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const socrates Person) ; Socrates
+    (declare-const anaxagoras Person) ; Anaxagoras
+    (declare-fun investigator-of-nature (Person) Bool) ; the person is an investigator of nature
+    (declare-fun teaches-causes (Person Person) Bool) ; the first is a teacher of causes to the second ("has a teacher")
+    (declare-fun uses-senses (Person) Bool) ; the person uses the senses in the search for causes ("uses the senses")
+    (declare-fun may-blind-soul (Person) Bool) ; the person may blind his soul
+    (declare-fun had-better-look-in-said (Person) Bool) ; the person had better look for causes in what is said
+  steps:
+    - says: Socrates has no teacher of causes, neither among the investigators of nature nor in Anaxagoras.
+      means: (and (forall ((t Person)) (not (teaches-causes t socrates))) (forall ((t Person)) (=> (investigator-of-nature t) (not (teaches-causes t socrates)))) (not (teaches-causes anaxagoras socrates)))
+    - says: Whoever uses the senses in the search for causes may blind his soul.
+      means: (forall ((p Person)) (=> (uses-senses p) (may-blind-soul p)))
+    - says: Whoever has no teacher, and may blind his soul if he uses the senses, had better look for causes in what is said.
+      means: (forall ((p Person)) (=> (and (not (exists ((t Person)) (teaches-causes t p))) (=> (uses-senses p) (may-blind-soul p))) (had-better-look-in-said p)))
+    - says: Socrates had better look for causes in what is said.
+      means: (had-better-look-in-said socrates)
+look-in-what-is-said > Yes, as the words mean elsewhere in Greek:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Expression 0) ; expressions
+    (declare-sort Meaning 0) ; what an expression may mean
+    (declare-const socrates Person) ; Socrates
+    (declare-const second-voyage Expression) ; the expression "second voyage"
+    (declare-const when-best-fails Meaning) ; what one does when the best way fails
+    (declare-const rowing-without-wind-is-such Bool) ; rowing without wind is an example of what one does when the best way fails
+    (declare-fun other-greek-writer (Person) Bool) ; the person is one of the other Greek writers
+    (declare-fun uses (Person Expression) Bool) ; the person uses the expression
+    (declare-fun means-by (Person Expression Meaning) Bool) ; the person means this by the expression
+    (declare-fun probably-means-by (Person Expression Meaning) Bool) ; the person probably means this by the expression
+  steps:
+    - says: Other Greek writers mean by “second voyage” what one does when the best way fails, such as rowing without wind.
+      means: (and (exists ((w Person)) (other-greek-writer w)) (forall ((w Person)) (=> (other-greek-writer w) (means-by w second-voyage when-best-fails))) rowing-without-wind-is-such)
+    - says: Socrates uses the expression “second voyage”.
+      means: (uses socrates second-voyage)
+    - says: Whoever uses an expression that other Greek writers use probably means by it what they mean.
+      means: (forall ((p Person) (e Expression) (m Meaning)) (=> (and (uses p e) (exists ((w Person)) (and (other-greek-writer w) (uses w e))) (forall ((w Person)) (=> (and (other-greek-writer w) (uses w e)) (means-by w e m)))) (probably-means-by p e m)))
+    - says: Socrates probably means by “second voyage” what one does when the best way fails.
+      means: (probably-means-by socrates second-voyage when-best-fails)
+  truths:
+    - says: Whoever means something by an expression uses the expression.
+      means: (forall ((p Person) (e Expression) (m Meaning)) (=> (means-by p e m) (uses p e)))
+look-in-what-is-said > No, he gives up a power stronger than the good:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Thing 0) ; powers and other things looked for
+    (declare-const socrates Person) ; Socrates
+    (declare-fun could-not-find (Person Thing) Bool) ; the person could not find the thing
+    (declare-fun power-stronger-than-good (Thing) Bool) ; the thing is a power that holds the world together more strongly than the good
+    (declare-fun thereby-gave-up-good (Person) Bool) ; the person has thereby given up the good
+  steps:
+    - says: What Socrates could not find is a power that holds the world together more strongly than the good.
+      means: (exists ((x Thing)) (and (could-not-find socrates x) (power-stronger-than-good x)))
+    - says: Whoever could not find a power that holds the world together more strongly than the good has not thereby given up the good.
+      means: (forall ((p Person)) (=> (exists ((x Thing)) (and (power-stronger-than-good x) (could-not-find p x))) (not (thereby-gave-up-good p))))
+    - says: Socrates has not thereby given up the good.
+      means: (not (thereby-gave-up-good socrates))
+beautiful-by-beauty:
+  declare: |
+    (declare-sort Thing 0) ; things that might make beautiful things beautiful
+    (declare-const share-in-beauty Thing) ; a share in beauty itself
+    (declare-fun makes-beautiful (Thing) Bool) ; the thing makes beautiful things beautiful
+    (declare-fun same-in-all (Thing) Bool) ; the thing is the same in all beautiful things
+    (declare-fun colour (Thing) Bool) ; the thing is a colour
+    (declare-fun shape (Thing) Bool) ; the thing is a shape
+    (declare-fun visible (Thing) Bool) ; the thing can be seen
+  steps:
+    - says: What makes beautiful things beautiful is the same in all of them.
+      means: (forall ((x Thing)) (=> (makes-beautiful x) (same-in-all x)))
+    - says: No colour, no shape and nothing else that can be seen is the same in all beautiful things.
+      means: (forall ((x Thing)) (=> (or (colour x) (shape x) (visible x)) (not (same-in-all x))))
+    - says: What makes beautiful things beautiful is nothing that can be seen.
+      means: (forall ((x Thing)) (=> (makes-beautiful x) (not (visible x))))
+    - says: Either something that can be seen makes beautiful things beautiful, or a share in beauty itself does.
+      means: (or (exists ((x Thing)) (and (visible x) (makes-beautiful x))) (makes-beautiful share-in-beauty))
+    - says: A share in beauty itself makes beautiful things beautiful.
+      means: (makes-beautiful share-in-beauty)
+beautiful-by-beauty > A form does not explain why something happens now:
+  declare: |
+    (declare-sort Cause 0) ; causes
+    (declare-sort Thing 0) ; things
+    (declare-const beauty Cause) ; beauty itself
+    (declare-fun cause-of-becoming (Cause Thing) Bool) ; it is the cause of the becoming beautiful of the thing
+    (declare-fun explains-when (Cause Thing) Bool) ; it explains why the thing becomes beautiful at one time and not at another
+  steps:
+    - says: The cause of a thing’s becoming beautiful explains why it becomes beautiful at one time and not at another.
+      means: (forall ((c Cause) (x Thing)) (=> (cause-of-becoming c x) (explains-when c x)))
+    - says: Beauty itself does not explain why a thing becomes beautiful at one time and not at another.
+      means: (forall ((x Thing)) (not (explains-when beauty x)))
+    - says: Beauty itself is not the cause of a thing’s becoming beautiful.
+      means: (forall ((x Thing)) (not (cause-of-becoming beauty x)))
+beautiful-by-beauty > As a norm that things have to meet:
+  declare: |
+    (declare-sort Item 0) ; things that can lay something down
+    (declare-sort Quality 0) ; ways that a thing can be
+    (declare-const beauty Item) ; beauty itself
+    (declare-const beautiful Quality) ; being beautiful
+    (declare-fun lays-down (Item Quality) Bool) ; the item lays down what a thing must be like to be so
+    (declare-fun norm (Item) Bool) ; the item is a norm
+  steps:
+    - says: Beauty itself lays down what a thing must be like to be beautiful.
+      means: (lays-down beauty beautiful)
+    - says: Whatever lays down what a thing must be like to be so is a norm.
+      means: (forall ((x Item) (q Quality)) (=> (lays-down x q) (norm x)))
+    - says: Beauty itself is a norm.
+      means: (norm beauty)
+opposite-not-its-opposite:
+  declare: |
+    (declare-sort Quality 0) ; qualities in a thing
+    (declare-const greatness Quality) ; the greatness in a person
+    (declare-const smallness Quality) ; smallness
+    (declare-fun opposite-of (Quality Quality) Bool) ; the first is the opposite of the second
+    (declare-fun becomes (Quality Quality) Bool) ; the first ever becomes the second
+    (declare-fun gives-way-or-perishes (Quality Quality) Bool) ; the first gives way or perishes when the second comes
+  steps:
+    - says: "The greatness in a person never becomes smallness: it gives way or perishes when smallness comes."
+      means: (and (not (becomes greatness smallness)) (gives-way-or-perishes greatness smallness))
+    - says: What holds of greatness and smallness holds of all opposites.
+      means: (=> (and (not (becomes greatness smallness)) (gives-way-or-perishes greatness smallness)) (forall ((a Quality) (b Quality)) (=> (opposite-of a b) (and (not (becomes a b)) (gives-way-or-perishes a b)))))
+    - says: "No opposite in a thing ever becomes its own opposite: it gives way or perishes when its opposite comes."
+      means: (forall ((a Quality) (b Quality)) (=> (opposite-of a b) (and (not (becomes a b)) (gives-way-or-perishes a b))))
+opposite-not-its-opposite > Before, opposites came from their opposites:
+  declare: |
+    (declare-sort Claim 0) ; things that can be said
+    (declare-const greater-from-smaller Claim) ; that the greater comes from the smaller
+    (declare-const opposite-from-opposite Claim) ; that an opposite comes from its opposite
+    (declare-fun said-in-first-proof (Claim) Bool) ; Socrates said it in the first proof
+    (declare-fun so (Claim) Bool) ; what is claimed is so
+  steps:
+    - says: Socrates said in the first proof that the greater comes from the smaller.
+      means: (said-in-first-proof greater-from-smaller)
+    - says: If the greater comes from the smaller, an opposite comes from its opposite.
+      means: (=> (so greater-from-smaller) (so opposite-from-opposite))
+    - says: By what Socrates said in the first proof, an opposite comes from its opposite.
+      means: (=> (forall ((c Claim)) (=> (said-in-first-proof c) (so c))) (so opposite-from-opposite))
+opposite-not-its-opposite > A thing changes, and its qualities do not:
+  declare: |
+    (declare-sort Demonstration 0) ; proofs
+    (declare-sort Claim 0) ; things that are said
+    (declare-const first-proof Demonstration) ; the first proof
+    (declare-const last-proof Demonstration) ; the last proof
+    (declare-const things-change Claim) ; that things change from one quality to the opposite
+    (declare-const no-quality-becomes-opposite Claim) ; that no quality becomes its opposite
+    (declare-fun says-that (Demonstration Claim) Bool) ; the proof says the claim
+    (declare-fun can-be-true-together (Claim Claim) Bool) ; the two claims can be true together
+  steps:
+    - says: The first proof says that things change from one quality to the opposite, and the last proof says that no quality becomes its opposite.
+      means: (and (says-that first-proof things-change) (says-that last-proof no-quality-becomes-opposite))
+    - says: "Both can be true together: things change from one quality to the opposite, and no quality becomes its opposite."
+      means: (can-be-true-together things-change no-quality-becomes-opposite)
+    - says: The first proof and the last proof say two things that can be true together.
+      means: (exists ((c Claim) (d Claim)) (and (distinct c d) (says-that first-proof c) (says-that last-proof d) (can-be-true-together c d)))
+  truths:
+    - says: That things change from one quality to the opposite and that no quality becomes its opposite are two claims.
+      means: (distinct things-change no-quality-becomes-opposite)
+bearers-exclude-too:
+  declare: |
+    (declare-sort Thing 0) ; things that bring qualities
+    (declare-sort Quality 0) ; qualities
+    (declare-const fire Thing) ; fire
+    (declare-const snow Thing) ; snow
+    (declare-const three Thing) ; the number three
+    (declare-const heat Quality) ; heat
+    (declare-const cold Quality) ; cold
+    (declare-const odd Quality) ; the odd
+    (declare-const even Quality) ; the even
+    (declare-fun opposite (Quality Quality) Bool) ; the two qualities are opposites, the first opposite to the second
+    (declare-fun always-brings (Thing Quality) Bool) ; the thing always brings the quality
+    (declare-fun never-takes-on (Thing Quality) Bool) ; the thing never takes on the quality
+  steps:
+    - says: Fire always brings heat, snow always brings cold, and the number three always brings the odd.
+      means: (and (always-brings fire heat) (always-brings snow cold) (always-brings three odd))
+    - says: Fire never takes on cold, snow never takes on heat, and the number three never takes on the even.
+      means: (and (never-takes-on fire cold) (never-takes-on snow heat) (never-takes-on three even))
+    - says: If fire, snow and three always bring one opposite and never take on the other, whatever always brings one never takes on the other.
+      means: (=> (and (exists ((x Quality) (y Quality)) (and (opposite x y) (always-brings fire x) (never-takes-on fire y))) (exists ((x Quality) (y Quality)) (and (opposite x y) (always-brings snow x) (never-takes-on snow y))) (exists ((x Quality) (y Quality)) (and (opposite x y) (always-brings three x) (never-takes-on three y)))) (forall ((z Thing) (x Quality) (y Quality)) (=> (and (opposite x y) (always-brings z x)) (never-takes-on z y))))
+    - says: Whatever always brings one of two opposites never takes on the other.
+      means: (forall ((z Thing) (x Quality) (y Quality)) (=> (and (opposite x y) (always-brings z x)) (never-takes-on z y)))
+  truths:
+    - says: Heat and cold are opposites.
+      means: (and (opposite heat cold) (opposite cold heat))
+    - says: The odd and the even are opposites.
+      means: (and (opposite odd even) (opposite even odd))
+bearers-exclude-too > The example of the number one is wrong:
+  declare: |
+    (declare-sort Item 0) ; numbers and other things
+    (declare-const one Item) ; the number one
+    (declare-const says-one-makes-odd Bool) ; Socrates says that the number one makes numbers odd
+    (declare-fun socrates-takes-odd (Item) Bool) ; Socrates takes the item to be odd
+    (declare-fun greeks-not-number (Item) Bool) ; for the Greeks the item is not a number
+    (declare-fun greeks-not-odd (Item) Bool) ; for the Greeks the item is not odd
+  steps:
+    - says: Socrates says that the number one makes numbers odd, and so takes the number one to be odd.
+      means: (and says-one-makes-odd (socrates-takes-odd one))
+    - says: For the Greeks the number one is not a number at all, and what is not a number is not odd.
+      means: (and (greeks-not-number one) (forall ((x Item)) (=> (greeks-not-number x) (greeks-not-odd x))))
+    - says: Socrates takes to be odd what for the Greeks is not odd.
+      means: (exists ((x Item)) (and (socrates-takes-odd x) (greeks-not-odd x)))
+soul-deathless:
+  declare: |
+    (declare-sort Bearer 0) ; things that may bring an opposite
+    (declare-sort Opposite 0) ; opposites
+    (declare-const soul Bearer) ; the soul
+    (declare-const life Opposite) ; life
+    (declare-const death Opposite) ; death
+    (declare-fun opposites (Opposite Opposite) Bool) ; the two are opposites of one pair
+    (declare-fun always-brings (Bearer Opposite) Bool) ; the thing always brings the opposite
+    (declare-fun takes-on (Bearer Opposite) Bool) ; the thing at some time takes on the opposite
+    (declare-fun immortal (Bearer) Bool) ; the thing is immortal
+  steps:
+    - says: Whatever always brings one of two opposites never takes on the other.
+      means: (forall ((x Bearer) (a Opposite) (b Opposite)) (=> (and (opposites a b) (always-brings x a)) (not (takes-on x b))))
+    - says: The soul always brings life, and life and death are two opposites.
+      means: (and (always-brings soul life) (opposites life death) (opposites death life))
+    - says: The soul never takes on death.
+      means: (not (takes-on soul death))
+    - says: What never takes on death is immortal.
+      means: (forall ((x Bearer)) (=> (not (takes-on x death)) (immortal x)))
+    - says: The soul is immortal.
+      means: (immortal soul)
+soul-deathless > The soul has life only as a gift:
+  declare: |
+    (declare-sort Living 0) ; things that may have or bring life
+    (declare-sort Agent 0) ; those who can will something
+    (declare-sort Time 0) ; times
+    (declare-const soul Living) ; the soul
+    (declare-const god Agent) ; God
+    (declare-fun has-life (Living Time) Bool) ; the thing has life at the time
+    (declare-fun wills-life (Agent Living Time) Bool) ; at the time the agent wills that the thing lives
+    (declare-fun always-brings-life (Living) Bool) ; the thing always brings life
+  steps:
+    - says: The soul has life only as long as God wills that it lives.
+      means: (forall ((t Time)) (=> (has-life soul t) (wills-life god soul t)))
+    - says: What has life only as long as somebody wills it does not always bring life.
+      means: (forall ((x Living)) (=> (exists ((g Agent)) (forall ((t Time)) (=> (has-life x t) (wills-life g x t)))) (not (always-brings-life x))))
+    - says: The soul does not always bring life.
+      means: (not (always-brings-life soul))
+soul-imperishable:
+  declare: |
+    (declare-sort Item 0) ; things
+    (declare-const soul Item) ; the soul
+    (declare-fun immortal (Item) Bool) ; the thing is immortal
+    (declare-fun imperishable (Item) Bool) ; the thing is imperishable
+  steps:
+    - says: The soul is immortal.
+      means: (immortal soul)
+    - says: Whatever is immortal is imperishable.
+      means: (forall ((x Item)) (=> (immortal x) (imperishable x)))
+    - says: The soul is immortal and imperishable.
+      means: (and (immortal soul) (imperishable soul))
+soul-imperishable > Fire is always hot and can still be put out:
+  declare: |
+    (declare-const fire-takes-on-cold Bool) ; fire at some time takes on cold
+    (declare-const fire-can-be-put-out Bool) ; fire can be put out
+    (declare-const soul-may-shun-death-yet-perish Bool) ; the soul may never take on death and yet perish
+  steps:
+    - says: Fire never takes on cold, and yet fire can be put out.
+      means: (and (not fire-takes-on-cold) fire-can-be-put-out)
+    - says: If fire never takes on cold and can yet be put out, the soul may never take on death and yet perish.
+      means: (=> (and (not fire-takes-on-cold) fire-can-be-put-out) soul-may-shun-death-yet-perish)
+    - says: The soul may never take on death and yet perish.
+      means: soul-may-shun-death-yet-perish
+soul-imperishable > “Deathless” is used in two meanings:
+  declare: |
+    (declare-sort Demonstration 0) ; proofs
+    (declare-sort Thing 0) ; things
+    (declare-sort Meaning 0) ; meanings of "deathless"
+    (declare-const the-proof Demonstration) ; the proof
+    (declare-const soul Thing) ; the soul
+    (declare-const not-dead-while-alive Meaning) ; not dead as long as there is life in it
+    (declare-fun shows-deathless (Demonstration Thing Meaning) Bool) ; the proof shows the thing to be deathless in the meaning
+    (declare-fun shows-cannot-perish (Demonstration Thing) Bool) ; the proof shows that the thing cannot perish
+  steps:
+    - says: "The proof shows the soul to be “deathless” in one meaning only: not dead as long as there is life in it."
+      means: (and (shows-deathless the-proof soul not-dead-while-alive) (forall ((m Meaning)) (=> (shows-deathless the-proof soul m) (= m not-dead-while-alive))))
+    - says: A proof that shows a thing to be “deathless” in this meaning only does not show that the thing cannot perish.
+      means: (forall ((d Demonstration) (x Thing)) (=> (and (shows-deathless d x not-dead-while-alive) (forall ((m Meaning)) (=> (shows-deathless d x m) (= m not-dead-while-alive)))) (not (shows-cannot-perish d x))))
+    - says: The proof does not show that the soul cannot perish.
+      means: (not (shows-cannot-perish the-proof soul))
+soul-imperishable > What never loses its nature lasts for ever:
+  declare: |
+    (declare-sort Thing 0) ; things
+    (declare-sort Quality 0) ; qualities
+    (declare-const soul Thing) ; the soul
+    (declare-const life Quality) ; life
+    (declare-fun essential-quality (Thing) Quality) ; the essential quality of the thing
+    (declare-fun loses (Thing Quality) Bool) ; the thing at some time loses the quality
+    (declare-fun lasts-for-ever (Thing) Bool) ; the thing lasts for ever
+  steps:
+    - says: Whatever never loses its essential quality lasts for ever.
+      means: (forall ((x Thing)) (=> (not (loses x (essential-quality x))) (lasts-for-ever x)))
+    - says: The essential quality of the soul is life, and the soul never loses it.
+      means: (and (= (essential-quality soul) life) (not (loses soul life)))
+    - says: The soul lasts for ever.
+      means: (lasts-for-ever soul)
+soul-imperishable > No, because it speaks only of what gives life:
+  declare: |
+    (declare-sort Thing 0) ; what a proof may be about
+    (declare-sort Argument 0) ; proofs
+    (declare-const last-proof Argument) ; the last proof
+    (declare-const soul Thing) ; the soul
+    (declare-fun about (Argument Thing) Bool) ; the proof is about the thing
+    (declare-fun gives-life-to-body (Thing) Bool) ; the thing is what gives life to a body
+    (declare-fun need-not-be-person (Thing) Bool) ; the thing need not be the person
+    (declare-fun shows-person-immortal (Argument) Bool) ; the proof shows that the person is immortal
+  steps:
+    - says: The last proof is about the soul as what gives life to a body.
+      means: (and (about last-proof soul) (gives-life-to-body soul))
+    - says: What gives life to a body need not be the person.
+      means: (forall ((x Thing)) (=> (gives-life-to-body x) (need-not-be-person x)))
+    - says: A proof about something that need not be the person does not show that the person is immortal.
+      means: (forall ((a Argument) (x Thing)) (=> (and (about a x) (need-not-be-person x)) (not (shows-person-immortal a))))
+    - says: The last proof does not show that the person is immortal.
+      means: (not (shows-person-immortal last-proof))
+soul-imperishable > No, the assumptions still have to be examined:
+  declare: |
+    (declare-sort Demonstration 0) ; proofs
+    (declare-sort Claim 0) ; claims
+    (declare-const last-proof Demonstration) ; the last proof
+    (declare-const forms-exist Claim) ; the claim that the forms exist
+    (declare-fun assumption-of (Claim Demonstration) Bool) ; the claim is an assumption of the proof ("the proof rests on the assumption")
+    (declare-fun must-examine (Claim) Bool) ; the claim has to be examined carefully
+  steps:
+    - says: The last proof rests on the assumption that the forms exist.
+      means: (assumption-of forms-exist last-proof)
+    - says: The assumptions of a proof have to be examined carefully, even if they seem certain.
+      means: (forall ((c Claim) (p Demonstration)) (=> (assumption-of c p) (must-examine c)))
+    - says: The assumption that the forms exist has to be examined carefully.
+      means: (must-examine forms-exist)
+philosopher-cheerful:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Thing 0) ; things, souls among them
+    (declare-sort Good 0) ; what can be had or hoped for
+    (declare-const pure-knowledge Good) ; pure knowledge
+    (declare-fun soul-of (Person) Thing) ; the soul of the person
+    (declare-fun true-philosopher (Person) Bool) ; the person is a true philosopher
+    (declare-fun can-have-before-death (Thing Good) Bool) ; the soul can have it before death
+    (declare-fun may-hope-after-death (Thing Good) Bool) ; the soul may hope for it after death
+    (declare-fun exists-after-death (Thing) Bool) ; the thing still exists after death
+    (declare-fun immortal (Thing) Bool) ; the thing is immortal
+    (declare-fun imperishable (Thing) Bool) ; the thing is imperishable
+    (declare-fun good-reason-cheerful (Person) Bool) ; the person has good reason to face death cheerfully
+  steps:
+    - says: The soul of a true philosopher can have no pure knowledge before death, and may hope for it afterwards if the soul still exists.
+      means: (forall ((p Person)) (=> (true-philosopher p) (and (not (can-have-before-death (soul-of p) pure-knowledge)) (=> (exists-after-death (soul-of p)) (may-hope-after-death (soul-of p) pure-knowledge)))))
+    - says: The soul is immortal and imperishable.
+      means: (forall ((p Person)) (and (immortal (soul-of p)) (imperishable (soul-of p))))
+    - says: What is immortal and imperishable still exists after death.
+      means: (forall ((x Thing)) (=> (and (immortal x) (imperishable x)) (exists-after-death x)))
+    - says: A person whose soul may hope after death for what it cannot have before death has good reason to face death cheerfully.
+      means: (forall ((p Person) (g Good)) (=> (and (may-hope-after-death (soul-of p) g) (not (can-have-before-death (soul-of p) g))) (good-reason-cheerful p)))
+    - says: A true philosopher has good reason to face death cheerfully.
+      means: (forall ((p Person)) (=> (true-philosopher p) (good-reason-cheerful p)))
+philosopher-cheerful > The hope is no stronger than the proof:
+  declare: |
+    (declare-sort Group 0) ; groups of people
+    (declare-sort Claim 0) ; claims that are believed
+    (declare-const friends Group) ; the friends
+    (declare-const soul-is-imperishable Claim) ; that the soul is imperishable
+    (declare-fun only-accept (Group Claim) Bool) ; the people only accept the claim
+    (declare-fun proved (Claim) Bool) ; somebody has proved the claim
+    (declare-fun matter-of-faith (Claim) Bool) ; the belief in the claim is a matter of faith
+  steps:
+    - says: The friends only accept that the soul is imperishable, and nobody has proved it.
+      means: (and (only-accept friends soul-is-imperishable) (not (proved soul-is-imperishable)))
+    - says: What people only accept, and nobody has proved, is a matter of faith.
+      means: (forall ((g Group) (c Claim)) (=> (and (only-accept g c) (not (proved c))) (matter-of-faith c)))
+    - says: The belief that the soul is imperishable is a matter of faith.
+      means: (matter-of-faith soul-is-imperishable)
+care-for-soul:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Thing 0) ; things
+    (declare-const soul Thing) ; the soul
+    (declare-fun immortal (Thing) Bool) ; the thing is immortal
+    (declare-fun imperishable (Thing) Bool) ; the thing is imperishable
+    (declare-fun freed-by-dying (Person) Bool) ; the person is freed from the evil in their soul by dying
+    (declare-fun must-become-good-and-wise-to-be-freed (Person) Bool) ; the person must become good and wise to be freed from the evil in their soul
+  steps:
+    - says: The soul is immortal and imperishable.
+      means: (and (immortal soul) (imperishable soul))
+    - says: If the soul is immortal and imperishable, nobody is freed from the evil in his soul by dying.
+      means: (=> (and (immortal soul) (imperishable soul)) (forall ((p Person)) (not (freed-by-dying p))))
+    - says: Nobody is freed from the evil in his soul by dying.
+      means: (forall ((p Person)) (not (freed-by-dying p)))
+    - says: Whoever is not freed from the evil in his soul by dying must become good and wise to be freed from it.
+      means: (forall ((p Person)) (=> (not (freed-by-dying p)) (must-become-good-and-wise-to-be-freed p)))
+    - says: Everybody must become good and wise to be freed from the evil in his soul.
+      means: (forall ((p Person)) (must-become-good-and-wise-to-be-freed p))
+earth-needs-no-support:
+  declare: |
+    (declare-sort Thing 0) ; things
+    (declare-const earth Thing) ; the earth
+    (declare-const heaven Thing) ; the heaven
+    (declare-fun in-middle-of (Thing Thing) Bool) ; the first is in the middle of the second
+    (declare-fun alike-on-all-sides (Thing) Bool) ; the thing is alike on all sides
+    (declare-fun no-reason-to-move-one-way (Thing) Bool) ; the thing has no reason to move in one direction rather than another
+    (declare-fun stays-without-support (Thing) Bool) ; the thing stays where it is without a support
+  steps:
+    - says: The earth is in the middle of the heaven, and the heaven is alike on all sides.
+      means: (and (in-middle-of earth heaven) (alike-on-all-sides heaven))
+    - says: What is in the middle of something that is alike on all sides has no reason to move in one direction rather than another.
+      means: (forall ((x Thing) (y Thing)) (=> (and (in-middle-of x y) (alike-on-all-sides y)) (no-reason-to-move-one-way x)))
+    - says: What has no reason to move in one direction rather than another stays where it is without a support.
+      means: (forall ((x Thing)) (=> (no-reason-to-move-one-way x) (stays-without-support x)))
+    - says: The earth stays where it is without a support.
+      means: (stays-without-support earth)
+earth-needs-no-support > A hair pulled from all sides:
+  declare: |
+    (declare-sort Thing 0) ; things that may break
+    (declare-const reasoning-is-right Bool) ; the reasoning about the earth is right
+    (declare-fun hair (Thing) Bool) ; the thing is a hair
+    (declare-fun pulled-equally (Thing) Bool) ; the thing is pulled equally hard from all sides
+    (declare-fun breaks (Thing) Bool) ; the thing breaks at some time
+  steps:
+    - says: If the reasoning about the earth were right, a hair that is pulled equally hard from all sides would never break.
+      means: (=> reasoning-is-right (forall ((h Thing)) (=> (and (hair h) (pulled-equally h)) (not (breaks h)))))
+    - says: Some hairs that are pulled equally hard from all sides break.
+      means: (exists ((h Thing)) (and (hair h) (pulled-equally h) (breaks h)))
+    - says: The reasoning about the earth is not right.
+      means: (not reasoning-is-right)
+we-live-in-hollows:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Element 0) ; water, air
+    (declare-const water Element) ; water
+    (declare-const air Element) ; air
+    (declare-fun lives-under (Person Element) Bool) ; the person lives under it
+    (declare-fun lives-in-hollow (Person) Bool) ; the person lives in a hollow of the earth
+    (declare-fun takes-for-sky (Person Element) Bool) ; the person takes it for sky
+  steps:
+    - says: Life under water makes people take water for sky.
+      means: (forall ((p Person)) (=> (lives-under p water) (takes-for-sky p water)))
+    - says: People live under air, in hollows of the earth.
+      means: (forall ((p Person)) (and (lives-under p air) (lives-in-hollow p)))
+    - says: If life under water makes people take water for sky, life under air makes people take air for sky.
+      means: (=> (forall ((p Person)) (=> (lives-under p water) (takes-for-sky p water))) (forall ((p Person)) (=> (lives-under p air) (takes-for-sky p air))))
+    - says: People take air for sky.
+      means: (forall ((p Person)) (takes-for-sky p air))
+noble-risk:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const soul-shown-immortal Bool) ; the soul has been shown to be immortal
+    (declare-fun sensible (Person) Bool) ; the person is sensible
+    (declare-fun may-risk-believing-story (Person) Bool) ; the person may risk believing that something like the story is true
+  steps:
+    - says: The soul has been shown to be immortal.
+      means: soul-shown-immortal
+    - says: If the soul has been shown to be immortal, a sensible person may risk believing that something like the story is true.
+      means: (=> soul-shown-immortal (forall ((p Person)) (=> (sensible p) (may-risk-believing-story p))))
+    - says: A sensible person may risk believing that something like the story is true.
+      means: (forall ((p Person)) (=> (sensible p) (may-risk-believing-story p)))
+noble-risk > Because the belief makes life better whatever comes:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Thing 0) ; what a risk may be taken for
+    (declare-const belief-in-immortality Thing) ; the belief in immortality
+    (declare-fun gives-order-to-life (Thing) Bool) ; the thing gives order to a life
+    (declare-fun gives-courage-before-death (Thing) Bool) ; the thing gives courage before death
+    (declare-fun whatever-comes-after (Thing) Bool) ; the thing does so whatever comes afterwards
+    (declare-fun takes-risk-for (Person Thing) Bool) ; the person takes a risk for the thing
+    (declare-fun acts-nobly (Person) Bool) ; the person acts nobly
+  steps:
+    - says: The belief in immortality gives order to a life and courage before death, whatever comes afterwards.
+      means: (and (gives-order-to-life belief-in-immortality) (gives-courage-before-death belief-in-immortality) (whatever-comes-after belief-in-immortality))
+    - says: Whoever takes a risk for what gives order to a life and courage before death acts nobly.
+      means: (forall ((p Person) (x Thing)) (=> (and (takes-risk-for p x) (gives-order-to-life x) (gives-courage-before-death x)) (acts-nobly p)))
+    - says: Whoever takes a risk for the belief in immortality acts nobly.
+      means: (forall ((p Person)) (=> (takes-risk-for p belief-in-immortality) (acts-nobly p)))
+noble-risk > Because it is hardly a risk at all:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const socrates Person) ; Socrates
+    (declare-fun chooses-on-knowable-grounds (Person) Bool) ; the person chooses on grounds that they can know ("the choices rest on grounds that he can know")
+    (declare-fun takes-blind-risk (Person) Bool) ; the person takes a blind risk
+  steps:
+    - says: The choices of Socrates rest on grounds that he can know.
+      means: (chooses-on-knowable-grounds socrates)
+    - says: Whoever chooses on grounds that he can know takes no blind risk.
+      means: (forall ((p Person)) (=> (chooses-on-knowable-grounds p) (not (takes-blind-risk p))))
+    - says: Socrates takes no blind risk.
+      means: (not (takes-blind-risk socrates))
+body-not-socrates:
+  declare: |
+    (declare-sort Thing 0) ; people and bodies
+    (declare-const socrates Thing) ; Socrates
+    (declare-const crito Thing) ; Crito
+    (declare-const talker Thing) ; the one who is talking and arguing with his friends
+    (declare-const dead-body Thing) ; the dead body
+    (declare-fun will-bury (Thing Thing) Bool) ; the first will bury the second
+  steps:
+    - says: Socrates is the one who is talking and arguing with his friends.
+      means: (= socrates talker)
+    - says: The dead body will not be the one who is talking and arguing with his friends.
+      means: (not (= dead-body talker))
+    - says: The dead body will not be Socrates.
+      means: (not (= dead-body socrates))
+    - says: Crito will bury nothing but the dead body.
+      means: (forall ((x Thing)) (=> (will-bury crito x) (= x dead-body)))
+    - says: Crito will not bury Socrates.
+      means: (not (will-bury crito socrates))
+no-gain-in-delay:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const socrates Person) ; Socrates
+    (declare-fun believes-no-gain-by-delay (Person) Bool) ; the person believes that he would gain nothing by putting off death
+    (declare-fun puts-off-death (Person) Bool) ; the person puts off death
+    (declare-fun makes-himself-ridiculous (Person) Bool) ; the person makes himself ridiculous
+  steps:
+    - says: Socrates believes that he would gain nothing by putting off death.
+      means: (believes-no-gain-by-delay socrates)
+    - says: Whoever believes that he would gain nothing by putting off death and still puts it off makes himself ridiculous.
+      means: (forall ((p Person)) (=> (and (believes-no-gain-by-delay p) (puts-off-death p)) (makes-himself-ridiculous p)))
+    - says: If Socrates put off death, he would make himself ridiculous.
+      means: (=> (puts-off-death socrates) (makes-himself-ridiculous socrates))
+proofs-together > The proofs are steps of one proof:
+  declare: |
+    (declare-sort Demonstration 0) ; single proofs
+    (declare-sort Series 0) ; groups of proofs
+    (declare-const the-proofs Series) ; the proofs
+    (declare-fun member (Demonstration Series) Bool) ; the proof belongs to the group
+    (declare-fun after-first (Demonstration) Bool) ; the proof comes after the first, so that there is one before it
+    (declare-fun completes-previous (Demonstration) Bool) ; the proof completes the one before it
+    (declare-fun carries-previous-further (Demonstration) Bool) ; the proof carries the one before it further
+    (declare-fun steps-of-one-proof (Series) Bool) ; the proofs of the group are steps of one proof
+  steps:
+    - says: Every proof after the first completes the one before it and carries it further.
+      means: (forall ((d Demonstration)) (=> (and (member d the-proofs) (after-first d)) (and (completes-previous d) (carries-previous-further d))))
+    - says: Proofs of which each completes the one before it and carries it further are steps of one proof.
+      means: (forall ((g Series)) (=> (forall ((d Demonstration)) (=> (and (member d g) (after-first d)) (and (completes-previous d) (carries-previous-further d)))) (steps-of-one-proof g)))
+    - says: The proofs are steps of one proof.
+      means: (steps-of-one-proof the-proofs)
+proofs-together > Each answers a different fear:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Idea 0) ; ideas of the soul
+    (declare-const cebes Person) ; Cebes
+    (declare-const simmias Person) ; Simmias
+    (declare-const keeps-body-alive Idea) ; the soul as what keeps a body alive
+    (declare-const what-thinks Idea) ; the soul as what thinks
+    (declare-fun idea-of-soul (Person) Idea) ; what the person thinks of the soul as
+    (declare-fun answers (Person Person) Bool) ; the first answers the second
+    (declare-fun must-give-different-proofs (Person Person Person) Bool) ; the first has to give the other two different proofs
+  steps:
+    - says: Cebes thinks of the soul as what keeps a body alive, and Simmias as what thinks.
+      means: (and (= (idea-of-soul cebes) keeps-body-alive) (= (idea-of-soul simmias) what-thinks))
+    - says: Whoever answers people with different ideas of the soul has to give them different proofs.
+      means: (forall ((a Person) (x Person) (y Person)) (=> (and (answers a x) (answers a y) (distinct (idea-of-soul x) (idea-of-soul y))) (must-give-different-proofs a x y)))
+    - says: Whoever answers Cebes and Simmias has to give them different proofs.
+      means: (forall ((a Person)) (=> (and (answers a cebes) (answers a simmias)) (must-give-different-proofs a cebes simmias)))
+  truths:
+    - says: The idea of what keeps a body alive and the idea of what thinks are different ideas.
+      means: (distinct keeps-body-alive what-thinks)
+proofs-together > The proofs are meant to make a hope reasonable:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Matter 0) ; matters one may be certain about
+    (declare-const socrates Person) ; Socrates
+    (declare-const simmias Person) ; Simmias
+    (declare-const what-comes-after-death Matter) ; what comes after death
+    (declare-fun thinks-nobody-can-be-certain (Person Matter) Bool) ; the person thinks that nobody can be certain in this life about the matter ("agrees that")
+    (declare-fun offers-proofs-to-make-certain (Person Matter) Bool) ; the person offers proofs to make people certain about the matter
+  steps:
+    - says: Socrates and Simmias agree that nobody can be certain in this life about what comes after death.
+      means: (and (thinks-nobody-can-be-certain socrates what-comes-after-death) (thinks-nobody-can-be-certain simmias what-comes-after-death))
+    - says: Whoever thinks that nobody can be certain in this life about a matter offers no proofs to make people certain about it.
+      means: (forall ((p Person) (m Matter)) (=> (thinks-nobody-can-be-certain p m) (not (offers-proofs-to-make-certain p m))))
+    - says: Socrates offers no proofs to make people certain about what comes after death.
+      means: (not (offers-proofs-to-make-certain socrates what-comes-after-death))
+who-survives > Only soul in general is shown to be immortal:
+  declare: |
+    (declare-sort Claim 0) ; things that may be so
+    (declare-const endlessness-of-soul-as-such Claim) ; the endlessness of soul as such
+    (declare-const single-soul-never-ends Claim) ; that the soul of a single person never ends
+    (declare-fun proofs-show (Claim) Bool) ; the proofs show the claim
+    (declare-fun follows-from (Claim Claim) Bool) ; the first claim follows from the second
+  steps:
+    - says: The proofs show only what follows from the endlessness of soul as such.
+      means: (forall ((c Claim)) (=> (proofs-show c) (follows-from c endlessness-of-soul-as-such)))
+    - says: From the endlessness of soul as such, it does not follow that the soul of a single person never ends.
+      means: (not (follows-from single-soul-never-ends endlessness-of-soul-as-such))
+    - says: The proofs do not show that the soul of a single person never ends.
+      means: (not (proofs-show single-soul-never-ends))
+who-survives > The story of the dead needs persons:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Topic 0) ; things spoken of
+    (declare-sort Condition 0) ; conditions
+    (declare-const socrates Person) ; Socrates
+    (declare-const reward-and-punishment Topic) ; reward and punishment after death
+    (declare-const dead-same-and-remember Condition) ; that the dead are the same persons and remember their lives
+    (declare-fun makes-sense-only-if (Topic Condition) Bool) ; the thing makes sense only if the condition holds
+    (declare-fun speaks-of (Person Topic) Bool) ; the person speaks of the thing
+    (declare-fun means-that (Person Condition) Bool) ; the person means that the condition holds
+  steps:
+    - says: Reward and punishment after death make sense only if the dead are the same persons and remember their lives.
+      means: (makes-sense-only-if reward-and-punishment dead-same-and-remember)
+    - says: Socrates speaks of reward and punishment after death.
+      means: (speaks-of socrates reward-and-punishment)
+    - says: Whoever speaks of what makes sense only on a condition means that the condition holds.
+      means: (forall ((p Person) (t Topic) (c Condition)) (=> (and (speaks-of p t) (makes-sense-only-if t c)) (means-that p c)))
+    - says: Socrates means that the dead are the same persons and remember their lives.
+      means: (means-that socrates dead-same-and-remember)
+who-survives > Only a philosopher could live on as the same person:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-fun philosopher (Person) Bool) ; the person is a philosopher
+    (declare-fun born-again-unknowing (Person) Bool) ; the person is born again and again without knowing it
+    (declare-fun lives-on-as-same (Person) Bool) ; the person lives on as the same person
+  steps:
+    - says: Whoever is born again and again without knowing it does not live on as the same person.
+      means: (forall ((p Person)) (=> (born-again-unknowing p) (not (lives-on-as-same p))))
+    - says: Everybody but the philosopher is born again and again without knowing it.
+      means: (forall ((p Person)) (=> (not (philosopher p)) (born-again-unknowing p)))
+    - says: Everybody but the philosopher does not live on as the same person.
+      means: (forall ((p Person)) (=> (not (philosopher p)) (not (lives-on-as-same p))))
+"socrates-or-plato > Socrates: Plato would not have invented his last words":
+  declare: |
+    (declare-const friends-alive-to-read Bool) ; several friends who had been in the prison were alive to read the dialogue
+    (declare-const false-report-found-out Bool) ; a false report would have been found out
+    (declare-const false-report-resented Bool) ; a false report would have been resented
+    (declare-const probably-no-false-report Bool) ; Plato probably did not write a false report of the last conversation
+  steps:
+    - says: Several friends who had been in the prison were alive to read the dialogue.
+      means: friends-alive-to-read
+    - says: If friends who had been in the prison were alive to read the dialogue, a false report would have been found out and resented.
+      means: (=> friends-alive-to-read (and false-report-found-out false-report-resented))
+    - says: If a false report would have been found out and resented, Plato probably did not write one.
+      means: (=> (and false-report-found-out false-report-resented) probably-no-false-report)
+    - says: Plato probably did not write a false report of the last conversation.
+      means: probably-no-false-report
+"socrates-or-plato > Plato: he tells the death as a poet would":
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Death 0) ; deaths
+    (declare-const plato Person) ; Plato
+    (declare-const death-of-socrates Death) ; the death of Socrates
+    (declare-fun dying-person (Death) Person) ; the person dying that death
+    (declare-fun by-this-poison (Death) Bool) ; the death is a death by this poison
+    (declare-fun violent (Death) Bool) ; the death is violent
+    (declare-fun dizzy (Person) Bool) ; the person is dizzy
+    (declare-fun confused (Person) Bool) ; the person is confused
+    (declare-fun unable-to-breathe (Person) Bool) ; the person is unable to breathe
+    (declare-fun makes-calm-in-story (Person Death) Bool) ; the person makes the death calm in the story of it
+    (declare-fun shapes-as-poet (Person Death) Bool) ; the person shapes the story of the death as a poet does
+  steps:
+    - says: "Death by this poison is violent: the dying person is dizzy, confused and unable to breathe."
+      means: (forall ((d Death)) (=> (by-this-poison d) (and (violent d) (dizzy (dying-person d)) (confused (dying-person d)) (unable-to-breathe (dying-person d)))))
+    - says: The death of Socrates is a death by this poison, and Plato makes it calm in the story of it.
+      means: (and (by-this-poison death-of-socrates) (makes-calm-in-story plato death-of-socrates))
+    - says: Whoever makes a violent death calm in the story of it shapes the story as a poet does.
+      means: (forall ((p Person) (d Death)) (=> (and (violent d) (makes-calm-in-story p d)) (shapes-as-poet p d)))
+    - says: Plato shapes the story of the death as a poet does.
+      means: (shapes-as-poet plato death-of-socrates)
+apology-or-phaedo > Yes, Socrates is now certain of what he left open:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Work 0) ; works
+    (declare-sort Matter 0) ; matters
+    (declare-const socrates Person) ; Socrates
+    (declare-const apology Work) ; the Apology
+    (declare-const phaedo Work) ; the Phaedo
+    (declare-const after-death Matter) ; whether there is anything after death ("about death")
+    (declare-fun leaves-open (Person Work Matter) Bool) ; in the work the person leaves the matter open
+    (declare-fun sure-of (Person Work Matter) Bool) ; in the work the person is sure that it is so
+    (declare-fun says-same (Person Work Work Matter) Bool) ; the person says the same about the matter in both works
+  steps:
+    - says: In the Apology Socrates leaves open whether there is anything after death.
+      means: (leaves-open socrates apology after-death)
+    - says: In the Phaedo Socrates is sure that there is something after death.
+      means: (sure-of socrates phaedo after-death)
+    - says: Whoever leaves open in one work what he is sure of in another does not say the same in both works.
+      means: (forall ((p Person) (v Work) (w Work) (m Matter)) (=> (and (leaves-open p v m) (sure-of p w m)) (not (says-same p v w m))))
+    - says: Socrates does not say the same about death in both works.
+      means: (not (says-same socrates apology phaedo after-death))
+apology-or-phaedo > No, he only speaks to other people:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Matter 0) ; matters spoken about
+    (declare-const socrates Person) ; Socrates
+    (declare-const death Matter) ; death
+    (declare-fun speaks-differently-court-friends (Person Matter) Bool) ; the person speaks differently about the matter to a court and to friends
+    (declare-fun need-not-have-changed-mind (Person Matter) Bool) ; the person need not have changed his mind about the matter ("between the two works")
+  steps:
+    - says: About death Socrates speaks differently to a court, in the Apology, and to friends, in the Phaedo.
+      means: (speaks-differently-court-friends socrates death)
+    - says: Whoever speaks differently to a court and to friends need not have changed his mind.
+      means: (forall ((p Person) (m Matter)) (=> (speaks-differently-court-friends p m) (need-not-have-changed-mind p m)))
+    - says: Socrates need not have changed his mind between the two works.
+      means: (need-not-have-changed-mind socrates death)
+cock-for-asclepius > Death cures the soul of life in a body:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Cure 0) ; cures
+    (declare-const socrates Person) ; Socrates
+    (declare-const cure-from-life-in-body Cure) ; the cure from life in a body
+    (declare-fun receives-by-dying (Person Cure) Bool) ; the person receives the cure by dying
+    (declare-fun owes-cock-for (Person Cure) Bool) ; the person owes the cock for the cure
+  steps:
+    - says: Socrates owes the cock for a cure that he receives by dying.
+      means: (exists ((c Cure)) (and (receives-by-dying socrates c) (owes-cock-for socrates c)))
+    - says: The only cure that Socrates receives by dying is the cure from life in a body.
+      means: (and (receives-by-dying socrates cure-from-life-in-body) (forall ((c Cure)) (=> (receives-by-dying socrates c) (= c cure-from-life-in-body))))
+    - says: Socrates owes the cock for the cure from life in a body.
+      means: (owes-cock-for socrates cure-from-life-in-body)
+cock-for-asclepius > The friends are cured of the fear of death and the hatred of arguments:
+  declare: |
+    (declare-sort Person 0) ; people and groups of people
+    (declare-sort Evil 0) ; evils
+    (declare-const socrates Person) ; Socrates
+    (declare-const friends Person) ; the friends of Socrates
+    (declare-const fear-of-death Evil) ; the fear of death
+    (declare-const hatred-of-arguments Evil) ; the hatred of arguments
+    (declare-fun evil-of-soul (Evil) Bool) ; it is an evil of the soul
+    (declare-fun fights-on-last-day (Person Evil) Bool) ; the person fights the evil on the last day
+    (declare-fun freed-of (Person Evil) Bool) ; the person has been freed of the evil
+    (declare-const freedom-is-for-time-being Bool) ; Socrates and his friends are freed only for the time being
+    (declare-fun reason-to-thank-healer (Person) Bool) ; the person has reason to thank the god of healing
+  steps:
+    - says: "On the last day Socrates fights two evils of the soul: the fear of death and the hatred of arguments."
+      means: (and (distinct fear-of-death hatred-of-arguments) (evil-of-soul fear-of-death) (evil-of-soul hatred-of-arguments) (fights-on-last-day socrates fear-of-death) (fights-on-last-day socrates hatred-of-arguments))
+    - says: At the end of the day Socrates and his friends have been freed of both evils for the time being.
+      means: (and (freed-of socrates fear-of-death) (freed-of socrates hatred-of-arguments) (freed-of friends fear-of-death) (freed-of friends hatred-of-arguments) freedom-is-for-time-being)
+    - says: Whoever has been freed of an evil of the soul has reason to thank the god of healing.
+      means: (forall ((p Person) (e Evil)) (=> (and (evil-of-soul e) (freed-of p e)) (reason-to-thank-healer p)))
+    - says: Socrates and his friends have reason to thank the god of healing.
+      means: (and (reason-to-thank-healer socrates) (reason-to-thank-healer friends))

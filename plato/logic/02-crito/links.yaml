@@ -1,0 +1,18 @@
+# Premises worded differently from the conclusion of the argument they rest on,
+# each with the reason.
+
+- premise: "What protects a man’s friends and sons and defeats his enemies, provided it wrongs nobody, is what a good man would do."
+  conclusion: "For Crito, what protects a man’s friends and sons and defeats his enemies, provided it wrongs nobody, is what a good man would do."
+  because: "Crito himself speaks in the first argument and states his view as true; the second argument reports his view."
+- premise: "Escaping would wrong nobody."
+  conclusion: "For Crito, escaping would wrong nobody."
+  because: "Crito himself speaks in the first argument and states his view as true; the second argument reports his view."
+- premise: "Nobody knows whether death is an evil."
+  conclusion: "Nobody knows whether death is an evil, and whoever fears death thinks that he knows what he does not know."
+  because: "The Crito needs only the first half of what Socrates concludes in the Apology."
+- premise: "In the Apology Socrates says that he would not obey a court order to give up philosophy."
+  conclusion: "Socrates ought not to give up philosophy in order to escape death, even on the order of a court."
+  because: "The argument on the Crito reports what Socrates says in the Apology, and the argument of the Apology is what he says."
+- premise: "In the Crito the laws say that a citizen must obey every order of the city that he fails to change by persuading."
+  conclusion: "The laws let a citizen try to persuade the city that a verdict is unjust, and command obedience to the verdict if he fails."
+  because: "The laws state the rule for every order of the city; the argument on the rule draws from it what holds for a verdict."

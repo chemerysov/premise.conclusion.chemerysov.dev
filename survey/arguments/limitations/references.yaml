@@ -1,0 +1,671 @@
+# The references behind the arguments, by work; the parts are explained in
+# ../../../plato/arguments/02-crito/references.yaml. The numbers of sections stand where a work has no pages.
+
+brun2023:
+  many-translations:
+    at: "pp. 343–344, 349"
+    says: >-
+      One sentence can be put into the language of logic in several ways, and the results need not agree on whether an argument is
+      valid. Every valid argument also has translations that are not valid.
+  most-detailed:
+    at: "p. 358"
+    says: >-
+      If every sentence had one most detailed translation, there would be a sense in speaking of the one logical form of a sentence. To
+      defend such a claim, somebody would need a general line between putting a sentence into logic and analysing its meaning.
+  sceptical:
+    at: "pp. 358–359"
+    says: >-
+      A general line between putting a sentence into logic and analysing its meaning may conflict with another rule that Brun needs, and
+      should be accepted only if somebody shows that no conflict arises. Until then it is better to doubt that each sentence has a single most detailed
+      translation into first-order logic and at bottom one logical form there.
+
+chukhray2015:
+  right-to-ask:
+    at: "p. 146"
+    says: >-
+      Thinkers of today are fully entitled to put modern questions, in modern terms, to thinkers of the past. What matters is
+      to be aware of the method and of how far the answers can be trusted as history.
+  say-which:
+    at: "pp. 146, 154"
+    says: >-
+      Every historian of philosophy combines two tasks, restating old ideas in modern terms and showing them as they were, and
+      should always make clear which of the two is being done. Restating with great freedom is harmless as long as the scholar knows how far it goes, and past a limit the old author
+      becomes a fiction.
+  metz:
+    at: "p. 154"
+    says: >-
+      Chukhray holds against Metz that quite different problems are treated as one modern question, and that the reader is not warned. In effect a restatement in
+      modern terms is carried out as if it were history.
+
+cullen2018:
+  common-errors:
+    at: "Methods, “Problem sets”"
+    says: >-
+      Frequent mistakes in the maps of the students were to take a premise for a support and the other way round, to join or separate premises
+      wrongly, to add premises that were not needed, and to overlook important assumptions.
+  gain:
+    at: "Results, “LSAT logical reasoning posttest”"
+    says: >-
+      In a test of logical reasoning used for admission to American law schools, students of the seminar gained 2.6 questions on
+      average and the other students 0.48. The difference between the gains was 0.71 of a standard deviation.
+  groups:
+    at: "Methods, “Participants”"
+    says: >-
+      The students could not be assigned to the groups at random. The comparison group was sought mainly among students who had wanted to join the seminar and found no place. The results of the first test did not differ reliably between the two groups.
+  practice:
+    at: "Methods, “Problem sets”"
+    says: >-
+      The course was planned for at least ten hours of practice a week. The students drew the maps themselves and received detailed
+      comments on them.
+  not-separated:
+    at: "Discussion"
+    says: >-
+      The comparison group had no intensive training in the analysis of arguments without maps. The study can therefore not say how
+      much of the improvement comes from the maps in particular.
+  earlier-studies:
+    at: "Discussion"
+    says: >-
+      Earlier studies that reported similar effects often had no comparison group, and mostly used a test whose results differ from
+      those of the test used here.
+
+davies2019:
+  missing-premises:
+    at: "pp. 161–162"
+    says: >-
+      Reasoning is often full of missing premises. An argument with all premises stated is very rare, because speakers and writers rely on
+      background beliefs that they take to be shared. The example is an argument about the painting Blue Poles.
+  two-rules:
+    at: "pp. 162–163"
+    says: >-
+      In simple passages the missing premise can often be stated easily. For more complex reasoning, two rules help to find it. A term in the conclusion must occur in the premises, and any remaining term must
+      occur in more than one premise. The rules show which terms are wanted.
+  needs-practice:
+    at: "pp. 165–166"
+    says: >-
+      The colours and shading of the software make it easier to show hidden claims, but they do not help students to decide how to find a further premise in a passage of text. For that, clear instruction and much practice are necessary.
+  make-explicit:
+    at: "p. 164"
+    says: >-
+      The procedure for drawing a map includes a step in which the missing premises are made explicit by the two rules.
+  possible-reading:
+    at: "pp. 150–152"
+    says: >-
+      A slogan for a lender of money looks like a mere conditional sentence. Read charitably it is probably an argument, with several unstated parts.
+      The map that the authors draw is called a possible interpretation, and no software can interpret such a passage by itself.
+  editing:
+    at: "pp. 141, 155–158"
+    says: >-
+      Before a text is mapped, filler words and repetition are dropped, questions and other sentences that claim nothing are left out or turned into claims, and claims that make the same point are merged.
+  effect:
+    at: "p. 131"
+    says: >-
+      A meta-analysis found that courses with intensive mapping of arguments raise scores in critical thinking by about 0.8 of a standard
+      deviation, more than twice the typical effect of standard courses in critical thinking.
+  shared-map:
+    at: "p. 136"
+    says: >-
+      In a classroom, maps can remove the personal side from a debate. The students no longer argue with one another in competition,
+      but build together the best argument for or against a conclusion. The authors say that maps can help to bring the change about.
+
+ferreira2024:
+  own-premises:
+    at: "section 2.1, near the end"
+    says: >-
+      Following Brandom, to understand what others say in such a way that their statements can serve as premises of one’s own reasoning, one has to say what
+      follows from the statements, given what one holds true oneself. Such restatement is therefore an essential part of the history of philosophy.
+  say-what:
+    at: "section 2"
+    says: >-
+      A very important side of the quarrel is that interpreters often do not say what they aim at. Whoever states openly that an old position is being
+      compared with a modern one can hardly be accused of putting foreign words into the mouth of the old author.
+  skinner:
+    at: "section 1.1"
+    says: >-
+      Skinner’s formula is quoted. An account of what somebody meant or did fails, according to the formula, if the person could never have
+      been brought to accept the account as correct. Ferreira names the formula as the source of the demand that an interpretation be
+      acceptable to the author.
+  anachronism:
+    at: "section 2"
+    says: >-
+      Whoever wants to prove that Aquinas and modern philosophers speak of different subjects has to give reasons, and by giving them
+      makes the very comparison that the charge of anachronism wants to forbid.
+
+groarke2026:
+  write-them-out:
+    at: "section 3.1"
+    says: >-
+      To recognise the implicit premises of an argument prepares its evaluation. Like the stated premises they have to be judged, and if they are rejected the argument gives no convincing evidence.
+  depends-on:
+    at: "section 3.1"
+    says: >-
+      The assumptions behind an argument have to be recognised, since the argument depends on them. If they are not true, the stated
+      premises do not establish the conclusion.
+  other-readings:
+    at: "section 3.1, at the end"
+    says: >-
+      All arguments rely on many assumptions, and what is unstated can often be interpreted in different ways. A principle often used, the principle of charity, prefers the interpretation that makes the argument as credible as possible, in many situations the weakest premise that connects
+      premises and conclusion.
+  discarding:
+    at: "section 3"
+    says: >-
+      To put an argument into a standard form, digressions and repetition are discarded, rhetorical questions and similar devices are
+      restated, unclear claims are clarified, and unstated parts are recognised.
+  other-aims:
+    at: "section 3.3"
+    says: >-
+      To establish that something is true is not the only aim of arguments in real life. An argument may be meant to promote reflection or raise
+      questions, and may result in a suspension of judgement, an emotion or a kind of behaviour.
+  supplemented:
+    at: "section 3.3"
+    says: >-
+      A standard form can be supplemented with the context of the argument: the audience to which it is addressed, the aims of the
+      arguer, and the state of the debate in which it is given.
+  adding-up:
+    at: "section 4.1"
+    says: >-
+      Some arguments support a conclusion by collecting reasons that do not decide the matter one by one. In a case of murder a witness, the bullet and a threatening e-mail can together make guilt likely.
+  no-more-certain:
+    at: "section 4.3"
+    says: >-
+      The belief that valid deductive arguments have certain conclusions is a misconception. Validity ensures only that the conclusion is as likely
+      and as certain as the premises, and in real life premises are rarely certain.
+  doubt-moves:
+    at: "section 4.3"
+    says: >-
+      If the assumption that a sample is representative is added as a premise, a generalisation becomes deductively valid. The
+      uncertainty is not eliminated; it is now attached to the added premise and has to be considered there.
+  in-favour:
+    at: "section 4.3, at the end"
+    says: >-
+      In favour of the deductive reading it has been argued that for many arguments it is a useful way to make the key assumptions explicit and to spare us distinctions between kinds of
+      validity that cause trouble in real arguments. Johnson and Godden object that the theory is artificial and leaves too little room for the ways in which people
+      infer something in everyday arguments.
+  key-diagram:
+    at: "section 3.2"
+    says: >-
+      A list of premises and a conclusion does not show how the premises work together. A diagram can add whether each premise supports the
+      conclusion alone or only jointly with another.
+  hard-to-judge:
+    at: "section 5.3"
+    says: >-
+      Courses in informal logic reach hundreds of thousands of students. How far they have succeeded in spreading good habits of
+      reasoning in public discussion is difficult to judge.
+
+hundleby2021:
+  isolated-claims:
+    at: "section 1.2"
+    says: >-
+      Moulton’s criticism is reported: to isolate a claim makes it as vulnerable as possible and prepares it for a hostile test. The defenders then have to rely on makeshift revisions, and the systematic rethinking by which theories develop is prevented.
+  adversary-method:
+    at: "section 1.2"
+    says: >-
+      The Adversary Method is Moulton’s name for reasoning as a contest, in which each side tries to refute the other by deduction, most
+      often with a counterexample. The method may be so
+      widespread in the analytic philosophy of the late twentieth century that it works as the paradigm of the discipline.
+  socrates:
+    at: "section 1.2"
+    says: >-
+      Socrates argued for more than one purpose, Moulton suggests. An interpreter who takes him to be interested in refutation alone
+      will often not see the others.
+  nye:
+    at: "section 3"
+    says: >-
+      According to Nye, logical models of argument, the formal ones above all, serve the interests of some people more than those of others, and conceal it
+      by a claim to hold for everybody. The dominance of the models can lead to misinterpretations of the arguments of women.
+  ayim:
+    at: "section 3"
+    says: >-
+      For Ayim the trouble with abstract models lies in how people use them. Ayim suggests that logic does harm where people take it for the one and only
+      road to truth and reason, and none where they take it for one road among others.
+  govier:
+    at: "section 2.3"
+    says: >-
+      According to Govier, the explicitness of reasoning in an argument lets people learn from disagreement and doubt, and
+      promotes honesty and respect for differences between persons.
+  purposes:
+    at: "section 3.1"
+    says: >-
+      The moral goal of an argument or its aim to explain can fall away when premises and conclusion are abstracted from the context in which
+      the argument is uttered. Hundleby draws on Gilbert for the point.
+  coalescent:
+    at: "section 2.2"
+    says: >-
+      In Gilbert’s model of coalescent argumentation, premises and conclusion stand for a cluster of attitudes, beliefs, feelings and
+      intuitions. The aim is to find common ground, not to defeat the other side.
+  icy:
+    at: "section 3.1"
+    says: >-
+      Ice outside is easily recognised as a good reason not to travel today, although the argument might not be translatable into a
+      deductively valid form unless a missing premise is added.
+
+karimov2026:
+  reasoning:
+    at: "p. 35"
+    says: >-
+      A reading that looks for Plato’s teaching puts the weight on single stretches of reasoning at the stages of a dialogue. Such a
+      reading can indeed yield a coherent understanding of the teaching as a whole.
+  adds:
+    at: "p. 35"
+    says: >-
+      Attention to the drama does not replace other readings but adds to them, and brings out that the teaching of Plato is also expressed
+      in the way in which the text is built.
+  no-treatise:
+    at: "p. 34"
+    says: >-
+      Plato’s position is distributed among the speakers, and arguments unfold through analogy and myth more than through strict sequence. To
+      interpret a dialogue is therefore not the same as to reconstruct a classical treatise.
+
+landes2022:
+  own-lights:
+    at: "section “Philosophical progress without testimony”"
+    says: >-
+      In an invented case, an article that refutes a theory of knowledge turns out to be a hoax. The person who judged it for the journal seems still to know what the paper defends. Readers judge the claims of a work of philosophy by their own lights.
+  no-testimony:
+    at: "section “Metaphilosophers should not focus on original texts”"
+    says: >-
+      Readers of philosophy do not depend on the word of the author in the way in which they might when they read about scientific findings or history, and can evaluate thought experiments and the arguments around them for themselves.
+  beyond-readers:
+    at: "section “Philosophical progress without testimony”"
+    says: >-
+      Analytic philosophers generally try to give arguments that readers can evaluate for themselves. Claims about facts that a reader
+      cannot judge do, however, find their way into philosophical arguments.
+  wysocki:
+    at: "section “Metaphilosophers should not focus on original texts”"
+    says: >-
+      In a study by Wysocki, the arguments that follow a thought experiment had no significant effect on what readers thought of the case. Landes
+      adds that concerns have been raised about the method of the study.
+
+locke1690:
+  gentlewoman:
+    at: "book IV, chapter 17, § 4"
+    says: >-
+      A country gentlewoman who hears of a south-west wind and threatening rain easily understands that it is not safe for her to go out
+      thinly dressed after a fever. The probability that she perceives would be lost if the argument were put into syllogisms.
+  absent-proposition:
+    at: "book IV, chapter 17, § 4"
+    says: >-
+      A syllogism can show the force or the fallacy of an everyday argument by supplying the proposition that is absent and setting it in
+      a clear light.
+  victory:
+    at: "book IV, chapter 17, § 4"
+    says: >-
+      The artificial way of reasoning by syllogisms entangles the mind in obscure and equivocal terms, and is adapted more to victory
+      in disputes than to the discovery and confirmation of truth.
+  weighing:
+    at: "book IV, chapter 17, § 5"
+    says: >-
+      Where there is only probability, assent has to follow the greater weight after all proofs on both sides have been considered. A
+      syllogism pursues one probable argument until the mind has lost sight of the question.
+  nobody-forced:
+    at: "book IV, chapter 17, § 6"
+    says: >-
+      Even if syllogism helps to convince people of their errors, Locke would like to see the person who was forced out of an opinion by it.
+
+mccoy2017:
+  four-layers:
+    at: "p. 51"
+    says: >-
+      A dialogue has up to four layers: the ideas and arguments that the characters speak, the dramatic information about them, at times what readers know and the characters do not, and sometimes references to works of predecessors and contemporaries.
+  layers-together:
+    at: "pp. 51–52"
+    says: >-
+      The layers do not work independently. One layer has to be used in order to understand fully what happens at another, or to see
+      where another is still incomplete.
+  meno-shows:
+    at: "p. 52"
+    says: >-
+      The drama of the Meno shows something that no character puts into words: to learn virtue one must first be willing to let one’s
+      preconceived ideas about virtue be questioned.
+
+mcdonough2013:
+  right-soil:
+    at: "pp. 263–265"
+    says: >-
+      For Plato, philosophical truth cannot be reached by the intellect alone and calls for a certain way of living. Philosophical propositions bear genuine fruit only where they fall into the right soil, a well-ordered scheme of life.
+  portraits:
+    at: "p. 265"
+    says: >-
+      If a well-ordered life is the condition, to cultivate it would have to be Plato’s prior concern. The dialogues are in the first place
+      portraits of ways of living, in which the examination of philosophical theses plays an important part.
+
+mill1843:
+  burned-child:
+    at: "book II, chapter 3, § 3"
+    says: >-
+      A child who has burned its fingers and keeps away from fire has reasoned, although it has never thought of the general maxim that
+      fire burns. We not only may reason from particular cases to particular cases, we do so all the time.
+  mansfield:
+    at: "book II, chapter 3, § 3"
+    says: >-
+      Lord Mansfield advised a man of good sense who had to act as a judge without legal education to give his decisions boldly, since
+      they would probably be right, but never his reasons, which would almost infallibly be wrong.
+  defect:
+    at: "book II, chapter 3, § 3"
+    says: >-
+      Not to have generalised along the way is a defect in able persons, and often a source of errors. To generalise is the most
+      important of all helps, but not an essential.
+  one-case-every-case:
+    at: "book II, chapter 3, § 5"
+    says: >-
+      Whenever a set of particular cases entitles us to an inference about one new case, it entitles us to a general inference about
+      every case that resembles the new one in the same way.
+  commodus:
+    at: "book II, chapter 3, § 5"
+    says: >-
+      A subject of Marcus Aurelius might have expected Commodus to be a just ruler. Had the person put the expectation as a general rule, that
+      all Roman emperors are just, Nero, Domitian and others would have come to mind and shown that the evidence was not enough.
+  always-represented:
+    at: "book II, chapter 3, § 5"
+    says: >-
+      The syllogism is not the form in which we necessarily or even usually reason, but a form in which reasoning can always be represented,
+      and it is indispensable where the validity of the reasoning is in doubt, since it brings a lack of proof to light.
+  to-know:
+    at: "book II, chapter 3, § 8"
+    says: >-
+      Mill answers a critic: the forms are not needed to enable us to reason, but to enable us to know whether we reason correctly.
+
+nails2017:
+  soul:
+    at: "p. 118"
+    says: >-
+      Unlike a tragedy or a comedy, a Socratic dialogue has reasoning or argument as its most important part, its soul. Plot, character
+      and language belong to the dialogue as well.
+  drama-carries:
+    at: "p. 117"
+    says: >-
+      The drama is the medium that carries the argument along, and by moving the reader it increases learning. The drama works best when the reader’s
+      attention is on the argument.
+  at-its-best:
+    at: "p. 114"
+    says: >-
+      Analytic philosophy at its best brings hidden assumptions into the open and supplies missing premises, so that abandoned arguments
+      are charitably restored. Nails names the articles of Vlastos on Plato as the model.
+  burnyeat:
+    at: "p. 116"
+    says: >-
+      Burnyeat is quoted on the difficulty of writing about Plato: vision cut loose from argument becomes grandiloquent posturing, and the
+      arguments on their own are arid, no more than the skeleton of a philosophy.
+  not-platos:
+    at: "p. 117"
+    says: >-
+      Views gathered from what a character says may not be ascribed to the author, Plato, without a considerable defence.
+
+novaes2021:
+  definition:
+    at: "section “Adversariality, Cooperation, and Conflict”"
+    says: >-
+      Two people or groups are adversaries if both pursue their own interests and the interests cannot be satisfied together. The
+      definition runs in one direction only, since there may be other ways of being adversaries.
+  interests:
+    at: "section “Critiques and Defenses of Adversariality in Argumentation”"
+    says: >-
+      Opposition arises from conflicting interests. Where the interests of arguers are sufficiently aligned, or arguers share a goal, the
+      exchange of reasons need not be a contest, so that arguing is not adversarial by its nature.
+  proportional:
+    at: "section “Critiques and Defenses of Adversariality in Argumentation”"
+    says: >-
+      Conflict cannot and should not be removed entirely. Where it exists already, as in matters of social justice, an attempt to
+      remove it from the argument is futile and possibly dangerous, since the conflict becomes invisible. Opposition should be
+      proportional.
+
+novaes2022:
+  lakatos:
+    at: "section “Lakatos on Proofs and Refutations”"
+    says: >-
+      With some changes, the rules of Lakatos for mathematics seem sensible for philosophy too: make presuppositions explicit, take counterexamples
+      seriously, and improve a claim by means of refutations. A refutation should typically lead to an improved position,
+      since it exposes what was inadequate.
+  far-fetched:
+    at: "section “The Analysis of Knowledge in the Second Half of the 20th Century”"
+    says: >-
+      The demand that a claim survive every conceivable counterexample seems to lead to more and more convoluted arguments, and can alienate
+      philosophy from human experience.
+
+novaes2026:
+  defeasible:
+    at: "section 2.1"
+    says: >-
+      Outside specific scientific contexts, human reasoning tends to be open to defeat by new information. Deductive argumentation might
+      therefore be the exception and not the rule in human practice.
+  both-sides:
+    at: "section 2.1"
+    says: >-
+      Others maintain that deductive reasoning is widespread beyond specialists, or that deductive validity should remain the
+      primary criterion of a correct argument. For the last view the authors name Groarke.
+  not-delegated:
+    at: "section 5.2"
+    says: >-
+      Even the best language models of today seem to lack abilities that planning, deduction and arguing in ordinary language call for.
+      Most researchers agree that expert argumentation cannot be left to such models entirely, a judgement that may soon change.
+
+pezzano2025:
+  sense-of-truth:
+    at: "section 3"
+    says: >-
+      A style conveys a certain conception of truth even before it conveys particular truths. A text says something, and its manner of writing says how, and on what level, true and false are to be told apart. Pezzano speaks
+      of communication about communication.
+  retold:
+    at: "section 4.2"
+    says: >-
+      When a spoken dialogue is retold, what was said need not be distorted. What the form itself communicates changes, because the
+      form of the dialogue is lost and one voice tells a story. Writing can keep the form better.
+  not-indifferent:
+    at: "section 2.3"
+    says: >-
+      Pezzano rejects the idea that content is indifferent to form and can be isolated from it. On that idea a dialogue and an article
+      would make no difference to the thoughts, and Plato would be at fault for not writing papers.
+
+pietroski2021:
+  quine:
+    at: "section 6"
+    says: >-
+      For Quine there is no fact of the matter about which proposition a sentence of a natural language expresses. Claims about logical
+      form say how we should order our language for certain purposes, above all scientific inquiry, and are not settled by the way
+      in which speakers use it.
+  carnap:
+    at: "section 6"
+    says: >-
+      For Carnap one has to decide on broadly pragmatic grounds which interpreted language is best for a purpose. The question for the logical
+      form of an ordinary sentence is partly a question of which conventions to adopt.
+
+pirozelli2026:
+  texts:
+    at: "pp. 7–10"
+    says: >-
+      The program was tried on 42 short arguments from a textbook on argumentation, on everyday and philosophical subjects, and on two public collections: abstracts of medical
+      articles and essays by students.
+  faithful:
+    at: "p. 9"
+    says: >-
+      Two people rated on a scale from 1 to 3 whether the maps avoided adding anything that the text does not support. The average was 2.92; for
+      completeness it was 2.96.
+  no-conclusion:
+    at: "pp. 8–9"
+    says: >-
+      The main conclusion was found in 92.5% of the cases. The program failed where it had made one box out of a premise and the conclusion, and it has no means of finding a conclusion that a
+      text only suggests.
+  runs-vary:
+    at: "p. 7"
+    says: >-
+      The structure of the maps varied considerably from run to run of the program, so that it may be better to produce several and to choose the most
+      coherent.
+  essays:
+    at: "p. 10"
+    says: >-
+      On the public collections the full program did poorly, on the essays much worse than an earlier system. The authors explain it mainly by the demand
+      that the exact stretch of text be found.
+
+ryu2026:
+  recast:
+    at: "p. 3"
+    says: >-
+      The earlier program was built for deductive arguments. Applied to arguments from politics, society or law it often distorts their structure: it reconstructed 80.6% of the inductive
+      arguments as deductive ones, which the authors call unfaithful.
+  connecting:
+    at: "p. 4"
+    says: >-
+      Arguments that are not deductive can also be brought into a deductively valid form by a connecting premise: if the premises are
+      true, the conclusion is true. The newer program works in such a way and is told to look for the type of each argument.
+  newer:
+    at: "p. 4"
+    says: >-
+      The newer program is taught several types of argument and looks for fallacies first. The program reconstructed 8.3% of the inductive arguments as
+      deductive ones.
+  valid-not-faithful:
+    at: "pp. 5–6"
+    says: >-
+      All arguments of the earlier program and of the newer one are valid. In comparisons of pairs, ties left out, its version was judged more faithful than
+      that of the newer program in 21.4% of the cases.
+  only-asked:
+    at: "p. 5, table 3"
+    says: >-
+      Language models that received only an instruction reached validity between 39.2% and 80.8%.
+  faithful:
+    at: "pp. 2, 4"
+    says: >-
+      A reconstruction is faithful if it says what the arguer meant, adds nothing and changes nothing. The authors divide the demand
+      into three: accurate, complete, and without needless premises.
+  judge:
+    at: "pp. 4, 6"
+    says: >-
+      One language model determined the error rates. Another judged which of two reconstructions is more faithful, and a human expert
+      who checked a sample of its judgements by hand found 89.2% of them correct.
+  several-faithful:
+    at: "p. 9"
+    says: >-
+      Among the limits of the study the authors name that an argument may admit several faithful reconstructions, while the model learns
+      from a single one.
+  texts:
+    at: "pp. 5–6, table 2"
+    says: >-
+      The arguments come from handbooks for debates, a website and a newspaper that print arguments for and against, a collection of persuasive
+      texts, and texts written by a language model.
+
+schiller1912:
+  free-to-reject:
+    at: "pp. 195–196"
+    says: >-
+      Whoever is free to choose premises, and to reject one or both of those that an opponent has chosen, cannot be forced to the
+      conclusion. As a form the syllogism has no power to compel.
+  common-ground:
+    at: "p. 196"
+    says: >-
+      For an argument to be decisive, both parties must be willing to argue honestly and begin from some common ground. People rarely consent to do so and can never be compelled.
+  stripped-thought:
+    at: "pp. 197–198"
+    says: >-
+      Logical analysis strips a thought of the interests, the value and the purpose that it had for the thinker, and joins the bare propositions by
+      artificial connections. Schiller calls the result a double falsification.
+  weak-points:
+    at: "p. 222"
+    says: >-
+      All arguments can be put into syllogistic form with more or less manipulation. An argument laid bare in the form shows where its weak points must lie, if it has any.
+  same-traps:
+    at: "p. 387"
+    says: >-
+      Formal logic does not seem to improve even the formal accuracy of thinking appreciably. Formal logicians are apparently just as liable as others to
+      fall into formal traps, probably because its lessons are cast aside as soon as real thinking begins.
+
+scolnicov2003:
+  meno-traitor:
+    at: "p. 51"
+    says: >-
+      Meno is known from the historian Xenophon as an unpleasant character, a commander of Greek mercenaries who betrayed his comrades.
+  who-speaks:
+    at: "p. 51"
+    says: >-
+      As in every good drama, identical words may differ in sense from one character to another. Knowledge is for Meno a store of
+      information, for Socrates a true opinion with an adequate justification.
+  not-detached:
+    at: "p. 52"
+    says: >-
+      Plato had reservations about formal logic because it supposes that propositions can be separated from the situation in which they are
+      said and then combined. In a dialogue, as in life, words do not keep one sense from speaker to speaker.
+  in-order:
+    at: "p. 52"
+    says: >-
+      The characters change in the course of a dialogue. What a sentence means to a speaker after some pages need not be what it meant at the
+      beginning, as the end of Plato’s Protagoras shows.
+
+sidgwick1893:
+  rarely-both:
+    at: "pp. 63–64"
+    says: >-
+      An inference rarely rests on a single syllogism. Even where it seems to, both premises are hardly ever expressed.
+  two-rules:
+    at: "p. 64"
+    says: >-
+      Even if an arguer relies on a single syllogism, one cannot tell without further inquiry whether the arguer wrongly accepts the
+      generalisation that would suffice, or rightly accepts a similar one that does not suffice.
+
+sidgwick1901:
+  rule-and-case:
+    at: "p. 62"
+    says: >-
+      To put an argument into a syllogism is to show its conclusion as a particular case under a general rule.
+  seldom-reduced:
+    at: "pp. 62–63"
+    says: >-
+      Simple arguments fall easily into the form. Arguments in general, above all those that are less easily settled, can seldom be
+      reduced to it as directly, except at a risk of misrepresentation.
+  many-facts:
+    at: "pp. 63–64"
+    says: >-
+      Arguments that are hard to settle turn on the truth and the combined relevance of many facts. The barometer decides about an umbrella; for ships and harvests many facts are weighed, and the total is estimated with some risk.
+  made-up-rule:
+    at: "p. 65"
+    says: >-
+      A rule supports a doubtful conclusion only if it is easier to admit than the conclusion, as a part of knowledge already stored up. The effect
+      is lost if the rule seems to have been devised only for the facts in question.
+  no-single-rule:
+    at: "pp. 65–66"
+    says: >-
+      The more complex the facts, the less likely it is that all of them together were ever met before. In Sidgwick’s example of the local weather, parts of the total fit accepted rules, and the total is a case of no single one.
+  only-method:
+    at: "p. 66"
+    says: >-
+      To break an argument up into its parts is the only known method of examining the truth of a conclusion that claims to rest on
+      stated reasons.
+
+whistler2022:
+  passions:
+    at: "section “An ‘off-duty’ reading of the Critique of Pure Reason”"
+    says: >-
+      Excitement often comes together with a breakthrough in understanding, frustration signals that the reader has failed to understand.
+      Such experiences matter for doing philosophy, although most modern philosophers have tended to presume that they do not.
+  kant-reader:
+    at: "section “An ‘off-duty’ reading of the Critique of Pure Reason”"
+    says: >-
+      Ernst Horneffer is quoted, who could not read the Critique of Pure Reason without the most violent agitation and found it one of the most
+      passionate works of world literature.
+  only-interpretation:
+    at: "section “Reading as interpretation”"
+    says: >-
+      If reading is reduced to interpretation, the effects of a philosophical text are left out. Reading is then only the work of extracting
+      a meaning from an object.
+
+younis2026:
+  trust:
+    at: "“Experiment 1: Results and Discussion”"
+    says: >-
+      Participants read short conversations between two speakers on which of two charities to support. On a scale of seven points the speaker who answers was rated 0.39 points more trustworthy after an accurate restatement, and 0.35 points more after no
+      restatement, than after a misrepresentation.
+  reasonable:
+    at: "“Experiment 2: Results and Discussion”"
+    says: >-
+      The answer that misrepresented the opponent was rated 0.74 points less reasonable than an answer with an accurate restatement and
+      0.67 points less than an answer without one.
+  persuasion:
+    at: "“Experiment 3: Results and Discussion”"
+    says: >-
+      Accurate restatement, misrepresentation and no restatement did not differ significantly in how far they changed the attitude of the
+      participants.
+  no-advantage:
+    at: "“General Discussion and Conclusions”"
+    says: >-
+      Contrary to expectation, an accurate restatement had no advantage over none at all.
+  not-stronger:
+    at: "“Misrepresentation and Accurate Reformulation”"
+    says: >-
+      To restate a position faithfully is sometimes confused with improving it. The recommendation of the philosopher Daniel Dennett requires only
+      that the position be represented fairly and clearly.

@@ -1,0 +1,48 @@
+# The terms that later places link to, each explained once in the running text
+# where it first comes up; the parts are explained in ../02-crito/terms.yaml.
+
+- id: crito-work
+  match: "(?:Plato’s|[Tt]he) Crito"
+
+- id: the-laws-of-athens
+  match: "laws of Athens (?:ask|answer|tell|speak|command)"
+
+- id: meletus
+  match: "Anytus|Lycon"
+  once: true
+
+- id: palamedes
+  match: "Defence of Palamedes"
+
+- id: sophists
+  match: "sophists?"
+
+- id: chaerephon
+  match: "Chaerephon"
+
+- id: delphi
+  match: "oracle of Delphi|god of Delphi|Delphi"
+
+- id: xenophon
+  match: "Xenophon"
+
+- id: homer
+  match: "Homer’s poem"
+
+- id: generals
+  match: "trial of (?:the|six) generals"
+
+- id: thirty
+  match: "(?<!drachmae )the Thirty"
+
+- id: leon
+  match: "Leon(?: of Salamis)?"
+
+- id: divine-sign
+  match: "divine sign|divine voice"
+
+- id: public-table
+  match: "public table|public honour"
+
+- id: minae
+  match: "minae"

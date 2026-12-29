@@ -1,0 +1,975 @@
+plato:
+  eloquence:
+    at: "17a–b"
+    quote: "they said that you should be upon your guard and not allow yourselves to be deceived by the force of my eloquence."
+  whole-truth:
+    at: "17b–c"
+    quote: "they have scarcely spoken the truth at all; but from me you shall hear the whole truth"
+  stranger:
+    at: "17d–18a"
+    quote: "I am more than seventy years of age, and appearing now for the first time in a court of law, I am quite a stranger to the language of the place"
+  native-tongue:
+    at: "17d–18a"
+    quote: "I would have you regard me as if I were really a stranger, whom you would excuse if he spoke in his native tongue, and after the fashion of his country"
+  judge-duty:
+    at: "18a"
+    quote: "Never mind the manner, which may or may not be good; but think only of the truth of my words, and give heed to that: let the speaker speak truly and the judge decide justly."
+  more-dangerous:
+    at: "18b"
+    quote: "far more dangerous are the others, who began when you were children, and took possession of your minds with their falsehoods, telling of one Socrates, a wise man, who speculated about the heaven above, and searched into the earth beneath, and made the worse appear the better cause."
+  no-gods-inference:
+    at: "18c"
+    quote: "their hearers are apt to fancy that such enquirers do not believe in the existence of the gods."
+  by-default:
+    at: "18c"
+    quote: "they were made by them in the days when you were more impressible than you are now—in childhood, or it may have been in youth—and the cause when heard went by default, for there was none to answer."
+  shadows:
+    at: "18c–d"
+    quote: "I do not know and cannot tell the names of my accusers; unless in the chance case of a Comic poet. … I must simply fight with shadows in my own defence, and argue when there is no one who answers."
+  two-kinds:
+    at: "18d–e"
+    quote: "I will ask you then to assume with me, as I was saying, that my opponents are of two kinds; one recent, the other ancient"
+  short-time:
+    at: "19a"
+    quote: "I must make my defence, and endeavour to clear away in a short time, a slander which has lasted a long time."
+  slander-behind-charge:
+    at: "19a–b"
+    quote: "I will begin at the beginning, and ask what is the accusation which has given rise to the slander of me, and in fact has encouraged Meletus to proof this charge against me."
+  old-charge:
+    at: "19b–c"
+    quote: "“Socrates is an evil-doer, and a curious person, who searches into things under the earth and in heaven, and he makes the worse appear the better cause; and he teaches the aforesaid doctrines to others.”"
+  comedy:
+    at: "19c"
+    quote: "it is just what you have yourselves seen in the comedy of Aristophanes …, who has introduced a man whom he calls Socrates, going about and saying that he walks in air"
+  jurors-witness:
+    at: "19c–d"
+    quote: "Very many of those here present are witnesses to the truth of this, and to them I appeal. Speak then, you who have heard me, and tell your neighbours whether any of you have ever known me hold forth in few words or in many upon such matters"
+  no-fee:
+    at: "19d–e"
+    quote: "As little foundation is there for the report that I am a teacher, and take money; this accusation has no more truth in it than the other."
+  sophists:
+    at: "19e–20a"
+    quote: "There is Gorgias of Leontium, and Prodicus of Ceos, and Hippias of Elis, who go the round of the cities, and are able to persuade the young men to leave their own citizens by whom they might be taught for nothing"
+  callias:
+    at: "20a–b"
+    quote: "if your two sons were foals or calves, there would be no difficulty in finding some one to put over them; … but as they are human beings, whom are you thinking of placing over them? Is there any one who understands human and political virtue?"
+  evenus:
+    at: "20b–c"
+    quote: "Happy is Evenus, I said to myself, if he really has this wisdom, and teaches at such a moderate charge. Had I the same, I should have been very proud and conceited; but the truth is that I have no knowledge of the kind."
+  fair-challenge:
+    at: "20c–d"
+    quote: "“Yes, Socrates, but what is the origin of these accusations which are brought against you; there must have been something strange which you have been doing?"
+  human-wisdom:
+    at: "20d–e"
+    quote: "this reputation of mine has come of a certain sort of wisdom which I possess. If you ask me what kind of wisdom, I reply, wisdom such as may perhaps be attained by man"
+  chaerephon:
+    at: "21a"
+    quote: "he asked the oracle to tell him whether anyone was wiser than I was, and the Pythian prophetess answered, that there was no man wiser."
+  riddle:
+    at: "21b"
+    quote: "What can the god mean? and what is the interpretation of his riddle? for I know that I have no wisdom, small or great."
+  cannot-lie:
+    at: "21b"
+    quote: "he is a god, and cannot lie; that would be against his nature."
+  refutation-in-hand:
+    at: "21b–c"
+    quote: "if I could only find a man wiser than myself, then I might go to the god with a refutation in my hand."
+  politician:
+    at: "21c–d"
+    quote: "I could not help thinking that he was not really wise, although he was thought wise by many, and still wiser by himself; and thereupon I tried to explain to him that he thought himself wise, but was not really wise; and the consequence was that he hated me"
+  better-off:
+    at: "21d"
+    quote: "I am better off than he is,—for he knows nothing, and thinks that he knows; I neither know nor think that I know."
+  god-first:
+    at: "21e"
+    quote: "necessity was laid upon me,—the word of God, I thought, ought to be considered first."
+  most-foolish:
+    at: "22a"
+    quote: "I found that the men most in repute were all but the most foolish; and that others less esteemed were really wiser and better."
+  irrefutable:
+    at: "22a"
+    quote: "the “Herculean” labours, as I may call them, which I endured only to find at last the oracle irrefutable."
+  poets:
+    at: "22b–c"
+    quote: "there is hardly a person present who would not have talked better about their poetry than they did themselves. Then I knew that not by wisdom do poets write poetry, but by a sort of genius and inspiration"
+  poets-other-things:
+    at: "22c"
+    quote: "upon the strength of their poetry they believed themselves to be the wisest of men in other things in which they were not wise."
+  artisans:
+    at: "22d–e"
+    quote: "they did know many things of which I was ignorant, and in this they certainly were wiser than I was. … because they were good workmen they thought that they also knew all sorts of high matters, and this defect in them overshadowed their wisdom"
+  as-i-was:
+    at: "22e"
+    quote: "whether I would like to be as I was, neither having their knowledge nor their ignorance, or like them in both; and I made answer to myself and to the oracle that I was better off as I was."
+  called-wise:
+    at: "22e–23a"
+    quote: "This inquisition has led to my having many enemies … And I am called wise, for my hearers always imagine that I myself possess the wisdom which I find wanting in others"
+  god-only-wise:
+    at: "23a–b"
+    quote: "God only is wise; and by his answer he intends to show that the wisdom of men is worth little or nothing; he is not speaking of Socrates, he is only using my name by way of illustration"
+  wisest-who:
+    at: "23b"
+    quote: "He, O men, is the wisest, who, like Socrates, knows that his wisdom is in truth worth nothing."
+  obedient-search:
+    at: "23b–c"
+    quote: "I go about the world, obedient to the god, and search and make enquiry into the wisdom of any one … and if he is not wise, then in vindication of the oracle I show him that he is not wise"
+  poverty-devotion:
+    at: "23b–c"
+    quote: "I have no time to give either to any public matter of interest or to any concern of my own, but I am in utter poverty by reason of my devotion to the god."
+  young-imitate:
+    at: "23c–d"
+    quote: "they often imitate me, and proceed to examine others; … and then those who are examined by them instead of being angry with themselves are angry with me"
+  ready-made:
+    at: "23d"
+    quote: "they repeat the ready-made charges which are used against all philosophers about teaching things up in the clouds and under the earth, and having no gods, and making the worse appear the better cause"
+  three-accusers:
+    at: "23e–24a"
+    quote: "Meletus, who has a quarrel with me on behalf of the poets; Anytus, on behalf of the craftsmen and politicians; Lycon, on behalf of the rhetoricians"
+  hatred-proof:
+    at: "24a"
+    quote: "my plainness of speech makes them hate me, and what is their hatred but a proof that I am speaking the truth?"
+  indictment:
+    at: "24b–c"
+    quote: "Socrates is a doer of evil, who corrupts the youth; and who does not believe in the gods of the state, but has other new divinities of his own."
+  in-jest:
+    at: "24c"
+    quote: "he pretends to be in earnest when he is only in jest, and is so eager to bring men to trial from a pretended zeal and interest about matters in which he really never had the smallest interest."
+  silent-improver:
+    at: "24d"
+    quote: "Tell the judges, then, who is their improver; for you must know, as you have taken the pains to discover their corrupter … Observe, Meletus, that you are silent, and have nothing to say."
+  alone-corrupter:
+    at: "25a"
+    quote: "Then every Athenian improves and elevates them; all with the exception of myself; and I alone am their corrupter? Is that what you affirm? … That is what I stoutly affirm."
+  horses:
+    at: "25a–b"
+    quote: "One man is able to do them good, or at least not many;—the trainer of horses, that is to say, does them good, and others who have to do with them rather injure them?"
+  never-thought:
+    at: "25c"
+    quote: "you, Meletus, have sufficiently shown that you never had a thought about the young: your carelessness is seen in your not caring about the very things which you bring against me."
+  neighbours:
+    at: "25c–d"
+    quote: "Do not the good do their neighbours good, and the bad do them evil? … Certainly. … does any one like to be injured? … Certainly not."
+  intentionally:
+    at: "25d"
+    quote: "do you allege that I corrupt them intentionally or unintentionally? … Intentionally, I say."
+  harmed-by-him:
+    at: "25d–e"
+    quote: "if a man with whom I have to live is corrupted by me, I am very likely to be harmed by him"
+  either-view:
+    at: "25e–26a"
+    quote: "either I do not corrupt them, or I corrupt them unintentionally; and on either view of the case you lie."
+  not-instruction:
+    at: "26a"
+    quote: "the law has no cognizance of unintentional offences: you ought to have taken me privately, and warned and admonished me; … And now you bring me up in this court, which is a place not of instruction, but of punishment."
+  complete-atheist:
+    at: "26c"
+    quote: "I mean the latter—that you are a complete atheist."
+  anaxagoras:
+    at: "26d"
+    quote: "you think that you are accusing Anaxagoras: and you have but a bad opinion of the judges, if you fancy them illiterate to such a degree as not to know that these doctrines are found in the books of Anaxagoras the Clazomenian"
+  facetious:
+    at: "27a"
+    quote: "he certainly does appear to me to contradict himself in the indictment as much as if he said that Socrates is guilty of not believing in the gods, and yet of believing in them"
+  horsemanship:
+    at: "27b–c"
+    quote: "Did ever any man believe in horsemanship, and not in horses? or in flute-playing, and not in flute-players? … Can a man believe in spiritual and divine agencies, and not in spirits or demigods? … He cannot."
+  sworn-agencies:
+    at: "27c"
+    quote: "you swear in the indictment that I teach and believe in divine or spiritual agencies (new or old, no matter for that)"
+  sons-of-gods:
+    at: "27c–d"
+    quote: "Now what are spirits or demigods? Are they not either gods or the sons of gods? … Certainly they are."
+  mules:
+    at: "27d–e"
+    quote: "what human being will ever believe that there are no gods if they are the sons of gods? You might as well affirm the existence of mules, and deny that of horses and asses."
+  envy:
+    at: "28a–b"
+    quote: "this is what will be my destruction if I am destroyed;—not Meletus, nor yet Anytus, but the envy and detraction of the world, which has been the death of many good men"
+  not-ashamed:
+    at: "28b"
+    quote: "are you not ashamed, Socrates, of a course of life which is likely to bring you to an untimely end?"
+  right-or-wrong:
+    at: "28b"
+    quote: "a man who is good for anything ought not to calculate the chance of living or dying; he ought only to consider whether in doing anything he is doing right or wrong"
+  achilles:
+    at: "28b–d"
+    quote: "he, receiving this warning, utterly despised danger and death, and instead of fearing them, feared rather to live in dishonour, and not to avenge his friend."
+  place:
+    at: "28d"
+    quote: "wherever a man’s place is, whether the place which he has chosen or that in which he has been placed by a commander, there he ought to remain in the hour of danger; he should not think of death or of anything but of disgrace."
+  battles:
+    at: "28d–29a"
+    quote: "when I was ordered by the generals whom you chose to command me at Potidaea and Amphipolis and Delium, remained where they placed me, like any other man, facing death"
+  desert-post:
+    at: "28e–29a"
+    quote: "as I conceive and imagine, God orders me to fulfil the philosopher’s mission of searching into myself and other men"
+  fear-of-death:
+    at: "29a"
+    quote: "the fear of death is indeed the pretence of wisdom, and not real wisdom, being a pretence of knowing the unknown"
+  nobody-knows-death:
+    at: "29a–b"
+    quote: "no one knows whether death, which men in their fear apprehend to be the greatest evil, may not be the greatest good."
+  disgraceful-ignorance:
+    at: "29b"
+    quote: "Is not this ignorance of a disgraceful sort, the ignorance which is the conceit that a man knows what he does not know?"
+  i-do-know:
+    at: "29b"
+    quote: "I do know that injustice and disobedience to a better, whether God or man, is evil and dishonourable, and I will never fear or avoid a possible good rather than a certain evil."
+  one-condition:
+    at: "29c–d"
+    quote: "you shall be let off, but upon one condition, that you are not to enquire and speculate in this way any more, and that if you are caught doing so again you shall die"
+  obey-god:
+    at: "29d"
+    quote: "I honour and love you; but I shall obey God rather than you, and while I have life and strength I shall never cease from the practice and teaching of philosophy"
+  not-ashamed-money:
+    at: "29d–e"
+    quote: "are you not ashamed of heaping up the greatest amount of money and honour and reputation, and caring so little about wisdom and truth and the greatest improvement of the soul"
+  overvaluing:
+    at: "29e–30a"
+    quote: "if I think that he has no virtue in him, but only says that he has, I reproach him with undervaluing the greater, and overvaluing the less."
+  greatest-good-state:
+    at: "30a"
+    quote: "this is the command of God; and I believe that no greater good has ever happened in the state than my service to the God."
+  soul-first:
+    at: "30a–b"
+    quote: "I do nothing but go about persuading you all, old and young alike, not to take thought for your persons or your properties, but first and chiefly to care about the greatest improvement of the soul."
+  virtue-money:
+    at: "30b"
+    quote: "I tell you that virtue is not given by money, but that from virtue comes money and every other good of man, public as well as private."
+  many-deaths:
+    at: "30b–c"
+    quote: "either acquit me or not; but whichever you do, understand that I shall never alter my ways, not even if I have to die many times."
+  injure-yourselves:
+    at: "30c"
+    quote: "if you kill such an one as I am, you will injure yourselves more than you will injure me."
+  not-permitted:
+    at: "30c–d"
+    quote: "they cannot, for a bad man is not permitted to injure a better than himself."
+  kill-exile:
+    at: "30d"
+    quote: "I do not deny that Anytus may, perhaps, kill him, or drive him into exile, or deprive him of civil rights; and he may imagine, and others may imagine, that he is inflicting a great injury upon him: but there I do not agree."
+  greater-evil:
+    at: "30d"
+    quote: "the evil of doing as he is doing—the evil of unjustly taking away the life of another—is greater far."
+  for-yours:
+    at: "30d–e"
+    quote: "I am not going to argue for my own sake, as you may think, but for yours, that you may not sin against the God by condemning me, who am his gift to you."
+  gadfly:
+    at: "30e–31a"
+    quote: "the state is a great and noble steed who is tardy in his motions owing to his very size, and requires to be stirred into life. I am that gadfly which God has attached to the state"
+  sleep-on:
+    at: "31a"
+    quote: "You will not easily find another like me, … and then you would sleep on for the remainder of your lives, unless God in his care of you sent you another gadfly."
+  neglected-own:
+    at: "31a–b"
+    quote: "if I had been like other men, I should not have neglected all my own concerns or patiently seen the neglect of them during all these years, and have been doing yours"
+  witness-poverty:
+    at: "31b–c"
+    quote: "If I had gained anything, or if my exhortations had been paid, there would have been some sense in my doing so … And I have a sufficient witness to the truth of what I say—my poverty."
+  sign:
+    at: "31c–d"
+    quote: "This sign, which is a kind of voice, first began to come to me when I was a child; it always forbids but never commands me to do anything which I am going to do. This is what deters me from being a politician."
+  perished-long-ago:
+    at: "31d–e"
+    quote: "if I had engaged in politics, I should have perished long ago, and done no good either to you or to myself."
+  private-station:
+    at: "31e–32a"
+    quote: "no man who goes to war with you or any other multitude, honestly striving against the many lawless and unrighteous deeds which are done in a state, will save his life; he who will fight for the right, if he would live even for a brief space, must have a private station and not a public one."
+  only-office:
+    at: "32a–b"
+    quote: "The only office of state which I ever held, O men of Athens, was that of senator"
+  generals:
+    at: "32b–c"
+    quote: "I was the only one of the Prytanes who was opposed to the illegality, and I gave my vote against you; and when the orators threatened to impeach and arrest me, and you called and shouted, I made up my mind that I would run the risk, having law and justice with me"
+  leon:
+    at: "32c–d"
+    quote: "they sent for me and four others into the rotunda, and bade us bring Leon the Salaminian from Salamis, as they wanted to put him to death."
+  went-home:
+    at: "32d"
+    quote: "my great and only care was lest I should do an unrighteous or unholy thing. … the other four went to Salamis and fetched Leon, but I went quietly home."
+  no-disciples:
+    at: "33a–b"
+    quote: "Not that I have any regular disciples. But if any one likes to come and hear me while I am pursuing my mission, whether he be young or old, he is not excluded."
+  never-taught:
+    at: "33b"
+    quote: "whether he turns out to be a bad man or a good one, neither result can be justly imputed to me; for I never taught or professed to teach him anything."
+  oracles-visions:
+    at: "33c"
+    quote: "this duty of cross-examining other men has been imposed upon me by God; and has been signified to me by oracles, visions, and in every way in which the will of divine power was ever intimated to any one."
+  come-forward:
+    at: "33d"
+    quote: "those of them who are now grown up and have become sensible that I gave them bad advice in the days of their youth should come forward as accusers, and take their revenge; or if they do not like to come themselves, some of their relatives"
+  relatives-support:
+    at: "33d–34b"
+    quote: "Many of them I see in the court. There is Crito, who is of the same age and of the same deme with myself … all these are ready to witness on behalf of the corrupter"
+  why-testify:
+    at: "34b"
+    quote: "Why should they too support me with their testimony? Why, indeed, except for the sake of truth and justice"
+  tears:
+    at: "34c"
+    quote: "prayed and entreated the judges with many tears, and how he produced his children in court, which was a moving spectacle"
+  three-sons:
+    at: "34d"
+    quote: "I have a family, yes, and sons, O Athenians, three in number, one almost a man, and two others who are still young; and yet I will not bring any of them hither"
+  superior:
+    at: "35a"
+    quote: "Whether this opinion of me be deserved or not, at any rate the world has decided that Socrates is in some way superior to other men."
+  discreditable:
+    at: "34e–35b"
+    quote: "I feel that such conduct would be discreditable to myself, and to you, and to the whole state."
+  not-a-present:
+    at: "35b–c"
+    quote: "his duty is, not to make a present of justice, but to give judgment; and he has sworn that he will judge according to the laws, and not according to his own good pleasure"
+  perjury:
+    at: "35c–d"
+    quote: "if … by force of persuasion and entreaty I could overpower your oaths, then I should be teaching you to believe that there are no gods, and in defending should simply convict myself of the charge of not believing in them."
+  believe-higher:
+    at: "35d"
+    quote: "I do believe that there are gods, and in a sense higher than that in which any of my accusers believe in them."
+  thirty-votes:
+    at: "36a"
+    quote: "had thirty votes gone over to the other side, I should have been acquitted."
+  greatest-good-privately:
+    at: "36c"
+    quote: "where I could do the greatest good privately to every one of you, thither I went, and sought to persuade every man among you that he must look to himself, and seek virtue and wisdom before he looks to his private interests"
+  benefactor:
+    at: "36d"
+    quote: "What would be a reward suitable to a poor man who is your benefactor, and who desires leisure that he may instruct you?"
+  prytaneum:
+    at: "36d–e"
+    quote: "There can be no reward so fitting as maintenance in the Prytaneum, … a reward which he deserves far more than the citizen who has won the prize at Olympia"
+  one-day:
+    at: "37a–b"
+    quote: "if there were a law at Athens, as there is in other cities, that a capital cause should not be decided in one day, then I believe that I should have convinced you."
+  not-wrong-myself:
+    at: "37b"
+    quote: "as I am convinced that I never wronged another, I will assuredly not wrong myself. I will not say of myself that I deserve any evil, or propose any penalty."
+  certainly-evil:
+    at: "37b"
+    quote: "When I do not know whether death is a good or an evil, why should I propose a penalty which would certainly be an evil?"
+  prison-slave:
+    at: "37b–c"
+    quote: "why should I live in prison, and be the slave of the magistrates of the year—of the Eleven? … money I have none, and cannot pay."
+  others-endure:
+    at: "37c–d"
+    quote: "when you, who are my own citizens, cannot endure my discourses and words, and have found them so grievous and odious that you will have no more of them, others are likely to endure me."
+  exile:
+    at: "37c–e"
+    quote: "I am quite sure that wherever I go, there, as here, the young men will flock to me; and if I drive them away, their elders will drive me out at their request; and if I let them come, their fathers and friends will drive me out for their sakes."
+  hold-tongue:
+    at: "37e–38a"
+    quote: "to do as you say would be a disobedience to the God, and therefore that I cannot hold my tongue, you will not believe that I am serious"
+  unexamined:
+    at: "38a"
+    quote: "daily to discourse about virtue, and of those other things about which you hear me examining myself and others, is the greatest good of man, and that the unexamined life is not worth living"
+  fine:
+    at: "38a–b"
+    quote: "Had I money I might have estimated the offence at what I was able to pay, and not have been much the worse. … Plato, Crito, Critobulus, and Apollodorus, my friends here, bid me say thirty minæ, and they will be the sureties."
+  evil-name:
+    at: "38c"
+    quote: "the evil name which you will get from the detractors of the city, who will say that you killed Socrates, a wise man"
+  not-of-words:
+    at: "38d–e"
+    quote: "the deficiency which led to my conviction was not of words—certainly not. But I had not the boldness or impudence or inclination to address you as you would have liked me to do, weeping and wailing and lamenting"
+  rather-die:
+    at: "38e"
+    quote: "I would rather die having spoken after my manner, than speak in your manner and live."
+  throw-away-arms:
+    at: "39a"
+    quote: "Often in battle there can be no doubt that if a man will throw away his arms, and fall on his knees before his pursuers, he may escape death"
+  runs-faster:
+    at: "39a–b"
+    quote: "The difficulty, my friends, is not to avoid death, but to avoid unrighteousness; for that runs faster than death."
+  my-award:
+    at: "39b"
+    quote: "I must abide by my award—let them abide by theirs."
+  more-accusers:
+    at: "39c–d"
+    quote: "Me you have killed because you wanted to escape the accuser, and not to give an account of your lives. … there will be more accusers of you than there are now; accusers whom hitherto I have restrained: and as they are younger they will be more inconsiderate with you"
+  noblest-way:
+    at: "39d"
+    quote: "If you think that by killing men you can prevent some one from censuring your evil lives, you are mistaken; … the easiest and the noblest way is not to be disabling others, but to be improving yourselves."
+  sign-silent:
+    at: "40a–b"
+    quote: "the oracle made no sign of opposition, either when I was leaving my house in the morning, or when I was on my way to the court, or while I was speaking, at anything which I was going to say"
+  sign-trifles:
+    at: "40a"
+    quote: "the divine faculty of which the internal oracle is the source has constantly been in the habit of opposing me even about trifles, if I was going to make a slip or error in any matter"
+  would-have-opposed:
+    at: "40b–c"
+    quote: "what has happened to me is a good, and … those of us who think that death is an evil are in error. For the customary sign would surely have opposed me had I been going to evil and not to good."
+  two-things:
+    at: "40c"
+    quote: "either death is a state of nothingness and utter unconsciousness, or, as men say, there is a change and migration of the soul from this world to another."
+  dreamless:
+    at: "40c–e"
+    quote: "even the great king will not find many such days or nights, when compared with the others. Now if death be of such a nature, I say that to die is gain; for eternity is then only a single night."
+  true-judges:
+    at: "40e–41a"
+    quote: "he is delivered from the professors of justice in this world, and finds the true judges who are said to give judgment there"
+  palamedes:
+    at: "41a–b"
+    quote: "I myself, too, shall have a wonderful interest in there meeting and conversing with Palamedes, and Ajax the son of Telamon, and any other ancient hero who has suffered death through an unjust judgment"
+  search-there:
+    at: "41b"
+    quote: "I shall then be able to continue my search into true and false knowledge; as in this world, so also in the next"
+  not-for-questions:
+    at: "41c"
+    quote: "In another world they do not put a man to death for asking questions: assuredly not. For besides being happier than we are, they will be immortal, if what is said is true."
+  no-evil:
+    at: "41c–d"
+    quote: "know of a certainty, that no evil can happen to a good man, either in life or after death. He and his are not neglected by the gods"
+  better-to-die:
+    at: "41d"
+    quote: "the time had arrived when it was better for me to die and be released from trouble; wherefore the oracle gave no sign."
+  not-angry:
+    at: "41d–e"
+    quote: "I am not angry with my condemners, or with my accusers; they have done me no harm, although they did not mean to do me any good; and for this I may gently blame them."
+  sons-favour:
+    at: "41e–42a"
+    quote: "I would have you trouble them, as I have troubled you, if they seem to care about riches, or anything, more than about virtue; or if they pretend to be something when they are really nothing"
+  god-only-knows:
+    at: "42a"
+    quote: "we go our ways—I to die, and you to live. Which is better God only knows."
+silva2019:
+  different-words:
+    at: "page 155, with page 161"
+    says: "Starting from Fine, Silva holds that the statements of Socrates about his ignorance contain no contradiction, because different Greek words name different states of mind. Silva rejects two senses of “know”, and also rejects Fine’s ranking of the words as higher and lower knowledge."
+  comparative:
+    at: "page 169"
+    says: "The oracle uses a comparative, “no one is wiser”, which allows others who are equally wise, while Socrates restates it as “I am the wisest”. With Fine, Silva answers that the wisest person need not be wise, only closest to being wise."
+  expert-wisdom:
+    at: "page 162"
+    says: "At 21b “wise” more likely keeps the sense it had before the oracle, the expert knowledge that the old slander gave to Socrates, and Socrates denies having such knowledge. Kraut and Woodruff find a contradiction because they treat “being aware” and “being wise” as one and the same state."
+  never-said:
+    at: "page 161"
+    says: "Socrates never says, directly or by implication, that the only thing he knows is that he does not know. Silva agrees here with Fine."
+  self-awareness:
+    at: "page 163"
+    says: "The Greek for “I am aware that I am not wise” names a private awareness of oneself. Silva does not rank the awareness below knowledge: it is certain, and it may be the highest human wisdom in the Apology."
+  craftsmen:
+    at: "page 164"
+    says: "The craftsmen do know their craft. What keeps them from being wise is a false belief about other and more important matters."
+  same-ignorance:
+    at: "page 165"
+    says: "Socrates and the politician are ignorant of the same thing. The difference is that Socrates judges his own state truly; Fine puts it that the politician has a false belief that Socrates lacks."
+  goods-by-knowledge:
+    at: "pages 164–165"
+    says: "At 29d–30a good sense, truth and the state of the soul stand above money, reputation and honour, which are good only when knowledge guides their use."
+  conditional-irony:
+    at: "page 168"
+    says: "Socrates praises the supposed wisdom of others only under an “if”: on the study of nature (19c), on teaching (19e) and on Evenus (20b). Following Vasiliou, Silva calls this conditional irony: Socrates does not believe the condition and so does not grant the praise."
+hulsz2003:
+  not-nothing:
+    at: "page 72"
+    says: "Plato’s Socrates never says that he knows nothing, still less that he knows nothing at all. What Socrates says is that he is aware of not knowing."
+  middle-wisdom:
+    at: "pages 79–80"
+    says: "Human wisdom is a middle term: below it stands the pretended knowledge that amounts to complete ignorance, above it the perfect wisdom of the god. The wisdom of Socrates is both imperfect wisdom and imperfect ignorance."
+  examine-not-refute:
+    at: "page 83"
+    says: "The impiety of “refuting the oracle” is only apparent, because the Greek verb also means to examine and to bring out the deeper sense by argument. In fact Socrates does not refute the oracle."
+  both-true:
+    at: "page 85"
+    says: "With 23a–b the puzzle is untied: the statement that no one is wiser and the certainty of Socrates that he was not wise were both true."
+  vocation:
+    at: "pages 76–77, note 16"
+    says: "The mission is a duty imposed by the god and freely accepted by Socrates, comparable to what would now be called a vocation. The Apology brings the mission in little by little, in some twenty allusions."
+  gap:
+    at: "page 87"
+    says: "The story of the oracle gives the mission a rational basis, sufficient at least for a speech. Difficulties remain that Hülsz only lists, among them the exact logic that leads from the oracle to the duty of examining other people."
+  not-a-transcript:
+    at: "pages 75–76"
+    says: "The trial and the execution happened, so the content of the speech may not be assumed to be only Plato’s invention. To take the work for a lightly retouched transcript of the speech of 399 BC would be just as naive."
+  start-from-plato:
+    at: "page 76"
+    says: "Hülsz follows Stokes: the starting point is that the Apology is a work of Plato, and whether it repeats the speech that was given stays open."
+  logos-crito:
+    at: "page 82"
+    says: "What drives Socrates to examine the oracle is a principle that is implicit in the Apology and stated in the Crito (46b): always to follow the argument that seems best on examination."
+carvalho2014:
+  tests-own-belief:
+    at: "pages 41–42 and 45"
+    says: "The god himself cannot be questioned. What Socrates puts to the test is his own belief about what the pronouncement means, and only in this sense does he refute the god."
+  cannot-hold-both:
+    at: "page 49"
+    says: "Socrates believes that he is not wise and that the god does not lie. Socrates cannot hold both beliefs together with the apparent meaning of the oracle, so the apparent meaning has to be tested."
+  refuted-and-vindicated:
+    at: "pages 50–51"
+    says: "The apparent meaning of the oracle turns out false. On the other reading, that the god alone is wise and Socrates only an example, the oracle is vindicated."
+  signs-need-reading:
+    at: "pages 42–43 and 54"
+    says: "Signs mean nothing by themselves: human beings have to interpret them. So for Socrates no message from a god is exempt from examination."
+  jury-keeps-surface:
+    at: "page 52"
+    says: "Socrates does not bring his contemporaries over to his reading of the oracle. Hearers keep the apparent meaning, take his denial of wisdom for a pretence and hold him answerable for what they think he knows; Carvalho sees here the reason for the conviction."
+ohkusa2008:
+  court-sincerity:
+    at: "pages 36–37"
+    says: "The setting in a court shows that the denials of knowledge are sincere: the charge is grave, and Socrates sets his whole truth against the falsehood of the accusers. Ohkusa takes the denials literally."
+  knows-29b:
+    at: "page 39"
+    says: "At 29b Socrates states with emphasis that he knows wrongdoing, disobedience to someone better, to be bad and shameful. A reading on which Socrates has no knowledge at all cannot be squared with the passage."
+  kinds-denied:
+    at: "page 43"
+    says: "Socrates denies having particular kinds of knowledge: the knowledge of his caricature in comedy, of the paid sophists and of the craftsmen."
+  beside-the-god:
+    at: "page 45"
+    says: "On a reading that Ohkusa calls plausible, Socrates finds human knowledge practically nothing beside the knowledge of the god. Such a confession is compatible with having some knowledge, partial and incomplete."
+  vlastos-two:
+    at: "page 40"
+    says: "Vlastos, as Ohkusa reports him, distinguishes a strong and infallible knowledge, which only the god has, from a weak and fallible knowledge won by questioning. Ohkusa finds no firm basis in the text for two sorts of knowledge."
+  starting-point:
+    at: "page 45"
+    says: "The knowledge claimed at 29b is not the goal of moral inquiry but its starting point: it does not answer the question what justice is."
+marsico2021:
+  palamedes:
+    at: "pages 8–10"
+    says: "Mársico lists parallels with the Defence of Palamedes by the orator Gorgias, from an almost identical opening to a life that is not worth living. Similar themes support a very different conduct: Palamedes piles up probable arguments, while Socrates calls himself a speaker of another kind, promises the whole truth and sets out facts."
+  not-a-record:
+    at: "page 2"
+    says: "The Apology looks like testimony, almost like a shorthand record of the trial, and is not one."
+  real-man:
+    at: "pages 12 and 16"
+    says: "Where the orators spoke through figures of myth, Plato puts a real man, a real trial and a real death. The Socratic dialogue grew out of the older practice and answered rhetoric."
+  many-defences:
+    at: "page 3"
+    says: "Many versions of the defence of Socrates were written, by Xenophon and Lysias among others."
+riveros2020:
+  public-trial:
+    at: "page 42"
+    says: "Following Reale, Riveros argues that many Athenians could remember the trial, so an untruthful account by Plato would be expected to have left reports of its falsity."
+  charges-linked:
+    at: "page 54"
+    says: "The two charges belong together: Socrates would corrupt the young by teaching that the gods, on whom the morality of the city rested, do not exist."
+matosjunior2007:
+  no-respondent:
+    at: "pages 148–149"
+    says: "The method of Socrates needs somebody who answers. The first accusers have no names, cannot be counted and are not in court, so the method cannot be applied to them, and the old slander could not be refuted philosophically at the trial."
+  weak-reply:
+    at: "page 130"
+    says: "The only direct reply to the old slander is an appeal to what the hearers have witnessed. Matos Júnior finds the reply too weak for a man who spent his life exposing contradictions with more demanding methods."
+  before-oracle:
+    at: "pages 127–128"
+    says: "Dorion, as Matos Júnior reports him, notes that the story runs as if Socrates had questioned nobody before the oracle. Matos Júnior finds an earlier practice more probable, since Chaerephon would otherwise have had no reason to ask whether anyone was wiser than Socrates."
+  pious-origin:
+    at: "pages 128–129"
+    says: "The divine origin of the questioning serves the defence: it is absurd to charge a man with impiety for a practice that began in obedience to a god. Matos Júnior replies here to Dorion, who thinks that Plato wanted to hide what the practice owes to the courts."
+  horses:
+    at: "pages 133–134"
+    says: "Meletus holds that all Athenians improve the young and that Socrates alone corrupts them. With horses it is the other way round, so the young would be the single exception."
+  self-harm:
+    at: "page 134"
+    says: "Bad people harm those who live near them, and nobody wants to be harmed. To make one’s companions bad would bring harm on oneself, so Socrates does not corrupt the young, or does so against his will."
+  contradiction:
+    at: "pages 134–135"
+    says: "Whoever brings in new divinities believes in something divine, so Meletus contradicts his own written charge when he calls Socrates an atheist. Matos Júnior sets out the steps: things that belong to spirits, spirits as gods or children of gods, and gods."
+  shifted-charge:
+    at: "page 135"
+    says: "An examiner put an objection to the author: the written charge speaks of new divinities, while Socrates defends himself against atheism, so Socrates changed the charge and did not refute the one that was made."
+  brisson-ambiguity:
+    at: "page 136"
+    says: "Brisson, as Matos Júnior reports him, answers the objection: the words of the charge can mean that Socrates denies the gods or that he does not recognise the gods whom the city recognises. Socrates asks Meletus which he means, and Meletus chooses the first."
+  real-belief:
+    at: "pages 137–138"
+    says: "In a conversation of the Socratic kind the partner must say what he really thinks. So Socrates tests what Meletus believes and not the wording of the document, and seen in this way the refutation is complete."
+  blames-old-slander:
+    at: "pages 149–150"
+    says: "Only Meletus was refuted in a way that Socrates himself would count as a refutation. The older charges, which could not be examined, brought about the conviction."
+braver2026:
+  self-fulfilling:
+    at: "pages 2–3"
+    says: "The oracle fulfils itself: Socrates tried to refute it by looking for someone wiser, and the attempt produced the insight that made him the wisest. The oracle did not order Socrates to do anything."
+  prophecy:
+    at: "pages 4–5, 12 and 15"
+    says: "The prophecy to the condemning jurors also fulfils itself: by killing Socrates to escape examination, they bring about the younger examiners. For Braver the examination goes on in every reader of Plato’s text."
+  post-in-crito:
+    at: "pages 22–23, note 16"
+    says: "Socrates uses the thought that a man may not leave his post again in the Crito (51b–c), there against the escape."
+  sole-improver:
+    at: "page 24, note 38"
+    says: "Plato’s Meno suggests an answer to the first question put to Meletus: far from being the one corrupter, Socrates is the one Athenian who improves the young."
+bieda2018:
+  evenus-doubt:
+    at: "pages 228–230"
+    says: "Of the two verbs about Evenus, “has the art” stands in a form by which a speaker gives the opinion of others without adopting it, and “teaches” in the form for commonly accepted views. Bieda concludes that Socrates is not sure that Evenus has the art, and is sure that Evenus sets up as a teacher and takes a fee."
+garciadotto2024:
+  true-eloquence:
+    at: "pages 88–89"
+    says: "The opening holds two contrasting meanings of a skilled speaker. In the common sense, skill in persuading cut loose from truth, Socrates refuses the title. In a new sense, one who tells the truth, he accepts it."
+  anti-rhetoric:
+    at: "page 89"
+    says: "The opening uses parallel phrases, contrasts and the commonplaces of court speeches to win the hearers, and has many likenesses with the Defence of Palamedes by Gorgias. García Dotto quotes Rossetti: a rhetoric of anti-rhetoric. A rhetoric committed to the truth is adopted, one detached from the truth rejected."
+leigh2020:
+  examining-as-care:
+    at: "section 2.1"
+    says: "In the Apology caring for one’s soul means making the soul as good and as wise as possible (36c), and the care consists in talking about virtue and testing oneself and others (38a). By examining, Socrates has come to know what he does and does not think he knows."
+tennant2015:
+  forensic:
+    at: "pages 45–46"
+    says: "Amazement at the lies of the other side and a denial of skill were conventional openings in the courts. Nowhere else in the court speeches of Athens is excellence in speaking redefined as simply telling the truth."
+  command-device:
+    at: "page 49"
+    says: "Had Socrates told the jurors plainly that questioning citizens about virtue is the greatest good, they would have laughed. Court speeches offered a device, an order from on high, and Tennant holds that Plato had to present the conduct of Socrates through the device."
+serafim2023:
+  wants-to-persuade:
+    at: "page 148"
+    says: "Serafim rejects the view that Socrates did not care about persuading the judges. The many purposeful questions, from the opening to the end of the speech, show a strong interest in winning the judges over."
+  lost-case:
+    at: "page 149"
+    says: "The verdict proves nothing against the speech: outcomes in court depend on the political circumstances as well as on speeches, so there can be failed masterpieces."
+kondo2014:
+  praise-in-rumour:
+    at: "page 325"
+    says: "The rumour hides a praise, since it calls Socrates a wise man. Socrates wishes the slander removed only if removing it is better for the jurors and himself (19a), and Kondo infers that he does not try to remove it altogether."
+  fee-not-teaching:
+    at: "page 328"
+    says: "The denial of teaching is left insufficient on purpose, since taking no money does not show that a man does not teach."
+  understands-not-studies:
+    at: "pages 326–327"
+    says: "Socrates denies only that he understands the study of nature and the art of speaking, although the charge is that he pursues them."
+  once-studied:
+    at: "page 330, with note 1"
+    says: "Socrates proves neither that he never studied nature nor that he believes in the gods of the city. Kondo notes that in Plato’s Phaedo (95e–99d) Socrates says that he had studied nature."
+  young-imitators:
+    at: "page 330"
+    says: "The slander came from the leisured young men who imitated the questioning of Socrates: the people whom they refuted resorted to the stock charges against all philosophers. Kondo finds that the imitators explain the old slander much better than the oracle does."
+  reputation-first:
+    at: "page 332"
+    says: "The answer to the first accusers would be bad strategy if acquittal were the only aim, and Socrates knows that the time is too short to convince the court. The answer softens the hostility towards him and towards the philosophers after him. Kondo concludes that Socrates puts his name and the future of philosophy in Athens before his life."
+  brickhouse-smith:
+    at: "page 324"
+    says: "Kondo reports two usual readings. For Brickhouse and Smith and for Reeve the reply to the first accusers is a reasonable attempt to be acquitted, because the written charge rests on the old slander. For Colaiaco Socrates only shows a conflict with the city that cannot be solved."
+adamidis2025:
+  no-rebuttal:
+    at: "page 277"
+    says: "The questioning of Meletus shows that Socrates is no atheist, and does not answer the charge that he left the religion of the city and brought in new divinities."
+  no-flattery:
+    at: "pages 275 and 279"
+    says: "To persuade a crowd, a speaker has to appear as one of its own. Socrates knew the risk and refused to flatter the jurors or to feign agreement, so in this respect his speech was bound to fail."
+  provocation:
+    at: "page 281"
+    says: "Even after the conviction Socrates provoked the jurors, by proposing meals in the Prytaneum for himself as a benefactor."
+  true-judges:
+    at: "page 281"
+    says: "Socrates keeps the title “judges” for the jurors who voted to acquit him. Adamidis reads the choice as a direct criticism of the others."
+menezes2024:
+  why-riddle:
+    at: "page 12"
+    says: "The answer of the oracle is a plain “no”. By treating it as a riddle Socrates can interpret it and found on it a mission that respects the word of the god."
+  achilles-justice:
+    at: "page 17"
+    says: "Socrates gives the conduct of Achilles a meaning of his own: the question becomes whether the act was just or unjust, and what is shameful is to fear death so much that one stops acting justly."
+  for-readers:
+    at: "pages 19–20"
+    says: "The means of the speech are not enough to win the case in court and are enough to win the reader, who sees a brave man suffer injustice."
+ramirezgonzalez2024:
+  foreigner:
+    at: "pages 159–160"
+    says: "A foreigner in court would be allowed to speak in his own way, and Socrates is like a foreigner there. So the jurors ought to let Socrates speak in his own way. The likeness of Socrates to a foreigner is left unsaid in the argument."
+  overseers:
+    at: "pages 161–162"
+    says: "Whoever has charge of foals or calves knows what is natural to them. Socrates does not know what human beings need in the same way, so he does not teach."
+  horses-premise:
+    at: "pages 165–166"
+    says: "The premise that carries the comparison with horses is not stated. Ramírez González supplies it: teaching the young is like caring for animals."
+  gadfly-missing:
+    at: "pages 167–168"
+    says: "The comparison with the gadfly illustrates more than it proves. Two premises are missing and have to be supplied: the city is asleep, and the city needs to be woken."
+palumbo2020:
+  mirror:
+    at: "page 86"
+    says: "Socrates is a mirror: he puts people before themselves, and most of them dislike what they see. The Athenians condemned him because the truth about their ignorance was unwelcome."
+tymura2011:
+  before-oracle:
+    at: "pages 186 and 188"
+    says: "Other works of Plato show Socrates using his method early in life, long before the usual date of the oracle. Tymura concludes that Socrates practised philosophy in a small circle before the oracle, and that the oracle moved him to widen the circle."
+  service:
+    at: "pages 187–188"
+    says: "On seeing what the oracle meant, Socrates accepted the task of the god and from then on understood his questioning as service. The order is stated at 28e, and disobeying it would be impious."
+  private-oracle:
+    at: "page 186"
+    says: "Socrates took the divine sign for an oracle of his own and may have identified the sign with the voice of Apollo, since at 40a he calls its working prophetic."
+pacewicz2011:
+  higher-commander:
+    at: "page 129"
+    says: "Socrates kept the posts that human commanders gave him in three battles. The order to live by philosophy comes from a far higher rank, so danger of death cannot excuse him from the order."
+  ban-as-penalty:
+    at: "page 129, note 10"
+    says: "The offer imagined at 29c–d can be read as an acquittal with a ban on philosophy or as a conviction with the ban as the penalty. Pacewicz prefers the second, against Brickhouse and Smith."
+  more-skill-than-proof:
+    at: "page 127"
+    says: "Citing Brickhouse and Smith, Pacewicz judges that the reply on corrupting the young shows how well Socrates can trap the prosecutor, more than it refutes the charge."
+  no-teacher-no-harm:
+    at: "page 130"
+    says: "Teaching produces knowledge; to make a person better is to teach well, and to make a person worse is to teach badly. Since Socrates does not teach, he makes nobody better or worse; he only takes away the false belief that one knows."
+  sleep-unpleasant:
+    at: "page 132"
+    says: "Roochnik, as Pacewicz reports him, objects that a state without perception can hardly be called pleasant: sleep is pleasant only for a person who wakes up refreshed."
+  sleep-defended:
+    at: "page 132"
+    says: "Pacewicz defends the comparison: life on earth always mixes good with hardship, because desire follows perception and is satisfied only with effort. A state without perception and desire is then better than the mixture. Socrates speaks of release from trouble at 41d."
+  two-near-deaths:
+    at: "page 130"
+    says: "Two reasons answer the reproach that Socrates kept out of politics: the divine sign opposed it, and his small part in public life nearly ended in disaster under the democracy and under the oligarchy."
+  constant-exile:
+    at: "page 134"
+    says: "Exile would be pointless, because Socrates would go on searching and questioning in any other city."
+dottori2011:
+  hated-judge:
+    at: "page 58"
+    says: "Socrates was hated because he uncovered the ignorance of others, set his own wisdom above it and presumed to judge and admonish fellow citizens about right and wrong."
+beyschlag1903:
+  two-reasons:
+    at: "page 202"
+    says: "What Socrates infers from the silence of the sign holds only for himself. For other people the conclusion needs a proof of its own, so a second and general argument about death follows."
+  mythical:
+    at: "pages 198–199"
+    says: "Bamberg objected that the hope of 40c–41c contradicts the ignorance about death at 29a–b. Beyschlag answers that Socrates marks the passage as storytelling and takes up beliefs that people commonly held."
+  gain-and-good:
+    at: "page 204"
+    says: "Socrates calls the endless sleep only a gain. Only the second possibility is a good, because states of the soul with awareness stand above states without. There Socrates could also go on with his calling, without which life had no content for him."
+  parallel:
+    at: "page 205"
+    says: "The people whom Socrates hopes to meet answer to the people he examined in Athens: true judges in place of the politicians, Homer and Hesiod in place of the poets, and heroes in place of the craftsmen."
+  better-man:
+    at: "page 208"
+    says: "The better man is the one whose virtue rests on knowledge, and beside virtue all outward things matter little. A worse man can attack him in outward things and cannot reach the core of his being."
+  knowledge-virtue:
+    at: "page 208"
+    says: "The argument that nobody corrupts others on purpose rests on the view that virtue is knowledge: whoever sees the results of an act rightly will act rightly, so wrongdoing comes from ignorance and calls for teaching."
+citlak2025:
+  steered:
+    at: "page 332"
+    says: "Socrates, Citlak says, influenced the course of the trial so that it could end only in a sentence of death, from the conviction that flight and exile would mean shame, failure and the denial of his mission; Citlak cites Brickhouse and Smith. The verdict of guilty had branded him a criminal, and the choice left to him was between shame and death."
+beys2010:
+  amnesty:
+    at: "pages 46–47 and 50"
+    says: "The amnesty after the rule of the Thirty forbade prosecuting anyone for acts against the democracy. The jurors, sworn to judge only the case before them, condemned Socrates because of rumours that he was an enemy of the democracy; in this respect Beys calls the verdict unlawful."
+  meletus:
+    at: "page 46"
+    says: "Meletus, a poet of whom little else is known, brought the written charge, and Anytus and Lycon supported him. Beys takes Anytus for the real force behind the case."
+pascual2020:
+  religious-trial:
+    at: "pages 94–97"
+    says: "After years of war, plague and civil war many Athenians wanted to cleanse the city, and could think that Socrates had drawn the anger of the gods. Pascual concludes that the charge of impiety was meant seriously and was no cover for a political trial."
+  not-the-citys-gods:
+    at: "pages 91–92"
+    says: "Socrates rejects the view of piety as an exchange in which sacrifices win something from the gods, and does not rest justice and piety on the will of the gods. The gods of the city were won over by the traditional sacrifices. In this sense it is true that Socrates did not believe in the gods in whom the city believed."
+  sign-as-new-god:
+    at: "pages 92–93"
+    says: "The divine sign could easily be taken for a new and higher god. Nobody else had claimed so direct a guidance, which might lead a man to decide against his community."
+  law:
+    at: "pages 77–78"
+    says: "Cases of impiety came before the official called the king archon. A written law on impiety probably existed. What counted as impiety was left vague on purpose, so the charge had to say what the impiety was."
+casadesus2020:
+  below-the-earth:
+    at: "pages 183–186"
+    says: "Most scholars take “things under the earth” for physics. In the comedy of Aristophanes the pupils of Socrates search under the earth as far as the world of the dead, and the same phrase in the comedy and in the charge suggests to Casadesús that the charge goes back to the comedy. Several works of Plato show Socrates talking about what awaits souls among the dead."
+  hades-paradox:
+    at: "page 187"
+    says: "Condemned to death, Socrates ends his speech with what he hopes to find in the world of the dead. Casadesús finds this a paradox in a man accused of searching into things under the earth."
+beneitez2008:
+  guilty:
+    at: "pages 53 and 63–64"
+    says: "Following Burnyeat, Benéitez holds that a careful juror could not have voted for Socrates after this speech: a gadfly that meant to sting his fellow citizens shook the shared ways on which their lives and values rested. For Burnyeat, as Benéitez reports him, to find Socrates guilty is not to approve of the death penalty."
+  aberration:
+    at: "pages 54–55"
+    says: "Today the saying about the unexamined life stands for the freedom of each person. Benéitez sets beside it the view of Aristotle, for whom the good of a citizen is not separate from the good of the city. Socrates showed that the two can differ, and by the standards of his own city he was in the wrong."
+  against-laws:
+    at: "page 63"
+    says: "Following Kraut, Benéitez argues that the order of the god does not settle the matter: philosophy as Socrates practised it overturned the ways of Athens, the laws in force forbade impiety, and Socrates should have weighed the clash."
+  achilles-alone:
+    at: "page 58"
+    says: "Facing all his fellow citizens alone like the Achilles of the Iliad, Socrates is a solitary being of the kind that Aristotle places outside the city."
+bezus2024:
+  leon-unjust:
+    at: "page 7"
+    says: "On the order to arrest Leon the text speaks neither of the legality of the order nor of the authority of the Thirty, only of justice. For Bezus, to refuse an order because one finds it unjust is not to recognise the authority behind it."
+  law-is-just:
+    at: "pages 6–7"
+    says: "In the story of the generals the text treats what the law requires and what is just as the same. Bezus objects that a duty to obey the law as law does not depend on what the law says."
+  autonomy-wins:
+    at: "page 19"
+    says: "The Apology holds a tension between obedience to the law and the independence that Socrates claims, and independence prevails: Socrates would rather die than do wrong because a law orders it."
+  examined-life:
+    at: "page 9"
+    says: "Life under law may be good, and the life of examination is the best. The goodness of the legal order perhaps lies in making possible the only life worth living. If the order becomes an obstacle to examination, it is better not to live."
+  marcou-complement:
+    at: "page 9"
+    says: "Marcou, as Bezus reports him, takes the two works to complete each other: the Crito gives the conditions under which a city may ask for obedience, and the Apology marks the limits."
+  useful-private:
+    at: "page 25, note 10"
+    says: "The reason Socrates gives for keeping out of politics has the form of a calculation of benefit: public action would have shortened his life, and with his life the good he did."
+jedan2010:
+  above-the-people:
+    at: "page 35"
+    says: "Socrates understands his activity as a mission from the god and places the mission above the judgments and statutes of Athens. So he could not accept a release on condition that he stopped."
+  sign-benefit:
+    at: "page 36"
+    says: "Socrates explains the resistance of the sign by its results: active in politics, he would long ago have been dead and useless to Athens. Jedan finds here a harsh criticism of how the democracy worked from day to day."
+  vlastos-critias:
+    at: "pages 34–35"
+    says: "Vlastos, as Jedan reports him, explains the conviction by the hatred of a man seen as an enemy of the people, a companion of Critias and Alcibiades. The amnesty of 403 BC forbade saying so in court, hence the strange charge."
+sancho2023:
+  god-outranks:
+    at: "page 7"
+    says: "A citizen obeys his commanders, and one must obey whoever is better, god or man, and do no wrong. So Socrates could not accept a ban on philosophy: accepting would be disobeying the god and doing wrong."
+  no-such-penalty:
+    at: "page 7, note 23"
+    says: "Brickhouse and Smith, as Sancho Rocher reports them, argue that in a trial of this kind neither the accuser nor the court could propose a ban on philosophy as the penalty; only Socrates could, and he did not. Ober adds that such a ban would have broken the law on impiety."
+  content-and-source:
+    at: "page 7"
+    says: "The ban of the Thirty on teaching, which Xenophon reports, and the ban that Socrates imagines show that Socrates ranked laws and orders by what they demand and by the authority that gives them."
+  submit-to-refute:
+    at: "page 10"
+    says: "After the sentence, submitting to the verdict was the way to refute the heart of the charge, that Socrates was impious and led the young into injustice."
+bowman1946:
+  living-witnesses:
+    at: "page 37"
+    says: "Bowman reports the argument of Taylor and Burnet: Plato was present, with some five hundred jurors and many hearers, most of whom were still alive when the Apology came out. Plato wanted to defend the memory of Socrates, and an invented account would have defeated his aim."
+  oldfather-tone:
+    at: "page 14"
+    says: "Oldfather, as Bowman reports him, argues from the tone: the speech is defiant and does not try to win an acquittal, so unless Socrates wanted to die it is fiction. Oldfather adds that the surviving defences of Socrates differ although many people would have remembered a real speech."
+  tone-genuine:
+    at: "pages 23–24"
+    says: "For Bowman the tone speaks for the speech, since the Socrates known from the other dialogues would not try to escape death at the price of obedience and truth."
+  middle-view:
+    at: "page 81"
+    says: "Bowman concludes that Socrates must have given such a speech: not word for word the one in Plato, but one with the same main lines of defence and the same spirit."
+  gomperz-gorgias:
+    at: "page 12"
+    says: "Gomperz, as Bowman reports him, points to Plato’s Gorgias, where Socrates is told that he would stand helpless in court. The picture would be absurd if Socrates had given anything like the speech of the Apology."
+  wished-to-live:
+    at: "page 60"
+    says: "Socrates did not provoke the jurors in order to die. Socrates wished to live and to go on serving Athens, and hoped to succeed, provided that acquittal asked for no compromise with the truth."
+  prophecy-date:
+    at: "pages 5–6"
+    says: "Some scholars date the Apology soon after the trial because the prophecy at 39c–d did not come true at once, and Plato would not have written it later. Adam replied that the prophecy came true in a deeper sense."
+  close-vote:
+    at: "page 39"
+    says: "Bowman gives the vote as 281 to 220 and infers that the jury was not overwhelmingly hostile."
+dorion2023:
+  god-makes-example:
+    at: "page 8"
+    says: "At 23a–b the god, and not Socrates, makes Socrates an example. What Socrates is an example of is the recognition of one’s own ignorance, not virtue, and anyone who recognised his ignorance in the same way would be as good an example."
+  no-appeal-to-self:
+    at: "pages 12–13"
+    says: "In answering the charge of corruption Plato’s Socrates never points to his own good example, as the Socrates of Xenophon does. The answer is that Meletus has never cared about the matter and is wrong."
+graham2003:
+  hidden-agreement:
+    at: "page 66"
+    says: "When Socrates says that nobody believes he corrupts others on purpose, he means that anyone would agree after being questioned. The psychology of Socrates leaves no room for doing wrong on purpose."
+  teach-not-punish:
+    at: "page 67"
+    says: "If nobody does wrong on purpose, Meletus should teach Socrates and not punish him. On this theory punishment has no real place, because only the removal of false beliefs makes a person better."
+  unexamined-life:
+    at: "page 68"
+    says: "Without examination a soul is full of contradictions and conduct is irrational. To examine one’s soul and to examine one’s life are the same task."
+  daily-good:
+    at: "pages 67–69"
+    says: "Talking about virtue every day is the greatest good because the practice makes the one who asks better and brings the one who answers nearer to virtue. Questioning removes false beliefs, and new ones keep arising."
+castelnerac2007:
+  oracle-as-claim:
+    at: "pages 47–48"
+    says: "Socrates treats the oracle like the claim of any partner in conversation and looks for counterexamples, in spite of its divine origin."
+  provisional-title:
+    at: "page 48"
+    says: "Socrates fails to refute the oracle and refutes everyone else. The title of the wisest stays provisional: one truly wise man would take the title away."
+  doubts-excess:
+    at: "pages 56–57"
+    says: "Socratic ignorance consists in doubting every claim to a knowledge that is beyond human powers."
+bolzani2008:
+  impious-start:
+    at: "pages 154–155"
+    says: "Tragedy turns on a human act that challenges the word of a god, an arrogant and impious act that is usually punished. For Bolzani the decision of Socrates to refute the oracle is at first such an act: he sets his knowledge of his own ignorance even against the word of a god."
+  reconciled:
+    at: "page 159"
+    says: "Unlike the gods of tragedy, the god of Delphi does not punish the challenger. The god lets Socrates try, and Socrates finds out for himself that he serves the god by staying as he always was."
+  constructed:
+    at: "page 166"
+    says: "Bolzani rejects the reading of the Apology as a record made in the heat of the moment. With Aristotle he counts the written conversations of Socrates as imitation, and takes the story of the oracle for Plato’s construction."
+  gods-new-meaning:
+    at: "page 164"
+    says: "Socrates believes in the gods of the city and gives them a new meaning, which to Athenian ears means not believing in them. “I believe as none of my accusers does” (35d) speaks of the manner of believing."
+arrebola2018:
+  third-speech:
+    at: "page 305"
+    says: "Some scholars doubt that Socrates could address the jurors again after the sentence, since no other case is known. Obarrio, in the report of the reviewer Ponte Arrebola, follows Brickhouse and Smith and accepts the third speech."
+artemiuk2021:
+  cannot-be-impious:
+    at: "page 56"
+    says: "Artemiuk reports Voegelin: in the first speech Socrates proves the charge of impiety groundless, because a man who tries to reform his city at the command of the god of Delphi cannot be impious. Voegelin finds irony in the charge against the one Athenian who obeyed the gods at the risk of his life."
+cavallero2007:
+  sarcastic-and-just:
+    at: "pages 94–95"
+    says: "To answer a demand for death with a request for a public reward is sarcastic and at the same time just, since Socrates grounds the request in the good he has done the city."
+  scapegoat:
+    at: "page 95"
+    says: "The scapegoats of Greek cities were fed at public expense before they were driven out. Cavallero suggests, as a possibility, that by asking for meals Socrates hints that he is a scapegoat for the faults of others."
+gavrichkin2018:
+  judge-and-speaker:
+    at: "the section on 18a and 35c"
+    says: "Socrates sets the excellence of a judge in attending only to whether what is said is just, and the excellence of a speaker in telling the truth."
+woodruff2022:
+  aim-truth:
+    at: "section 11"
+    says: "A defendant normally speaks in order to be acquitted. Socrates seems to aim at bringing out the truth of his life, whatever the effect on the jury; still, he speaks so skilfully that the speech could illustrate a textbook of rhetoric."
+  not-willingly:
+    at: "section 9"
+    says: "Plato holds in every period that nobody does wrong willingly. Socrates takes acts done in ignorance to be involuntary, so the proper answer to wrongdoing is education and not punishment, as he says at 25e–26a."
+  clash:
+    at: "section 12"
+    says: "The laws in the Crito say that one must obey the city in all things, while in the Apology Socrates promises to disobey the court if it bans his mission. Grote first pointed out the conflict, and scholars differ over how to resolve it."
+nails2022:
+  clouds:
+    at: "section 2.1"
+    says: "Aristophanes’ comedy Clouds, staged about twenty-four years before the trial, shows a Socrates who studies nature, mocks the gods and teaches dishonest arguments. Kenneth Dover holds that the comedy combines several intellectuals of the time in one figure."
+  arginusae:
+    at: "section 3"
+    says: "After the sea battle of Arginusae in 406 BC six generals were tried together, against the law that each man on a capital charge has a separate trial. Socrates sat on the presiding committee and alone stood by the law. The assembly condemned the generals."
+  thirty:
+    at: "section 3"
+    says: "The Thirty were elected after Athens lost the war with Sparta in 404 BC and ruled by seizures and executions. The Thirty ordered Socrates to help fetch Leon, a democratic general, from Salamis, and he refused."
+  trial-procedure:
+    at: "section 3"
+    says: "The trial took place in May or June of 399 BC and probably lasted most of a day, each side timed by a water clock. The jurors voted first on guilt and then on the penalty. Plato leaves out the speeches of the accusers and the marks of the two votes."
+  one-fifth:
+    at: "section 3"
+    says: "An accuser who won less than a fifth of the votes had to pay a heavy fine, a rule meant to discourage frivolous suits."
+  jurors-afraid:
+    at: "section 3"
+    says: "Nails and Monoson think it likely that religious jurors voted for death because they feared the anger of the gods if a man found guilty of impiety were spared."
+  xenophon:
+    at: "section 2.1"
+    says: "Xenophon left Athens in 401 BC for an expedition to Persia and never lived in Athens again."
+  fine-size:
+    at: "section 3"
+    says: "The thirty minae that the friends of Socrates offered to guarantee were six times everything that Socrates owned."
+domaradzki2011:
+  must-obey:
+    at: "page 119"
+    says: "Socrates failed to persuade the city at his trial, so the first half of “persuade or obey” is no longer available. In the Crito only obeying is left."
+  other-world-laws:
+    at: "page 118"
+    says: "Domaradzki lists contradictions that he thinks Plato created on purpose, to make the reader ask which course is rational: Socrates defies the court in the Apology (29c–d) and submits in the Crito (51b–c). In the Apology (41c) he praises the other world for not putting anyone to death for asking questions; in the Crito (54c) the laws of Athens call the laws of the other world their brothers."
+levystone2019:
+  legal-only:
+    at: "pages 404–408"
+    says: "Socrates submits only to what is lawful, and not to every decision of a ruler. The Thirty governed without law, so the order to arrest Leon was no law, and trying the generals together broke the law that each man be tried separately. In both cases Socrates stood on the side of the law."
+marcou2020:
+  leon:
+    at: "pages 350–351"
+    says: "For Marcou the rule of the Thirty was illegitimate and created no duty to obey, but Socrates does not justify himself so: he says that his whole concern was to do nothing unjust or impious (32d). Marcou concludes that the command not to do wrong can outweigh the duty to obey even a legitimate order."
+  philosophy-citizenship:
+    at: "pages 352–353"
+    says: "Philosophy practised in public is how Socrates takes part in the life of Athens. A ban, even one passed by the proper procedure, would strip him of his citizenship, so disobeying the ban would be justified without any appeal to a god."
+komorowska2011:
+  post:
+    at: "page 178"
+    says: "In the Apology (28e) Socrates uses the picture of a post in the line of battle for the philosophy that the god assigned to him. In the Crito the picture is closer to the letter: Athens is the post that Socrates would leave."
+
+burnet1924:
+  living-witnesses:
+    at: "introductory note on the Apology, first page"
+    says: "Plato was in court, together with about five hundred jurors and an audience that was no doubt large. Plato wants to defend the memory of Socrates by showing him as he was. Most of those present were still alive when the Apology came out, so that an invented account would have defeated Plato’s purpose."

@@ -1,0 +1,50 @@
+---
+// An argument that stands beside the main one: another version, an objection,
+// or an answer to a question, after the sentence that leads into it. It has
+// no heading: a line of its card says what it is and whose. It shows its own
+// steps, or is one sentence that leads to the argument set out elsewhere.
+import Prose from "./Prose.astro";
+import Remarks from "./Remarks.astro";
+import Steps from "./Steps.astro";
+import { toArgument, type Mode, type Numbers, type Side, type Topic } from "../lib/content";
+import { named, type Entry } from "../lib/tree";
+
+interface Props {
+	topic: Topic;
+	side: Side;
+	mode: Mode;
+	numbers: Numbers;
+	// What the entry is: its line says so, with whose it is.
+	kind: Entry;
+	// The form of the entry in the chart, which marks the entry while it is read.
+	form: string;
+	// The sentence that leads into the whole group, before its first entry: one paragraph with the entry's own.
+	before?: string;
+	// The word that opens the group, before its first entry: "Objections".
+	sign?: string;
+}
+const { topic, side, mode, numbers, kind, form, before, sign } = Astro.props;
+const notes = side.notes ?? [];
+const lead = before ? `${before} ${side.lead}` : side.lead;
+const name = `${named(kind, side.by)}: ${side.label}`;
+---
+
+{
+	side.steps ? (
+		<>
+			<Prose topic={topic} text={lead} mode={mode} numbers={numbers} sign={sign} />
+			<div class="card side" id={form} data-reads={form}>
+				{/* What the entry is and whose, as a line of the card: from another page it leads to the entry on the page of the work. */}
+				<p class="aim">{mode === "away" ? <a href={toArgument(topic, form, mode)}>{name}</a> : name}</p>
+				<Steps topic={topic} steps={side.steps} mode={mode} numbers={numbers} inherited={side.refs} />
+				<Remarks topic={topic} notes={notes} mode={mode} numbers={numbers} />
+			</div>
+		</>
+	) : (
+		/* An answer that is set out elsewhere as an argument of its own: the sentence that leads to it, and the answer as the link. */
+		<>
+			<Prose topic={topic} text={lead} mode={mode} numbers={numbers} sign={sign}>{" "}<a href={toArgument(topic, side.arg!, mode)}>{side.label}</a>{/[?!]$/.test(side.label!) ? "" : "."}</Prose>
+			<Remarks topic={topic} notes={notes} mode={mode} numbers={numbers} />
+		</>
+	)
+}

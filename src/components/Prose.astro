@@ -1,0 +1,26 @@
+---
+// Running text in paragraphs: what leads into a part, an argument or an entry, and out of it. "sign" is the word that
+// opens a group of entries ("Objections"); what stands in the slot closes the last paragraph.
+import { inline, paragraphs, type Mode, type Numbers, type Topic } from "../lib/content";
+
+interface Props {
+	topic: Topic;
+	text: string | string[] | undefined;
+	mode: Mode;
+	numbers: Numbers;
+	name?: string;
+	sign?: string;
+}
+const { topic, text, mode, numbers, name = "bridge", sign } = Astro.props;
+const list = [text ?? []].flat().flatMap(paragraphs);
+---
+
+{
+	list.map((value, i) => (
+		<p class={name}>
+			{sign && i === 0 && <><span class="sign">{sign}:</span>{" "}</>}
+			<Fragment set:html={inline(topic, value, mode, numbers)} />
+			{i === list.length - 1 && <slot />}
+		</p>
+	))
+}

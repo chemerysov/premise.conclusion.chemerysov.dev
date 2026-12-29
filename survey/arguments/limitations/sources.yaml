@@ -1,0 +1,468 @@
+# The works that the survey rests on. The kinds and the parts of an entry are explained
+# in ../../../plato/arguments/02-crito/sources.yaml.
+
+- id: brun2023
+  kind: read
+  author: "Georg Brun"
+  title: "Logical Forms: Validity and Variety of Formalizations"
+  year: 2023
+  detail: "Logic and Logical Philosophy 32 (3), 341–361"
+  url: "https://doi.org/10.12775/LLP.2023.016"
+  licence: "CC BY-ND 4.0"
+  licenceUrl: "https://creativecommons.org/licenses/by-nd/4.0/"
+  read: "full text"
+  checked: "2026-12-29"
+  short: "Brun (2023)"
+
+- id: chukhray2015
+  kind: read
+  author: "Elvira Chukhray"
+  title: "The Ultimate Purpose of Life and the Meaning in Life: History of Philosophy and Limits of Rational Reconstruction"
+  year: 2015
+  detail: "Sententiae 32 (1), 143–157; in Ukrainian"
+  url: "https://doi.org/10.22240/sent32.01.143"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0/"
+  licenceNote: "The journal states the licence for its articles on its page “About the Journal”; the page of the article names none."
+  read: "full text"
+  checked: "2026-12-29"
+  short: "Chukhray (2015)"
+
+- id: cullen2018
+  kind: read
+  author: "Simon Cullen, Judith Fan, Eva van der Brugge and Adam Elga"
+  title: "Improving analytical reasoning and argument understanding: a quasi-experimental field study of argument visualization"
+  year: 2018
+  detail: "npj Science of Learning 3, article 21"
+  url: "https://doi.org/10.1038/s41539-018-0038-5"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0/"
+  read: "full text"
+  checked: "2026-12-29"
+  short: "Cullen and others (2018)"
+
+- id: davies2019
+  kind: read
+  author: "Martin Davies, Ashley Barnett and Tim van Gelder"
+  title: "Using Computer-Aided Argument Mapping to Teach Reasoning"
+  year: 2019
+  detail: "in J. Anthony Blair (ed.), Studies in Critical Thinking, Windsor Studies in Argumentation 8, 131–175"
+  url: "https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/f891a7a2-1bfb-5ba6-8800-b55b89108af5/content"
+  licence: "CC BY-NC 4.0"
+  licenceUrl: "https://creativecommons.org/licenses/by-nc/4.0/"
+  read: "full text"
+  checked: "2026-12-29"
+  short: "Davies and others (2019)"
+
+- id: ferreira2024
+  kind: read
+  author: "Gabriel Ferreira"
+  title: "A defense of an inferentialist historiography of philosophy"
+  year: 2024
+  detail: "Trans/Form/Ação 47 (3)"
+  url: "https://doi.org/10.1590/0101-3173.2024.v47.n3.e0240060"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0/"
+  read: "full text"
+  checked: "2026-12-29"
+  short: "Ferreira (2024)"
+
+- id: karimov2026
+  kind: read
+  author: "V. V. Karimov"
+  title: "Dramatic Approach in Plato Studies: The Form of Dialogue as a Methodological Problem of Interpretation"
+  year: 2026
+  detail: "Respublica Literaria 7 (3), 25–37; in Russian"
+  url: "https://doi.org/10.47850/RL.2026.7.3.25-37"
+  licence: "CC BY-NC-ND 4.0"
+  licenceUrl: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  read: "full text"
+  checked: "2026-12-29"
+  short: "Karimov (2026)"
+
+- id: landes2022
+  kind: read
+  author: "Ethan Landes"
+  title: "Philosophical producers, philosophical consumers, and the metaphilosophical value of original texts"
+  year: 2022
+  detail: "Philosophical Studies 180 (1), 207–225"
+  url: "https://doi.org/10.1007/s11098-022-01900-8"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0/"
+  read: "full text"
+  checked: "2026-12-29"
+  short: "Landes (2022)"
+
+- id: mccoy2017
+  kind: read
+  author: "Marina McCoy"
+  title: "Perspectivism and the Philosophical Rhetoric of the Dialogue Form"
+  year: 2017
+  detail: "Plato Journal 16, 49–57"
+  url: "https://impactum-journals.uc.pt/platojournal/article/view/2183-4105_16_5"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0/"
+  read: "full text"
+  checked: "2026-12-29"
+  short: "McCoy (2017)"
+
+- id: mcdonough2013
+  kind: read
+  author: "Richard McDonough"
+  title: "Referential Opacity and Hermeneutics in Plato’s Dialogue Form"
+  year: 2013
+  detail: "Meta: Research in Hermeneutics, Phenomenology, and Practical Philosophy 5 (2), 251–278"
+  url: "http://www.metajournal.org/"
+  licence: "CC BY-ND 4.0"
+  licenceUrl: "https://creativecommons.org/licenses/by-nd/4.0/"
+  licenceNote: "The journal states the licence for its articles."
+  read: "full text"
+  checked: "2026-12-29"
+  short: "McDonough (2013)"
+
+- id: nails2017
+  kind: read
+  author: "Debra Nails"
+  title: "Platonic Interpretive Strategies, and the History of Philosophy, with a Comment on Renaud"
+  year: 2017
+  detail: "Plato Journal 16, 109–122"
+  url: "https://impactum-journals.uc.pt/platojournal/article/view/2183-4105_16_11"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0/"
+  read: "full text"
+  checked: "2026-12-29"
+  short: "Nails (2017)"
+
+- id: novaes2021
+  kind: read
+  author: "Catarina Dutilh Novaes"
+  title: "Who’s Afraid of Adversariality? Conflict and Cooperation in Argumentation"
+  year: 2021
+  detail: "Topoi 40 (5), 873–886"
+  url: "https://doi.org/10.1007/s11245-020-09736-9"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0/"
+  read: "full text"
+  checked: "2026-12-29"
+  short: "Dutilh Novaes (2021)"
+
+- id: novaes2022
+  kind: read
+  author: "Catarina Dutilh Novaes"
+  title: "Two Types of Refutation in Philosophical Argumentation"
+  year: 2022
+  detail: "Argumentation 36 (4), 493–510"
+  url: "https://doi.org/10.1007/s10503-022-09583-5"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0/"
+  read: "full text"
+  checked: "2026-12-29"
+  short: "Dutilh Novaes (2022)"
+
+- id: pezzano2025
+  kind: read
+  author: "Giacomo Pezzano"
+  title: "Plato Under Review"
+  year: 2025
+  detail: "Humanities 14 (6), article 116"
+  url: "https://doi.org/10.3390/h14060116"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0/"
+  read: "full text"
+  checked: "2026-12-29"
+  short: "Pezzano (2025)"
+
+- id: pirozelli2026
+  kind: read
+  author: "Paulo Pirozelli, Victor Hugo Nascimento Rocha, Fabio G. Cozman and Douglas Aldred"
+  title: "An LLM-based System for Argument Mining"
+  year: 2026
+  detail: "arXiv 2605.13793, version 2"
+  url: "https://arxiv.org/abs/2605.13793"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0/"
+  read: "full text"
+  checked: "2026-12-29"
+  short: "Pirozelli and others (2026)"
+
+- id: scolnicov2003
+  kind: read
+  author: "Samuel Scolnicov"
+  title: "Como ler um diálogo platônico"
+  year: 2003
+  detail: "Hypnos 11, 49–59; in Portuguese"
+  url: "https://hypnos.org.br/index.php/hypnos/article/view/155"
+  licence: "CC BY-NC-SA 4.0"
+  licenceUrl: "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  licenceNote: "The footer of the site names CC BY-ND 4.0 instead. The terms of both were kept: the article is used without profit and neither translated nor closely followed."
+  read: "full text"
+  checked: "2026-12-29"
+  short: "Scolnicov (2003)"
+
+- id: whistler2022
+  kind: read
+  author: "Daniel Whistler"
+  title: "The experience of reading philosophy"
+  year: 2022
+  detail: "Frontiers in Psychology 13, article 1019681"
+  url: "https://doi.org/10.3389/fpsyg.2022.1019681"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0/"
+  read: "full text"
+  checked: "2026-12-29"
+  short: "Whistler (2022)"
+
+- id: younis2026
+  kind: read
+  author: "Ramy Younis"
+  title: "(Mis)representing the Opposition and Rhetorical Success: Experimental Evidence on Faithful and Inaccurate Reformulations"
+  year: 2026
+  detail: "Argumentation 40 (1), 119–146"
+  url: "https://doi.org/10.1007/s10503-026-09692-5"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://creativecommons.org/licenses/by/4.0/"
+  read: "full text"
+  checked: "2026-12-29"
+  short: "Younis (2026)"
+
+- id: locke1690
+  kind: read
+  author: "John Locke"
+  title: "An Essay Concerning Human Understanding"
+  year: 1690
+  detail: "book IV, chapter 17, “Of Reason”; Project Gutenberg"
+  url: "https://www.gutenberg.org/ebooks/10616"
+  basis: "out of copyright. The author died in 1704, more than 70 years ago, and the book was printed in 1690, more than 95 years ago"
+  read: "the chapter “Of Reason”"
+  checked: "2026-12-29"
+  short: "Locke (1690)"
+
+- id: mill1843
+  kind: read
+  author: "John Stuart Mill"
+  title: "A System of Logic, Ratiocinative and Inductive"
+  year: 1843
+  detail: "book II, chapter 3, on the functions of the syllogism; Project Gutenberg"
+  url: "https://www.gutenberg.org/ebooks/27942"
+  basis: "out of copyright. The author died in 1873, more than 70 years ago, and the book was printed in 1843, more than 95 years ago"
+  read: "the chapter on the functions of the syllogism"
+  checked: "2026-12-29"
+  short: "Mill (1843)"
+
+- id: schiller1912
+  kind: read
+  author: "F. C. S. Schiller"
+  title: "Formal Logic: A Scientific and Social Problem"
+  year: 1912
+  detail: "London, Macmillan"
+  url: "https://archive.org/details/formallogicascie00schiuoft"
+  basis: "out of copyright. The author died in 1937, more than 70 years ago, and the book was printed in 1912, more than 95 years ago"
+  read: "chapters 16 and 24, on the syllogism and on the outcome of formal logic"
+  checked: "2026-12-29"
+  short: "Schiller (1912)"
+
+- id: sidgwick1893
+  kind: read
+  author: "Alfred Sidgwick"
+  title: "The Process of Argument: A Contribution to Logic"
+  year: 1893
+  detail: "London, Black"
+  url: "https://archive.org/details/processofargumen00sidguoft"
+  basis: "out of copyright. The author died in 1943, more than 70 years ago, and the book was printed in 1893, more than 95 years ago"
+  read: "chapter 6, on the syllogism"
+  checked: "2026-12-29"
+  short: "Sidgwick (1893)"
+
+- id: sidgwick1901
+  kind: read
+  author: "Alfred Sidgwick"
+  title: "The Use of Words in Reasoning"
+  year: 1901
+  detail: "London, Black"
+  url: "https://archive.org/details/useofwordsinreas00sidgiala"
+  basis: "out of copyright. The author died in 1943, more than 70 years ago, and the book was printed in 1901, more than 95 years ago"
+  read: "chapter 2 and section 28, on the syllogism"
+  checked: "2026-12-29"
+  short: "Sidgwick (1901)"
+
+# Works with no open licence: read for non-commercial research. "terms" says what
+# the place of the work states.
+
+- id: groarke2026
+  kind: read
+  silent: true
+  author: "Leo Groarke"
+  title: "Informal Logic"
+  year: 2026
+  detail: "Stanford Encyclopedia of Philosophy"
+  url: "https://plato.stanford.edu/entries/logic-informal/"
+  terms: "The terms of the site give each user a licence “to read, download, make copies, print, search, or link to the full text of each SEP entry” and do not mention AI."
+  read: "full text"
+  checked: "2026-12-29"
+  short: "Groarke (2026)"
+
+- id: hundleby2021
+  kind: read
+  silent: true
+  author: "Catherine E. Hundleby"
+  title: "Feminist Perspectives on Argumentation"
+  year: 2021
+  detail: "Stanford Encyclopedia of Philosophy"
+  url: "https://plato.stanford.edu/entries/feminism-argumentation/"
+  terms: "The terms of the site give each user a licence “to read, download, make copies, print, search, or link to the full text of each SEP entry” and do not mention AI."
+  read: "full text"
+  checked: "2026-12-29"
+  short: "Hundleby (2021)"
+
+- id: novaes2026
+  kind: read
+  silent: true
+  author: "Catarina Dutilh Novaes and Marcin Lewiński"
+  title: "Argument and Argumentation"
+  year: 2026
+  detail: "Stanford Encyclopedia of Philosophy"
+  url: "https://plato.stanford.edu/entries/argument/"
+  terms: "The terms of the site give each user a licence “to read, download, make copies, print, search, or link to the full text of each SEP entry” and do not mention AI. Only the parts that touch the survey were read."
+  read: "sections 1 to 3, 5.1 to 5.3 and 6"
+  checked: "2026-12-29"
+  short: "Dutilh Novaes and Lewiński (2026)"
+
+- id: pietroski2021
+  kind: read
+  silent: true
+  author: "Paul Pietroski"
+  title: "Logical Form"
+  year: 2021
+  detail: "Stanford Encyclopedia of Philosophy"
+  url: "https://plato.stanford.edu/entries/logical-form/"
+  terms: "The terms of the site give each user a licence “to read, download, make copies, print, search, or link to the full text of each SEP entry” and do not mention AI."
+  read: "full text"
+  checked: "2026-12-29"
+  short: "Pietroski (2021)"
+
+- id: ryu2026
+  kind: read
+  silent: true
+  author: "Hyun Ryu, Gyouk Chu, Gregor Betz, Eunho Yang, Carolyn Rosé and Sean Welleck"
+  title: "Argument Reconstruction as Supervision for Critical Thinking in LLMs"
+  year: 2026
+  detail: "arXiv 2603.17432, version 4"
+  url: "https://arxiv.org/abs/2603.17432"
+  terms: "The page names only the licence that lets arXiv itself distribute the article, and the file states nothing."
+  read: "full text"
+  checked: "2026-12-29"
+  short: "Ryu and others (2026)"
+
+# Works that were not read and are known through works that were.
+
+- id: ayim1995
+  kind: reported
+  author: "Maryann Ayim"
+  title: "Passing through the Needle’s Eye: Can a Feminist Teach Logic?"
+  detail: "Argumentation 9 (5), 1995, 801–820"
+  via: [hundleby2021]
+  short: "Ayim (1995)"
+
+- id: brandom
+  kind: reported
+  author: "Robert Brandom"
+  title: "Making It Explicit; Tales of the Mighty Dead"
+  detail: "Cambridge, Massachusetts, 1994 and 2002"
+  via: [ferreira2024]
+  short: "Brandom (1994, 2002)"
+
+- id: burnyeat1979
+  kind: reported
+  author: "Myles Burnyeat"
+  title: "The Virtues of Plato"
+  detail: "New York Review of Books, 27 September 1979"
+  via: [nails2017]
+  short: "Burnyeat (1979)"
+
+- id: carnap
+  kind: reported
+  author: "Rudolf Carnap"
+  title: "Empiricism, Semantics, and Ontology"
+  detail: "1950"
+  via: [pietroski2021]
+  short: "Carnap (1950)"
+
+- id: gilbert1994
+  kind: reported
+  author: "Michael A. Gilbert"
+  title: "Feminism, Argumentation and Coalescence"
+  detail: "Informal Logic 16 (2), 1994, 95–113"
+  via: [hundleby2021]
+  short: "Gilbert (1994)"
+
+- id: godden2005
+  kind: reported
+  author: "David M. Godden"
+  title: "Deductivism as an Interpretive Strategy: A Reply to Groarke’s Recent Defense of Reconstructive Deductivism"
+  detail: "Argumentation and Advocacy 41 (3), 2005, 168–183"
+  via: [groarke2026]
+  short: "Godden (2005)"
+
+- id: govier1999
+  kind: reported
+  author: "Trudy Govier"
+  title: "The Philosophy of Argument"
+  detail: "Newport News, 1999"
+  via: [hundleby2021]
+  short: "Govier (1999)"
+
+- id: johnson2000
+  kind: reported
+  author: "Ralph H. Johnson"
+  title: "Manifest Rationality: A Pragmatic Theory of Argument"
+  detail: "Mahwah, New Jersey, 2000"
+  via: [groarke2026]
+  short: "Johnson (2000)"
+
+- id: moulton1983
+  kind: reported
+  author: "Janice Moulton"
+  title: "A Paradigm of Philosophy: The Adversary Method"
+  detail: "in Harding and Hintikka (eds.), 1983, 149–164"
+  via: [hundleby2021]
+  short: "Moulton (1983)"
+
+- id: nye1990
+  kind: reported
+  author: "Andrea Nye"
+  title: "Words of Power: A Feminist Reading of the History of Logic"
+  detail: "New York, 1990"
+  via: [hundleby2021]
+  short: "Nye (1990)"
+
+- id: quine
+  kind: reported
+  author: "W. V. O. Quine"
+  title: "Word and Object"
+  detail: "Cambridge, Massachusetts, 1960, and earlier writings"
+  via: [pietroski2021]
+  short: "Quine (1960)"
+
+- id: skinner1969
+  kind: reported
+  author: "Quentin Skinner"
+  title: "Meaning and Understanding in the History of Ideas"
+  detail: "1969"
+  via: [ferreira2024]
+  short: "Skinner (1969)"
+
+- id: vangelder2015
+  kind: reported
+  author: "Tim van Gelder"
+  title: "Using argument mapping to improve critical thinking skills"
+  detail: "in The Palgrave Handbook of Critical Thinking in Higher Education, 2015, 183–192"
+  via: [davies2019]
+  short: "van Gelder (2015)"
+
+- id: wysocki2017
+  kind: reported
+  author: "T. Wysocki"
+  title: "Arguments over Intuitions?"
+  detail: "Review of Philosophy and Psychology 8 (2), 2017, 477–499"
+  via: [landes2022]
+  short: "Wysocki (2017)"

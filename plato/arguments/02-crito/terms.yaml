@@ -1,0 +1,67 @@
+# The terms that later places link to. Each is explained once, in the running
+# text where it first comes up, as [[d:id|words]]; nothing is explained here.
+#
+# "match" is a pattern for the words that stand for the term: wherever a step,
+# a note or a transition uses them, the first use becomes a link to the place
+# of the explanation. "once: true" links only the first use in a whole argument.
+
+- id: crito-person
+  match: "(?<![Tt]he |Plato’s |“)Crito(?! [0-9])"
+  once: true
+
+- id: the-laws
+  match: "(?<!work called |also called |than |see )[Tt]he (?:laws of Athens(?! were made| need)|Laws)(?!\\w)|(?<=(?:speech|arguments?|answer|commands?) of )the laws(?! of|\\w)|[Tt]he laws(?= (?:put|assert|add|speaks?|answer|hold up|say|ask|only ask|name|argue|imply|promise|apply|treat|tighten|rest their|grant|give a|command|demand|take|do not|would have a|could simply|are like|move|use the|make the tie))"
+
+- id: thessaly
+  match: "Thessaly"
+
+- id: delos
+  match: "Delos"
+
+- id: apology
+  match: "(?:Plato’s|[Tt]he) Apology"
+
+- id: the-many
+  match: "[Tt]he many(?= who| can|”)"
+
+- id: retaliation
+  match: "[Pp]aying back|[Pp]aid back|pay (?:him |them |each other )?back"
+
+- id: thebes-megara
+  match: "(?<!of )Thebes|Megara"
+
+- id: wrong
+  match: "[Dd]oing wrong"
+
+- id: soul
+  match: "(?<!“)soul(?! to its home)"
+
+- id: harm
+  match: "[Dd]oing harm"
+
+- id: agreement
+  match: "[Aa]greement(?! of deeds)"
+
+- id: sparta-crete
+  match: "Sparta|Crete"
+
+- id: persuade
+  match: "[Pp]ersuad(?:es|ed|ing|e)"
+
+- id: unlawful-decree
+  match: "suit against an unlawful decree"
+
+- id: ephebic-oath
+  match: "oath of (?:the )?young citizens"
+
+- id: corybants
+  match: "Corybants?"
+
+- id: leon
+  match: "Leon(?: of Salamis)?|the generals"
+
+- id: conscientious-refusal
+  match: "[Rr]efusals? of conscience"
+
+- id: political-obligation
+  match: "[Pp]olitical obligation"

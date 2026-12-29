@@ -1,0 +1,516 @@
+# The running text that leads into every argument and out of it, in the order of
+# the page; the rules are explained in ../../../plato/arguments/02-crito/transitions.yaml.
+# A blank line begins a new paragraph.
+
+arguments:
+  # Can an argument be written out without changing it?
+  premises-unstated:
+    before: >-
+      Suppose that somebody says: “Take an umbrella, the sky is dark.” Nobody needs to be told that dark skies often bring rain, or that an umbrella
+      keeps rain off. The speaker leaves both thoughts out, the listener supplies both without noticing, and nothing is wrong with the
+      reasoning. Conversation would be very laborious if every such thought had to be stated.
+
+
+      Martin Davies, Ashley Barnett and Tim van Gelder teach students to draw arguments as maps, and find the same gaps in almost everything that
+      people write. An argument with all of its premises stated is very rare, because writers rely on beliefs that they expect readers to share. One
+      example concerns Blue Poles, an abstract painting: “Art must represent the world if it is to appeal to a broad audience for generations to
+      come. So that’s why Blue Poles will not appeal to a broad audience.” The argument sounds complete, and yet one statement is
+      missing, namely that Blue Poles does not represent the world [^davies2019:missing-premises].
+    after: >-
+      The missing statement about Blue Poles is easy to find, because the rest of the argument shows which statement is needed. Other gaps can be filled in
+      more than one way. Something other than the text then has to decide which premise was meant.
+  which-premise:
+    before: >-
+      [[d:sidgwick|Alfred Sidgwick]] (1850 to 1943), an English logician, studied arguments as people use them in disputes. Arguments hardly ever
+      state all of their premises, Sidgwick observes [^sidgwick1893:rarely-both], and a missing premise can often be one of two.
+
+
+      Suppose that somebody calls a neighbour rich because the neighbour owns a large house. The speaker may rely on the rule that everybody
+      with a large house is rich, which would prove the conclusion and is false. Or the speaker may rely on the rule that most people with a large house are rich,
+      which may well be true and does not prove anything about the one neighbour. The words alone do not tell which of two such rules somebody has in
+      mind [^sidgwick1893:two-rules].
+    after: >-
+      A rule about terms can show that the missing premise about the neighbour has to speak of large houses and of being rich. Whether the premise says “all”
+      or “most”, the rule leaves open. Groarke, too, finds that what is left unstated can often be understood in different ways
+      [^groarke2026:other-readings].
+  a-reading:
+    before: >-
+      Every list is affected, the lists on this site included. A text has gaps, and the words do not say for certain how to fill them.
+      Davies, Barnett and van Gelder show the consequence with the slogan of a money-lender: “If you want a new car, now is the time and Hindmarsh is the place.” The slogan looks like a plain sentence with “if”. Read with some good will, the slogan is probably an argument, most of which is left unsaid. The three authors draw a map of
+      the argument, and call the map a possible interpretation [^davies2019:possible-reading].
+
+
+      Where several readings are possible, many readers follow a rule, the [[d:charity|principle of charity]]: what an argument leaves unstated is read
+      in the way that makes the argument as credible as possible. In many cases the best choice is then the weakest premise that still links the stated
+      premises to the conclusion [^groarke2026:other-readings]. The rule keeps a reader from ascribing a weak argument to somebody only in order to refute it. A reader who
+      follows the rule still chooses.
+    after: >-
+      To call a list an interpretation is no reproach. An interpretation can be careful or careless, can give its reasons, and can be compared with
+      another. The word “interpretation” means only that a list of premises cannot be taken directly from a text.
+  many-facts:
+    before: >-
+      Some arguments are hard to write out even where nothing is left unsaid. The oldest and most famous form for an argument is the
+      [[d:syllogism|syllogism]], described first by the Greek philosopher Aristotle: a general rule, a case that falls under the rule, and a
+      conclusion about the case. “All human beings are mortal; Socrates is a human being; so Socrates is mortal.” For many centuries logic was
+      largely the theory of the syllogism, and older writers who speak of logic often mean nothing else.
+
+
+      Sidgwick asks how many of the questions that people really dispute can be settled in such a way. Some questions can. A library lends books for four weeks, a book has been out for five, and so the book is overdue. How the weather will affect ships or a harvest depends on many facts, and whoever has to decide
+      weighs all of the facts together and runs some risk [^sidgwick1901:many-facts].
+    after: >-
+      Each single fact about a harvest may well fall under a rule that everybody knows. The more facts there are, in Sidgwick’s view, the less likely it is that the whole combination has ever been met before, and a rule learned earlier was then not made for the whole of it [^sidgwick1901:no-single-rule]. A syllogism, however, has room for one rule
+      and one case.
+  misrepresentation:
+    before: >-
+      Simple arguments go into the classic form without difficulty, Sidgwick grants. Most others do not go into it so easily, and the disputed ones least
+      of all [^sidgwick1901:seldom-reduced].
+
+
+      Suppose that a farmer expects a poor harvest, after a wet spring, a cool summer and a disease in the next village. To make a syllogism of the
+      farmer’s reasoning, somebody has to treat the spring, the summer and the disease as one case and to find one rule for the case: whenever the spring is wet, the
+      summer cool and the next village has the disease, the harvest is poor. The farmer never thought of a rule about springs and summers, and a reader of the
+      syllogism will believe that the farmer relied on one.
+    after: >-
+      What divides Mill and Sidgwick is whether a syllogism can always be made afterwards without harm. Mill does not claim that people usually
+      think in the form, only that any reasoning can be written in it [^mill1843:always-represented].
+
+
+      A sharper judgement than either comes from [[d:schiller|F. C. S. Schiller]] (1864 to 1937), a philosopher at Oxford and a severe critic of
+      logic as it was taught, not to be confused with the German poet. For Schiller, thinking cannot be separated from the purposes of the person who
+      thinks. A logician, he objects, falsifies a thought twice: first by taking away the interests and the purpose that it had for the thinker, and then by connecting the bare statements in an artificial way [^schiller1912:stripped-thought].
+  one-right-form:
+    before: >-
+      A poem can have more than one correct translation into French. An argument written out in logic, by contrast, has often been expected to have only one correct form. Modern logicians have
+      made languages of symbols, in which a sentence such as “All human beings are mortal” becomes a formula. The study of arguments
+      by their form alone, whatever the statements are about, is called [[d:formal-logic|formal logic]].
+
+
+      A sentence put into symbols seems to show a structure that the words had concealed. Logicians call the structure the logical form of the sentence, and the logical consequences of the
+      sentence depend on it. If every sentence had exactly one such form, there would also be one right way to write an argument
+      out, and the differences between two lists would only show that at least one of the lists is wrong.
+    after: >-
+      Brun and Quine speak of single sentences, the parts of every list, and Groarke of whole arguments. On none of the three views can a list
+      claim to be the only right one without further reasons. One list can still be better than another, and a reader can ask for the reasons.
+  old-authors:
+    before: >-
+      The arguments considered so far could have been given today. Most works of philosophy are older, and with an old work the words themselves become a difficulty. Plato wrote in Greek, almost 2,400 years ago. A phrase such as “political obligation”,
+      which scholars use for the question whether a citizen is bound to obey the law, is younger than Plato by many centuries. Whoever writes the
+      phrase into a list of Plato’s premises makes the argument easier to understand today, and puts something into the argument that was not there.
+
+
+      Historians of philosophy call a restatement of an old view in present terms a rational reconstruction. Some fear that the old author disappears
+      behind the restatement. Others hold that nobody can think along with an old author in any other way.
+    after: >-
+      The three answers differ on when a restatement is allowed. Chukhray allows it to whoever calls the restatement one. Ferreira allows it to whoever reasons with an old text, and asks interpreters to say openly what they are doing [^ferreira2024:say-what]. Skinner does not allow it in an account of what an author meant.
+
+  # What does a list of premises leave out?
+  same-word:
+    before: >-
+      Samuel Scolnicov, a scholar of Plato, starts from a single word in Plato’s Meno. The dialogue is named after its second speaker. [[d:meno|Meno]], a
+      young nobleman from Thessaly in the north of Greece, asks Socrates whether virtue can be taught. The historian Xenophon describes the same man
+      as a man of bad character, who commanded Greek mercenaries and betrayed his comrades [^scolnicov2003:meno-traitor].
+
+
+      In the course of the conversation both speakers talk of knowledge. A reader easily supposes that both mean the same.
+    after: >-
+      A reader who misses the difference will think that the two speakers agree or disagree where they do not.
+  who-speaks:
+    before: >-
+      What happens to one word has a consequence for the use of logic. A logician treats a statement as something that can be lifted out of a
+      conversation, joined to other statements and tested, whoever said it first. Plato, Scolnicov holds, had reservations about such a
+      procedure [^scolnicov2003:not-detached].
+
+
+      In a dialogue, as in life, a sentence belongs to a person, and the person can learn something in the meantime. What a speaker means by a sentence after
+      some pages need not be what the speaker meant by the sentence at the beginning, so that a dialogue has to be read in order
+      [^scolnicov2003:in-order].
+    after: >-
+      A list for a dialogue should therefore at least say who makes each statement. Debra Nails, another scholar of Plato, adds a warning about the author:
+      a view of a character may not be ascribed to Plato without a considerable defence [^nails2017:not-platos]. In Plato’s Crito, for example, the
+      laws of Athens speak like a person, and scholars ask [[a:crito/laws-voice|whether the laws speak for Socrates]].
+  layers:
+    before: >-
+      Besides its speakers, a dialogue has a story. People meet, contradict one another, grow impatient and change the subject. Marina McCoy, a scholar of Plato, asks what
+      the story does for the arguments.
+
+
+      In Plato’s Meno, for example, Meno does not like his own views to be questioned. Nobody in the dialogue draws a lesson from Meno’s dislike, and the
+      drama shows the lesson nevertheless: whoever wants to learn virtue must first be willing to let old opinions about virtue be questioned
+      [^mccoy2017:meno-shows]. A reader who collects only what the speakers state will not find the lesson among the statements.
+    after: >-
+      McCoy does not hold that the arguments are unimportant, only that they are one part of a whole. Whoever takes a list for the whole dialogue is
+      misled, and whoever goes from the list to the dialogue need not be.
+  life-first:
+    before: >-
+      The philosopher Richard McDonough goes further, and asks what, in the view of Plato, statements can achieve at all. Most people would expect a good argument to convince anybody who understands the reasons. Plato, as McDonough reads the dialogues, expects less of the
+      intellect alone. Philosophical truth calls for a certain way of living, and a philosophical statement is like a seed, which bears fruit only
+      where it falls into the right soil [^mcdonough2013:right-soil].
+    after: >-
+      On McDonough’s view the arguments in a dialogue serve the question of how to live. The dialogues are in the first place portraits of
+      people who live in one way or another [^mcdonough2013:portraits].
+  ways-of-living:
+    before: >-
+      A portrait of a life needs a person, a place and something at stake. Readers of Plato meet Socrates before his judges, then in prison with a friend
+      who urges him to escape, and at last among his friends on the day of his death. What Socrates says in the three places can be listed. How
+      Socrates bears himself there has to be shown.
+    after: >-
+      What McDonough says concerns Plato in particular. Other losses concern every philosophical text, with or without characters.
+  style:
+    before: >-
+      Philosophers have written dialogues, treatises, letters and collections of short sayings. Somebody may hold that the difference is merely one of presentation,
+      since the same thought could be put into any of the forms. The philosopher Giacomo Pezzano rejects the idea. Pezzano’s main subject is the
+      academic article, now the usual form of philosophy. If form made no difference, Pezzano remarks, Plato would be at fault for not
+      writing papers [^pezzano2025:not-indifferent].
+
+
+      What the form adds can be seen when a conversation is retold. Everything that was said can be reported correctly, and still something
+      changes, because the exchange between two people has become a story told by one voice [^pezzano2025:retold].
+    after: >-
+      If Pezzano is right about writing in general, a list of premises is no neutral container for what a text says. A list has a style as well, numbered and impersonal, and may
+      suggest to its reader that truth comes in single statements.
+  effects:
+    before: >-
+      Texts also do something to the people who read them. A page of philosophy can bore, delight, annoy or comfort a reader, and most modern philosophers
+      have tended to presume that such feelings do not matter for philosophy [^whistler2022:passions].
+
+
+      The philosopher Daniel Whistler disagrees, and chooses as an example a work that has a reputation for dryness. The Critique of Pure Reason by the German philosopher Immanuel Kant is long and difficult. One reader whom Whistler quotes, Ernst Horneffer, could not read the book
+      without the most violent agitation, and counted it among the most passionate works of world literature [^whistler2022:kant-reader].
+    after: >-
+      Excitement often comes with a breakthrough in understanding, Whistler writes, and frustration is a sign that something has not been understood
+      [^whistler2022:passions]. A list can say what a text argues, and hardly what it is like to read the text.
+  purposes:
+    before: >-
+      What an argument is for can be lost as well. “The last train leaves at eleven” may be a reason to hurry, a reason to stay the night, or
+      a polite way to end an evening, and only the situation tells which. Catherine Hundleby, who surveys what feminist philosophers have written on argument,
+      draws attention to the situations in which people argue.
+
+
+      People argue for more than one purpose. A person may want to explain something [^hundleby2021:purposes], to make others reflect or to raise
+      a question, and a successful argument can end in a doubt, a feeling or an act instead of a belief [^groarke2026:other-aims]. For the philosopher Michael
+      Gilbert the stated premises and the conclusion are only the visible part of what a person believes, feels and senses about a matter, and arguing
+      is a search for common ground [^hundleby2021:coalescent][^gilbert1994].
+    after: >-
+      The loss depends partly on what is written around a list. A reader can ask of every list to whom the argument was addressed, and what the person who
+      argued wanted.
+  read-for-arguments:
+    before: >-
+      In Plato all of the losses come together, since a dialogue has speakers, a story, a style and a purpose besides its arguments. Some readers of
+      Plato take the arguments out, supply what is missing and test the result, as they would test the argument of a colleague. Others read the dialogues first
+      of all as works of literature, in which not even Socrates simply says what Plato thinks.
+
+
+      Nails quotes a warning to both sides by Myles Burnyeat, a historian of ancient philosophy. A vision of Plato that is separated from the arguments is empty show, and
+      the arguments on their own are no more than a skeleton [^nails2017:burnyeat][^burnyeat1979].
+    after: >-
+      The defenders quoted here do not want to do without the drama, nor the critics quoted here without the arguments. The
+      disagreement is about what a reader should look for first. A list of premises shows the arguments alone, and leaves the rest to the
+      text around the list and to the dialogue.
+
+  # Does a good conclusion have to follow strictly?
+  without-rule:
+    before: >-
+      Every syllogism begins with a general rule. If all reasoning were done in syllogisms, nobody could draw a conclusion without a rule in mind. Mill
+      asks whether people reason in such a way, and answers with cases in which no rule is in sight.
+
+
+      One case is an anecdote about the British judge Lord Mansfield. A man of good sense had to act as a judge without any training in the
+      law. Mansfield advised him to give his decisions boldly, since they would probably be right, and never to give his reasons, which would almost certainly be wrong [^mill1843:mansfield]. The new judge could decide well, in other words, without being able to name the rule behind the decision. Mill’s simplest case is that of a small child.
+    after: >-
+      If Mill and Locke are right, neither a general rule nor a syllogism is what every conclusion starts from.
+  weighing:
+    before: >-
+      Locke also looks at questions on which there is evidence on both sides, and on which no single reason decides. Groarke gives the example of a
+      murder. A witness, a bullet that matches a gun and a threatening e-mail do not prove anything one by one, and can together make guilt
+      likely [^groarke2026:adding-up]. Whoever judges the case has to keep everything in view at once, with whatever speaks for the
+      accused.
+
+
+      A syllogism does the opposite, Locke complains. A syllogism takes up one probable argument and pursues it until the mind has lost sight of the question
+      [^locke1690:weighing].
+    after: >-
+      One strict line of reasoning is then only one of the things to be weighed.
+  doubt-moves:
+    before: >-
+      Even an uncertain argument can be given a strict form, by a premise that closes the gap. Suppose that a person has worked with many French men, and concludes that French men in general take great care of their appearance. The conclusion does not follow strictly, since the colleagues may have
+      been exceptions. Now a premise is added: the colleagues are typical of all French men. With the added premise the
+      conclusion follows strictly [^groarke2026:doubt-moves].
+
+
+      The argument looks firmer than before, although nobody has learned anything new about French men. The uncertainty is still there, in another place.
+    after: >-
+      A strict form is therefore no sign that a conclusion is certain. The form can still show where the doubt lies: whoever distrusts the conclusion about French
+      men has to examine the premise about the colleagues.
+  no-compulsion:
+    before: >-
+      People speak of a compelling argument, as if logic could force somebody to accept a conclusion. Schiller asks where the force is supposed to come from. Suppose that somebody accepts two premises, sees that a conclusion follows strictly, and finds the conclusion absurd. Nothing prevents the
+      person from going back and giving up one of the premises.
+    after: >-
+      What a strict argument does show is that whoever rejects the conclusion has to reject at least one of the premises. An argument decides a dispute,
+      for Schiller, only between people who argue honestly and start from common ground, and nobody can be compelled to do so
+      [^schiller1912:common-ground].
+  must-follow:
+    before: >-
+      The strict form is thus neither the way in which people usually reason nor a guarantee of truth. Whether to use the form all the same is disputed in
+      informal logic, and the dispute concerns everybody who writes an argument out. A loose argument can be left loose, or can be made strict by a further premise.
+
+
+      Hundleby’s survey has an everyday example. Ice outside is easily recognised as a good reason not to travel today, and yet the argument
+      might not go into a strict form unless a missing premise is added [^hundleby2021:icy]. The added premise might say that nobody should travel on
+      ice. Some will find that the premise only states what was meant all along, and others that nobody meant anything so general.
+    after: >-
+      A conclusion that stays open to revision still rests on premises. Whether or not the strict form is asked of every argument, a further
+      question is what writing the premises out is good for.
+
+  # Does the form help people to think?
+  shows-weak-point:
+    before: >-
+      Mill, who denies that people usually think in syllogisms, defends the form as a test. The forms of logic are needed, for Mill, to know
+      whether reasoning is correct [^mill1843:to-know], above all where somebody doubts that a conclusion follows [^mill1843:always-represented].
+
+
+      An example comes from the history of Rome. Under the good emperor Marcus Aurelius, somebody might have expected his heir Commodus to be a just ruler too.
+      The expectation sounds reasonable as long as only one young man is spoken of. Behind the expectation stands a general rule, that all emperors
+      of Rome are just. Whoever had written out the rule would have thought at once of Nero and Domitian, two tyrants, and seen that the evidence was not enough
+      [^mill1843:commodus]. Commodus became a tyrant himself.
+    after: >-
+      All three, the two critics included, value the form for what it brings to light. The form alone is not enough, since somebody still has to think of Nero.
+  own-judgment:
+    before: >-
+      An argument also differs from a report in what it asks of its readers. Somebody who reads in a work of history that a battle was lost may have to
+      trust the historian [^landes2022:no-testimony]. Somebody who reads an argument has the reasons on the page, and can ask whether they are good.
+
+
+      The philosopher Ethan Landes makes the difference clear with an invented case. An article that refutes a theory of knowledge turns out to be a hoax, whose author did
+      not mean it. The person who judged the article for the journal, and followed its argument, still seems to know what the article argues for [^landes2022:own-lights]. The steps are on the page, and each of them can be judged without trusting the author.
+    after: >-
+      Such a reader needs to see the steps, and a list of premises shows them. Whether people reason better for it is a further question.
+  seminar:
+    before: >-
+      Whether the form makes people better at reasoning is a question of fact. An answer needs two groups of people, one that practises and one that does not, and
+      a test before and after. Simon Cullen, Judith Fan, Eva van der Brugge and Adam Elga carried out such a study at Princeton University in the
+      United States. The test consisted of questions on logical reasoning from the admission test of American law schools [^cullen2018:gain].
+
+
+      Gains in such studies are often given in a unit that allows comparison between tests. The [[d:standard-deviation|standard deviation]]
+      measures how far the results in a group usually lie from the average. A gain of 0.8 of a standard deviation lifts an average person above roughly 79
+      of 100 members of the original group.
+    after: >-
+      One seminar at one university is a small basis, and the authors are cautious.
+  does-it-train:
+    before: >-
+      The seminar puts an old promise to the test. Logic was taught at schools and universities for centuries, in the belief that the subject trains the mind as
+      exercise trains the body. Whether the belief is true can be measured, and some recent studies have done so with maps of arguments.
+    after: >-
+      The favourable results come from people who wrote arguments out themselves, with help and for months. Whether a reader of finished lists gains anything is not known from them.
+
+  # Does the form turn thinking into a fight?
+  narrow-claims:
+    before: >-
+      The philosopher Janice Moulton gave the habit of testing by attack a name in an article of 1983. In the [[d:adversary-method|Adversary Method]] each
+      side tries to refute the other by strict reasoning, mostly by a counterexample. The method may be so common, Hundleby reports, that it
+      became the model for the analytic philosophy of the late twentieth century, the philosophy that puts clear and explicit argument first
+      [^hundleby2021:adversary-method][^moulton1983].
+
+
+      Moulton’s concern is the effect of the method on a theory. The claims of a theory support and explain one another. A counterexample, however, is aimed at one
+      claim, and to be tested by a counterexample the claim is first separated from the others.
+    after: >-
+      Moulton’s criticism is aimed at a way of arguing, and leaves open whether arguing must be a fight.
+  not-adversaries:
+    before: >-
+      Two chess players are opponents, because only one of the two can win. Two people who look for the shortest way home may disagree as firmly as chess
+      players, and both gain when the shorter way is found. Are people who argue more like the chess players, or more like the two on their way home? For Dutilh Novaes the answer depends on what makes people opponents: they pursue interests that cannot all be satisfied together [^novaes2021:definition].
+    after: >-
+      Where interests do clash, as in matters of social justice, Dutilh Novaes finds it futile and possibly dangerous to take the opposition out of an
+      argument, because the conflict then goes on unseen. Opposition should be in proportion to the conflict [^novaes2021:proportional]. And where
+      people argue against each other, it matters how each presents the view of the other.
+  misstated:
+    before: >-
+      A list of premises restates somebody else’s argument, and a restatement can be unfair. The unfair way is well known from politics: an opponent’s view is presented as less reasonable than it is, and the distorted view is then refuted. The philosopher Daniel Dennett recommends the reverse, that
+      the position of an opponent be represented fairly and clearly [^younis2026:not-stronger].
+
+
+      The researcher Ramy Younis tested what an audience makes of the two ways. Participants in an experiment read short conversations on which of two charities deserves
+      money, and rated the speaker who answered. Some of the speakers restated the opponent’s view accurately, some misrepresented the view, and some did
+      not restate it at all [^younis2026:trust].
+    after: >-
+      A speaker therefore probably has a self-interested reason not to misrepresent an opponent.
+  fight:
+    before: >-
+      The question whether logic itself takes sides goes deeper than the manner of a debate. Logic claims to hold for everybody: a conclusion follows from its
+      premises or does not follow, whoever draws the conclusion. For most of its history, however, logic was taught and written by a small group
+      of educated men, and some philosophers have asked whether the claim deserves to be believed.
+    after: >-
+      Only Nye finds the fault in logical models themselves. The other answers leave room for a use of logic that does not set people against
+      each other.
+
+  # Can a program do the work?
+  program-recasts:
+    before: >-
+      Hyun Ryu, Gyouk Chu, Gregor Betz, Eunho Yang, Carolyn Rosé and Sean Welleck gave two programs a large number of arguments to write out, taken
+      among others from handbooks for debates and from a website and a newspaper that print arguments for and against [^ryu2026:texts]. One of the two
+      programs was older, and had been built for deductive arguments.
+
+
+      People who argue about politics or society mostly do not argue deductively. A writer names some cases or some signs, and calls a conclusion likely. The older program mostly wrote such an argument out in the one way for which it was built.
+    after: >-
+      A program can thus produce flawless logic and still miss the argument. Sidgwick had feared the same of the syllogism, long before there were
+      programs.
+  untested:
+    before: >-
+      How much the measurements say about this site depends on the texts that were used. The study just described compared two programs on arguments of a few sentences or paragraphs. A second study, by Paulo Pirozelli, Victor Hugo Nascimento Rocha, Fabio G. Cozman
+      and Douglas Aldred, took 42 short arguments from a textbook on argumentation, and besides them abstracts of medical articles and essays
+      by students [^pirozelli2026:texts].
+
+
+      A few sentences with one conclusion are a smaller task than a dialogue of Plato. In a dialogue one speaker may grant a premise early, another may
+      draw the consequence many pages later, and a third may take everything back.
+    after: >-
+      For the works on this site there is no measurement, and a reader has to compare the list with the work.
+  program-faithful:
+    before: >-
+      The two studies, and two philosophers who look at the whole field, come to different judgements. The judgements differ partly because each compares
+      programs with something else: with an older program, with the text itself, or with what arguing asks of a person.
+    after: >-
+      The favourable answers concern short and simple texts. For a work of philosophy the question is open.
+
+inside:
+  which-premise:
+    objections:
+      - ~
+      - >-
+        Davies, Barnett and van Gelder are more hopeful about step 1, and teach two rules for the search. Every term in the conclusion has to occur in a premise, since a conclusion cannot speak of something that no premise has mentioned. Every other term has to occur in at least two premises [^davies2019:two-rules]. In the
+        argument about the painting, Blue Poles is named only in the conclusion, and representing the world only in the premise, so the missing
+        premise has to speak of both.
+  misrepresentation:
+    objections:
+      - Whether a single general rule can always be found has been disputed.
+      - >-
+        [[d:mill|John Stuart Mill]] (1806 to 1873), an English philosopher and economist, asks in his first great work, A System of Logic, how conclusions from
+        experience are justified. Mill holds against step 1 that a rule stands behind every justified conclusion. If the signs seen by the farmer justify the
+        expectation of a poor harvest, the same signs justify the same expectation wherever they occur.
+      - >-
+        The logician Sidgwick gives a reason not to rely on such a rule: the rule comes too late to help. Whoever doubts that the harvest will be poor is not convinced by a rule that has only just been formulated for the harvest in question.
+  one-right-form:
+    versions:
+      - ~
+      - >-
+        Georg Brun, who studies how sentences are put into symbols, begins with an observation. One sentence can be put into symbols in several ways, some
+        more detailed than others, and an argument that is beyond reproach also has translations in which its conclusion no longer follows
+        [^brun2023:many-translations]. Whoever claims that each sentence has one logical form has to say which of the translations shows the form.
+      - >-
+        [[d:quine-person|Willard Van Orman Quine]] (1908 to 2000), one of the most influential philosophers of language and logic of the twentieth century,
+        starts from what can be observed when people use a sentence. People utter a sentence, are understood, and never have to decide which formula the sentence
+        would become. Paul Pietroski reports the view in an encyclopedia article on logical form.
+      - >-
+        Groarke deals with whole arguments in ordinary language. Where an argument can be read in several ways, the principle of charity puts the readings
+        in an order: a reading on which the writer says something foolish ranks below a reading on which the writer says something sensible.
+  old-authors:
+    versions:
+      - ~
+      - >-
+        Elvira Chukhray, a historian of philosophy, allows the restatement and names a condition. The example is a question that seems timeless, that of the
+        meaning of life. The philosopher Thaddeus Metz treats Thomas Aquinas, a thinker of the Middle Ages, as if Aquinas had asked the
+        same question, and does not warn the reader that a modern question is put to an old author [^chukhray2015:metz].
+      - >-
+        Gabriel Ferreira, who follows the philosopher Robert Brandom, asks what a reader has to do who wants to reason with an old text and not only to report
+        what the text says. A statement becomes a premise of the reader’s own reasoning only together with other things that the reader holds true
+        [^ferreira2024:own-premises].
+      - >-
+        The historian Quentin Skinner looks at what an author could have meant. Whoever says what an author meant speaks about a person, and the person might
+        be asked, at least in thought, whether the account is right.
+  purposes:
+    objections:
+      - ~
+      - >-
+        Groarke answers step 3 with a proposal for a fuller kind of list. Beside the premises and the conclusion can stand the audience, the aims of the person who
+        argues, and the state of the debate at the time [^groarke2026:supplemented].
+  read-for-arguments:
+    versions:
+      - ~
+      - >-
+        Nails compares a dialogue with tragedies and comedies, and asks which part matters most. A Socratic dialogue has a plot, characters and a
+        language of its own, as a play has. What makes a dialogue different, for Nails, is the reasoning [^nails2017:soul].
+      - >-
+        V. V. Karimov, another scholar of Plato, looks for what each of two ways of reading can do. A reading that looks for the reasoning can give a coherent
+        understanding of Plato’s teaching [^karimov2026:reasoning]. The reader must only not rebuild a dialogue as if it were a treatise, since Plato’s
+        position is spread among the speakers and much of the arguing is done by comparison and myth [^karimov2026:no-treatise].
+      - McCoy asks how the parts of a dialogue are connected.
+      - McDonough asks what the dialogues portray.
+  without-rule:
+    versions:
+      - >-
+        [[d:locke|John Locke]] (1632 to 1704), an English philosopher who traced all knowledge back to experience, had made a similar point long
+        before Mill. The chapter “Of Reason” in An Essay Concerning Human Understanding is one of the best-known attacks on the syllogism.
+      - Locke’s example is a woman in the country who is recovering from a fever, and who hears that the wind blows from the south-west and that rain threatens.
+  must-follow:
+    versions:
+      - ~
+      - >-
+        The defenders of deductivism, whom Groarke reports, name an advantage for whoever examines an argument. The premise that closes the gap is often the
+        assumption on which everything turns, and the strict form does not let the assumption stay hidden.
+      - >-
+        Ralph Johnson and David Godden object that the form does not suit the arguments of everyday life. People infer in many ways, and a theory that knows
+        only one way leaves too little room for the others [^groarke2026:in-favour].
+      - >-
+        Catarina Dutilh Novaes and Marcin Lewiński look at what happens to everyday conclusions when new information arrives. Whoever hears that Tweety is a bird,
+        in a stock example of logicians, concludes that Tweety can fly, and takes the conclusion back on hearing that Tweety is a penguin. The premise that Tweety is a
+        bird still stands.
+  shows-weak-point:
+    versions:
+      - Two others have defended the form as a test, each in his own way.
+      - >-
+        The philosopher Locke, otherwise a critic of the syllogism, grants it one use. A mistake can hide in what an argument leaves out, as long as nobody states what is left out.
+      - >-
+        The logician Sidgwick, another critic, asks how a conclusion can be examined at all. A conclusion that is said to rest on reasons stands or falls with
+        the reasons, and each reason has to be looked at by itself.
+  seminar:
+    questions:
+      - - >-
+          The course was planned for at least ten hours of practice a week, and the students received detailed comments on the maps that they drew
+          [^cullen2018:practice]. The gain may be due to the maps, to the practice or to the comments.
+        - Cullen, Fan, van der Brugge and Elga raise the question themselves.
+  does-it-train:
+    versions:
+      - ~
+      - Cullen, Fan, van der Brugge and Elga measured the effect of a seminar.
+      - >-
+        Davies, Barnett and van Gelder rely on a comparison of many studies. The measure is what students gain in an ordinary course in critical thinking, a kind of
+        course in which many American universities teach how to judge arguments.
+      - >-
+        Schiller looks at the people who should have gained most, the logicians. If the study of logic trained the mind, people who study logic all
+        their lives would make fewer mistakes than others.
+  narrow-claims:
+    objections:
+      - ~
+      - >-
+        Dutilh Novaes defends refutation against step 2, with a model from mathematics. The philosopher Imre Lakatos drew up rules for the search for a proof: assumptions
+        are made explicit, counterexamples are taken seriously, and a refuted claim is improved by means of the refutation. With some changes, Dutilh Novaes finds,
+        the rules seem sensible for philosophy too [^novaes2022:lakatos].
+  fight:
+    versions:
+      - ~
+      - >-
+        The feminist philosopher Andrea Nye studied the history of logic and asks whom its models serve. The suspicion falls above all on formal models, in which nothing shows any longer who
+        is speaking and to whom.
+      - >-
+        Maryann Ayim, who also writes on argument from a feminist point of view, separates logic from what people make of it. Logic does no harm, for Ayim, where people take it for one road to truth among others
+        [^hundleby2021:ayim].
+      - >-
+        Trudy Govier, a philosopher who writes on argument, looks at what happens between people who give each other reasons. For example, whoever hears only “You are wrong” has nothing to answer, and whoever hears a reason can examine the reason.
+      - >-
+        Davies, Barnett and van Gelder have the classroom in mind, where students in a debate may argue against one another as rivals.
+      - Dutilh Novaes looks at the interests of the people who argue.
+  program-faithful:
+    versions:
+      - ~
+      - >-
+        Ryu, Chu, Betz, Yang, Rosé and Welleck compare the earlier program with their own. The newer program is taught several types of argument, and looks for
+        fallacies first [^ryu2026:newer].
+      - >-
+        Pirozelli, Rocha, Cozman and Aldred had two people judge what their program had made. The two judges asked whether a map is complete, for which the maps received
+        2.96 of 3 points, and whether a map adds something [^pirozelli2026:faithful].
+      - >-
+        Dutilh Novaes and Lewiński look at the abilities that arguing requires. Planning, deduction and arguing in ordinary language ask for more than fluent sentences.
+      - Nobody has yet tried the programs on the kind of work that this site presents.

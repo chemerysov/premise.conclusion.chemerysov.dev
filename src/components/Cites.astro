@@ -1,0 +1,13 @@
+---
+// The numbers of the references behind a statement. Each number leads to the
+// reference at the bottom of the same page.
+import { cites, type Numbers } from "../lib/content";
+
+interface Props {
+	refs?: string[];
+	numbers: Numbers;
+}
+const { refs = [], numbers } = Astro.props;
+---
+
+<Fragment set:html={cites(refs, numbers)} />

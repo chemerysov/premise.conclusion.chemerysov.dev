@@ -1,0 +1,69 @@
+# The terms that later places link to, each explained once in the running text
+# where it first comes up; the parts are explained in ../02-crito/terms.yaml.
+
+- id: king-archon
+  match: "King Archon"
+
+- id: seer
+  match: "\\bseer\\b"
+  once: true
+
+- id: apology-work
+  match: "(?:Plato’s|[Tt]he) Apology"
+  once: true
+
+- id: pollution
+  match: "[Pp]ollution|polluted"
+  once: true
+
+- id: naxos
+  match: "Naxos"
+  once: true
+
+- id: old-gods
+  match: "Cronos|Uranus"
+  once: true
+
+- id: clouds
+  match: "the Clouds"
+
+- id: oresteia
+  match: "Oresteia"
+  once: true
+
+- id: crito-work
+  match: "Plato’s Crito"
+
+- id: poets
+  match: "[Tt]he poets(?= say)|the stories of the poets"
+  once: true
+
+- id: divine-sign
+  match: "divine sign"
+
+- id: meletus
+  match: "Meletus"
+  once: true
+
+- id: form
+  match: "one form(?= (?:of piety|makes|that makes))"
+  once: true
+
+- id: god-dear
+  match: "god-dear"
+  once: true
+
+- id: dilemma
+  match: "Euthyphro dilemma"
+
+- id: attribute
+  match: "\\battribute\\b"
+  once: true
+
+- id: daedalus
+  match: "Daedalus"
+  once: true
+
+- id: care
+  match: "care (?:for the gods|that people give)"
+  once: true

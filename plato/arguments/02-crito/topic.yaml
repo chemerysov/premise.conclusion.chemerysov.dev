@@ -1,0 +1,137 @@
+# What the page of Plato's Crito is made of, apart from the arguments.
+# Links: [[a:id|words]] opens an argument, [[d:id|words]] explains a term.
+# The intro is one paragraph of context and names no argument. A part may open
+# with an intro of its own.
+
+slug: crito
+philosopher: plato
+philosopherName: Plato
+short: "Crito"
+# When the work takes place, in a few words: the line under its name everywhere.
+when: "Socrates in prison, awaiting execution"
+passage: "Crito 43a–54e"
+summary: >-
+  An old friend offers Socrates an escape, and Socrates argues that he must
+  stay.
+primary: plato
+done: "2026-12-25"
+
+intro: >-
+  The philosopher Socrates, seventy years old, has been sentenced to death by a court of Athens, his own city, and is in prison waiting for the
+  execution. Before dawn his old friend [[d:crito-person|Crito]], a wealthy Athenian, comes to tell him that an escape is arranged and paid for
+  [^plato:opening][^plato:no-great-cost]. The work, written by Plato, a follower of Socrates, is named after Crito. The work is the conversation of the two
+  men, in which Socrates decides whether to go. In the second half Socrates imagines [[d:the-laws|the laws of Athens]] coming to speak to him as if the laws were
+  persons [^plato:overturn]. The laws that speak are often called the Laws, a name that Plato also gave to a different and much later work.
+
+# The few arguments shown on the page of the work, and the questions about
+# the work as a whole. Every other argument is reached from these.
+key: [crito-case, only-justice, escape-unjust]
+# The argument or arguments for what the whole work sets out to show, in a
+# colour of their own in the chart.
+central: [escape-unjust]
+disputes: [laws-voice, own-reason, apology-clash, civil-disobedience, speech-settles-nothing]
+# Arguments that other arguments point at as objections, and that are a
+# premise of nothing. The page of the work places them after Crito's case.
+replies: [whose-opinion, no-benefit]
+
+# The headings of the page of the work: parts, and in each part sections. Each
+# section ends with the argument named.
+parts:
+  - title: "Crito’s case for escaping, and the answer to Crito"
+    intro: >-
+      Crito’s case comes first, and is urgent, since Crito wants the escape to take place in the coming night [^plato:this-night]. Crito is on good terms with the guard, the money is ready, and friends in [[d:thessaly|Thessaly]], a region in the north of Greece, would take Socrates in and protect him
+      [^plato:thessaly-friends]. All that is missing is the consent of Socrates.
+
+
+      Crito gives many reasons in one speech and does not put the reasons in order. Taken apart, they form a connected case: what staying in prison
+      means, what an escape would achieve, and what a good man would do in the place of Socrates. Socrates and the laws of Athens both answer the case
+      later in the conversation.
+    sections:
+      - title: "What staying in prison would mean"
+        until: staying-means-death
+      - title: "What an escape would mean"
+        until: escape-prevents-death
+      - title: "What the friends and sons of Socrates stand to lose"
+        until: escape-protects
+      - title: "The standard by which Crito judges Socrates"
+        until: escape-wrongs-nobody
+      - title: "The conclusion of Crito"
+        until: crito-case
+      - title: "The answer of Socrates to the fear of a bad name"
+        until: whose-opinion
+      - title: "The answer of the laws of Athens to Crito"
+        until: no-benefit
+  - title: "What decides the matter: is escaping wrong?"
+    intro: >-
+      Crito has spoken of money, reputation, children and safety. Socrates does not weigh the four against one another, and asks what he and Crito have held to be right
+      in all their earlier conversations, and whether anything has happened to change it.
+
+
+      Suppose that somebody has borrowed money and finds, on the day on which the loan is due, that he urgently needs the money himself. One friend lists
+      everything that the money could still do for him. Another asks whether he may keep it. Crito has spoken like the first friend, and Socrates
+      speaks like the second.
+    sections:
+      - title: "What doing wrong does to a person"
+        until: no-wrong-worth-it
+      - title: "Why the approaching death changes nothing"
+        until: agreed-before
+      - title: "The single question that is left"
+        until: only-justice
+  - title: "Why escaping would be wrong"
+    intro: >-
+      To find out whether escaping is wrong, Socrates lets somebody else speak. Suppose, he says to Crito, that the laws of Athens and the city came and
+      stood before us just as we were about to escape, and asked what we were doing. From here to the end of the Crito the laws are the main speakers, and Socrates answers for himself and Crito.
+
+
+      The speakers are more than a collection of statutes. Socrates introduces the laws together with the city as one common body, and scholars take the
+      phrase to cover the city and the legal order that makes Athens a city [^solans2020:what-laws-means]. The Greek word for a law, nomos,
+      covers custom as well, a rule of conduct that the community accepts [^motta2018:nomos]. García Máynez, following Barker, thinks less of the work of
+      a legislature than of old formulations, written or unwritten [^garciamaynez1974:old-laws][^barker]. Harte, as Komorowska reports her, notes that the speakers seem to shift between the actual laws of Athens and laws as laws ought to be [^komorowska2011:changing-laws][^harte1999]. The laws themselves
+      say that nobody would care for a city without laws [^plato:no-laws], and Liebersohn treats the laws and the city as one and the
+      same [^liebersohn2024:friends-of-city].
+    sections:
+      - title: "The first charge of the laws of Athens: harm to the city"
+        until: harm-to-city
+      - title: "The second charge of the laws of Athens: a broken agreement"
+        until: agreement
+      - title: "The two charges together"
+        until: escape-wrongs-city
+      - title: "Why a wrong may not be answered with a wrong"
+        until: no-retaliation
+      - title: "Why Socrates and the laws of Athens are not equals"
+        until: parents
+      - title: "The conclusion of Socrates"
+        until: escape-unjust
+  - title: "Questions about the work as a whole"
+    intro: >-
+      The Crito is short, and readers have disagreed about it ever since. The conversation ends quickly once the laws of Athens have spoken. Socrates does
+      not say which of their reasons he shares, and Plato, who wrote the work, does not say what he thinks himself. Whatever the Crito leaves open,
+      scholars have tried to fill in from other passages, from other works and from what is known of Athens.
+    sections:
+      - title: "What Socrates himself believed"
+        until: own-reason
+      - title: "Socrates and obedience to the law"
+        until: civil-disobedience
+      - title: "What a speech can achieve"
+        until: speech-settles-nothing
+
+# What is missing or weak in the works read.
+gaps:
+  - >-
+    The books that scholars cite most often on the Crito were not read: Kraut’s Socrates and the
+    State, Weiss’s Socrates Dissatisfied, Woozley’s Law and Obedience, Stokes’s Dialectic in Action
+    and Vlastos’s essays. None of the five is freely accessible, so the views in the five
+    books appear only as other works report them.
+  - >-
+    Four of the works read are by one scholar, Liebersohn, whose interpretation is therefore
+    represented more heavily than in a balanced survey.
+  - >-
+    Several freely accessible studies were not read, because their sites exclude AI or place a robot
+    check in front of the text.
+  - >-
+    Of four entries in the Stanford Encyclopedia of Philosophy only the parts on the Crito were read.
+  - >-
+    Two works, by Muñoz Ballesta and Hohenstaufen, are short essays without references.
+  - >-
+    Plato’s Republic and Gorgias were not read. Passages from the Republic and the Gorgias are cited
+    as the works read give them.

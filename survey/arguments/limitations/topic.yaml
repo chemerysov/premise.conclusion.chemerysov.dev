@@ -1,0 +1,209 @@
+# The survey on premises and conclusions. The parts of the file are explained in
+# ../../../plato/arguments/02-crito/topic.yaml. A survey has no philosopher and no
+# text of its own, so no "central" either. "flow" gives the order of the page, in
+# which each question closes the part that leads up to it.
+
+slug: limitations
+short: "Limitations"
+when: "For and against premises and conclusions"
+passage: ""
+summary: >-
+  What is gained and what is lost when works of philosophy are written out as premises and conclusions.
+done: "2026-12-29"
+
+intro: >-
+  A philosophical argument is usually met in the middle of something else: a conversation, a story, a chapter that begins with the mistakes of
+  others. A reader who wants to know what exactly is claimed, and on what grounds, can write the argument out as
+  [[d:premise-conclusion|premises and a conclusion]]. The conclusion is what the argument is meant to show, and a premise is a statement from which the
+  conclusion is drawn. On this site whole works of philosophy are written out so, in small steps.
+
+
+  The form leaves much out, and scholars have long disagreed about its worth. The survey below sets out what defenders and critics of the form
+  say, in the same form, as far as their works could be read.
+
+key:
+  - a-reading
+  - misrepresentation
+  - who-speaks
+  - layers
+  - ways-of-living
+  - style
+  - effects
+  - purposes
+  - without-rule
+  - weighing
+  - doubt-moves
+  - no-compulsion
+  - shows-weak-point
+  - own-judgment
+  - seminar
+  - narrow-claims
+  - not-adversaries
+  - misstated
+  - program-recasts
+  - untested
+disputes: [one-right-form, old-authors, read-for-arguments, must-follow, does-it-train, fight, program-faithful]
+replies: []
+flow:
+  - a-reading
+  - misrepresentation
+  - one-right-form
+  - old-authors
+  - who-speaks
+  - layers
+  - ways-of-living
+  - style
+  - effects
+  - purposes
+  - read-for-arguments
+  - without-rule
+  - weighing
+  - doubt-moves
+  - no-compulsion
+  - must-follow
+  - shows-weak-point
+  - own-judgment
+  - seminar
+  - does-it-train
+  - narrow-claims
+  - not-adversaries
+  - misstated
+  - fight
+  - program-recasts
+  - untested
+  - program-faithful
+
+parts:
+  - title: "Can an argument be written out without changing it?"
+    intro: >-
+      An argument in a book or a conversation seldom looks like an argument in a textbook. A writer may begin with the conclusion, tell a story, ask a question
+      that expects no answer, repeat a point in other words, and leave the reader to work out how the parts of the argument are connected. Whoever writes the argument out has to
+      decide what belongs to the argument and what does not. The usual result is a [[d:list|list of premises]]: short numbered statements, the premises first and the conclusion
+      last.
+
+
+      The philosopher Leo Groarke describes the work in an encyclopedia article on [[d:informal-logic|informal logic]], the study of arguments as people really
+      give them, in ordinary language. Digressions and repetition are dropped, rhetorical questions are restated, unclear claims are made clear, and unstated
+      parts are recognised [^groarke2026:discarding]. An argument can also be drawn. In a [[d:map|map of an argument]] each statement stands in a box, and lines show which
+      statement supports which. A drawing can show in addition whether two premises support the conclusion only together or each by itself
+      [^groarke2026:key-diagram].
+
+
+      Every part of the work, from dropping a digression to adding what is taken for granted, is a decision of the person who does the work. The first question about the form
+      is therefore whether the argument at the end is still the argument that the writer gave.
+    sections:
+      - title: "What the words leave unsaid"
+        until: a-reading
+      - title: "Arguments that fit no single rule"
+        until: misrepresentation
+      - title: "One form or several"
+        until: old-authors
+  - title: "What does a list of premises leave out?"
+    intro: >-
+      Whoever writes an argument out adds what the writer left unsaid. Much more is taken away. A list keeps what supports the conclusion, and
+      drops the joke, the hesitation, the insult and the change of subject, often without saying so. Whether anything of value is lost depends on
+      what a work of philosophy is for.
+
+
+      The loss is easiest to see in the works of Plato, a Greek philosopher who lived from about 428 to 348 BC. [[d:plato|Plato’s dialogues]] are written as
+      conversations, most of them led by Socrates, Plato’s teacher, and Plato himself never speaks in them. In Plato’s Crito, for example, an old friend visits
+      Socrates in prison before dawn and begs him to escape. A list keeps [[a:crito/crito-case|the reasons that the friend gives]], and loses the hour, the prison and
+      the friendship.
+
+
+      The scholars who object to the loss have different things in mind. Some miss the speakers and their story, some the life that philosophy was meant
+      to change, and others the style of a text, the feelings of its readers or the purpose of the person who argues.
+    sections:
+      - title: "Speakers and their story"
+        until: layers
+      - title: "Lives and not only statements"
+        until: ways-of-living
+      - title: "Style, feeling and purpose"
+        until: purposes
+      - title: "The example of Plato"
+        until: read-for-arguments
+  - title: "Does a good conclusion have to follow strictly?"
+    intro: >-
+      Some premises leave no choice about the conclusion. If all human beings are mortal, and Socrates is a human being, then Socrates is mortal, and nobody can accept the two premises
+      and deny the conclusion without a contradiction. A conclusion [[d:strict|follows strictly]] from premises if the conclusion cannot be false while all the
+      premises are true. Logicians call such an argument valid. The word says nothing in favour of the premises: from “All fish can fly” and “A trout is a fish” it
+      follows strictly that a trout can fly.
+
+
+      Most of the reasons that people give one another are looser. The bus has been late on every rainy morning so far, so the bus will probably be late today. [[d:inductive|An
+      inductive argument]] is meant to make its conclusion likely, for example from many observed cases, and leaves open that the next case is
+      different. A deductive argument is meant to have a conclusion that follows strictly.
+
+
+      A looser argument can still be written out honestly in a strict form. On this site a conclusion from uncertain evidence keeps its “probably”, and a premise says what makes the conclusion likely, so that the list does not claim more certainty than its author did.
+      Philosophers since the seventeenth century have asked whether people think in such a form at all, and what the form is worth where nothing is certain.
+    sections:
+      - title: "Reasoning without syllogisms"
+        until: weighing
+      - title: "What a strict form cannot do"
+        until: no-compulsion
+      - title: "The dispute about strictness"
+        until: must-follow
+  - title: "Does the form help people to think?"
+    intro: >-
+      A form that does not show how people think may still help people to think better. A checklist does not describe how a pilot thinks, and yet helps the pilot to avoid mistakes. Two claims are
+      made for the form of premises and a conclusion, and the two have to be kept apart.
+
+
+      The first claim is about arguments: once an argument has been written out, its weak points are easier to see. Philosophers have discussed the claim
+      for centuries, with examples. The second claim is about people: whoever practises writing arguments out becomes better at reasoning in general. The
+      second claim is one about facts, and has to be tested as the claim is tested that a medicine works, with people who receive the treatment and people
+      who do not.
+    sections:
+      - title: "What the form shows"
+        until: own-judgment
+      - title: "What has been measured"
+        until: does-it-train
+  - title: "Does the form turn thinking into a fight?"
+    intro: >-
+      Much of the language of argument is borrowed from war. A position is attacked or defended, and a debate is won or lost. Feminist
+      philosophers above all have asked whether the words show something about the way in which philosophers argue, and whether logic has a part in it.
+
+
+      The question bears on a list of premises, because a list is easy to attack. Each statement stands by itself, with a number, and can be tested by a
+      [[d:counterexample|counterexample]], a single case that shows a general claim to be false. One black swan is a counterexample to the claim that all swans are
+      white. A form that makes the weak points of an argument visible also shows an opponent where to object. The works read disagree on where the fault lies: in logic itself, in a habit of philosophers, or
+      in the interests of the people who argue.
+    sections:
+      - title: "Attack as a method"
+        until: misstated
+      - title: "The dispute about logic"
+        until: fight
+  - title: "Can a program do the work?"
+    intro: >-
+      Writing an argument out is slow work for a person. In recent years computer programs have begun to do the work. A [[d:language-model|language model]] is a program that has
+      learned from great amounts of text to continue a text, and chatbots are language models. Asked for the premises and the conclusion of a passage, a
+      language model answers within seconds.
+
+
+      The arguments on this site were written out by a language model, so the question concerns every page of the site. A quick and fluent answer can be wrong in the ways
+      described so far: a gap is filled with the wrong premise, or a loose argument loses its “probably” and is presented as a proof that nobody meant to give. Whether a conclusion follows can be checked by
+      another program. Whether a list is faithful, so that it says what the writer meant and adds nothing [^ryu2026:faithful], shows only in a
+      comparison with the text.
+    sections:
+      - title: "What the tests show"
+        until: untested
+      - title: "The answers so far"
+        until: program-faithful
+
+gaps:
+  - >-
+    Several works that shaped the discussion were not read, because none of them may be used: Moulton’s article on the
+    Adversary Method, the books of Govier and Johnson, Gilbert’s articles, and the works of Quine, Carnap and Skinner. The views of all seven authors appear only as other works report them.
+  - >-
+    The journal Informal Logic, in which much of the discussion took place, does not admit automatic readers, and nothing in it was read.
+  - >-
+    The part on what a list leaves out draws mostly on scholars of Plato, whose dialogues are the works presented on this site.
+    Other kinds of philosophical writing are hardly treated.
+  - >-
+    None of the works read tested whether readers understand a work of philosophy better or worse from a list of premises than from
+    the work itself.
+  - >-
+    The studies of programs are recent. One of them, by Ryu and co-authors, is a preprint, and programs change quickly.
+  - >-
+    The works read stand in the European and American tradition of logic. The logic of India, China and the Islamic world is missing.

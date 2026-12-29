@@ -1,0 +1,21 @@
+---
+// The works of a philosopher, each a link to its page.
+import type { Topic } from "../lib/content";
+
+interface Props {
+	topics: Topic[];
+}
+const { topics } = Astro.props;
+---
+
+<ul class="links">
+	{
+		topics.map((topic) => (
+			<li>
+				<a href={topic.base}>{topic.title}</a>
+				<p class="when">{topic.when}</p>
+				<p>{topic.summary}</p>
+			</li>
+		))
+	}
+</ul>

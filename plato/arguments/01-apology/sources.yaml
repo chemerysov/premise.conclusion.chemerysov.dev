@@ -1,0 +1,786 @@
+# kind: primary (Plato's text), read (read by AI: whole, unless "read" says
+# otherwise) and reported (not read by AI; known through works read). The
+# parts are explained in ../02-crito/sources.yaml.
+
+- id: plato
+  kind: primary
+  author: "Plato"
+  title: "Apology"
+  detail: "translated by Benjamin Jowett; Project Gutenberg"
+  url: "https://www.gutenberg.org/ebooks/1656"
+  basis: "out of copyright. The translator died in 1893, more than 70 years ago, and the translation was first printed in 1871, more than 95 years ago"
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Plato, Apology"
+
+- id: silva2019
+  kind: read
+  author: "Trinidad Silva"
+  title: "Textual Keys to Understand Socrates’ Profession of Ignorance in the Apology (21a–23c)"
+  year: 2019
+  detail: "Labyrinth 21 (2), 154–176"
+  url: "https://www.axiapublishers.com/ojs/index.php/labyrinth/article/view/199"
+  licence: "CC BY-NC-ND 4.0"
+  licenceUrl: "https://www.axiapublishers.com/ojs/index.php/labyrinth/article/view/199"
+  licenceNote: "The licence gives no right to share a changed version, so the work is summarised loosely and not translated."
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Silva (2019)"
+
+- id: hulsz2003
+  kind: read
+  author: "Enrique Hülsz Piccone"
+  title: "Sócrates y el oráculo de Delfos (una nota sobre Platón, Apología de Sócrates, 20c4–23c1)"
+  year: 2003
+  detail: "Theoría 14–15, 71–89; in Spanish"
+  url: "https://revistas.filos.unam.mx/index.php/theoria/article/view/304"
+  licence: "CC BY-NC-ND 4.0"
+  licenceUrl: "https://api.crossref.org/works/10.22201/ffyl.16656415p.2003.14-15.304"
+  licenceNote: "The licence stands in the record that the publisher deposited with the index Crossref. The licence gives no right to share a changed version, so the work is summarised loosely and not translated."
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Hülsz (2003)"
+
+- id: carvalho2014
+  kind: read
+  author: "John M. Carvalho"
+  title: "Socrates’ Refutation of Apollo: A Note on Apology 21b7–c2"
+  year: 2014
+  detail: "Journal of Ancient Philosophy 8 (2), 40–56"
+  url: "https://www.revistas.usp.br/filosofiaantiga/article/view/84479"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://www.revistas.usp.br/filosofiaantiga/article/view/84479"
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Carvalho (2014)"
+
+- id: ohkusa2008
+  kind: read
+  author: "Terumasa Ohkusa"
+  title: "Socrates’s Avowal of Knowledge Revisited"
+  year: 2008
+  detail: "Hyperboreus 14 (2), 35–56"
+  url: "https://bop.unibe.ch/Hyperboreus/article/view/13423"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://bop.unibe.ch/Hyperboreus/article/view/13423"
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Ohkusa (2008)"
+
+- id: marsico2021
+  kind: read
+  author: "Claudia Mársico"
+  title: "“Quiero morir muchas veces si esto es verdad” (Plat., Ap., 41b). Sócrates, Palamedes y los ejercicios retóricos en el horizonte del diálogo socrático"
+  year: 2021
+  detail: "Archai 31, e03106; in Spanish"
+  url: "https://impactum-journals.uc.pt/archai/article/view/8328"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://impactum-journals.uc.pt/archai/article/view/8328"
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Mársico (2021)"
+
+- id: riveros2020
+  kind: read
+  author: "Juan Ignacio Riveros"
+  title: "Interpreting Plato: Knowledge and Desire from the Apology to the Symposium"
+  year: 2020
+  detail: "Classica Boliviana, 39–66"
+  url: "https://ojs.umsa.bo/index.php/classica/article/view/151"
+  licence: "CC BY-NC-ND 4.0"
+  licenceUrl: "https://ojs.umsa.bo/index.php/classica/article/view/151"
+  licenceNote: "The licence gives no right to share a changed version, so the work is summarised loosely and not translated."
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Riveros (2020)"
+
+- id: matosjunior2007
+  kind: read
+  author: "Fábio Amorim de Matos Júnior"
+  title: "A limitação do élenchos e sua implicação na defesa de Sócrates conforme a Apologia de Platão"
+  year: 2007
+  detail: "Educação e Filosofia 21 (42), 119–153; in Portuguese"
+  url: "https://seer.ufu.br/index.php/EducacaoFilosofia/article/view/466"
+  licence: "CC BY-NC-ND 4.0"
+  licenceUrl: "https://seer.ufu.br/index.php/EducacaoFilosofia/article/view/466"
+  licenceNote: "The licence gives no right to share a changed version, so the work is summarised loosely and not translated."
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Matos Júnior (2007)"
+
+- id: braver2026
+  kind: read
+  author: "Lee Braver"
+  title: "The Education of Socrates: The Three Self-Fulfilling Prophecies of the Apology"
+  year: 2026
+  detail: "Philosophies 11 (5), 166"
+  url: "https://www.mdpi.com/2409-9287/11/5/166"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://www.mdpi.com/2409-9287/11/5/166"
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Braver (2026)"
+
+- id: bieda2018
+  kind: read
+  author: "Esteban Bieda"
+  title: "Socrates’ Opinion on the Art of Evenus from an Oblique Optative in Plato’s Apology 20b8–c1"
+  year: 2018
+  detail: "Journal of Ancient Philosophy 12 (1), 224–233"
+  url: "https://revistas.usp.br/filosofiaantiga/en/article/view/142160"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://revistas.usp.br/filosofiaantiga/en/article/view/142160"
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Bieda (2018)"
+
+- id: garciadotto2024
+  kind: read
+  author: "Pedro Mauricio García Dotto"
+  title: "The Consistency of Plato’s Treatment of Rhetoric"
+  year: 2024
+  detail: "DoisPontos 21 (2), 84–100"
+  url: "https://revistas.ufpr.br/doispontos/article/view/94691"
+  licence: "CC BY-NC-ND 4.0"
+  licenceUrl: "https://api.crossref.org/works/10.5380/dp.v21i2.94691"
+  licenceNote: "The page of the work names CC BY 4.0 and the record of the publisher CC BY-NC-ND 4.0; the stricter one is taken."
+  read: "full text"
+  checked: "2026-12-27"
+  short: "García Dotto (2024)"
+
+- id: leigh2020
+  kind: read
+  author: "Fiona Leigh"
+  title: "Self-Knowledge, Elenchus and Authority in Early Plato"
+  year: 2020
+  detail: "Phronesis 65 (3), 247–280"
+  url: "https://brill.com/view/journals/phro/65/3/article-p247_1.xml"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://brill.com/view/journals/phro/65/3/article-p247_1.xml"
+  licenceNote: "The page that was read has no page numbers, so places are given by section."
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Leigh (2020)"
+
+- id: tennant2015
+  kind: read
+  author: "John Roger Tennant"
+  title: "A Apologia de Platão como oratória forense (Plato’s Apology as Forensic Oratory)"
+  year: 2015
+  detail: "Archai 14, 39–50; in English"
+  url: "https://impactum-journals.uc.pt/archai/article/view/17531"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://impactum-journals.uc.pt/archai/article/view/17531"
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Tennant (2015)"
+
+- id: serafim2023
+  kind: read
+  author: "Andreas Serafim"
+  title: "Accusing the Accusers: Invective, Identity, and “Triangulated Relations” in Plato’s Apology of Socrates"
+  year: 2023
+  detail: "Nuntius Antiquus 19 (2), 147–190"
+  url: "https://periodicos.ufmg.br/index.php/nuntius_antiquus/article/view/48984"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://periodicos.ufmg.br/index.php/nuntius_antiquus/article/view/48984"
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Serafim (2023)"
+
+- id: kondo2014
+  kind: read
+  author: "Kazutaka Kondo"
+  title: "Socrates’ Rhetorical Strategy in Plato’s Apology"
+  year: 2014
+  detail: "Athens Journal of Humanities and Arts 1 (4), 323–334"
+  url: "https://doi.org/10.30958/ajha.1-4-4"
+  licence: "CC BY-NC 4.0"
+  licenceUrl: "https://www.athensjournals.gr/ajha"
+  licenceNote: "The journal states the licence."
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Kondo (2014)"
+
+- id: adamidis2025
+  kind: read
+  author: "Vasileios Adamidis"
+  title: "The Failed (?) Rhetoric of Socrates: Identification, Non-conformity, and Subtle Criticism of the Court in Plato’s Apology of Socrates"
+  year: 2025
+  detail: "Athens Journal of Humanities and Arts 12 (3), 273–284"
+  url: "https://doi.org/10.30958/ajha.12-3-2"
+  licence: "CC BY-NC 4.0"
+  licenceUrl: "https://www.athensjournals.gr/ajha"
+  licenceNote: "The journal states the licence."
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Adamidis (2025)"
+
+- id: menezes2024
+  kind: read
+  author: "Michel Menezes da Costa and José André Ribeiro"
+  title: "Discurso, verdade e enigma na Apologia"
+  year: 2024
+  detail: "Educação e Filosofia 38, 1–22; in Portuguese"
+  url: "https://seer.ufu.br/index.php/EducacaoFilosofia/article/view/70336"
+  licence: "CC BY-NC-ND 4.0"
+  licenceUrl: "https://seer.ufu.br/index.php/EducacaoFilosofia/article/view/70336"
+  licenceNote: "The licence gives no right to share a changed version, so the work is summarised loosely and not translated."
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Menezes da Costa and Ribeiro (2024)"
+
+- id: ramirezgonzalez2024
+  kind: read
+  author: "Carlos Fernando Ramírez González"
+  title: "Las funciones argumentales de la analogía en la Apología de Sócrates"
+  year: 2024
+  detail: "Sincronía 28 (86), 151–173; in Spanish"
+  url: "https://revistasincronia.cucsh.udg.mx/index.php/sincronia/article/view/107"
+  licence: "CC BY-NC 4.0"
+  licenceUrl: "https://revistasincronia.cucsh.udg.mx/index.php/sincronia/article/view/107"
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Ramírez González (2024)"
+
+- id: palumbo2020
+  kind: read
+  author: "Lidia Palumbo"
+  title: "Socrate o dello specchio. Strategie di scrittura nell’Apologia e nell’Alcibiade"
+  year: 2020
+  detail: "Plato Journal 20, 81–95; in Italian"
+  url: "https://impactum-journals.uc.pt/platojournal/article/view/2183-4105_20_6"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://impactum-journals.uc.pt/platojournal/article/view/2183-4105_20_6"
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Palumbo (2020)"
+
+- id: tymura2011
+  kind: read
+  author: "Dorota Tymura"
+  title: "Socrates’ Philosophy as a Divine Service in Plato’s Apology"
+  year: 2011
+  detail: "Peitho. Examina Antiqua 1 (2), 183–190"
+  url: "https://pressto.amu.edu.pl/index.php/peitho/article/view/7845"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://api.crossref.org/works/10.14746/pea.2011.1.12"
+  licenceNote: "The licence stands in the record that the publisher deposited with the index Crossref."
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Tymura (2011)"
+
+- id: pacewicz2011
+  kind: read
+  author: "Artur Pacewicz"
+  title: "Ethical Dimension of Time in Plato’s Apology of Socrates"
+  year: 2011
+  detail: "Peitho. Examina Antiqua 1 (2), 123–138"
+  url: "https://pressto.amu.edu.pl/index.php/peitho/article/view/7841"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://api.crossref.org/works/10.14746/pea.2011.1.8"
+  licenceNote: "The licence stands in the record that the publisher deposited with the index Crossref."
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Pacewicz (2011)"
+
+- id: dottori2011
+  kind: read
+  author: "Riccardo Dottori"
+  title: "Hosion, eu dzen und dikaiousune in der Apologie des Sokrates und im Euthyphron"
+  year: 2011
+  detail: "Peitho. Examina Antiqua 1 (2), 57–78; in German"
+  url: "https://pressto.amu.edu.pl/index.php/peitho/article/view/7837"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://api.crossref.org/works/10.14746/pea.2011.1.4"
+  licenceNote: "The licence stands in the record that the publisher deposited with the index Crossref."
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Dottori (2011)"
+
+- id: beyschlag1903
+  kind: read
+  author: "Friedrich Beyschlag"
+  title: "Das XXXII. Kapitel der platonischen Apologie"
+  year: 1903
+  detail: "Philologus 62, 196–226; in German"
+  url: "https://doi.org/10.1524/phil.1903.62.jg.196"
+  basis: "out of copyright. The author died in 1928, more than 70 years ago, and the article was printed in 1903, more than 95 years ago"
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Beyschlag (1903)"
+
+- id: citlak2025
+  kind: read
+  author: "Amadeusz Citlak"
+  title: "Socrates’ Voluntary Death: An Essential Voice Against the Pathologisation of Suicide"
+  year: 2025
+  detail: "Europe’s Journal of Psychology 21, special issue, 331–345"
+  url: "https://ejop.psychopen.eu/index.php/ejop/article/view/19085"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://ejop.psychopen.eu/index.php/ejop/article/view/19085"
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Citlak (2025)"
+
+- id: beys2010
+  kind: read
+  author: "Kostas E. Beys"
+  title: "Prawny, polityczny, filozoficzny i religijny wymiar procesu i stracenia Sokratesa (The Legal, Political, Philosophical and Religious Dimension of Socrates’ Trial and Execution)"
+  year: 2010
+  detail: "Peitho. Examina Antiqua 1 (1), 45–56; in Polish"
+  url: "https://pressto.amu.edu.pl/index.php/peitho/article/view/7821"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://api.crossref.org/works/10.14746/pea.2010.1.3"
+  licenceNote: "The licence stands in the record that the publisher deposited with the index Crossref."
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Beys (2010)"
+
+- id: pascual2020
+  kind: read
+  author: "José Pascual"
+  title: "Piedad, impiedad y justicia en la polis (a propósito del Eutifrón de Platón)"
+  year: 2020
+  detail: "Emerita 88 (1), 73–100; in Spanish"
+  url: "https://emerita.revistas.csic.es/index.php/emerita/article/view/1183"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://emerita.revistas.csic.es/index.php/emerita/article/view/1183"
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Pascual (2020)"
+
+- id: casadesus2020
+  kind: read
+  author: "Francesc Casadesús Bordoy"
+  title: "Sócrates, como Odiseo, invocador de las almas de los muertos"
+  year: 2020
+  detail: "Plato Journal 20, 177–190; in Spanish"
+  url: "https://impactum-journals.uc.pt/platojournal/article/view/2183-4105_20_13"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://impactum-journals.uc.pt/platojournal/article/view/2183-4105_20_13"
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Casadesús (2020)"
+
+- id: beneitez2008
+  kind: read
+  author: "Javier Benéitez"
+  title: "La Apología de Platón o la defensa del mal ciudadano"
+  year: 2008
+  detail: "Foro Interno 8, 39–67; in Spanish"
+  url: "https://revistas.ucm.es/index.php/FOIN/es/article/view/FOIN0808110039A"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://revistas.ucm.es/index.php/FOIN/es/article/view/FOIN0808110039A"
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Benéitez (2008)"
+
+- id: bezus2024
+  kind: read
+  author: "Pablo Bezus"
+  title: "La obligación política en Platón como un problema de doble vía: perspectivas desde Apología, Critón y República"
+  year: 2024
+  detail: "Revista de Filosofía (La Plata) 54 (2), e113; in Spanish"
+  url: "https://www.rdf.fahce.unlp.edu.ar/article/view/RdFe113"
+  licence: "CC BY-NC-SA 4.0"
+  licenceUrl: "https://www.rdf.fahce.unlp.edu.ar/article/view/RdFe113"
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Bezus (2024)"
+
+- id: jedan2010
+  kind: read
+  author: "Christoph Jedan"
+  title: "Sokrates und die deliberative Demokratie. Zum sokratischen Politikverständnis in Platons Apologie, Kriton und Gorgias"
+  year: 2010
+  detail: "Peitho. Examina Antiqua 1 (1), 31–44; in German"
+  url: "https://pressto.amu.edu.pl/index.php/peitho/article/view/7693"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://api.crossref.org/works/10.14746/pea.2010.1.2"
+  licenceNote: "The licence stands in the record that the publisher deposited with the index Crossref."
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Jedan (2010)"
+
+- id: sancho2023
+  kind: read
+  author: "Laura Sancho Rocher"
+  title: "La crisis de la noción de legalidad y la defensa de la ley por Sócrates"
+  year: 2023
+  detail: "Isegoría 69, e21; in Spanish"
+  url: "https://isegoria.revistas.csic.es/index.php/isegoria/article/view/1319"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://isegoria.revistas.csic.es/index.php/isegoria/article/view/1319"
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Sancho Rocher (2023)"
+
+- id: bowman1946
+  kind: read
+  author: "David J. Bowman"
+  title: "The Historicity of Plato’s Apology of Socrates"
+  year: 1946
+  detail: "master’s thesis, Loyola University Chicago"
+  url: "https://ecommons.luc.edu/luc_theses/61"
+  licence: "CC BY-NC-ND 3.0"
+  licenceUrl: "https://ecommons.luc.edu/luc_theses/61"
+  licenceNote: "The licence stands on the first page of the file. The licence gives no right to share a changed version, so the work is summarised loosely and not translated."
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Bowman (1946)"
+
+- id: dorion2023
+  kind: read
+  author: "Louis-André Dorion"
+  title: "La ejemplaridad de Sócrates según Platón y Jenofonte"
+  year: 2023
+  detail: "Revista de Filosofía (La Plata) 53 (1), e065; in Spanish"
+  url: "https://www.rdf.fahce.unlp.edu.ar/article/view/rfde065"
+  licence: "CC BY-NC-SA 4.0"
+  licenceUrl: "https://www.rdf.fahce.unlp.edu.ar/article/view/rfde065"
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Dorion (2023)"
+
+- id: graham2003
+  kind: read
+  author: "Daniel W. Graham"
+  title: "La psicología moral de Sócrates"
+  year: 2003
+  detail: "Theoría 14–15, 53–69; in Spanish"
+  url: "https://revistas.filos.unam.mx/index.php/theoria/article/view/303"
+  licence: "CC BY-NC-ND 4.0"
+  licenceUrl: "https://api.crossref.org/works/10.22201/ffyl.16656415p.2003.14-15.303"
+  licenceNote: "The licence stands in the record that the publisher deposited with the index Crossref. The licence gives no right to share a changed version, so the work is summarised loosely and not translated."
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Graham (2003)"
+
+- id: castelnerac2007
+  kind: read
+  author: "Benoît Castelnérac"
+  title: "O Sócrates de Platão e os limites do intelectualismo na ética"
+  year: 2007
+  detail: "DoisPontos 4 (2), 39–59; in Portuguese"
+  url: "https://revistas.ufpr.br/doispontos/article/view/8280"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://revistas.ufpr.br/doispontos/article/view/8280"
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Castelnérac (2007)"
+
+- id: bolzani2008
+  kind: read
+  author: "Roberto Bolzani Filho"
+  title: "Platão trágico e antitrágico"
+  year: 2008
+  detail: "Letras Clássicas 12, 151–168; in Portuguese"
+  url: "https://revistas.usp.br/letrasclassicas/pt_BR/article/view/73905"
+  licence: "CC BY-NC 4.0"
+  licenceUrl: "https://revistas.usp.br/letrasclassicas/pt_BR/article/view/73905"
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Bolzani (2008)"
+
+- id: arrebola2018
+  kind: read
+  author: "Vanessa Ponte Arrebola"
+  title: "Juan Alfredo Obarrio Moreno, Un estudio sobre la antigüedad: la Apología de Sócrates"
+  year: 2018
+  detail: "review in Glossae 15, 296–306; in Spanish"
+  url: "https://www.glossae.eu/glossaeojs/article/view/337"
+  licence: "CC BY-NC-ND 4.0"
+  licenceUrl: "https://www.glossae.eu/glossaeojs/article/view/337"
+  licenceNote: "The licence gives no right to share a changed version, so the work is summarised loosely and not translated."
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Ponte Arrebola (2018)"
+
+- id: artemiuk2021
+  kind: read
+  author: "Przemysław Artemiuk"
+  title: "Ateński filozof i angielski konwertyta wobec oskarżycieli. Obrona Sokratesa Platona i Apologia pro vita sua Johna H. Newmana jako przykłady apologii pro vita sua"
+  year: 2021
+  detail: "Studia Teologiczne 39, 53–73; in Polish"
+  url: "https://czasopisma.uksw.edu.pl/st/article/view/9512"
+  licence: "CC BY-ND 4.0"
+  licenceUrl: "https://czasopisma.uksw.edu.pl/index.php/st/oa"
+  licenceNote: "The journal states the licence. The licence gives no right to share a changed version, so the work is summarised loosely and not translated."
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Artemiuk (2021)"
+
+- id: cavallero2007
+  kind: read
+  author: "Pablo A. Cavallero"
+  title: "Sócrates como chivo expiatorio, o sobre la identificación de Aristófanes y Sócrates"
+  year: 2007
+  detail: "Circe 11, 91–100; in Spanish"
+  url: "https://www.scielo.org.ar/scielo.php?script=sci_arttext&pid=S1851-17242007000100007"
+  licence: "CC BY-NC-SA 4.0"
+  licenceUrl: "https://www.scielo.org.ar/scielo.php?script=sci_arttext&pid=S1851-17242007000100007"
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Cavallero (2007)"
+
+- id: gavrichkin2018
+  kind: read
+  author: "D. O. Gavrichkin"
+  title: "Судейство и правда в «Апологии Сократа» Платона"
+  year: 2018
+  detail: "International Journal of Humanities and Natural Sciences; in Russian"
+  url: "https://cyberleninka.ru/article/n/sudeystvo-i-pravda-v-apologii-sokrata-platona"
+  licence: "CC BY"
+  licenceUrl: "https://cyberleninka.ru/article/n/sudeystvo-i-pravda-v-apologii-sokrata-platona"
+  licenceNote: "The page names the licence without a version number and has no page numbers."
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Gavrichkin (2018)"
+
+- id: domaradzki2011
+  kind: read
+  author: "Mikołaj Domaradzki"
+  title: "Defiance, Persuasion or Conformity? The Argument in Plato’s Apology and Crito"
+  year: 2011
+  detail: "Peitho. Examina Antiqua 1 (2), 111–121"
+  url: "https://pressto.amu.edu.pl/index.php/peitho/article/download/7840/7842"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://pressto.amu.edu.pl/index.php/peitho/about"
+  licenceNote: "The journal states the licence."
+  read: "full text"
+  checked: "2026-12-25"
+  short: "Domaradzki (2011)"
+
+- id: levystone2019
+  kind: read
+  author: "David Lévystone"
+  title: "What Rules and Laws does Socrates Obey?"
+  year: 2019
+  detail: "Tópicos 57, 399–430"
+  url: "https://scielo.org.mx/j/trf/a/CcwBhjMd8fg3W9K8RCYy5kp/?lang=en"
+  licence: "CC BY-NC-SA 4.0"
+  licenceUrl: "https://scielo.org.mx/j/trf/a/CcwBhjMd8fg3W9K8RCYy5kp/?lang=en"
+  licenceNote: "The page of the work names CC BY-NC 4.0 and its file CC BY-NC-SA 4.0; the stricter one is taken."
+  read: "full text"
+  checked: "2026-12-26"
+  short: "Lévystone (2019)"
+
+- id: marcou2020
+  kind: read
+  author: "Andreas Marcou"
+  title: "Obedience and Disobedience in Plato’s Crito and the Apology: Anticipating the Democratic Turn of Civil Disobedience"
+  year: 2020
+  detail: "The Journal of Ethics 25, 339–359"
+  url: "https://knowledge.lancashire.ac.uk/id/eprint/38473/"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://knowledge.lancashire.ac.uk/id/eprint/38473/"
+  read: "full text"
+  checked: "2026-12-26"
+  short: "Marcou (2020)"
+
+- id: komorowska2011
+  kind: read
+  author: "Joanna Komorowska"
+  title: "Why Not Escape? On the Hosiotes in Plato’s Crito"
+  year: 2011
+  detail: "Peitho. Examina Antiqua 1 (2), 169–182"
+  url: "https://pressto.amu.edu.pl/index.php/peitho/article/download/7844/7846"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://pressto.amu.edu.pl/index.php/peitho/about"
+  licenceNote: "The journal states the licence."
+  read: "full text"
+  checked: "2026-12-25"
+  short: "Komorowska (2011)"
+
+- id: woodruff2022
+  kind: read
+  silent: true
+  author: "Paul Woodruff"
+  title: "Plato’s Shorter Ethical Works"
+  year: 2022
+  detail: "Stanford Encyclopedia of Philosophy, first published in 2005"
+  url: "https://plato.stanford.edu/entries/plato-ethics-shorter/"
+  terms: "The terms of the site give each user a licence “to read, download, make copies, print, search, or link to the full text of each SEP entry” and do not mention AI. Only the parts on the Apology and the trial were read."
+  read: "the parts on the Apology and the trial"
+  checked: "2026-12-27"
+  short: "Woodruff (2022)"
+
+- id: nails2022
+  kind: read
+  silent: true
+  author: "Debra Nails and S. Sara Monoson"
+  title: "Socrates"
+  year: 2022
+  detail: "Stanford Encyclopedia of Philosophy, first published in 2005"
+  url: "https://plato.stanford.edu/entries/socrates/"
+  terms: "The terms of the site give each user a licence “to read, download, make copies, print, search, or link to the full text of each SEP entry” and do not mention AI. Only the parts on the Apology and the trial were read."
+  read: "the parts on the Apology and the trial"
+  checked: "2026-12-27"
+  short: "Nails and Monoson (2022)"
+
+# Not read by AI. The details are those that the works read give.
+
+- id: fine2008
+  kind: reported
+  author: "Gail Fine"
+  title: "Does Socrates Claim to Know that He Knows Nothing?"
+  detail: "Oxford Studies in Ancient Philosophy 35, 2008"
+  via: [silva2019]
+  short: "Fine (2008)"
+
+- id: vlastos1985
+  kind: reported
+  author: "Gregory Vlastos"
+  title: "Socrates’ Disavowal of Knowledge"
+  detail: "The Philosophical Quarterly 35, 1985"
+  via: [ohkusa2008, silva2019]
+  short: "Vlastos (1985)"
+
+- id: vlastos1994
+  kind: reported
+  author: "Gregory Vlastos"
+  title: "Socratic Studies"
+  detail: "Cambridge, 1994"
+  via: [jedan2010]
+  short: "Vlastos (1994)"
+
+- id: brickhouse1989
+  kind: reported
+  author: "Thomas C. Brickhouse and Nicholas D. Smith"
+  title: "Socrates on Trial"
+  detail: "Princeton, 1989"
+  via: [kondo2014, pacewicz2011]
+  short: "Brickhouse and Smith (1989)"
+
+- id: brickhouse1994
+  kind: reported
+  author: "Thomas C. Brickhouse and Nicholas D. Smith"
+  title: "Plato’s Socrates"
+  detail: "Oxford, 1994"
+  via: [sancho2023]
+  short: "Brickhouse and Smith (1994)"
+
+- id: brickhouse2004
+  kind: reported
+  author: "Thomas C. Brickhouse and Nicholas D. Smith"
+  title: "Plato and the Trial of Socrates"
+  detail: "Routledge, 2004"
+  via: [citlak2025]
+  short: "Brickhouse and Smith (2004)"
+
+- id: reeve1989
+  kind: reported
+  author: "C. D. C. Reeve"
+  title: "Socrates in the Apology"
+  detail: "Hackett, 1989"
+  via: [kondo2014]
+  short: "Reeve (1989)"
+
+- id: colaiaco2001
+  kind: reported
+  author: "James A. Colaiaco"
+  title: "Socrates Against Athens: Philosophy on Trial"
+  detail: "Routledge, 2001"
+  via: [kondo2014]
+  short: "Colaiaco (2001)"
+
+- id: brisson1997
+  kind: reported
+  author: "Luc Brisson"
+  title: "Platon: Apologie de Socrate, Criton"
+  detail: "translation with introduction and notes, Paris, 1997"
+  via: [matosjunior2007]
+  short: "Brisson (1997)"
+
+- id: dorion1990
+  kind: reported
+  author: "Louis-André Dorion"
+  title: "La subversion de l’“elenchos” juridique dans l’“Apologie de Socrate”"
+  detail: "Revue philosophique de Louvain 88, 1990"
+  via: [matosjunior2007]
+  short: "Dorion (1990)"
+
+- id: stokes1992
+  kind: reported
+  author: "Michael C. Stokes"
+  title: "Socrates’ Mission"
+  detail: "in Socratic Questions, 1992"
+  via: [hulsz2003]
+  short: "Stokes (1992)"
+
+- id: kraut1984
+  kind: reported
+  author: "Richard Kraut"
+  title: "Socrates and the State"
+  detail: "Princeton, 1984"
+  via: [beneitez2008]
+  short: "Kraut (1984)"
+
+- id: burnyeat
+  kind: reported
+  author: "M. F. Burnyeat"
+  title: "The Impiety of Socrates"
+  detail: "Ancient Philosophy 17, 1997"
+  via: [beneitez2008, bolzani2008]
+  short: "Burnyeat (1997)"
+
+- id: roochnik1985
+  kind: reported
+  author: "David L. Roochnik"
+  title: "Apology 40c4–41e7: Is Death Really a Gain?"
+  detail: "Classical Journal 80, 1985"
+  via: [pacewicz2011]
+  short: "Roochnik (1985)"
+
+- id: bamberg
+  kind: reported
+  author: "Albert von Bamberg"
+  title: "papers on the Apology"
+  detail: "in German journals, 1896 to 1901"
+  via: [beyschlag1903]
+  short: "Bamberg"
+
+- id: oldfather1938
+  kind: reported
+  author: "W. A. Oldfather"
+  title: "Socrates in Court"
+  detail: "Classical Weekly 31, 1938"
+  via: [bowman1946]
+  short: "Oldfather (1938)"
+
+- id: gomperz1936
+  kind: reported
+  author: "Heinrich Gomperz"
+  title: "Sokrates’ Haltung vor seinen Richtern"
+  detail: "Wiener Studien 54, 1936"
+  via: [bowman1946]
+  short: "Gomperz (1936)"
+
+- id: taylor
+  kind: reported
+  author: "A. E. Taylor"
+  title: "Socrates; Plato, the Man and his Work"
+  detail: ""
+  via: [bowman1946]
+  short: "Taylor"
+
+- id: burnet1924
+  kind: read
+  author: "John Burnet"
+  title: "Plato’s Euthyphro, Apology of Socrates and Crito"
+  year: 1924
+  detail: "edition with notes, Oxford, Clarendon Press"
+  url: "https://archive.org/details/PlatosEuthyphroApologyOfSocratesAndCritoJohnBurneted."
+  basis: "out of copyright. The author died in 1928, more than 70 years ago, and the book was printed in 1924, more than 95 years ago"
+  read: "the beginning of the introductory note on the Apology"
+  checked: "2026-12-28"
+  short: "Burnet (1924)"
+
+- id: voegelin
+  kind: reported
+  author: "Eric Voegelin"
+  title: "writings on Plato"
+  detail: ""
+  via: [artemiuk2021]
+  short: "Voegelin"

@@ -1,0 +1,27 @@
+---
+// A question about an argument: what leads into it, the question, and its
+// answers, each an argument of its own.
+import Prose from "./Prose.astro";
+import SideArg from "./SideArg.astro";
+import { toArgument, type Mode, type Numbers, type Question, type Topic } from "../lib/content";
+
+interface Props {
+	topic: Topic;
+	question: Question;
+	mode: Mode;
+	numbers: Numbers;
+	// The argument that the question is about, and the place of the question among its questions.
+	owner: string;
+	index: number;
+}
+const { topic, question, mode, numbers, owner, index } = Astro.props;
+// The place of the question on the page of the work; from another page, the question leads there.
+const place = `${owner}~q${index}`;
+---
+
+<section>
+	<Prose topic={topic} text={question.lead} mode={mode} numbers={numbers} />
+	{/* The question is a sentence of the text, not a heading. */}
+	<p class="asks" id={mode === "here" ? place : undefined}>{mode === "away" ? <a href={toArgument(topic, place, mode)}>{question.q}</a> : question.q}</p>
+	{question.answers.map((side, j) => <SideArg topic={topic} side={side} mode={mode} numbers={numbers} kind="Answer" form={`${owner}~q${index}.${j}`} />)}
+</section>

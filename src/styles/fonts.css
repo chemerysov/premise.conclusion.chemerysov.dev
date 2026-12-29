@@ -1,0 +1,8 @@
+/* The site serves its own typefaces, cut down to the letters and weights used
+   by ./tools/fonts.sh: Newsreader for everything that is read, Inter for
+   labels and small print. A page is drawn once, in its own typefaces: they are
+   preloaded in the head of every page and never swapped in afterwards. */
+
+@font-face { font-family: "Newsreader"; src: url("/fonts/newsreader.woff2") format("woff2"); font-weight: 400 600; font-display: block; }
+@font-face { font-family: "Newsreader"; src: url("/fonts/newsreader-italic.woff2") format("woff2"); font-weight: 400 600; font-style: italic; font-display: block; }
+@font-face { font-family: "Inter"; src: url("/fonts/inter.woff2") format("woff2"); font-weight: 400 600; font-display: block; }

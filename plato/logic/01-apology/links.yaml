@@ -1,0 +1,6 @@
+- premise: "According to the Apology, Socrates ought not to give up philosophy, even if a court orders him to."
+  conclusion: "Socrates ought not to give up philosophy in order to escape death, even on the order of a court."
+  because: "The argument sets two works of Plato side by side, so its premise names the work whose conclusion it reports."
+- premise: "According to the Crito, whoever fails to persuade the city ought to do whatever its court orders him to do."
+  conclusion: "The laws let a citizen try to persuade the city that a verdict is unjust, and command obedience to the verdict if he fails."
+  because: "The argument sets two works of Plato side by side, so its premise names the work whose conclusion it reports."

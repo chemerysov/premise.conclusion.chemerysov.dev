@@ -1,0 +1,2809 @@
+# Every argument is a short list of steps; ../02-crito/arguments.yaml explains
+# the parts. "crito/id" in "why", "also" or a link names an argument of
+# Plato's Crito.
+
+# ───────── How Socrates asks to be judged ─────────
+
+- id: true-speaker
+  title: "The jurors should judge what Socrates says, not how he says it"
+  passage: "17a–18a"
+  speaker: "Socrates"
+  aim: "Socrates opens his defence by telling the jurors what to listen for: whether his words are just, and not whether they are fine."
+  steps:
+    - p: "What makes a judge good is to ask only whether what is said is just, and not how it is said."
+      kind: text-scholars
+      at: "18a"
+      refs: ["plato:judge-duty", "gavrichkin2018:judge-and-speaker"]
+    - p: "Jurors ought to do what makes a judge good."
+      kind: unstated
+    - so: "The jurors ought to ask only whether what Socrates says is just, and not how he says it."
+      from: [1, 2]
+      at: "18a"
+      refs: ["plato:judge-duty"]
+  notes:
+    - label: "The court"
+      text: >-
+        The trial took place in 399 BC before some five hundred jurors, ordinary citizens, and probably lasted most of a day. The jurors voted first on guilt and then on the penalty
+        [^nails2022:trial-procedure].
+    - label: "“Judges”"
+      text: >-
+        Socrates keeps the title “judges” for the jurors who vote to acquit him, near the end of the
+        speech. Adamidis reads the choice as a criticism of the others [^adamidis2025:true-judges].
+    - label: "What makes a speaker good"
+      text: >-
+        A good speaker, Socrates adds, tells the truth [^plato:judge-duty]. Socrates promises the whole truth, in the
+        everyday words that he uses in the marketplace [^plato:whole-truth]. Tennant: nowhere else in the
+        court speeches of Athens does good speaking mean simply telling the truth [^tennant2015:forensic].
+  versions:
+    - label: "A foreigner may speak in his own way"
+      by: "Ramírez González"
+      refs: ["ramirezgonzalez2024:foreigner"]
+      steps:
+        - p: "The jurors would excuse a foreigner in court for speaking in his own way."
+          at: "17d–18a"
+          refs: ["plato:native-tongue", "ramirezgonzalez2024:foreigner"]
+        - p: "Socrates, in court for the first time at seventy, is as much a stranger there as a foreigner."
+          at: "17d"
+          refs: ["plato:stranger", "ramirezgonzalez2024:foreigner"]
+        - p: "What the jurors would excuse in a foreigner they ought to excuse in anybody who is as much a stranger in court."
+          kind: unstated
+        - so: "The jurors ought to excuse Socrates for speaking in his own way."
+          from: [1, 2, 3]
+  questions:
+    - q: "Why does a man who denies being a skilled speaker sound like one?"
+      answers:
+        - label: "Socrates refuses only a skill that ignores the truth"
+          by: "García Dotto"
+          refs: ["garciadotto2024:anti-rhetoric"]
+          steps:
+            - p: "In the opening Socrates uses balanced phrases, contrasts and set themes, the means of skilled speakers."
+              at: "17a–18a"
+            - p: "Whoever uses the means of skilled speakers has skill in speaking."
+              kind: unstated
+            - so: "Socrates has skill in speaking."
+              from: [1, 2]
+            - p: "Socrates refuses the name “skilled speaker” only in the sense of somebody who persuades without regard to truth."
+              at: "17b"
+              refs: ["garciadotto2024:true-eloquence"]
+            - so: "Socrates has skill in speaking, and refuses the name “skilled speaker” only in the sense of somebody who persuades without regard to truth."
+              from: [3, 4]
+              refs: ["garciadotto2024:true-eloquence"]
+          notes:
+            - label: "A “rhetoric of anti-rhetoric”"
+              text: >-
+                García Dotto takes the phrase from the scholar Rossetti. Rhetoric is the art of persuading by
+                speech; in the opening its means serve to refuse one kind of rhetoric, the kind that does not
+                care for the truth [^garciadotto2024:anti-rhetoric].
+            - label: "The other sense of “skilled speaker”"
+              text: >-
+                García Dotto finds two contrasting senses of the name in the opening. Socrates accepts
+                the name in the new sense, that of somebody who tells the truth
+                [^garciadotto2024:true-eloquence].
+        - label: "The likeness is a reply to an orator"
+          by: "Mársico"
+          refs: ["marsico2021:palamedes"]
+          steps:
+            - p: "The Apology shares its opening and several themes with the Defence of Palamedes, by the orator Gorgias."
+              at: "17a–18a, 25e, 31c, 38a"
+            - p: "The speaker of the Apology does the opposite of the speaker of the Defence: he sets out facts, not probable arguments."
+            - p: "A work that shares several themes with another, and whose speaker does the opposite of the other’s speaker, is probably a reply to it."
+              kind: unstated
+            - so: "The Apology is probably a reply to the Defence of Palamedes."
+              from: [1, 2, 3]
+
+# ───────── The charges ─────────
+
+- id: written-charge-fails
+  title: "The written charge is no ground for a conviction"
+  passage: "24b–28a"
+  speaker: "Socrates"
+  aim: "What is left of the charge that the poet Meletus has brought to court, once both of its counts have been examined."
+  steps:
+    - p: "The written charge has two counts: that Socrates corrupts the young, and that he does not believe in the gods."
+      kind: text
+      at: "24b–c"
+      refs: ["plato:indictment"]
+    - p: "The charge of corrupting the young has not been made good."
+      kind: text
+      at: "24c–26b, 33c–34b"
+      refs: ["plato:either-view"]
+      why: corruption-fails
+      also: [meletus-careless]
+    - p: "The charge of not believing in the gods contradicts itself."
+      kind: text
+      at: "26b–27e"
+      refs: ["plato:facetious"]
+      why: atheism-contradiction
+    - p: "A written charge is no ground for a conviction if each of its counts has not been made good or contradicts itself."
+      kind: unstated
+    - so: "The written charge is no ground for convicting Socrates."
+      from: [1, 2, 3, 4]
+      at: "28a"
+      refs: ["plato:envy"]
+  notes:
+    - label: "What Socrates guesses in the Euthyphro"
+      text: >-
+        In Plato’s Euthyphro, a conversation set shortly before the trial, Socrates guesses why he is charged with
+        impiety: [[a:euthyphro/doubt-stories|he doubts the stories of gods who fight one another]].
+
+
+- id: charges-fail
+  title: "None of the charges against Socrates holds"
+  passage: "18a–28a"
+  speaker: "Socrates"
+  aim: "The defence proper: Socrates answers an old slander first, and then the two charges that the poet Meletus has brought to court."
+  steps:
+    - p: "Socrates is charged with nothing but the old charge and the written charge."
+      kind: text
+      at: "18a–b, 18d–e"
+      refs: ["plato:two-kinds"]
+    - p: "The old charge is a slander."
+      kind: text
+      at: "18b–24b"
+      refs: ["plato:short-time"]
+      why: old-charge-false
+    - p: "A slander is no ground for convicting anybody."
+      kind: unstated
+    - p: "The written charge is no ground for convicting Socrates."
+      kind: text
+      at: "24b–28a"
+      refs: ["plato:facetious"]
+      why: written-charge-fails
+    - so: "Nothing with which Socrates is charged is a ground for convicting him."
+      from: [1, 2, 3, 4]
+      at: "28a"
+      refs: ["plato:envy"]
+  notes:
+    - label: "The written charge"
+      text: >-
+        Socrates gives the charge as corrupting the young and believing not in the gods of the city
+        but in new divinities [^plato:indictment]. The accuser was Meletus, a poet of whom little else is
+        known, supported by Anytus and Lycon [^beys2010:meletus]. What counted as impiety was left vague on purpose, so that the charge had to say what the impiety was [^pascual2020:law].
+    - label: "How the two charges belong together"
+      text: >-
+        Riveros: the morality of the city rested on its gods, so whoever taught the young that there are
+        no gods would corrupt them [^riveros2020:charges-linked].
+    - label: "Told again in Plato’s Crito"
+      text: >-
+        The Crito, Plato’s work about the days after the trial, takes the verdict as given. There the laws
+        of Athens tell Socrates that an escape would confirm the verdict, since a man who breaks the laws
+        may be thought to corrupt the young: see [[a:crito/no-life-abroad|what the laws say of a life abroad]].
+
+- id: old-charge-false
+  title: "The old charge against Socrates is a slander"
+  passage: "18a–24b"
+  speaker: "Socrates"
+  aim: "For years people have talked about Socrates, who now says what is wrong with their charge and where the charge comes from."
+  steps:
+    - p: "The old charge says falsely that Socrates studies the sky and the earth, that he teaches, and that he takes money for his talk."
+      kind: text
+      at: "19b–20c"
+      refs: ["plato:no-fee"]
+      why: old-charge-untrue
+    - p: "The old charge comes from the anger of people whose ignorance Socrates or his young imitators have shown."
+      kind: text
+      at: "20c–24b"
+      refs: ["plato:called-wise", "plato:ready-made"]
+      why: slander-origin
+    - p: "A charge that says something falsely and comes from people’s anger is a slander."
+      kind: unstated
+    - so: "The old charge is a slander."
+      from: [1, 2, 3]
+      at: "24a–b"
+      refs: ["plato:hatred-proof"]
+
+- id: no-nature-study
+  title: "Socrates does not study the sky and the earth"
+  passage: "19b–d, 26d–e"
+  speaker: "Socrates"
+  aim: "The answer to the first half of the old charge, with the jurors themselves as witnesses."
+  steps:
+    - p: "Many of the jurors have heard Socrates talk, in the marketplace and elsewhere."
+      kind: text
+      at: "17c, 19d"
+      refs: ["plato:jurors-witness"]
+    - p: "Of a man who studies a thing and talks before many, some hearers would say, when asked, that he talks about it."
+      kind: unstated
+    - p: "Asked by Socrates, none of his hearers says that he talks about the sky or the earth."
+      kind: text
+      at: "19d"
+      refs: ["plato:jurors-witness"]
+      notes:
+        - label: "How the jurors answer"
+          text: >-
+            Plato gives no words of the jurors. Socrates asks them to tell one another and goes on: “You hear
+            their answer” (Jowett’s translation) [^plato:jurors-witness].
+    - so: "Socrates does not study the sky and the earth."
+      from: [1, 2, 3]
+      at: "19d"
+      refs: ["plato:jurors-witness"]
+  notes:
+    - label: "The sun a stone, the moon earth"
+      text: >-
+        Later Meletus says that Socrates teaches that the sun is stone and the moon earth. Socrates answers
+        that the doctrine is known to belong to the philosopher Anaxagoras, whose books anybody can buy, so
+        that the young would laugh at Socrates if he presented the doctrine as his own [^plato:anaxagoras].
+    - label: "Why Socrates does not use his own method"
+      text: >-
+        Matos Júnior: the method of Socrates needs a person who answers his questions. The first accusers have no
+        names and are not in court, so that the method cannot be used on them [^matosjunior2007:no-respondent].
+        Socrates says himself that he has to fight with shadows [^plato:shadows].
+  objections:
+    - label: "Socrates denies something else"
+      by: "Kondo"
+      refs: ["kondo2014:understands-not-studies"]
+      against: 4
+      steps:
+        - p: "The old charge says that Socrates searches into nature."
+          at: "19b"
+          refs: ["plato:old-charge", "kondo2014:understands-not-studies"]
+        - p: "About nature, Socrates denies only that he understands it or has a share in the knowledge of it."
+          at: "19c"
+        - p: "Whoever denies only that he understands nature or has a share in the knowledge of it leaves open whether he searches into nature."
+          kind: unstated
+        - so: "Socrates leaves open whether he searches into nature, as the old charge says he does."
+          from: [1, 2, 3]
+      notes:
+        - label: "Socrates in Plato’s Phaedo"
+          text: >-
+            In the Phaedo, Plato’s work on the last day of Socrates, Socrates tells
+            [[a:phaedo/natural-causes-fail|how he once studied nature and gave it up]]. Kondo points to the
+            passage: Socrates does not prove to the court that he never studied nature
+            [^kondo2014:once-studied].
+    - label: "An appeal to the hearers proves too little"
+      by: "Matos Júnior"
+      refs: ["matosjunior2007:weak-reply"]
+      against: 4
+      steps:
+        - p: "The only direct reply that Socrates gives to the old charge is an appeal to what his hearers have witnessed."
+          at: "19c–d"
+        - p: "An appeal to what his hearers have witnessed leaves open what Socrates did when they were not there."
+          kind: unstated
+        - so: "The only direct reply that Socrates gives to the old charge leaves open what he did when his hearers were not there."
+          from: [1, 2]
+
+- id: no-teacher
+  title: "Socrates is no teacher"
+  passage: "19d–20c, 33a–b"
+  speaker: "Socrates"
+  aim: "The answer to the second half of the old charge, that Socrates teaches like the sophists, the paid teachers who travelled from city to city."
+  steps:
+    - p: "Whoever does not know what makes a human being good, as a trainer knows what makes a horse good, teaches nobody."
+      kind: text-scholars
+      at: "20a–b"
+      refs: ["plato:callias", "ramirezgonzalez2024:overseers"]
+    - p: "Socrates does not know what makes a human being good."
+      kind: text
+      at: "20b–c"
+      refs: ["plato:evenus"]
+    - so: "Socrates teaches nobody."
+      from: [1, 2]
+      at: "33b"
+      refs: ["plato:never-taught"]
+  notes:
+    - label: "The sophists"
+      text: >-
+        Socrates names Gorgias, Prodicus and Hippias, who go from city to city and persuade the young to pay for their company, and says that to be able to teach people would be an honour [^plato:sophists].
+    - label: "What follows for corrupting the young"
+      text: >-
+        Pacewicz: to make a person better or worse is to teach well or badly. Since Socrates does not teach,
+        he makes nobody worse; he only takes away the false belief that one knows
+        [^pacewicz2011:no-teacher-no-harm].
+    - label: "Open to everybody"
+      text: >-
+        Socrates says that he never had regular pupils: anybody, young or old, rich or poor, may listen to him
+        and answer his questions [^plato:no-disciples].
+    - label: "Does Socrates teach in the Euthyphro?"
+      text: >-
+        In Plato’s Euthyphro Socrates does not deny that he teaches, and supposes that the Athenians are angry with
+        him because [[a:euthyphro/laughed-or-hated|they think that he makes others wise like himself]].
+    - label: "Why the money is not enough"
+      text: >-
+        The first thing that Socrates says against the name of a teacher is that he takes no money
+        [^plato:no-fee]. Kondo: the answer is left insufficient on purpose, since a man can teach without taking
+        money [^kondo2014:fee-not-teaching].
+  questions:
+    - q: "Does Socrates believe that the sophist Evenus can teach human excellence?"
+      answers:
+        - label: "No: the Greek marks a doubt"
+          by: "Bieda"
+          refs: ["bieda2018:evenus-doubt"]
+          steps:
+            - p: "Socrates says in a verb form of doubt that Evenus has the skill."
+              at: "20b–c"
+            - p: "Socrates says in a verb form of acceptance, in the same sentence, that Evenus teaches for a fee."
+              at: "20b–c"
+            - p: "What a man says in a verb form of doubt he doubts, and what he says in a verb form of acceptance he accepts."
+              kind: unstated
+            - so: "Socrates doubts that Evenus has the skill, and accepts that Evenus teaches for a fee."
+              from: [1, 2, 3]
+
+- id: never-paid
+  title: "Socrates has never taken money for his talk"
+  passage: "31b–c"
+  speaker: "Socrates"
+  aim: "The accusers themselves serve Socrates as witnesses for a life without fees."
+  steps:
+    - p: "If Socrates had ever taken money for his talk, his accusers would say so and bring a witness."
+      kind: text
+      at: "31b–c"
+      refs: ["plato:witness-poverty"]
+    - p: "None of the accusers, who accuse Socrates of much else, dares to say that he took money."
+      kind: text
+      at: "31b–c"
+      refs: ["plato:witness-poverty"]
+    - so: "Socrates has never taken money for his talk."
+      from: [1, 2]
+  notes:
+    - label: "Poverty as a witness"
+      text: >-
+        Socrates has a second witness, which he calls sufficient: he is poor [^plato:witness-poverty]. Socrates explains
+        the poverty by his service to the god, which leaves him no time for his own affairs
+        [^plato:poverty-devotion].
+
+- id: oracle-true
+  title: "The god of Delphi said that nobody is wiser than Socrates, and a god does not lie"
+  passage: "20e–21b"
+  speaker: "Socrates"
+  aim: "Asked where his bad name comes from, Socrates calls the god of Delphi as his witness and tells how the god once spoke about him."
+  lead: >-
+    Socrates imagines a fair-minded juror who asks what strange thing he has been doing, since such talk does not
+    come from nothing [^plato:fair-challenge].
+  steps:
+    - p: "Asked by Chaerephon, a friend of Socrates, the oracle of Delphi said that nobody was wiser than Socrates."
+      kind: text
+      at: "21a"
+      refs: ["plato:chaerephon"]
+    - p: "What the oracle says is the word of the god."
+      kind: text
+      at: "20e–21b"
+      refs: ["plato:cannot-lie"]
+    - p: "The god does not lie, since lying would be against his nature."
+      kind: text
+      at: "21b"
+      refs: ["plato:cannot-lie"]
+    - p: "The word of a god who does not lie means something true."
+      kind: unstated
+    - so: "The saying of the oracle, that nobody is wiser than Socrates, means something true."
+      from: [1, 2, 3, 4]
+  notes:
+    - label: "“Nobody wiser” and “the wisest”"
+      text: >-
+        The oracle leaves room for others who are as wise as Socrates, while Socrates restates the answer as
+        “the wisest”. With Fine [^fine2008], Silva remarks that the wisest person need not be wise, only
+        closest to being wise [^silva2019:comparative].
+    - label: "The oracle in a defence against impiety"
+      text: >-
+        Matos Júnior: it is absurd to charge a man with impiety for a practice that began in obedience to a
+        god. Dorion, as reported [^dorion1990], thinks instead that Plato wanted to hide how much the
+        questioning owes to the courts [^matosjunior2007:pious-origin].
+  questions:
+    - q: "Did Socrates begin to question people only after the oracle?"
+      answers:
+        - label: "Probably not: the oracle widened what he already did"
+          by: "Tymura and Matos Júnior"
+          refs: ["tymura2011:before-oracle", "matosjunior2007:before-oracle"]
+          steps:
+            - p: "Chaerephon asked whether anybody was wiser than Socrates."
+              at: "21a"
+              refs: ["plato:chaerephon", "matosjunior2007:before-oracle"]
+            - p: "If Chaerephon asked whether anybody was wiser than Socrates, Socrates had probably already practised philosophy before the oracle."
+              refs: ["matosjunior2007:before-oracle", "tymura2011:before-oracle"]
+            - so: "Socrates had probably practised philosophy before the oracle."
+              from: [1, 2]
+            - p: "If Socrates had probably practised philosophy before the oracle, he had probably practised philosophy in a small circle before the oracle."
+              refs: ["tymura2011:before-oracle"]
+            - p: "The oracle probably moved Socrates to practise philosophy in a wider circle."
+              at: "21e–22a"
+              refs: ["plato:god-first", "tymura2011:before-oracle"]
+            - so: "Socrates had probably practised philosophy in a small circle before the oracle, and the oracle probably moved him to a wider circle."
+              from: [3, 4, 5]
+
+- id: riddle
+  title: "The words of the god are a riddle"
+  passage: "21b–c"
+  speaker: "Socrates"
+  aim: "Why Socrates does not simply believe the oracle, and does not dismiss it either."
+  steps:
+    - p: "The saying of the oracle, that nobody is wiser than Socrates, means something true."
+      kind: text
+      at: "21b"
+      refs: ["plato:cannot-lie"]
+      why: oracle-true
+    - p: "If the saying of the oracle means what it seems to mean, Socrates is a wise man."
+      kind: text-scholars
+      at: "21b"
+      refs: ["plato:riddle", "carvalho2014:cannot-hold-both"]
+    - p: "Socrates is not a wise man, and is aware of it."
+      kind: text
+      at: "21b"
+      refs: ["plato:riddle"]
+    - so: "The saying of the oracle does not mean what it seems to mean, but something else that is true."
+      from: [1, 2, 3]
+      at: "21b"
+      refs: ["plato:riddle"]
+  notes:
+    - label: "How Socrates sets out to find the meaning"
+      text: >-
+        Socrates looks for a man wiser than himself, so that he could go to the god “with a refutation in my
+        hand” (Jowett’s translation) [^plato:refutation-in-hand]. In the end he finds that the oracle cannot be
+        refuted [^plato:irrefutable].
+    - label: "Following the best argument"
+      text: >-
+        Hülsz sees one principle behind the search: always to follow the argument that seems best on
+        examination. Socrates states the principle in Plato’s Crito
+        [^hulsz2003:logos-crito], where [[a:crito/agreed-before|he refuses to give up what he agreed before]].
+    - label: "Why a plain answer becomes a riddle"
+      text: >-
+        Menezes da Costa and Ribeiro: the answer of the oracle is a plain “no”. By treating the answer as a
+        riddle Socrates can interpret it, and found on it a mission that respects the word of the god
+        [^menezes2024:why-riddle].
+  questions:
+    - q: "Is it impious to test the word of a god?"
+      answers:
+        - label: "No: Socrates tests his own belief about what the god means"
+          by: "Carvalho"
+          refs: ["carvalho2014:tests-own-belief"]
+          steps:
+            - p: "Socrates trusts that the god does not lie."
+              at: "21b"
+              refs: ["plato:cannot-lie", "carvalho2014:cannot-hold-both"]
+            - p: "When Socrates sets out to refute the god, what he tests is his own belief about what the god means."
+            - p: "Nobody is impious who trusts that the god does not lie and tests his own belief about what the god means."
+              kind: unstated
+            - so: "When Socrates sets out to refute the god, he is not impious."
+              from: [1, 2, 3]
+          notes:
+            - label: "Nobody can question a god"
+              text: >-
+                Carvalho’s reason for step 2 is that the god himself cannot be questioned, so that
+                Socrates can put to the test only what he takes the words to mean
+                [^carvalho2014:tests-own-belief].
+        - label: "No: the Greek word also means to examine"
+          by: "Hülsz"
+          refs: ["hulsz2003:examine-not-refute"]
+          steps:
+            - p: "When Socrates sets out to “refute” the oracle, the Greek verb can mean refuting it or examining it for its deeper sense."
+            - p: "What Socrates then does with the oracle is examining it for its deeper sense, and not refuting it."
+              at: "22a, 23a–b"
+            - p: "A verb that can mean either of two acts probably means the one that is then done."
+              kind: unstated
+            - p: "To examine an oracle for its deeper sense is not impious."
+              kind: unstated
+            - so: "The Greek verb probably means examining the oracle for its deeper sense, which is not impious."
+              from: [1, 2, 3, 4]
+        - label: "Yes, at first, as in a tragedy"
+          by: "Bolzani"
+          refs: ["bolzani2008:impious-start"]
+          steps:
+            - p: "By the measure of the tragedies staged at Athens, every challenge to the word of a god is impious."
+              refs: ["bolzani2008:impious-start"]
+            - p: "The search of Socrates, who sets out to refute the oracle, begins with a challenge to the word of a god."
+              at: "21b–c"
+              refs: ["plato:refutation-in-hand", "bolzani2008:impious-start"]
+            - so: "By the measure of the tragedies staged at Athens, the search of Socrates begins with something impious."
+              from: [1, 2]
+          notes:
+            - label: "How the search ends"
+              text: >-
+                Unlike the gods of the tragedies, the god of Delphi does not punish the man who challenges him. Socrates
+                finds out for himself that he serves the god [^bolzani2008:reconciled].
+
+- id: nobody-wise
+  title: "Politicians, poets and craftsmen thought they knew what they did not know"
+  passage: "21c–22e"
+  speaker: "Socrates"
+  aim: "Socrates goes to three groups with a reputation for wisdom: politicians, poets and craftsmen."
+  steps:
+    - p: "The politicians whom Socrates examined thought that they knew what they did not know."
+      kind: text
+      at: "21c–22a"
+      refs: ["plato:politician", "plato:better-off", "plato:most-foolish"]
+    - p: "The poets whom Socrates examined thought that they knew what they did not know."
+      kind: text
+      at: "22a–c"
+      refs: ["plato:poets", "plato:poets-other-things"]
+      why: poets-inspired
+    - p: "The craftsmen whom Socrates examined thought that they knew what they did not know, although they knew their crafts."
+      kind: text-scholars
+      at: "22c–e"
+      refs: ["plato:artisans", "silva2019:craftsmen"]
+    - so: "The politicians, the poets and the craftsmen whom Socrates examined all thought that they knew what they did not know."
+      from: [1, 2, 3]
+      at: "22e–23a"
+      refs: ["plato:called-wise"]
+  notes:
+    - label: "What the most important things are"
+      text: >-
+        Socrates says only “high matters” (Jowett’s translation) [^plato:artisans]. Silva finds them named
+        later in the speech: good sense, truth and the state of the soul [^silva2019:goods-by-knowledge].
+
+- id: poets-inspired
+  title: "Poets do not write from knowledge"
+  passage: "22a–c"
+  speaker: "Socrates"
+  aim: "What Socrates learned when he asked poets about the meaning of their own best lines."
+  steps:
+    - p: "The poets whom Socrates examined could not explain their own poems, though almost anybody present could have talked about the poems better."
+      kind: text
+      at: "22b"
+      refs: ["plato:poets"]
+    - p: "Whoever writes his poems from knowledge can explain his poems."
+      kind: unstated
+    - so: "The poets whom Socrates examined did not write their poems from knowledge."
+      from: [1, 2]
+      at: "22b–c"
+      refs: ["plato:poets"]
+    - p: "The poets whom Socrates examined thought that their poems made them wise in other things as well."
+      kind: text
+      at: "22c"
+      refs: ["plato:poets-other-things"]
+    - p: "Whoever thinks that poems not written from knowledge make him wise in other things thinks that he knows what he does not know."
+      kind: unstated
+    - so: "The poets whom Socrates examined thought that they knew what they did not know."
+      from: [3, 4, 5]
+  notes:
+    - label: "Where the poems come from"
+      text: >-
+        Socrates concludes that poets write from a gift and from inspiration, like seers, who also say many fine
+        things that they do not understand [^plato:poets].
+
+- id: wiser-by-little
+  title: "Socrates is wiser only in not thinking that he knows what he does not know"
+  passage: "21c–d, 22e"
+  speaker: "Socrates"
+  aim: "The small advantage that Socrates finds in himself after his talk with the first politician."
+  steps:
+    - p: "The politicians, the poets and the craftsmen whom Socrates examined all thought that they knew what they did not know."
+      kind: text
+      at: "21c–22e"
+      refs: ["plato:called-wise"]
+      why: nobody-wise
+    - p: "Socrates does not think that he knows what he does not know."
+      kind: text-scholars
+      at: "21d"
+      refs: ["plato:better-off", "silva2019:same-ignorance"]
+    - p: "Whoever does not think that he knows what he does not know is wiser, by a little, than whoever does."
+      kind: text
+      at: "21d, 22e"
+      refs: ["plato:better-off", "plato:as-i-was"]
+    - so: "Socrates is wiser, by a little, than the politicians, the poets and the craftsmen whom he examined."
+      from: [1, 2, 3]
+      at: "21d"
+      refs: ["plato:better-off"]
+  notes:
+    - label: "“I know that I know nothing”"
+      text: >-
+        The famous sentence is not in the Apology. Silva and Hülsz stress that Plato’s Socrates never says
+        that he knows nothing; he says that he is aware of not being wise
+        [^silva2019:never-said][^hulsz2003:not-nothing].
+    - label: "Better as he is"
+      text: >-
+        After the craftsmen Socrates asks himself whether he would rather have their knowledge together with
+        their ignorance or stay as he is, and answers that he is better off as he is [^plato:as-i-was].
+
+- id: oracle-meaning
+  title: "What the god means: human wisdom is worth little"
+  passage: "22e–23b"
+  speaker: "Socrates"
+  aim: "The solution of the riddle, which Socrates finds after he has questioned the politicians, the poets and the craftsmen."
+  steps:
+    - p: "The saying of the oracle does not mean what it seems to mean, but something else that is true."
+      kind: text
+      at: "21b"
+      refs: ["plato:riddle"]
+      why: riddle
+    - p: "Socrates is wiser, by a little, than the politicians, the poets and the craftsmen whom he examined."
+      kind: text
+      at: "21d"
+      refs: ["plato:better-off"]
+      why: wiser-by-little
+    - p: "If Socrates is wiser, by a little, than the politicians, the poets and the craftsmen whom he examined, human wisdom is probably worth little."
+      kind: text-scholars
+      at: "23a–b"
+      refs: ["plato:wisest-who", "carvalho2014:refuted-and-vindicated"]
+    - so: "Human wisdom is probably worth little."
+      from: [2, 3]
+    - p: "If the saying means something true and human wisdom is probably worth little, the god probably means that human wisdom is worth little."
+      kind: unstated
+    - so: "The god probably means that human wisdom is worth little."
+      from: [1, 4, 5]
+      at: "23a–b"
+      refs: ["plato:god-only-wise", "plato:wisest-who"]
+  notes:
+    - label: "Both statements were true"
+      text: >-
+        Hülsz: the riddle dissolves, since the god was right that nobody is wiser and Socrates was right that
+        he is not wise [^hulsz2003:both-true]. Socrates calls what he has a wisdom such as a human being can have
+        [^plato:human-wisdom]. For Hülsz such human wisdom stands in the middle, between pretended knowledge
+        and the wisdom of the god [^hulsz2003:middle-wisdom].
+    - label: "An example, and of what"
+      text: >-
+        Dorion: the god, and not Socrates, makes Socrates an example, and an example of recognising one’s own
+        ignorance, not of virtue [^dorion2023:god-makes-example].
+    - label: "An oracle that fulfils itself"
+      text: >-
+        Braver: Socrates became the wisest by trying to refute the oracle, so the oracle brought about what it
+        said [^braver2026:self-fulfilling].
+    - label: "A title that can be lost"
+      text: >-
+        Castelnérac: the title of the wisest stays provisional, since one truly wise man would take the title
+        away from Socrates [^castelnerac2007:provisional-title].
+    - label: "Only the god is wise"
+      text: >-
+        Socrates adds that only the god is wise, and that the god uses the name of Socrates merely as an example
+        [^plato:god-only-wise].
+
+- id: old-charge-untrue
+  title: "The old charge against Socrates is false"
+  passage: "18b–20c"
+  speaker: "Socrates"
+  aim: "For years people have said that Socrates studies the sky and the earth and teaches others for money."
+  steps:
+    - p: "The old charge says that Socrates studies the sky and the earth, that he teaches, and that he takes money for his talk."
+      kind: text
+      at: "19b–e"
+      refs: ["plato:old-charge", "plato:no-fee"]
+    - p: "Socrates does not study the sky and the earth."
+      kind: text
+      at: "19b–d"
+      refs: ["plato:jurors-witness"]
+      why: no-nature-study
+    - p: "Socrates teaches nobody."
+      kind: text
+      at: "19d–20c, 33a–b"
+      refs: ["plato:never-taught"]
+      why: no-teacher
+    - p: "Socrates has never taken money for his talk."
+      kind: text
+      at: "19d–e, 31b–c"
+      refs: ["plato:no-fee", "plato:witness-poverty"]
+      why: never-paid
+    - so: "The old charge says falsely that Socrates studies the sky and the earth, that he teaches, and that he takes money for his talk."
+      from: [1, 2, 3, 4]
+      at: "19d–e"
+      refs: ["plato:no-fee"]
+  notes:
+    - label: "The report of the money"
+      text: >-
+        Socrates first words the old charge as the study, the weak arguments and the teaching [^plato:old-charge]. The money
+        comes next, as a report that has no more truth in it than the rest [^plato:no-fee].
+    - label: "Making weak arguments win"
+      text: >-
+        The old charge has a further part, that Socrates makes the worse argument appear the better [^plato:old-charge].
+        Socrates gives this part no answer of its own; at the opening he had denied being a clever speaker
+        [^plato:eloquence].
+    - label: "The comedy of Aristophanes"
+      text: >-
+        Socrates points to a comedy in which a man called Socrates swings about and talks nonsense
+        [^plato:comedy]. The comedy is the Clouds, staged some twenty-four years before the trial; its
+        Socrates studies nature, mocks the gods and teaches dishonest arguments [^nails2022:clouds]. Hearers
+        easily suppose, Socrates says, that people who study such things do not believe in gods
+        [^plato:no-gods-inference].
+  questions:
+    - q: "What does “things under the earth” mean in the old charge?"
+      answers:
+        - label: "The world of the dead"
+          by: "Casadesús"
+          refs: ["casadesus2020:below-the-earth"]
+          steps:
+            - p: "In the comedy of Aristophanes “things under the earth” means the world of the dead, which the pupils of Socrates search."
+            - p: "The old charge probably takes the phrase “things under the earth” from the comedy of Aristophanes."
+              at: "18b–d, 19b–c"
+            - p: "A phrase that is probably taken from a comedy probably means what it means in the comedy."
+              kind: unstated
+            - so: "In the old charge “things under the earth” probably means the world of the dead."
+              from: [1, 2, 3]
+          notes:
+            - label: "Other readings, and other works"
+              text: >-
+                Most scholars take the phrase for the study of nature. Casadesús adds that Socrates was known for
+                talking about what awaits souls in the world of the dead, as he does in several works of Plato
+                [^casadesus2020:below-the-earth].
+            - label: "The end of the speech"
+              text: >-
+                Casadesús finds a paradox: a man accused of searching into things under the earth ends his
+                speech with what he hopes to find [[a:death-as-journey|in the world of the dead]]
+                [^casadesus2020:hades-paradox].
+
+- id: slander-origin
+  title: "How his questioning gave Socrates a bad name"
+  passage: "21c–24b"
+  speaker: "Socrates"
+  aim: "Socrates explains how his search for the meaning of the oracle made him enemies, and how the enemies made the slander."
+  steps:
+    - p: "Out of anger with Socrates, the people whose ignorance he or his young imitators have shown repeat the charges always made against philosophers."
+      kind: text-scholars
+      at: "21d–23a, 23c–d, 23d–e"
+      refs: ["plato:politician", "plato:called-wise", "palumbo2020:mirror", "plato:young-imitate", "kondo2014:young-imitators", "plato:ready-made"]
+      also: [oracle-meaning]
+    - p: "The old charge consists of the charges always made against philosophers."
+      kind: text
+      at: "19b–c, 23d"
+      refs: ["plato:old-charge", "plato:ready-made"]
+    - p: "A charge that people repeat out of anger comes from their anger."
+      kind: unstated
+    - so: "The old charge comes from the anger of people whose ignorance Socrates or his young imitators have shown."
+      from: [1, 2, 3]
+      at: "23e–24b"
+      refs: ["plato:three-accusers", "plato:hatred-proof"]
+  notes:
+    - label: "Why people call Socrates wise"
+      text: >-
+        Hearers suppose that Socrates has the knowledge that he finds missing in others [^plato:called-wise]. Socrates saw the hatred grow and went on, because he put the word of the god first [^plato:god-first].
+        Kondo hears a hidden praise in the slander, since the slander calls Socrates a wise man
+        [^kondo2014:praise-in-rumour].
+    - label: "The three accusers"
+      text: >-
+        Socrates says that Meletus is angry on behalf of the poets, Anytus on behalf of the craftsmen and
+        politicians, and Lycon on behalf of the orators [^plato:three-accusers].
+    - label: "Dottori’s explanation"
+      text: >-
+        Dottori adds a further ground for the hatred: Socrates presumed to judge and admonish his fellow
+        citizens about right and wrong [^dottori2011:hated-judge].
+    - label: "Angry with the wrong man"
+      text: >-
+        The people whom the young imitators question are angry with Socrates and not with themselves
+        [^plato:young-imitate]. Asked what wrong Socrates does or teaches, they have nothing to say, and resort to the ready-made charges [^plato:ready-made].
+
+# ───────── The charge of corrupting the young ─────────
+
+- id: not-for-a-court
+  title: "Even a Socrates who did corrupt the young would not belong in court"
+  passage: "25e–26a"
+  speaker: "Socrates, in answer to Meletus"
+  aim: "Suppose that the charge were true. Socrates asks what ought to be done with a man who does harm and does not mean to."
+  steps:
+    - p: "Socrates does not corrupt the young on purpose."
+      kind: text
+      at: "25c–26a"
+      refs: ["plato:either-view"]
+      why: nobody-harms-knowingly
+    - p: "Whoever does not corrupt the young on purpose ought not to be tried for corrupting the young."
+      kind: text-scholars
+      at: "26a"
+      refs: ["plato:not-instruction", "woodruff2022:not-willingly", "graham2003:teach-not-punish"]
+    - so: "Socrates ought not to be tried for corrupting the young."
+      from: [1, 2]
+      at: "26a"
+      refs: ["plato:not-instruction"]
+  notes:
+    - label: "What ought to happen instead"
+      text: >-
+        Whoever does harm without meaning to ought to be taken aside, warned and taught, Socrates says, and
+        would then stop. A court is for people who need punishment [^plato:not-instruction].
+
+- id: corruption-fails
+  title: "The charge of corrupting the young has not been made good"
+  passage: "24c–26b, 33c–34b"
+  speaker: "Socrates, partly in questions to Meletus"
+  aim: "Socrates answers the charge that he makes the young worse with a look at the deed and at what a court is for."
+  steps:
+    - p: "Socrates ought not to be tried for corrupting the young."
+      kind: text
+      at: "25c–26a"
+      refs: ["plato:not-instruction"]
+      why: not-for-a-court
+    - p: "Socrates has probably corrupted nobody."
+      kind: text
+      at: "33c–34b"
+      refs: ["plato:come-forward"]
+      why: nobody-complains
+    - p: "If Socrates has probably corrupted nobody, and ought not to be tried for corrupting the young, the charge has not been made good."
+      kind: unstated
+    - so: "The charge of corrupting the young has not been made good."
+      from: [1, 2, 3]
+  notes:
+    - label: "No appeal to his own example"
+      text: >-
+        Dorion notes that Plato’s Socrates never answers the charge by pointing to his own good life, as the
+        Socrates of the writer Xenophon does [^dorion2023:no-appeal-to-self].
+
+- id: meletus-careless
+  title: "Meletus has never thought about the young"
+  passage: "24c–25c"
+  speaker: "Socrates, in questions to Meletus"
+  aim: "Socrates asks his accuser who makes the young better, and compares the answer with what everybody knows about horses."
+  steps:
+    - p: "Meletus says that every Athenian but Socrates makes the young better."
+      kind: text
+      at: "24d–25a"
+      refs: ["plato:alone-corrupter"]
+      notes:
+        - label: "How Meletus arrives at the statement"
+          text: >-
+            Asked who makes the young better, Meletus is silent at first and then says “the laws”. Asked for
+            people, he names the jurors, then the listeners, the councillors and the members of the assembly
+            [^plato:silent-improver][^plato:alone-corrupter].
+    - p: "Few people, only the trainers, make horses and other animals better."
+      kind: text-scholars
+      at: "25a–b"
+      refs: ["plato:horses", "matosjunior2007:horses"]
+    - p: "If few people make horses and other animals better, few people make the young better."
+      kind: scholars
+      refs: ["ramirezgonzalez2024:horses-premise"]
+      notes:
+        - label: "Who supplies step 3"
+          text: >-
+            The Apology leaves step 3 unsaid. Ramírez González supplies it: teaching the young is like caring for
+            animals [^ramirezgonzalez2024:horses-premise].
+    - so: "Few people make the young better."
+      from: [2, 3]
+      at: "25b"
+      refs: ["plato:horses"]
+    - p: "If few people make the young better, nobody who has thought about the young says that every Athenian but Socrates makes them better."
+      kind: unstated
+    - so: "Meletus has never thought about the young."
+      from: [1, 4, 5]
+      at: "25c"
+      refs: ["plato:never-thought"]
+  notes:
+    - label: "Who does make the young better?"
+      text: >-
+        Braver finds an answer in Plato’s Meno: Socrates, far from being the one corrupter, is the one Athenian
+        who improves the young [^braver2026:sole-improver].
+    - label: "The charge in return"
+      text: >-
+        Socrates charges Meletus in return with joking about serious things, in bringing people to court over
+        matters for which he never cared [^plato:in-jest].
+
+- id: nobody-harms-knowingly
+  title: "Socrates does not corrupt the young on purpose"
+  passage: "25c–26a"
+  speaker: "Socrates, in questions to Meletus"
+  aim: "An argument from what a man who made his own companions bad would bring on himself."
+  steps:
+    - p: "Socrates knows, just as Meletus does, that corrupting the young would very likely bring harm on Socrates himself."
+      kind: text
+      at: "25c–e"
+      refs: ["plato:neighbours", "plato:harmed-by-him"]
+    - p: "Nobody does on purpose what he knows would very likely bring harm on himself, unless he sees a greater gain in it."
+      kind: text-scholars
+      at: "25d"
+      refs: ["plato:neighbours", "matosjunior2007:self-harm"]
+    - p: "Socrates sees no greater gain in corrupting the young."
+      kind: unstated
+    - so: "Socrates does not corrupt the young on purpose."
+      from: [1, 2, 3]
+      at: "25e–26a"
+      refs: ["plato:either-view"]
+  notes:
+    - label: "“On either view you lie”"
+      text: >-
+        Meletus had said that Socrates corrupts the young on purpose [^plato:intentionally]. So Meletus is
+        wrong in both cases, whether Socrates does not corrupt the young or does so without meaning to
+        [^plato:either-view].
+  objections:
+    - label: "The argument traps Meletus and does not clear Socrates"
+      by: "Pacewicz, citing Brickhouse and Smith"
+      refs: ["pacewicz2011:more-skill-than-proof", brickhouse1989]
+      against: 4
+      steps:
+        - p: "The argument traps the accuser, Meletus, more than it refutes his charge."
+        - p: "An argument that traps an accuser more than it refutes his charge leaves open whether the charge is true."
+          kind: unstated
+        - so: "The argument leaves open whether the charge of Meletus is true."
+          from: [1, 2]
+  questions:
+    - q: "Does step 3 rest on a wider belief of Socrates?"
+      answers:
+        - label: "Yes: for Socrates nobody does wrong on purpose"
+          by: "Beyschlag and Graham"
+          refs: ["beyschlag1903:knowledge-virtue", "graham2003:hidden-agreement"]
+          steps:
+            - p: "Socrates believes that nobody does wrong on purpose."
+              refs: ["beyschlag1903:knowledge-virtue", "graham2003:hidden-agreement"]
+            - p: "Socrates believes that to corrupt the young is to do wrong."
+              kind: unstated
+            - p: "Whoever believes that nobody does wrong on purpose, and that an act is wrong, believes that nobody does the act on purpose."
+              kind: unstated
+            - so: "Socrates believes that nobody corrupts the young on purpose."
+              from: [1, 2, 3]
+              refs: ["graham2003:hidden-agreement"]
+          notes:
+            - label: "“Nobody will believe you”"
+              text: >-
+                Socrates tells Meletus that neither he nor any other human being is convinced that Socrates corrupts
+                his companions on purpose. Graham: anybody would agree after being questioned
+                [^graham2003:hidden-agreement].
+            - label: "Why nobody does wrong on purpose"
+              text: >-
+                On the view of Socrates, as Beyschlag presents it, whoever sees rightly what an act
+                will bring also acts rightly. Wrongdoing therefore comes from ignorance, and calls for
+                teaching [^beyschlag1903:knowledge-virtue].
+
+- id: nobody-complains
+  title: "Nobody has come forward to say that Socrates ruined him"
+  passage: "33c–34b"
+  speaker: "Socrates"
+  aim: "Socrates points into the crowd at the families of the young men who spent their time with him."
+  steps:
+    - p: "If nobody among the young men whom Socrates knew, or among their families, accuses him, Socrates has probably corrupted nobody."
+      kind: text
+      at: "33d"
+      refs: ["plato:come-forward"]
+    - p: "Nobody among the young men whom Socrates knew, or among their families, accuses him."
+      kind: text
+      at: "33d–34b"
+      refs: ["plato:relatives-support"]
+      notes:
+        - label: "Crito and Plato in the crowd"
+          text: >-
+            The first man whom Socrates names is his old friend Crito, with his son Critobulus; the writer
+            Plato is named too, as the brother of Adeimantus [^plato:relatives-support]. Crito is the friend who
+            later offers Socrates [[a:crito/crito-case|an escape from prison]] in Plato’s Crito.
+    - so: "Socrates has probably corrupted nobody."
+      from: [1, 2]
+      at: "34b"
+      refs: ["plato:why-testify"]
+  notes:
+    - label: "The older relatives"
+      text: >-
+        Young men who had been ruined might have a reason to stand by Socrates. The older relatives have none, Socrates
+        says, except that they know that he speaks the truth and that Meletus lies [^plato:why-testify].
+
+# ───────── The charge of not believing in the gods ─────────
+
+- id: atheism-contradiction
+  title: "The charge of not believing in the gods contradicts itself"
+  passage: "26b–28a"
+  speaker: "Socrates, in questions to Meletus"
+  aim: "Socrates asks Meletus what the charge about the gods means, and sets the answer beside the written charge."
+  steps:
+    - p: "The charge of not believing in the gods says, as Meletus explains it in court, that Socrates believes in no gods."
+      kind: text
+      at: "26c"
+      refs: ["plato:complete-atheist"]
+    - p: "The charge of not believing in the gods says, in its sworn words, that Socrates believes in divine things."
+      kind: text-scholars
+      at: "24b–c, 27c"
+      refs: ["plato:sworn-agencies", "matosjunior2007:contradiction"]
+    - p: "Whoever believes in divine things believes in gods."
+      kind: text
+      at: "27b–e"
+      refs: ["plato:sons-of-gods"]
+      why: divine-things-gods
+    - p: "If whoever believes in divine things believes in gods, a charge saying that a man believes in divine things and no gods contradicts itself."
+      kind: unstated
+    - so: "The charge of not believing in the gods contradicts itself."
+      from: [1, 2, 3, 4]
+      at: "27a, 27e–28a"
+      refs: ["plato:facetious"]
+  notes:
+    - label: "What Socrates says he believes"
+      text: >-
+        Near the end of his main speech Socrates says that he believes in gods, in a higher sense than any of
+        his accusers [^plato:believe-higher]. Bolzani: Socrates believes in the gods of the city and gives them
+        a new meaning, which to Athenian ears means not believing in them [^bolzani2008:gods-new-meaning].
+    - label: "Impiety against the one who obeyed"
+      text: >-
+        As Artemiuk reports Voegelin [^voegelin], Socrates proves the charge of impiety groundless: a man who tries to
+        reform his city at the command of a god cannot be impious [^artemiuk2021:cannot-be-impious].
+  objections:
+    - label: "Socrates answers a charge that was not made"
+      by: "Adamidis, and an examiner whom Matos Júnior reports"
+      refs: ["adamidis2025:no-rebuttal", "matosjunior2007:shifted-charge"]
+      against: 1
+      steps:
+        - p: "The written charge is about the gods of the city and new divinities, and not about gods in general."
+          at: "24b–c"
+          refs: ["plato:indictment"]
+        - p: "The questions to Meletus show only that Socrates believes in some gods."
+          refs: ["adamidis2025:no-rebuttal"]
+        - p: "Questions that show only that a man believes in some gods leave unanswered a charge about the gods of the city and new divinities."
+          kind: unstated
+        - so: "The questions to Meletus leave the written charge unanswered."
+          from: [1, 2, 3]
+          refs: ["matosjunior2007:shifted-charge"]
+    - label: "Reply: Meletus himself chose the meaning"
+      by: "Brisson, as Matos Júnior reports him, and Matos Júnior"
+      refs: ["matosjunior2007:brisson-ambiguity", "matosjunior2007:real-belief", brisson1997]
+      steps:
+        - p: "What Meletus means by the written charge is that Socrates denies all gods."
+          at: "26c"
+          refs: ["plato:complete-atheist", "matosjunior2007:brisson-ambiguity", brisson1997]
+        - p: "What Socrates has to refute is what Meletus means, and not the wording of the written charge."
+          refs: ["matosjunior2007:real-belief"]
+        - p: "Socrates refutes the claim that he denies all gods."
+          at: "26c–28a"
+          refs: ["matosjunior2007:contradiction", "matosjunior2007:real-belief"]
+        - so: "Socrates refutes what he has to refute."
+          from: [1, 2, 3]
+      notes:
+        - label: "The two meanings"
+          text: >-
+            Brisson, as reported [^brisson1997]: the words of the charge can mean that Socrates denies the gods, or
+            that he does not recognise the gods whom the city recognises [^matosjunior2007:brisson-ambiguity].
+    - label: "In one sense the charge is true"
+      by: "Pascual"
+      refs: ["pascual2020:not-the-citys-gods"]
+      against: 5
+      steps:
+        - p: "The gods as the city conceived them were partners in a trade, won over by sacrifices."
+        - p: "Socrates rejected the view that the gods are partners in a trade, won over by sacrifices."
+        - p: "Whoever rejected the view that the gods are partners in a trade did not believe in gods who are partners in a trade."
+          kind: unstated
+        - so: "Socrates did not believe in the gods as the city conceived them."
+          from: [1, 2, 3]
+
+- id: divine-things-gods
+  title: "Whoever believes in divine things believes in gods"
+  passage: "27b–e"
+  speaker: "Socrates, in questions to Meletus"
+  aim: "The step from “divine things” to “gods”, which Meletus grants piece by piece."
+  steps:
+    - p: "Nobody believes in what belongs to a kind of being and not in the beings, as nobody believes in horsemanship without horses."
+      kind: text
+      at: "27b"
+      refs: ["plato:horsemanship"]
+    - p: "Divine things belong to spirits, as horsemanship belongs to horses."
+      kind: text
+      at: "27b–c"
+      refs: ["plato:horsemanship"]
+      notes:
+        - label: "“Spirits”"
+          text: >-
+            The Greek word is daimones, beings between gods and human beings. The word in the charge for
+            “divine things” is made from it, as “horsemanship” is made from “horse”: Meletus grants the step
+            with “He cannot” (Jowett’s translation) [^plato:horsemanship].
+    - so: "Whoever believes in divine things believes in spirits."
+      from: [1, 2]
+      at: "27c"
+      refs: ["plato:horsemanship"]
+    - p: "Spirits are gods or children of gods."
+      kind: text
+      at: "27c–d"
+      refs: ["plato:sons-of-gods"]
+    - p: "Whoever believes in children of gods believes in gods, as whoever believes in mules believes in horses and asses."
+      kind: text
+      at: "27d–e"
+      refs: ["plato:mules"]
+    - so: "Whoever believes in divine things believes in gods."
+      from: [3, 4, 5]
+      at: "27e–28a"
+      refs: ["plato:mules"]
+
+# ───────── Why Socrates will not give up philosophy ─────────
+
+- id: keep-philosophising
+  title: "Socrates must go on with philosophy, even if he dies for it"
+  passage: "28b–30c"
+  speaker: "Socrates"
+  aim: "The argument of the whole work: no threat of the court can make it right for Socrates to stop questioning people."
+  steps:
+    - p: "The god has ordered Socrates to practise philosophy."
+      kind: text-scholars
+      at: "28e, 33c"
+      refs: ["plato:desert-post", "plato:oracles-visions", "tymura2011:service"]
+      why: god-ordered
+    - p: "To give up what the god has ordered one to practise is to do wrong, even on the order of a court."
+      kind: text-scholars
+      at: "29b, 29d"
+      refs: ["plato:i-do-know", "sancho2023:god-outranks", "plato:obey-god"]
+    - so: "For Socrates, to give up philosophy is to do wrong, even on the order of a court."
+      from: [1, 2]
+      at: "29d"
+      refs: ["plato:obey-god"]
+    - p: "Nobody ought to do wrong in order to escape death."
+      kind: text
+      at: "28b, 29b"
+      refs: ["plato:right-or-wrong"]
+      why: right-not-danger
+      also: [achilles, soldier-post]
+    - so: "Socrates ought not to give up philosophy in order to escape death, even on the order of a court."
+      from: [3, 4]
+      at: "29c–d, 30b–c"
+      refs: ["plato:obey-god", "plato:many-deaths"]
+  notes:
+    - label: "What Socrates calls philosophy"
+      text: >-
+        Socrates goes up to any citizen, asks whether he is not ashamed to care for money and honour more than
+        for wisdom, truth and his soul, and examines whoever says that he does care
+        [^plato:not-ashamed-money][^plato:overvaluing].
+    - label: "The offer that Socrates imagines"
+      text: >-
+        Socrates imagines being let go on condition that he stops his inquiries [^plato:one-condition].
+        Pacewicz prefers to read the condition as a penalty after a conviction, against Brickhouse and Smith, who
+        speak of an acquittal [^pacewicz2011:ban-as-penalty][^brickhouse1989].
+    - label: "Why the god comes before a court"
+      text: >-
+        To disobey somebody better, whether a god or a man, is wrong, Socrates says, and he will obey the god
+        rather than the jurors [^plato:i-do-know] [^plato:obey-god]. Sancho Rocher finds a ranking in the two
+        statements: the god is better than any human being, a court included [^sancho2023:god-outranks].
+  objections:
+    - label: "The order of the god does not settle the matter"
+      by: "Benéitez, following Kraut"
+      refs: ["beneitez2008:against-laws", kraut1984]
+      against: 3
+      steps:
+        - p: "Philosophy, as Socrates practises it, overturns the shared ways of Athens."
+        - p: "The laws of Athens forbid whatever overturns the shared ways of Athens, since it counts as impiety."
+        - so: "The laws of Athens forbid philosophy as Socrates practises it."
+          from: [1, 2]
+        - p: "Whoever is ordered to do what the laws forbid ought to weigh the laws as well as the order."
+          kind: unstated
+        - so: "If the god ordered Socrates to practise philosophy as he practises it, Socrates ought to weigh the laws as well as the order."
+          from: [3, 4]
+  questions:
+    - q: "Could the court have offered to release Socrates if he gave up philosophy?"
+      answers:
+        - label: "No: the law gave nobody but Socrates a way to propose the ban"
+          by: "Brickhouse and Smith, as Sancho Rocher reports them"
+          refs: ["sancho2023:no-such-penalty", brickhouse1994]
+          steps:
+            - p: "The jurors at the trial of Socrates can impose only a penalty that the accuser or Socrates has proposed."
+              at: "36b"
+            - p: "The accuser has not proposed a ban on philosophy, and neither has Socrates, who alone could have."
+              at: "36b–38b"
+            - so: "The jurors at the trial of Socrates cannot impose a ban on philosophy as the penalty."
+              from: [1, 2]
+    - q: "Does Socrates in Plato’s Crito take back his readiness to disobey?"
+      answers:
+        - label: "Would Socrates obey the law?"
+          by: "Answers from the works read."
+          arg: law-and-obedience
+
+- id: serving-the-god
+  title: "By examining people Socrates serves the god"
+  passage: "23b"
+  speaker: "Socrates"
+  aim: "What the oracle has to do with the people whom Socrates goes on examining, long after he has understood the answer."
+  steps:
+    - p: "The god probably means that human wisdom is worth little."
+      kind: text
+      at: "23a–b"
+      refs: ["plato:god-only-wise"]
+      why: oracle-meaning
+    - p: "By examining people Socrates shows again and again that those who seem wise are not wise."
+      kind: text
+      at: "23b"
+      refs: ["plato:obedient-search"]
+    - p: "Whoever shows again and again that those who seem wise are not wise shows that human wisdom is worth little."
+      kind: unstated
+    - p: "If the god probably means that human wisdom is worth little, whoever shows that human wisdom is worth little probably serves the god."
+      kind: unstated
+    - so: "By examining people Socrates probably serves the god."
+      from: [1, 2, 3, 4]
+      at: "23b–c"
+      refs: ["plato:obedient-search", "tymura2011:service"]
+  notes:
+    - label: "Service to the gods in the Euthyphro"
+      text: >-
+        In Plato’s Euthyphro Socrates asks what the gods bring about with the help of people, and gets no answer.
+        Some scholars find [[a:euthyphro/hidden-answer|the missing answer]] in the service to the god that Socrates
+        describes in the Apology.
+
+
+- id: god-ordered
+  title: "The god has ordered Socrates to practise philosophy"
+  passage: "23b–c, 28e, 31a–c, 33c"
+  speaker: "Socrates"
+  aim: "Why Socrates takes his questioning for a task given by the god and not for a habit of his own."
+  steps:
+    - p: "By signs of every kind, such as oracles and dreams, the god has directed Socrates to examine himself and others."
+      kind: text
+      at: "33c, 28e"
+      refs: ["plato:oracles-visions", "plato:desert-post"]
+      also: [serving-the-god, beyond-human]
+    - p: "Whatever the god has directed somebody to do by signs of every kind, the god has ordered him to do."
+      kind: unstated
+    - p: "To practise philosophy, as Socrates understands the word, is to examine oneself and others."
+      kind: text
+      at: "28e"
+      refs: ["plato:desert-post"]
+    - so: "The god has ordered Socrates to practise philosophy."
+      from: [1, 2, 3]
+      at: "28e"
+      refs: ["plato:desert-post", "tymura2011:service"]
+      notes:
+        - label: "How sure Socrates is of the order"
+          text: "Socrates calls the order one that he has from the god “as I conceive and imagine” (Jowett’s translation) [^plato:desert-post]."
+  questions:
+    - q: "How does an answer about who is wise become an order to examine people?"
+      answers:
+        - label: "By a call that Socrates accepts of his own will"
+          by: "Hülsz"
+          refs: ["hulsz2003:vocation"]
+          steps:
+            - p: "In the Apology the mission of Socrates is a duty that the god imposes on him and that he freely accepts."
+            - p: "A duty that a god imposes on somebody and that he freely accepts is what is now called a vocation."
+            - so: "In the Apology the mission of Socrates is what is now called a vocation."
+              from: [1, 2]
+          notes:
+            - label: "From the oracle to the duty"
+              text: >-
+                By what logic exactly the oracle leads to the duty of examining others is for Hülsz one of the questions
+                that remain. In the story of the oracle he finds a rational basis for the mission, sufficient at least
+                for a speech [^hulsz2003:gap].
+        - label: "By an order that only the courtroom needed"
+          by: "Tennant"
+          refs: ["tennant2015:command-device"]
+          steps:
+            - p: "Jurors would laugh at plain praise of the questioning of citizens."
+              at: "37e–38a"
+            - p: "Plato gives the questioning of citizens a form known to jurors, the form of an order from on high."
+            - p: "Whoever gives something a form known to jurors, who would laugh at plain praise of it, probably does so to have it taken seriously."
+              kind: unstated
+            - so: "Plato probably gives the questioning of citizens the form of an order from on high to have it taken seriously."
+              from: [1, 2, 3]
+
+- id: beyond-human
+  title: "No ordinary human motive explains the life of Socrates"
+  passage: "31a–c"
+  speaker: "Socrates"
+  aim: "The proof that Socrates offers for being sent by the god: how he has lived."
+  steps:
+    - p: "For years Socrates has neglected his own affairs to urge virtue on others, like a father or an elder brother."
+      kind: text
+      at: "31b"
+      refs: ["plato:neglected-own"]
+    - p: "Socrates has never taken money for his talk."
+      kind: text
+      at: "31b–c"
+      refs: ["plato:witness-poverty"]
+      why: never-paid
+    - p: "Whoever neglects his own affairs to urge virtue on others, and has never taken money for his talk, is probably sent by a god."
+      kind: text
+      at: "31a–b"
+      refs: ["plato:neglected-own"]
+    - so: "Socrates is probably sent by a god."
+      from: [1, 2, 3]
+      at: "31a"
+      refs: ["plato:gadfly"]
+
+- id: right-not-danger
+  title: "Nobody ought to do wrong in order to escape death"
+  passage: "28b–29b"
+  speaker: "Socrates"
+  aim: "Somebody might ask whether Socrates is not ashamed of a life that may now cost him his life. Socrates answers with a rule."
+  steps:
+    - p: "Nobody knows whether death is an evil, and whoever fears death thinks that he knows what he does not know."
+      kind: text
+      at: "29a–b"
+      refs: ["plato:nobody-knows-death"]
+      why: fear-of-death
+    - p: "To do wrong is to do a known evil."
+      kind: text-scholars
+      at: "29b"
+      refs: ["plato:i-do-know", "ohkusa2008:knows-29b"]
+      also: [crito/injustice-harms-doer]
+    - p: "Nobody ought to do a known evil in order to escape a thing of which nobody knows whether it is an evil."
+      kind: text
+      at: "29b"
+      refs: ["plato:i-do-know"]
+    - so: "Nobody ought to do wrong in order to escape death."
+      from: [1, 2, 3]
+      at: "28b, 29b"
+      refs: ["plato:right-or-wrong", "plato:i-do-know"]
+  notes:
+    - label: "The same rule in Plato’s Crito"
+      text: >-
+        In prison Socrates applies the rule to his own rescue: [[a:crito/no-wrong-worth-it|no wrong act is worth
+        doing, not even to stay alive]]. The Crito adds a reason that the Apology does not give, that
+        [[a:crito/worse-than-ruined-body|life is not worth living]] once doing wrong has ruined a part of the
+        person.
+
+- id: achilles
+  title: "Achilles feared disgrace more than death"
+  passage: "28b–d"
+  speaker: "Socrates"
+  aim: "An example that every juror knew, from Homer’s poem about the war at Troy."
+  steps:
+    - p: "Achilles knew that he would die if he killed Hector, and chose to die rather than live in disgrace."
+      kind: text
+      at: "28c–d"
+      refs: ["plato:achilles"]
+      notes:
+        - label: "The disgrace"
+          text: >-
+            Hector had killed Patroclus, the friend of Achilles. The disgrace would have been to live on and leave the
+            friend unavenged [^plato:achilles].
+    - p: "Whoever chooses to die rather than live in disgrace fears disgrace more than death."
+      kind: unstated
+    - so: "Achilles feared disgrace more than death."
+      from: [1, 2]
+      at: "28c–d"
+      refs: ["plato:achilles"]
+    - p: "If Achilles feared disgrace more than death, every man of any worth ought to fear disgrace more than death."
+      kind: text
+      at: "28b–c"
+      refs: ["plato:not-ashamed", "plato:right-or-wrong"]
+      notes:
+        - label: "How Socrates puts step 4"
+          text: >-
+            If a man who risks his life for his way of living should be ashamed, then by that view, Socrates
+            says, the heroes of Troy would be of little worth [^plato:not-ashamed].
+    - so: "Every man of any worth ought to fear disgrace more than death."
+      from: [3, 4]
+      at: "28d"
+      refs: ["plato:place"]
+  notes:
+    - label: "Achilles as Socrates sees him"
+      text: >-
+        Menezes da Costa and Ribeiro: Homer’s Achilles wants revenge, and Socrates turns the question into
+        whether the act was just or unjust [^menezes2024:achilles-justice].
+    - label: "Achilles again in prison"
+      text: >-
+        In Plato’s Crito a woman in a dream speaks to Socrates in the words of Achilles; what the words
+        announce is [[a:crito/execution-soon|a question that scholars answer in several ways]].
+    - label: "A hero alone"
+      text: >-
+        Benéitez draws the opposite lesson: like Achilles, Socrates stands alone against his fellow citizens,
+        outside the city [^beneitez2008:achilles-alone].
+
+- id: fear-of-death
+  title: "To fear death is to think that one knows what one does not know"
+  passage: "29a–b"
+  speaker: "Socrates"
+  aim: "Socrates finds in the fear of death the same mistake that he found in the politicians, the poets and the craftsmen."
+  steps:
+    - p: "Nobody knows whether death is an evil; for all anybody knows, death may be the greatest good."
+      kind: text
+      at: "29a"
+      refs: ["plato:nobody-knows-death"]
+    - p: "Whoever fears death thinks that he knows that death is an evil."
+      kind: text
+      at: "29a"
+      refs: ["plato:nobody-knows-death"]
+    - p: "Whoever thinks that he knows what nobody knows thinks that he knows what he does not know."
+      kind: text
+      at: "29a–b"
+      refs: ["plato:fear-of-death", "plato:disgraceful-ignorance"]
+    - so: "Nobody knows whether death is an evil, and whoever fears death thinks that he knows what he does not know."
+      from: [1, 2, 3]
+      at: "29a–b"
+      refs: ["plato:fear-of-death"]
+  notes:
+    - label: "Wiser than others, if at all, in this"
+      text: >-
+        Socrates says that if he is wiser than others in anything, it is that he does not think he knows about
+        the world of the dead, of which he knows too little [^plato:i-do-know].
+    - label: "The argument in Plato’s Crito"
+      text: >-
+        Scholars use the argument to explain why the approaching death changes nothing for Socrates in prison:
+        see [[a:crito/death-not-feared|why the prospect of death is no reason to do wrong]].
+
+- id: soldier-post
+  title: "Philosophy is a post that Socrates may not leave"
+  passage: "28d–29a"
+  speaker: "Socrates"
+  aim: "Socrates compares his task with the duty of a soldier in the line of battle."
+  steps:
+    - p: "In three battles Socrates faced death and never left the post that the generals of Athens gave him."
+      kind: text
+      at: "28e"
+      refs: ["plato:battles"]
+    - p: "Philosophy is the post that the god gave Socrates."
+      kind: text
+      at: "28e–29a"
+      refs: ["plato:desert-post"]
+      also: [god-ordered]
+    - p: "The god is a higher commander than the generals of Athens."
+      kind: scholars
+      refs: ["pacewicz2011:higher-commander"]
+    - p: "To leave the post that a higher commander gave is worse than to leave the post that a lower commander gave."
+      kind: unstated
+    - so: "To leave philosophy would be worse than to leave the post that the generals of Athens gave Socrates, which he never left."
+      from: [1, 2, 3, 4]
+      at: "28d–29a"
+      refs: ["plato:desert-post", "plato:battles"]
+  notes:
+    - label: "Leaving the post as proof of impiety"
+      text: >-
+        Socrates adds that if he disobeyed the oracle from fear of death, he could rightly be brought to court
+        for not believing in the gods [^plato:battles].
+    - label: "The post in Plato’s Crito"
+      text: >-
+        The image returns in the Crito, where the laws of Athens ask Socrates to stay
+        [^braver2026:post-in-crito]. Komorowska: there Athens itself is the post that Socrates would leave
+        [^komorowska2011:post]. See [[a:crito/persuade-or-obey|what the laws command]].
+    - label: "The rule for a soldier"
+      text: >-
+        A man has to stay where he has placed himself or where a commander has placed him, whatever the danger, and to
+        think of nothing but disgrace [^plato:place].
+
+# ───────── What Athens would lose ─────────
+
+- id: city-loses
+  title: "By killing Socrates, Athens would harm itself more than Socrates"
+  passage: "30c–31a, 39c–d"
+  speaker: "Socrates"
+  aim: "Socrates tells the jurors that he is defending them and not himself."
+  steps:
+    - p: "The accusers and the jurors cannot harm Socrates."
+      kind: text
+      at: "30c–d"
+      refs: ["plato:not-permitted"]
+      why: better-unharmed
+    - p: "If the jurors put Socrates to death, they do themselves a great evil by doing wrong."
+      kind: text
+      at: "30d"
+      refs: ["plato:greater-evil"]
+      also: [crito/injustice-harms-doer, killing-critics]
+    - p: "If the jurors put Socrates to death, Athens loses a benefactor whom it cannot easily replace."
+      kind: text
+      at: "30e–31a"
+      refs: ["plato:sleep-on"]
+      why: gadfly
+    - p: "Whatever makes a city lose a benefactor whom it cannot easily replace harms the city."
+      kind: unstated
+    - so: "If the jurors put Socrates to death, they do themselves a great evil and harm Athens, and they cannot harm Socrates."
+      from: [1, 2, 3, 4]
+      at: "30c"
+      refs: ["plato:injure-yourselves", "plato:for-yours"]
+  notes:
+    - label: "Sin against the god’s gift"
+      text: >-
+        Socrates calls himself a gift of the god, and warns the jurors not to sin against the god by condemning
+        the gift [^plato:for-yours].
+
+- id: better-unharmed
+  title: "A worse man cannot harm a better man"
+  passage: "30c–d"
+  speaker: "Socrates"
+  aim: "Socrates denies that his accusers can harm him, although they can have him killed."
+  steps:
+    - p: "Whatever the accusers and the jurors can bring on Socrates is death, exile, the loss of civic rights or something less."
+      kind: text
+      at: "30d"
+      refs: ["plato:kill-exile"]
+    - p: "Whoever can harm a man can bring on him something that makes him a worse man."
+      kind: unstated
+      notes:
+        - label: "Why step 2 is added"
+          text: >-
+            Socrates says less. For him nobody who kills, exiles or dishonours a man does the man a great injury [^plato:kill-exile]; he calls it a far greater evil to kill a man unjustly [^plato:greater-evil].
+    - p: "Death, exile, the loss of civic rights and anything less do not make a man a worse man."
+      kind: unstated
+    - so: "The accusers and the jurors cannot harm Socrates."
+      from: [1, 2, 3]
+      at: "30c–d"
+      refs: ["plato:not-permitted"]
+  notes:
+    - label: "“Not permitted”"
+      text: >-
+        Socrates does not say only that a bad man cannot harm a better one, but that he “is not permitted” to
+        (Jowett’s translation) [^plato:not-permitted].
+    - label: "Crito on the same question"
+      text: >-
+        In Plato’s Crito his friend holds the view that Socrates rejects here: Crito argues that
+        [[a:crito/many-can-harm|most people can do a man the greatest harm]].
+  versions:
+    - label: "Virtue is out of reach for an enemy"
+      by: "Beyschlag"
+      refs: ["beyschlag1903:better-man"]
+      steps:
+        - p: "The core of a better man is virtue that rests on knowledge."
+        - p: "A worse man can take away only outward things, and never virtue that rests on knowledge."
+        - p: "Outward things matter little beside virtue."
+        - so: "A worse man can take away only things that matter little beside virtue, and never the core of a better man."
+          from: [1, 2, 3]
+
+- id: gadfly
+  title: "Athens needs a gadfly"
+  passage: "30e–31a"
+  speaker: "Socrates"
+  aim: "The most famous picture of the speech: Athens as a large and sluggish horse, and Socrates as the fly that keeps the horse awake."
+  steps:
+    - p: "Athens is a sluggish city that needs to be stirred, like a large and noble horse."
+      kind: text-scholars
+      at: "30e"
+      refs: ["plato:gadfly", "ramirezgonzalez2024:gadfly-missing"]
+    - p: "Socrates stirs the Athenians to care for what matters most, their souls."
+      kind: text
+      at: "29d–31a"
+      refs: ["plato:gadfly", "plato:soul-first"]
+      why: soul-first
+    - p: "If a city is sluggish and needs to be stirred, whoever stirs its people to care for what matters most is its benefactor."
+      kind: unstated
+    - p: "If the jurors put Socrates to death, Athens loses him and cannot easily replace him."
+      kind: text
+      at: "30e–31a"
+      refs: ["plato:sleep-on"]
+    - so: "If the jurors put Socrates to death, Athens loses a benefactor whom it cannot easily replace."
+      from: [1, 2, 3, 4]
+      at: "31a"
+      refs: ["plato:sleep-on"]
+  notes:
+    - label: "What a picture can prove"
+      text: >-
+        Ramírez González: the gadfly illustrates more than it proves, since Socrates never argues that the city
+        is asleep or that it needs to be woken [^ramirezgonzalez2024:gadfly-missing].
+    - label: "Socrates as a mirror"
+      text: >-
+        Palumbo offers another picture: Socrates is a mirror in which people see their own ignorance, and they
+        dislike what they see [^palumbo2020:mirror].
+  objections:
+    - label: "A gadfly shakes what holds the city together"
+      by: "Benéitez, following Burnyeat"
+      refs: ["beneitez2008:guilty", burnyeat]
+      against: 3
+      steps:
+        - p: "The lives and values of the Athenians rested on shared ways of living."
+        - p: "By stinging his fellow citizens as a gadfly, Socrates shook the shared ways of living."
+        - p: "Whoever shakes what the lives of the citizens rest on harms the city, and is not its benefactor."
+          kind: unstated
+        - so: "By stinging his fellow citizens as a gadfly, Socrates harmed the city and was not its benefactor."
+          from: [1, 2, 3]
+
+- id: soul-first
+  title: "The soul comes before money and honour"
+  passage: "29d–30b"
+  speaker: "Socrates"
+  aim: "What Socrates says to the people he meets, in his own summary."
+  steps:
+    - p: "The soul is what matters most, above the body, money and honour."
+      kind: text
+      at: "29e–30b"
+      refs: ["plato:overvaluing", "plato:soul-first"]
+      also: [crito/worse-than-ruined-body]
+    - p: "Socrates reproaches the Athenians, young and old, for caring more for money and honour than for their souls."
+      kind: text
+      at: "29d–30b"
+      refs: ["plato:not-ashamed-money", "plato:overvaluing"]
+    - p: "Whoever reproaches people for caring more for money and honour than for what matters most stirs them to care for what matters most."
+      kind: unstated
+    - so: "Socrates stirs the Athenians to care for what matters most, their souls."
+      from: [1, 2, 3]
+      at: "30a–b"
+      refs: ["plato:soul-first", "plato:greatest-good-state"]
+  notes:
+    - label: "Virtue and money"
+      text: >-
+        Socrates says that virtue does not come from money, but “from virtue comes money and every other good”
+        (Jowett’s translation) [^plato:virtue-money]. Silva: for Socrates money, reputation and honour are good
+        only when knowledge guides their use [^silva2019:goods-by-knowledge].
+    - label: "How examining cares for a soul"
+      text: >-
+        Leigh: to care for a soul is to make it as good and wise as possible, and the care consists in testing
+        oneself and others in talk about virtue [^leigh2020:examining-as-care].
+
+- id: killing-critics
+  title: "Killing a critic does not end the criticism"
+  passage: "39c–d"
+  speaker: "Socrates, to the jurors who condemned him"
+  aim: "After the sentence of death Socrates turns to the jurors who voted for it, with a prophecy and a piece of advice."
+  steps:
+    - p: "What the jurors want from the death of Socrates is to escape giving an account of their lives."
+      kind: text
+      at: "39c"
+      refs: ["plato:more-accusers"]
+    - p: "After the death of Socrates, younger men whom he has held back will make the jurors give an account of their lives."
+      kind: text
+      at: "39c–d"
+      refs: ["plato:more-accusers"]
+    - so: "The jurors will not get what they want from the death of Socrates."
+      from: [1, 2]
+      at: "39d"
+      refs: ["plato:noblest-way"]
+  notes:
+    - label: "A bad name for Athens"
+      text: >-
+        To the same jurors Socrates foretells that people who want to blame Athens will say that it killed a wise
+        man, although he is not wise [^plato:evil-name].
+    - label: "Did the prophecy come true?"
+      text: >-
+        Braver: yes, and through Plato, whose dialogues go on examining their readers [^braver2026:prophecy].
+        Some scholars argue instead that nobody took up the examining at once, and that Plato must therefore have
+        written the Apology soon after the trial [^bowman1946:prophecy-date].
+    - label: "The easier way"
+      text: >-
+        To be rid of reproach, Socrates advises, a man should not put down his critics but make himself as good as he
+        can [^plato:noblest-way].
+
+# ───────── Why Socrates kept out of politics ─────────
+
+- id: private-life
+  title: "Socrates was right to keep out of politics"
+  passage: "31c–33a"
+  speaker: "Socrates"
+  aim: "An answer to a question that hearers might ask: why does Socrates give advice in private and never speak before the assembly?"
+  steps:
+    - p: "Whoever openly opposes the wrongs of a city in public life will probably not live long."
+      kind: text
+      at: "31e–32a"
+      refs: ["plato:private-station"]
+      why: politics-deadly
+    - p: "In public life Socrates would openly oppose the wrongs of Athens, his city."
+      kind: text
+      at: "31e–32e"
+      refs: ["plato:private-station", "plato:generals", "plato:leon"]
+    - so: "In public life Socrates would probably not live long."
+      from: [1, 2]
+    - p: "In private Socrates can do the citizens the greatest good."
+      kind: text
+      at: "36c"
+      refs: ["plato:greatest-good-privately"]
+    - p: "Whoever can do the citizens the greatest good in private, and would probably not live long in public life, ought to live privately."
+      kind: unstated
+    - so: "Socrates ought to live privately."
+      from: [3, 4, 5]
+      at: "31e–32a"
+      refs: ["plato:private-station"]
+  notes:
+    - label: "The divine sign"
+      text: >-
+        Socrates says that a divine voice, which he has heard since childhood and which only ever holds him back,
+        kept him out of politics [^plato:sign]. The argument gives the reason that he finds for the resistance of the voice.
+    - label: "Did danger decide after all?"
+      text: >-
+        Socrates also says that [[a:right-not-danger|danger must not decide]]. How danger to life may count for
+        him is asked in Plato’s Crito, under [[a:crito/only-justice|the only question that matters]].
+    - label: "Benefit as the measure"
+      text: >-
+        Bezus notes that the reason has the form of a calculation: public action would have shortened the life of
+        Socrates, and with his life the good he did [^bezus2024:useful-private].
+    - label: "Why a short life would not do"
+      text: >-
+        Had Socrates gone into public life, he says, he would have perished long ago and done no good, either
+        to the Athenians or to himself [^plato:perished-long-ago]. Jedan finds in the sentence the reason why
+        the divine sign held Socrates back: the good that he could still do [^jedan2010:sign-benefit].
+
+- id: politics-deadly
+  title: "Opposing injustice in public nearly cost Socrates his life twice"
+  passage: "32a–e"
+  speaker: "Socrates"
+  aim: "Two stories from the life of Socrates, one under the democracy of Athens and one under the rule of the Thirty."
+  steps:
+    - p: "Under the democracy Socrates alone opposed an unlawful trial of six generals in public, and risked prison and death."
+      kind: text-scholars
+      at: "32b–c"
+      refs: ["plato:generals", "nails2022:arginusae"]
+    - p: "Under the Thirty Socrates openly refused to arrest an innocent man, Leon, and would perhaps have died had the Thirty not fallen."
+      kind: text-scholars
+      at: "32c–e"
+      refs: ["plato:leon", "plato:went-home", "nails2022:thirty"]
+    - p: "Apart from the two refusals Socrates took almost no part in public life."
+      kind: text-scholars
+      at: "32a–b"
+      refs: ["plato:only-office", "pacewicz2011:two-near-deaths"]
+    - p: "If so small a part in public life brings death near twice, whoever openly opposes wrongs there will probably not live long."
+      kind: unstated
+    - so: "Whoever openly opposes the wrongs of a city in public life will probably not live long."
+      from: [1, 2, 3, 4]
+      at: "31e–32a, 32e"
+      refs: ["plato:private-station"]
+  questions:
+    - q: "Did Socrates refuse because the orders were unlawful or because they were unjust?"
+      answers:
+        - label: "Because they were unjust"
+          by: "Marcou and Bezus"
+          refs: ["marcou2020:leon", "bezus2024:leon-unjust"]
+          steps:
+            - p: "Socrates refused the order to arrest Leon, caring only about doing nothing unjust or impious."
+              at: "32d"
+              refs: ["plato:went-home", "marcou2020:leon"]
+            - p: "Whoever refuses an order, caring only about doing nothing unjust or impious, refuses it because he holds it to be unjust or impious."
+              kind: unstated
+            - so: "Socrates refused the order to arrest Leon because he held it to be unjust or impious."
+              from: [1, 2]
+          notes:
+            - label: "The right of the Thirty to give orders"
+              text: >-
+                Marcou holds that the rule of the Thirty was illegitimate and could command no obedience, but finds that
+                Socrates does not say so [^marcou2020:leon]. Bezus adds that Socrates does not speak of the
+                legality of the order [^bezus2024:leon-unjust].
+        - label: "Because they were unlawful"
+          by: "Lévystone"
+          refs: ["levystone2019:legal-only"]
+          steps:
+            - p: "The demand to try the generals together was unlawful, since by law each man was to be tried separately."
+              at: "32b"
+            - p: "The order to arrest Leon was unlawful, since the Thirty governed without law."
+            - p: "Socrates submits only to what is lawful."
+            - p: "Whoever submits only to what is lawful refuses whatever is unlawful because it is unlawful."
+              kind: unstated
+            - so: "Socrates refused the demand to try the generals together and the order to arrest Leon because they were unlawful."
+              from: [1, 2, 3, 4]
+          notes:
+            - label: "What Socrates says of the generals"
+              text: >-
+                Of the trial of the generals Socrates says that he had “law and justice” with him (Jowett’s
+                translation) [^plato:generals]. Bezus objects that the words treat the lawful and the just as the
+                same [^bezus2024:law-is-just].
+
+# ───────── The penalty ─────────
+
+- id: no-penalty
+  title: "Socrates will not propose prison, exile or silence"
+  passage: "35e–38b"
+  speaker: "Socrates, after the vote of guilty"
+  aim: "Meletus has asked for death, and the law lets the convicted man propose something else. Socrates explains why he will not."
+  steps:
+    - p: "Socrates ought not to propose an evil as his due."
+      kind: text
+      at: "37a–b"
+      refs: ["plato:not-wrong-myself"]
+      why: no-evil-due
+    - p: "Prison, exile and silence would certainly be evils for Socrates."
+      kind: text
+      at: "37b–38a"
+      refs: ["plato:certainly-evil"]
+      why: other-penalties
+    - p: "Nobody knows whether death is an evil, and whoever fears death thinks that he knows what he does not know."
+      kind: text
+      at: "29a–b, 37b"
+      refs: ["plato:certainly-evil", "plato:nobody-knows-death"]
+      why: fear-of-death
+    - p: "Nobody ought to propose what would certainly be an evil for him in order to escape what nobody knows to be an evil."
+      kind: text
+      at: "29b, 37b"
+      refs: ["plato:i-do-know", "plato:certainly-evil"]
+    - so: "Socrates ought not to propose prison, exile or silence, either as his due or in order to escape death."
+      from: [1, 2, 3, 4]
+      at: "37b"
+      refs: ["plato:not-wrong-myself", "plato:certainly-evil"]
+  notes:
+    - label: "What Socrates proposes in the end"
+      text: >-
+        Losing money would be no evil to him, so Socrates offers a small fine, and then thirty minae, for which
+        Plato, Crito, Critobulus and Apollodorus stand surety [^plato:fine]. The sum was six times everything he
+        owned [^nails2022:fine-size].
+    - label: "A trial of one day"
+      text: >-
+        Socrates believes that he would have convinced the jurors if Athens, like other cities, gave a trial for
+        life more than one day [^plato:one-day].
+    - label: "The laws of Athens on the lost chance"
+      text: >-
+        In Plato’s Crito the laws hold the moment against an escape: at the trial Socrates could have proposed
+        exile and gone with the consent of the city. See [[a:crito/only-escape-left|why no lawful remedy was left]].
+
+- id: no-evil-due
+  title: "Socrates ought not to call an evil his due"
+  passage: "37a–b"
+  speaker: "Socrates"
+  aim: "To name a penalty for oneself is to say what one deserves. Socrates asks what a man who has wronged nobody can say."
+  steps:
+    - p: "Socrates has wronged nobody."
+      kind: text
+      at: "37a–b"
+      refs: ["plato:not-wrong-myself"]
+      also: [deserves-meals]
+    - p: "Whoever has wronged nobody deserves no evil."
+      kind: unstated
+    - p: "To propose as one’s due an evil that one does not deserve is to wrong oneself."
+      kind: text
+      at: "37b"
+      refs: ["plato:not-wrong-myself"]
+    - p: "Nobody ought to wrong anybody, himself included."
+      kind: unstated
+    - so: "Socrates ought not to propose an evil as his due."
+      from: [1, 2, 3, 4]
+      at: "37b"
+      refs: ["plato:not-wrong-myself"]
+
+- id: deserves-meals
+  title: "Socrates deserves a reward and not a punishment"
+  passage: "36b–37a"
+  speaker: "Socrates"
+  aim: "Asked what he deserves, Socrates names meals at the public table of Athens, an honour given to victors at the Olympic games."
+  steps:
+    - p: "Socrates is a poor man who sought the greatest good of each citizen of Athens."
+      kind: text
+      at: "36b–d"
+      refs: ["plato:greatest-good-privately", "plato:benefactor"]
+      also: [soul-first]
+    - p: "Athens gives meals at the public table to some lesser benefactors who are not poor, such as winners of chariot races at Olympia."
+      kind: text
+      at: "36d–e"
+      refs: ["plato:prytaneum"]
+    - p: "What a city gives to lesser benefactors who are not poor, a poor man who sought the greatest good of each citizen deserves."
+      kind: unstated
+    - so: "Socrates deserves meals at the public table."
+      from: [1, 2, 3]
+      at: "36e–37a"
+      refs: ["plato:prytaneum"]
+  questions:
+    - q: "Does Socrates mean the proposal seriously?"
+      answers:
+        - label: "Yes, though with sarcasm"
+          by: "Cavallero"
+          refs: ["cavallero2007:sarcastic-and-just"]
+          steps:
+            - p: "The claim of Socrates to a public honour, which answers a demand for his death, is sarcastic."
+            - p: "Socrates backs his claim to a public honour with a reason in which he believes, the good that he has done the city."
+            - p: "Whoever backs a claim with a reason in which he believes means the claim."
+              kind: unstated
+            - so: "The claim of Socrates to a public honour is sarcastic, and he means it."
+              from: [1, 2, 3]
+          notes:
+            - label: "The scapegoat"
+              text: >-
+                Cavallero adds a possibility: Greek cities fed a scapegoat at public expense before driving him
+                out, so the request for meals may hint that Socrates suffers for the faults of others
+                [^cavallero2007:scapegoat].
+        - label: "Whatever he meant, the jurors heard a provocation"
+          by: "Adamidis"
+          refs: ["adamidis2025:provocation"]
+          steps:
+            - p: "The jurors had just found Socrates guilty of a crime."
+              at: "35e–36a"
+            - p: "Socrates claimed a public honour as his due, as a benefactor of the city."
+              at: "36d–e"
+            - p: "A man found guilty who claims a public honour as his due provokes those who found him guilty."
+              kind: unstated
+            - so: "Socrates provoked the jurors."
+              from: [1, 2, 3]
+
+- id: other-penalties
+  title: "Prison, exile and silence would be certain evils"
+  passage: "37b–38a"
+  speaker: "Socrates"
+  aim: "Socrates goes through what he could propose in place of death."
+  steps:
+    - p: "Prison would enslave Socrates to the officials in charge."
+      kind: text
+      at: "37b–c"
+      refs: ["plato:prison-slave"]
+    - p: "Exile would drive Socrates from city to city."
+      kind: text
+      at: "37c–e"
+      refs: ["plato:exile"]
+      why: exile-pointless
+    - p: "Silence would make Socrates disobey the god and make his life not worth living."
+      kind: text
+      at: "37e–38a"
+      refs: ["plato:hold-tongue", "plato:unexamined"]
+      why: no-silence
+    - p: "Whatever enslaves a man, drives him from city to city or makes his life not worth living is certainly an evil for him."
+      kind: unstated
+    - so: "Prison, exile and silence would certainly be evils for Socrates."
+      from: [1, 2, 3, 4]
+      at: "37b"
+      refs: ["plato:certainly-evil"]
+
+- id: exile-pointless
+  title: "In exile Socrates would be driven from city to city"
+  passage: "37c–e"
+  speaker: "Socrates"
+  aim: "Exile might be the penalty that the jurors would accept. Socrates asks how he would live abroad."
+  steps:
+    - p: "In every city to which exile would take Socrates, the young would come to listen to him."
+      kind: text
+      at: "37d"
+      refs: ["plato:exile"]
+    - p: "Socrates would be driven out of every city in which the young came to listen to him."
+      kind: text
+      at: "37d–e"
+      refs: ["plato:exile"]
+    - p: "Exile drives a man from city to city if he is driven out of every city to which it takes him."
+      kind: unstated
+    - so: "Exile would drive Socrates from city to city."
+      from: [1, 2, 3]
+      at: "37d–e"
+      refs: ["plato:exile"]
+  notes:
+    - label: "Exile and escape"
+      text: >-
+        In Plato’s Crito, Crito promises Socrates [[a:crito/escape-is-safe|safety among friends in Thessaly]],
+        and the laws of Athens answer that he would have [[a:crito/no-life-abroad|no life worth having
+        abroad]]. The laws also remind him of his refusal of exile at the trial.
+    - label: "Always the same"
+      text: "Pacewicz: exile would change nothing, since Socrates would go on searching and questioning in any city [^pacewicz2011:constant-exile]."
+    - label: "Strangers and fellow citizens"
+      text: >-
+        First of all Socrates asks why strangers should bear his talk, if his own fellow citizens could not
+        bear it [^plato:others-endure].
+    - label: "Who would drive Socrates out"
+      text: >-
+        If Socrates sent the young away, he says, they would themselves have him driven out by their elders.
+        If he let them stay, their fathers and friends would drive him out for their sake [^plato:exile].
+
+- id: no-silence
+  title: "Socrates cannot buy his life with silence"
+  passage: "37e–38a"
+  speaker: "Socrates"
+  aim: "The last alternative: could Socrates not live abroad and be silent?"
+  steps:
+    - p: "Silence would make Socrates disobey the god."
+      kind: text
+      at: "37e"
+      refs: ["plato:hold-tongue"]
+      also: [god-ordered]
+    - p: "Silence would make the life of Socrates a life without examination, since he examines by talking with others."
+      kind: unstated
+    - p: "A life without examination is not worth living for a human being."
+      kind: text
+      at: "38a"
+      refs: ["plato:unexamined"]
+      why: unexamined-life
+    - so: "Silence would make Socrates disobey the god and make his life not worth living."
+      from: [1, 2, 3]
+      at: "38a"
+      refs: ["plato:unexamined"]
+  notes:
+    - label: "“You will not believe me”"
+      text: >-
+        Socrates expects the jurors to take the first reason for a joke and to believe the second even less
+        [^plato:hold-tongue][^plato:unexamined].
+    - label: "The greatest good"
+      text: >-
+        Socrates calls it the greatest good for a human being to talk every day about virtue and to examine oneself
+        and others [^plato:unexamined].
+
+- id: unexamined-life
+  title: "A life without examination is not worth living"
+  passage: "38a"
+  speaker: "Socrates, as Graham explains him"
+  aim: "The most quoted sentence of the Apology. Socrates gives no argument for it in his speech, so the reasons come from scholars."
+  steps:
+    - p: "Whoever lives without examination keeps beliefs that contradict one another."
+      kind: scholars
+      refs: ["graham2003:unexamined-life"]
+    - p: "Whoever keeps beliefs that contradict one another acts without reason."
+      kind: scholars
+      refs: ["graham2003:unexamined-life"]
+    - p: "A life in which one acts without reason is not worth living for a human being."
+      kind: unstated
+    - so: "A life without examination is not worth living for a human being."
+      from: [1, 2, 3]
+      at: "38a"
+      refs: ["plato:unexamined"]
+  notes:
+    - label: "Every day"
+      text: >-
+        Graham explains why Socrates says “daily”: questioning removes false beliefs, and new ones keep arising, so the examination never ends [^graham2003:daily-good].
+  versions:
+    - label: "The life of examination is worth more than life under the law"
+      by: "Bezus"
+      refs: ["bezus2024:examined-life"]
+      steps:
+        - p: "The one life worth living is the life of examination."
+          at: "38a"
+        - p: "A law that prevents the one life worth living is perhaps not good to live under."
+        - so: "A law that prevents the life of examination is perhaps not good to live under."
+          from: [1, 2]
+      notes:
+        - label: "What makes life under a law good"
+          text: >-
+            Life under law may be good, Bezus writes, and what makes it good is perhaps only that the law
+            makes possible the one life worth living [^bezus2024:examined-life].
+  objections:
+    - label: "In Athens the saying was out of place"
+      by: "Benéitez"
+      refs: ["beneitez2008:aberration"]
+      against: 4
+      steps:
+        - p: "The saying about the unexamined life looks for the good of a life in the single person, and not in the city."
+        - p: "By the standards of Athens, whatever looks for the good of a life in the single person, and not in the city, is wrong."
+        - so: "By the standards of Athens, the saying about the unexamined life is wrong."
+          from: [1, 2]
+      notes:
+        - label: "The saying today"
+          text: >-
+            Today, Benéitez says, the saying is praised as a foundation of the freedom of each person. For Athens he relies on Aristotle, for whom the good of a citizen is not separate from the good of the city
+            [^beneitez2008:aberration].
+
+- id: rather-die
+  title: "Better to die than to be saved by unworthy means"
+  passage: "38d–39b"
+  speaker: "Socrates, to the jurors who condemned him"
+  aim: "Socrates does not regret how he defended himself, although another speech might have saved him."
+  steps:
+    - p: "For Socrates, to beg the jurors with tears would have been to do wrong."
+      kind: text
+      at: "38d–e"
+      refs: ["plato:not-of-words"]
+      why: no-begging
+    - p: "To do wrong in order to escape death is worse than to die, since wickedness is worse than death."
+      kind: text
+      at: "30d, 39a–b"
+      refs: ["plato:runs-faster", "plato:greater-evil"]
+      also: [crito/worse-than-ruined-body]
+    - so: "For Socrates, to beg the jurors with tears in order to escape death would have been worse than to die."
+      from: [1, 2]
+      at: "38e"
+      refs: ["plato:rather-die"]
+  notes:
+    - label: "What the jurors missed"
+      text: >-
+        Socrates says that he was not convicted for lack of arguments. What Socrates lacked was the shamelessness to weep and lament as the jurors would have liked [^plato:not-of-words].
+    - label: "Two sentences"
+      text: >-
+        Socrates leaves condemned to death by the jurors; his accusers leave condemned by the truth for
+        wickedness and injustice. “I must abide by my award”, he says (Jowett’s translation) [^plato:my-award].
+    - label: "Kept in prison"
+      text: >-
+        Abiding by the award is what Plato’s Crito tests: there Socrates refuses
+        [[a:crito/escape-unjust|an escape that is ready for him]].
+    - label: "As in battle"
+      text: >-
+        In battle too a man can often escape death by throwing away his arms and begging his pursuers. Socrates says
+        that neither in war nor in court ought a man to try every way of escaping death [^plato:throw-away-arms].
+
+- id: no-begging
+  title: "Begging the jurors for mercy would be wrong"
+  passage: "34b–35d"
+  speaker: "Socrates"
+  aim: "Accused men used to bring their weeping children before the jurors. Socrates, who has three sons, explains why he will not."
+  steps:
+    - p: "For Socrates, who has a reputation for wisdom, to beg the jurors with tears would have brought shame on Athens."
+      kind: text
+      at: "34e–35b"
+      refs: ["plato:superior", "plato:discreditable"]
+    - p: "To beg jurors with tears is impious, since it urges them to break their oath to judge by the laws."
+      kind: text
+      at: "35b–d"
+      refs: ["plato:not-a-present", "plato:perjury"]
+    - p: "To do what is impious and brings shame on Athens is to do wrong."
+      kind: unstated
+    - so: "For Socrates, to beg the jurors with tears would have been to do wrong."
+      from: [1, 2, 3]
+      at: "35c–d"
+      refs: ["plato:not-a-present", "plato:perjury"]
+  notes:
+    - label: "What other accused men did"
+      text: >-
+        Socrates describes a man who, on a lesser charge, wept before the jurors and brought in his children, his
+        relatives and his friends [^plato:tears].
+    - label: "Guilty by begging"
+      text: >-
+        A man tried for impiety who taught the jurors to disregard an oath to the gods would prove the charge
+        against himself [^plato:perjury].
+    - label: "The three sons"
+      text: >-
+        Socrates mentions his sons, one nearly grown and two still children, and says that he will not bring them
+        in [^plato:three-sons]. In Plato’s Crito the sons are one of the reasons that Crito gives for
+        [[a:crito/sons-orphaned|an escape]].
+
+# ───────── Death ─────────
+
+- id: no-evil
+  title: "No evil can come to a good man, in life or after death"
+  passage: "41c–d"
+  speaker: "Socrates, to the jurors who voted to acquit him"
+  aim: "The one truth that Socrates asks his friends among the jurors to keep in mind."
+  steps:
+    - p: "The gods neglect a good man neither in life nor after death."
+      kind: text
+      at: "41d"
+      refs: ["plato:no-evil"]
+      also: [better-unharmed]
+    - p: "Whoever the gods neglect neither in life nor after death suffers no evil in life or after death."
+      kind: unstated
+    - p: "Death is probably a good."
+      kind: text
+      at: "40c–41c"
+      refs: ["plato:two-things"]
+      why: death-is-good
+      also: [sign-silent]
+    - p: "What is probably a good is probably no evil."
+      kind: unstated
+    - so: "A good man suffers no evil in life or after death, and death is probably no evil."
+      from: [1, 2, 3, 4]
+      at: "41c–d"
+      refs: ["plato:no-evil"]
+  notes:
+    - label: "Not angry"
+      text: >-
+        Because no evil has come to him, Socrates is not angry with his accusers and with the jurors who condemned him, and blames them gently for one thing: they meant to harm him [^plato:not-angry]. Socrates adds that it was now better for him to die and be free of trouble [^plato:better-to-die].
+    - label: "The last words"
+      text: >-
+        Socrates ends with what he does not know: “I to die, and you to live. Which is better God only knows”
+        (Jowett’s translation) [^plato:god-only-knows].
+    - label: "“Know of a certainty”"
+      text: >-
+        Socrates asks his friends to hold as certain that a good man suffers no evil [^plato:no-evil]. “Probably” stands only with death itself, whose good he had offered as a hope [^plato:two-things].
+
+- id: death-is-good
+  title: "Whichever of two things death is, death is a good"
+  passage: "40c–41c"
+  speaker: "Socrates"
+  aim: "Socrates offers his friends a reason for hope that does not depend on knowing what death is."
+  steps:
+    - p: "Death is probably either the end of all awareness or a move to another place."
+      kind: text
+      at: "40c"
+      refs: ["plato:two-things"]
+    - p: "If death is the end of all awareness, death is a good."
+      kind: text
+      at: "40c–e"
+      refs: ["plato:dreamless"]
+      why: death-as-sleep
+    - p: "If death is a move to another place, death is a good."
+      kind: text
+      at: "40e–41c"
+      refs: ["plato:true-judges"]
+      why: death-as-journey
+    - p: "If death is a good in both cases, and is probably one or the other, death is probably a good."
+      kind: unstated
+    - so: "Death is probably a good."
+      from: [1, 2, 3, 4]
+      at: "40c"
+      refs: ["plato:two-things"]
+  notes:
+    - label: "Why step 1 says “probably”"
+      text: >-
+        Socrates names the two cases without “probably”, and says of the second “as men say” [^plato:two-things]. Since he
+        offers the good of death as a hope only, “probably” is added.
+    - label: "A gain and a good"
+      text: >-
+        Beyschlag: Socrates calls the endless sleep a gain and only the move to another place a good, since a soul that is aware stands above one that is not [^beyschlag1903:gain-and-good].
+    - label: "What the Crito adds"
+      text: >-
+        In Plato’s Crito the laws of Athens speak of judges in the world of the dead who would receive a
+        lawbreaker badly: see [[a:crito/after-death|why Socrates would be worse off after death]]. Domaradzki finds
+        a deliberate contradiction between the two works [^domaradzki2011:other-world-laws].
+    - label: "What the Phaedo adds"
+      text: >-
+        In Plato’s Phaedo, on his last day, Socrates argues that [[a:phaedo/soul-imperishable|the soul is
+        immortal]]. Scholars disagree about whether [[a:phaedo/apology-or-phaedo|the two works contradict each
+        other]].
+  questions:
+    - q: "How can Socrates hope for a good death if nobody knows what death is?"
+      answers:
+        - label: "Socrates tells a story and claims no knowledge"
+          by: "Beyschlag, against Bamberg"
+          refs: ["beyschlag1903:mythical", bamberg]
+          steps:
+            - p: "What Socrates says of the dead he tells as a story, and takes from what others say."
+              at: "39e, 40c–41c"
+              refs: ["beyschlag1903:mythical", "plato:two-things"]
+            - p: "What a speaker tells as a story, and takes from what others say, is no claim to knowledge."
+              kind: unstated
+            - p: "Only a claim to knowledge contradicts what Socrates says of his ignorance about death."
+              kind: unstated
+            - so: "What Socrates says of the dead does not contradict what he says of his ignorance about death."
+              from: [1, 2, 3]
+
+- id: death-as-sleep
+  title: "Dreamless sleep would be a gain"
+  passage: "40c–e"
+  speaker: "Socrates"
+  aim: "The first possibility: the dead perceive nothing at all."
+  steps:
+    - p: "If death is the end of all awareness, death is like a night without dreams, one that never ends."
+      kind: text
+      at: "40c–e"
+      refs: ["plato:dreamless"]
+    - p: "Few days and nights of any life, even that of the Great King of Persia, are better than a night without dreams."
+      kind: text
+      at: "40d–e"
+      refs: ["plato:dreamless"]
+    - p: "If few days and nights of any life are better than a night without dreams, whatever is like such a night is a good."
+      kind: unstated
+    - so: "If death is the end of all awareness, death is a good."
+      from: [1, 2, 3]
+      at: "40e"
+      refs: ["plato:dreamless"]
+  objections:
+    - label: "Sleep is pleasant only for a person who wakes up"
+      by: "Roochnik, as Pacewicz reports him"
+      refs: ["pacewicz2011:sleep-unpleasant", roochnik1985]
+      against: 3
+      steps:
+        - p: "A night without dreams is pleasant only because the sleeper wakes up refreshed."
+        - p: "Nobody wakes up from death."
+          kind: unstated
+        - so: "A death without awareness lacks what makes a night without dreams pleasant."
+          from: [1, 2]
+    - label: "Reply: a state without desire is free of hardship"
+      by: "Pacewicz"
+      refs: ["pacewicz2011:sleep-defended"]
+      steps:
+        - p: "Life on earth always mixes good with hardship, because desires are satisfied only with effort."
+        - p: "In a death without awareness there is no desire, and so no hardship."
+        - p: "A state without hardship is better than a mixture of good and hardship."
+        - so: "A death without awareness is better than life on earth."
+          from: [1, 2, 3]
+
+- id: death-as-journey
+  title: "A journey to the dead would be the greatest happiness"
+  passage: "40e–41c"
+  speaker: "Socrates"
+  aim: "The second possibility: the soul goes to a place where all the dead are, as people say."
+  steps:
+    - p: "If death is a move to another place, the dead live with true judges, great poets and heroes, and can examine them in safety."
+      kind: text
+      at: "41a–b, 41b–c"
+      refs: ["plato:true-judges", "plato:palamedes", "plato:search-there", "plato:not-for-questions"]
+      notes:
+        - label: "Whom Socrates hopes to meet"
+          text: >-
+            Socrates hopes for judges who deserve the name, for the poets Homer and Hesiod, and for heroes such as
+            Palamedes and Ajax, who died, as he will, by an unjust verdict [^plato:true-judges][^plato:palamedes].
+    - p: "Whoever lives with true judges, great poets and heroes, and can examine them in safety, has the greatest happiness."
+      kind: text
+      at: "41b–c"
+      refs: ["plato:search-there"]
+    - p: "If the dead have the greatest happiness, death is a good."
+      kind: unstated
+    - so: "If death is a move to another place, death is a good."
+      from: [1, 2, 3]
+      at: "40e, 41c"
+      refs: ["plato:search-there"]
+  notes:
+    - label: "The mirror of Athens"
+      text: >-
+        Beyschlag: the people whom Socrates hopes to meet answer to the people he examined in Athens, true judges
+        for the politicians, Homer and Hesiod for the poets and heroes for the craftsmen
+        [^beyschlag1903:parallel].
+
+- id: sign-silent
+  title: "The divine sign did not hold Socrates back"
+  passage: "40a–c, 41d"
+  speaker: "Socrates"
+  aim: "Something that happened on the day of the trial, or did not happen, tells Socrates that his death is no evil."
+  steps:
+    - p: "The divine sign has always opposed Socrates, even in small things, when something that was not good for him lay ahead."
+      kind: text
+      at: "40a, 40c"
+      refs: ["plato:sign-trifles", "plato:would-have-opposed"]
+    - p: "The divine sign never opposed Socrates on the day of the trial, on his way to court or during his speech."
+      kind: text
+      at: "40a–b"
+      refs: ["plato:sign-silent"]
+    - p: "On the day of the trial the sentence of death lay ahead of Socrates."
+      kind: text
+      at: "40a–b"
+      refs: ["plato:sign-silent"]
+    - so: "The sentence of death was good for Socrates."
+      from: [1, 2, 3]
+      at: "40b–c"
+      refs: ["plato:would-have-opposed"]
+  notes:
+    - label: "Signs have to be read"
+      text: >-
+        Carvalho: a sign means nothing until a human being interprets it, so for Socrates no message from a god is
+        exempt from examination [^carvalho2014:signs-need-reading].
+  objections:
+    - label: "The silence proves something to Socrates alone"
+      by: "Beyschlag, following Schanz"
+      refs: ["beyschlag1903:two-reasons"]
+      against: 4
+      steps:
+        - p: "Only Socrates hears the sign and knows when it is silent."
+          kind: unstated
+        - p: "What rests on a sign that only one man hears holds for that man, and other people need a proof of another kind."
+        - so: "What rests on the silence of the sign holds for Socrates, and his hearers need a proof of another kind."
+          from: [1, 2]
+      notes:
+        - label: "The other argument"
+          text: "The proof for the hearers is [[a:death-is-good|the argument from the two things that death may be]] [^beyschlag1903:two-reasons]."
+  questions:
+    - q: "What did Socrates take the divine sign to be?"
+      answers:
+        - label: "An oracle of his own, perhaps the voice of Apollo"
+          by: "Tymura"
+          refs: ["tymura2011:private-oracle"]
+          steps:
+            - p: "Socrates called the divine sign prophetic."
+              at: "40a"
+            - p: "The god held to have the greatest power of prophecy was Apollo, the god of Delphi."
+            - p: "Whoever called a sign prophetic may have taken it for the voice of the god held to have the greatest power of prophecy."
+              kind: unstated
+            - so: "Socrates may have taken the divine sign for the voice of Apollo."
+              from: [1, 2, 3]
+        - label: "Whatever he took it to be, others could take it for a new god"
+          by: "Pascual"
+          refs: ["pascual2020:sign-as-new-god"]
+          steps:
+            - p: "Socrates says that the divine sign is a divine power guiding him alone, and guiding him directly."
+            - p: "Whatever a man says is a divine power guiding him directly can turn him against his community."
+            - p: "Whatever a man says is a divine power guiding him alone, and can turn him against his community, can look like a new god."
+              kind: unstated
+            - so: "The divine sign can look like a new god."
+              from: [1, 2, 3]
+
+- id: sons-justice
+  title: "Whoever corrects the sons of Socrates treats them justly"
+  passage: "41e–42a"
+  speaker: "Socrates"
+  aim: "The last request of the speech, made to the very men who condemned Socrates."
+  steps:
+    - p: "Socrates did the Athenians good by reproaching those who cared more for money than for virtue, or thought too much of themselves."
+      kind: text
+      at: "29d–30b, 41e"
+      refs: ["plato:sons-favour", "plato:greatest-good-state"]
+      also: [soul-first]
+    - p: "What does the Athenians good would do the sons of Socrates good, if they went wrong in the same way."
+      kind: unstated
+    - p: "Whoever does good to the sons of a man who has done him good treats the man and his sons justly."
+      kind: unstated
+    - so: "If the sons go wrong in the same way, the Athenians who reproach them treat Socrates and his sons justly."
+      from: [1, 2, 3]
+      at: "41e–42a"
+      refs: ["plato:sons-favour"]
+  notes:
+    - label: "The sons in Plato’s Crito"
+      text: >-
+        Crito charges Socrates with [[a:crito/sons-orphaned|leaving his sons without an upbringing]], and the laws
+        of Athens answer that [[a:crito/sons-gain-nothing|the sons would gain nothing from an escape]]. In the
+        Apology Socrates leaves the sons to the care of the city that he reproached.
+
+# ───────── Questions about the work as a whole ─────────
+
+- id: knows-nothing
+  title: "Does Socrates contradict himself about what he knows?"
+  passage: "21b–d, 23a–b, 29b"
+  speaker: "The works read"
+  aim: "Socrates says that he is not wise in anything, and in the same speech says that there is something he knows. Scholars explain in several ways how both can be true."
+  steps:
+    - p: "Socrates says that he is not wise in anything."
+      kind: text
+      at: "21b"
+      refs: ["plato:riddle"]
+    - p: "Socrates says that he knows that it is bad to do wrong."
+      kind: text-scholars
+      at: "29b"
+      refs: ["plato:i-do-know", "ohkusa2008:knows-29b"]
+    - p: "Whoever says that he is not wise in anything and that he knows that it is bad to do wrong seems to contradict himself."
+      kind: unstated
+    - so: "Socrates seems to contradict himself."
+      from: [1, 2, 3]
+  notes:
+    - label: "Only an apparent denial?"
+      text: >-
+        Ohkusa takes the denials as sincere: the charge is grave, and Socrates sets his truth against the lies of
+        the accusers [^ohkusa2008:court-sincerity].
+    - label: "Praise with an “if”"
+      text: >-
+        Silva: Socrates grants other people wisdom only under a condition in which he does not believe, which is
+        irony without any lie [^silva2019:conditional-irony].
+  versions:
+    - label: "Beside the god, a little knowledge is nothing"
+      by: "Ohkusa"
+      refs: ["ohkusa2008:beside-the-god", "ohkusa2008:starting-point"]
+      steps:
+        - p: "The saying of Socrates that he is not wise may mean that human knowledge is practically nothing beside that of the god."
+          at: "21b, 23a–b"
+          refs: ["ohkusa2008:beside-the-god"]
+        - p: "A saying that may mean that human knowledge is practically nothing beside the god’s does not necessarily deny any part of human knowledge."
+          refs: ["ohkusa2008:beside-the-god"]
+        - p: "The knowledge that it is bad to do wrong is a part of human knowledge, from which the search for justice only starts."
+          at: "29b"
+          refs: ["ohkusa2008:starting-point"]
+        - so: "The saying of Socrates that he is not wise does not necessarily deny the knowledge that it is bad to do wrong."
+          from: [1, 2, 3]
+      notes:
+        - label: "What Socrates denies knowing"
+          text: >-
+            Ohkusa lists the kinds of knowledge that Socrates denies having: that of his double in the comedy, that of
+            the paid teachers and that of the craftsmen [^ohkusa2008:kinds-denied].
+    - label: "Different words for different states of mind"
+      by: "Silva, starting from Fine"
+      refs: ["silva2019:different-words", "silva2019:expert-wisdom", "silva2019:self-awareness", fine2008]
+      steps:
+        - p: "When Socrates, hearing of the oracle, denies being wise, he probably denies only expert knowledge, which slander claimed for him."
+          at: "21b"
+          refs: ["silva2019:expert-wisdom"]
+        - p: "Awareness of ignorance is a state of mind of its own, and no expert knowledge."
+          at: "21b"
+          refs: ["silva2019:self-awareness", "silva2019:different-words", fine2008]
+        - p: "The knowledge that wrongdoing is bad is a state of mind of its own, and no expert knowledge."
+          kind: unstated
+        - so: "When Socrates, hearing of the oracle, denies being wise, he probably denies neither awareness of ignorance nor the knowledge that wrongdoing is bad."
+          from: [1, 2, 3]
+    - label: "Two kinds of knowledge"
+      by: "Vlastos, as Ohkusa reports him"
+      refs: ["ohkusa2008:vlastos-two", vlastos1985]
+      steps:
+        - p: "One kind of knowledge cannot be mistaken, and only the god has it; another is won by questioning, and can be mistaken."
+        - p: "Socrates denies having the first kind of knowledge and claims to have the second."
+        - p: "Whoever denies one kind of knowledge and claims another does not contradict himself."
+          kind: unstated
+        - so: "Socrates does not contradict himself about what he knows."
+          from: [1, 2, 3]
+      notes:
+        - label: "Ohkusa’s reply"
+          text: "Ohkusa finds no firm basis in the text for two sorts of knowledge [^ohkusa2008:vlastos-two]."
+    - label: "Socrates doubts every claim beyond human powers"
+      by: "Castelnérac"
+      refs: ["castelnerac2007:doubts-excess"]
+      steps:
+        - p: "The ignorance of Socrates consists in doubting every claim to knowledge beyond human powers."
+        - p: "An ignorance that consists in doubting every claim to knowledge beyond human powers leaves room for all knowledge within human powers."
+          kind: unstated
+        - p: "The knowledge that it is bad to do wrong is within human powers."
+          kind: unstated
+        - so: "The ignorance of Socrates leaves room for the knowledge that it is bad to do wrong."
+          from: [1, 2, 3]
+      notes:
+        - label: "Whose claims Socrates tests"
+          text: >-
+            Socrates casts doubt on the claims of sophists, politicians and poets to a knowledge that leads to virtue
+            [^castelnerac2007:doubts-excess]. Even the word of the oracle he tests like the claim of any partner in
+            conversation [^castelnerac2007:oracle-as-claim].
+
+- id: law-and-obedience
+  title: "Would Socrates obey the law? The Apology beside the Crito"
+  passage: "29c–d; Crito 51b–c"
+  speaker: "The works read"
+  aim: "In the Apology Socrates tells a court that he would not obey a ban on philosophy. In the Crito, a few weeks later, he lets himself be put to death rather than break the law by escaping."
+  steps:
+    - p: "According to the Apology, Socrates ought not to give up philosophy, even if a court orders him to."
+      kind: text
+      at: "29c–d"
+      refs: ["plato:one-condition", "plato:obey-god"]
+      why: keep-philosophising
+    - p: "According to the Crito, whoever fails to persuade the city ought to do whatever its court orders him to do."
+      kind: scholars
+      at: "Crito 51b–c, 54d"
+      refs: ["woodruff2022:clash"]
+      why: crito/persuade-or-obey
+    - p: "In one possible case a court of the city orders Socrates to give up philosophy, and he fails to persuade the city."
+      kind: unstated
+    - so: "In one possible case Socrates ought not to give up philosophy according to the Apology, and ought to according to the Crito."
+      from: [1, 2, 3]
+      refs: ["woodruff2022:clash"]
+  notes:
+    - label: "More answers on the page of the Crito"
+      text: >-
+        The page of Plato’s Crito sets out further answers under [[a:crito/apology-clash|the same puzzle]] and asks
+        whether Socrates practised [[a:crito/civil-disobedience|civil disobedience]].
+  versions:
+    - label: "The god ranks above the city"
+      by: "Sancho Rocher"
+      refs: ["sancho2023:god-outranks", "sancho2023:content-and-source"]
+      steps:
+        - p: "Socrates ought to disobey every order of the city that is against an order of the god, since the god is better."
+          at: "29b"
+          refs: ["sancho2023:god-outranks", "sancho2023:content-and-source"]
+        - p: "A ban on philosophy would be an order of the city against an order of the god."
+          at: "29c–d"
+          refs: ["sancho2023:god-outranks"]
+        - p: "The sentence of death is an order of the city that is against no order of the god and makes Socrates do no wrong."
+          kind: unstated
+        - p: "Socrates ought to obey every order of the city that is against no order of the god and makes him do no wrong."
+          kind: unstated
+        - so: "Socrates ought to disobey a ban on philosophy and ought to obey the sentence of death."
+          from: [1, 2, 3, 4]
+      notes:
+        - label: "What Socrates showed by accepting the sentence"
+          text: >-
+            Sancho Rocher: to submit to the verdict was the way to refute the heart of the charge, that Socrates was
+            impious and led the young into injustice [^sancho2023:submit-to-refute].
+    - label: "Without philosophy Socrates would be no citizen"
+      by: "Marcou"
+      refs: ["marcou2020:philosophy-citizenship"]
+      steps:
+        - p: "According to the Crito, the reason why Socrates ought to obey Athens is his part in its life, in which he can persuade it."
+          refs: ["bezus2024:marcou-complement", "marcou2020:philosophy-citizenship"]
+        - p: "Socrates has his part in the life of Athens only through philosophy in public."
+        - p: "A ban on philosophy would take away whatever Socrates has only through philosophy in public."
+          kind: unstated
+        - so: "A ban on philosophy would take away the reason why, according to the Crito, Socrates ought to obey Athens."
+          from: [1, 2, 3]
+    - label: "In the Apology his own judgment prevails"
+      by: "Bezus"
+      refs: ["bezus2024:autonomy-wins", "bezus2024:leon-unjust"]
+      steps:
+        - p: "In the Apology Socrates refuses every order of the city that he finds unjust on his own examination."
+          at: "29c–d, 32a–e"
+          refs: ["bezus2024:autonomy-wins"]
+        - p: "Whoever refuses every order of the city that he finds unjust on his own examination does not recognise the authority of the city."
+          refs: ["bezus2024:leon-unjust"]
+        - p: "What the laws demand of Socrates in the Crito is to recognise the authority of the city."
+          kind: unstated
+        - so: "In the Apology Socrates does not do what the laws demand of him in the Crito."
+          from: [1, 2, 3]
+    - label: "The mission stands above the people"
+      by: "Jedan"
+      refs: ["jedan2010:above-the-people"]
+      steps:
+        - p: "Socrates places his mission from the god above the judgments and statutes of Athens."
+          at: "29c–30a"
+        - p: "To accept a release on condition that he stopped would be to place a judgment of Athens above his mission."
+          kind: unstated
+        - so: "To accept a release on condition that he stopped would go against the order in which Socrates places the two."
+          from: [1, 2]
+    - label: "At the trial he could still persuade"
+      by: "Domaradzki"
+      refs: ["domaradzki2011:must-obey"]
+      steps:
+        - p: "In the Crito no course is open to a citizen under sentence except to persuade the city or to obey it."
+        - p: "By the time of the Crito Socrates, a citizen under sentence, has tried to persuade the city at his trial, and has failed."
+        - p: "To persuade the city is no longer open to a citizen under sentence who has tried it at his trial and has failed."
+          kind: unstated
+        - so: "In the Crito no course is open to Socrates except to obey the city."
+          from: [1, 2, 3]
+      notes:
+        - label: "What follows for the Apology"
+          text: >-
+            The Apology shows the trial itself, at which Socrates is still trying to persuade the city; the course that
+            is no longer available in the Crito [^domaradzki2011:must-obey] is still open there.
+        - label: "A contradiction made on purpose"
+          text: >-
+            Domaradzki does not explain the contradiction away: for him Plato set the defiant Socrates of the Apology
+            against the obedient Socrates of the Crito on purpose, to make the reader think
+            [^domaradzki2011:other-world-laws].
+
+- id: why-condemned
+  title: "Why was Socrates condemned?"
+  passage: "18b–e, 28a–b, 38d–e"
+  speaker: "Socrates, and the works read"
+  aim: "Socrates says himself what will destroy him if he is destroyed. Scholars add reasons that he does not mention."
+  steps:
+    - p: "The old charge is more dangerous than the written charge."
+      kind: text
+      at: "18b–e"
+      refs: ["plato:more-dangerous"]
+      why: old-more-dangerous
+    - p: "If Socrates is condemned, he is condemned most of all for the more dangerous charge, the old one or the written one."
+      kind: unstated
+    - p: "The old charge comes from the anger of people whose ignorance Socrates or his young imitators have shown."
+      kind: text
+      at: "23c–24b"
+      refs: ["plato:hatred-proof"]
+      why: slander-origin
+    - so: "If Socrates is condemned, he is condemned most of all for a charge that comes from people’s anger."
+      from: [1, 2, 3]
+      at: "28a–b"
+      refs: ["plato:envy"]
+  notes:
+    - label: "The charge of impiety and the Euthyphro"
+      text: >-
+        In the Euthyphro Plato lets Socrates talk about piety on the way to his first hearing. Whether Plato wrote the
+        work [[a:euthyphro/defence-of-socrates|to answer the charge]] is disputed.
+    - label: "The vote"
+      text: >-
+        Socrates says that thirty votes more on his side would have acquitted him [^plato:thirty-votes]. Bowman
+        gives the vote as 281 to 220 [^bowman1946:close-vote]. An accuser who won less than a fifth of the votes
+        had to pay a heavy fine [^nails2022:one-fifth].
+    - label: "Why death, after so close a vote"
+      text: >-
+        Nails and Monoson think it likely that religious jurors feared the anger of the gods if a man found guilty
+        of impiety were spared [^nails2022:jurors-afraid].
+  versions:
+    - label: "The jurors hated a friend of tyrants"
+      by: "Vlastos, as Jedan reports him, and Beys"
+      refs: ["jedan2010:vlastos-critias", "beys2010:amnesty", vlastos1994]
+      steps:
+        - p: "Many hated Socrates for what his companions Critias and Alcibiades had done against the democracy."
+          refs: ["jedan2010:vlastos-critias", vlastos1994]
+          notes:
+            - label: "Critias and Alcibiades"
+              text: >-
+                Critias was a leader of the Thirty, who ruled Athens after the lost war. Alcibiades was an Athenian
+                general who had gone over to Sparta, the enemy in the war.
+        - p: "An amnesty forbade naming in court anything done against the democracy."
+          refs: ["jedan2010:vlastos-critias", "beys2010:amnesty", vlastos1994]
+        - p: "If many hated Socrates for something that an amnesty forbade naming in court, the charge of impiety probably stood in for their hatred."
+          kind: unstated
+        - so: "The charge of impiety probably stood in for the hatred of many against Socrates."
+          from: [1, 2, 3]
+    - label: "The jurors feared the gods"
+      by: "Pascual"
+      refs: ["pascual2020:religious-trial"]
+      steps:
+        - p: "After war, plague and civil war, many probably wanted to cleanse Athens of offenders against the gods."
+        - p: "Socrates, with a divine guidance of his own, could look like an offender against the gods."
+          at: "31c–d"
+          refs: ["plato:sign", "pascual2020:religious-trial", "pascual2020:sign-as-new-god"]
+        - p: "If many probably wanted to cleanse Athens of offenders against the gods, and Socrates could look like one, the charge was probably meant seriously."
+          kind: unstated
+        - so: "The charge against Socrates was probably meant seriously."
+          from: [1, 2, 3]
+    - label: "The jurors went no further than the surface of the oracle"
+      by: "Carvalho"
+      refs: ["carvalho2014:jury-keeps-surface"]
+      steps:
+        - p: "The jurors seem to take the denial of knowledge by Socrates for a pretence, since the oracle seems to call him wise."
+          at: "23a–b"
+        - p: "Whoever seems to take a man’s denial of knowledge for a pretence seems to hold him answerable for his supposed knowledge."
+          kind: unstated
+        - so: "The jurors seem to hold Socrates answerable for his supposed knowledge."
+          from: [1, 2]
+      notes:
+        - label: "From the oracle to the verdict"
+          text: >-
+            Carvalho finds here the reason for the conviction: Socrates did not bring the hearers over to his own
+            reading of the oracle [^carvalho2014:jury-keeps-surface].
+    - label: "By the standards of Athens Socrates was guilty"
+      by: "Benéitez, following Burnyeat"
+      refs: ["beneitez2008:guilty", burnyeat]
+      steps:
+        - p: "By the standards of Athens, what Socrates is charged with amounts to shaking the shared ways of the citizens."
+        - p: "By the standards of Athens, Socrates admits shaking the shared ways of the citizens, when he calls himself a gadfly."
+          at: "29c–31a"
+          refs: ["plato:gadfly", "beneitez2008:guilty"]
+        - p: "By the standards of Athens, whoever admits doing what his charge amounts to is guilty."
+          kind: unstated
+        - so: "By the standards of Athens, Socrates is guilty."
+          from: [1, 2, 3]
+
+- id: old-more-dangerous
+  title: "The old charge is more dangerous than the written charge"
+  passage: "18b–e"
+  speaker: "Socrates"
+  aim: "Socrates fears the people who have talked about him for years more than the three men who have brought him to court."
+  steps:
+    - p: "Many jurors have heard the old charge unanswered from their youth, when people believe most easily."
+      kind: text
+      at: "18b–c"
+      refs: ["plato:more-dangerous", "plato:by-default"]
+    - p: "The old charge comes from people who cannot be questioned, and the written charge from a man who can, Meletus."
+      kind: text
+      at: "18c, 18c–d"
+      refs: ["plato:by-default", "plato:shadows", "matosjunior2007:no-respondent"]
+    - p: "A charge heard unanswered from youth, from people who cannot be questioned, is more dangerous than one from a man who can."
+      kind: unstated
+    - so: "The old charge is more dangerous than the written charge."
+      from: [1, 2, 3]
+      at: "18b, 18e"
+      refs: ["plato:more-dangerous"]
+  notes:
+    - label: "Too little time"
+      text: >-
+        Socrates doubts that he can remove in a short time what has grown over many years
+        [^plato:short-time]. For him the old slander even encouraged Meletus to bring the written charge
+        [^plato:slander-behind-charge]. Matos Júnior: only Meletus could be refuted, and the older charges brought about the
+        conviction [^matosjunior2007:blames-old-slander].
+
+- id: wanted-acquittal
+  title: "Did Socrates want to be acquitted?"
+  passage: "17a–38b"
+  speaker: "The works read"
+  aim: "A man on trial for his life usually speaks in order to be acquitted. Socrates refuses to beg, offers the jurors a lesson and asks for a public honour. Scholars disagree about what he was trying to do."
+  notes:
+    - label: "No flattery"
+      text: >-
+        Adamidis: a speaker who wants to persuade a crowd has to appear as one of its own, but Socrates refused to
+        flatter the jurors or to feign agreement [^adamidis2025:no-flattery].
+  versions:
+    - label: "Yes: he worked hard to persuade the jurors"
+      by: "Serafim"
+      refs: ["serafim2023:wants-to-persuade"]
+      steps:
+        - p: "From the opening to the end, Socrates builds his questions with care to win the jurors over."
+        - p: "Whoever builds his questions with care to win the jurors over probably wants to be acquitted."
+          kind: unstated
+        - so: "Socrates probably wants to be acquitted."
+          from: [1, 2]
+      notes:
+        - label: "The lost case"
+          text: >-
+            The lost case proves nothing against the speech, Serafim adds: verdicts depend on political
+            circumstances as well as on speeches, so that there can be failed masterpieces
+            [^serafim2023:lost-case].
+    - label: "Yes, but not at the price of the truth"
+      by: "Bowman"
+      refs: ["bowman1946:wished-to-live"]
+      steps:
+        - p: "Socrates, who was on trial for his life, wanted to live and to go on serving Athens as its gadfly."
+          at: "30e–31a"
+        - p: "Socrates would not say anything against the truth in order to be acquitted."
+          at: "29c–d"
+        - p: "Whoever is on trial for his life and wants to live wants to be acquitted."
+          kind: unstated
+        - so: "Socrates wanted to be acquitted, but would not say anything against the truth in order to be acquitted."
+          from: [1, 2, 3]
+    - label: "Not first of all: his name and philosophy mattered more"
+      by: "Kondo"
+      refs: ["kondo2014:reputation-first"]
+      steps:
+        - p: "Socrates knowingly uses his short time to answer old charges that nobody had brought to court."
+          at: "18a–19a, 24a"
+        - p: "To answer old charges that nobody had brought to court serves the name of Socrates and the future of philosophy, and not his acquittal."
+          at: "20c–23b"
+        - p: "Whoever knowingly uses his short time for what serves one aim and not another probably puts the one aim before the other."
+          kind: unstated
+        - so: "Socrates probably puts his name and the future of philosophy before his acquittal."
+          from: [1, 2, 3]
+      notes:
+        - label: "The readings that Kondo rejects"
+          text: >-
+            Kondo argues against Brickhouse and Smith [^brickhouse1989] and Reeve [^reeve1989], for whom the reply
+            to the old slander is a reasonable attempt to be acquitted, and against Colaiaco [^colaiaco2001], for
+            whom Socrates only shows a conflict that cannot be solved [^kondo2014:brickhouse-smith].
+    - label: "No: he wanted to bring out the truth of his life"
+      by: "Woodruff"
+      refs: ["woodruff2022:aim-truth"]
+      steps:
+        - p: "Socrates seems to bring out the truth of his life without regard to the effect on the jurors."
+        - p: "Whoever seems to do something without regard to the effect on the jurors probably aims at the thing itself, and not at an acquittal."
+          kind: unstated
+        - so: "Socrates probably aims at bringing out the truth of his life, and not at an acquittal."
+          from: [1, 2]
+    - label: "No: he steered the trial towards his death"
+      by: "Citlak, citing Brickhouse and Smith"
+      refs: ["citlak2025:steered", brickhouse2004]
+      steps:
+        - p: "Socrates refuses to live in shame."
+        - p: "Once Socrates is found guilty, only shame or death is left to him."
+        - p: "Once only shame or death is left to him, whoever refuses to live in shame probably speaks so as to be sentenced to death."
+          kind: unstated
+        - so: "Once Socrates is found guilty, he probably speaks so as to be sentenced to death."
+          from: [1, 2, 3]
+      notes:
+        - label: "The whole trial"
+          text: >-
+            Citlak goes further: for him Socrates influenced the course of the whole trial so that it could end only in
+            a sentence of death, since he was convinced that flight and exile would mean shame, failure and the denial
+            of his mission [^citlak2025:steered].
+
+- id: historical-speech
+  title: "Is the Apology the speech that Socrates gave?"
+  passage: "17a–42a"
+  speaker: "The works read"
+  aim: "Socrates wrote nothing. Plato, who says that he was present at the trial, wrote the Apology some time later. Scholars disagree about how much of the speech is Plato’s."
+  versions:
+    - label: "In substance yes: too many witnesses were alive"
+      by: "Burnet, and Taylor as Bowman reports him"
+      refs: ["burnet1924:living-witnesses", "bowman1946:living-witnesses", taylor]
+      steps:
+        - p: "Many hearers of the trial were alive to read the Apology."
+        - p: "If many hearers of the trial were alive to read the Apology, an invented speech would have defeated Plato’s defence of Socrates."
+        - p: "If an invented speech would have defeated Plato’s defence of Socrates, the speech in the Apology is probably not invented."
+          kind: unstated
+        - so: "The speech in the Apology is probably not invented."
+          from: [1, 2, 3]
+      notes:
+        - label: "Bowman’s own view"
+          text: >-
+            Bowman takes a middle position: Socrates gave such a speech, not word for word, and with the same main
+            lines and spirit [^bowman1946:middle-view].
+        - label: "No reports of a falsehood"
+          text: >-
+            Riveros, following Reale, adds that an untruthful account of so public a trial would be expected to have
+            left complaints [^riveros2020:public-trial].
+    - label: "No: a man who wants to live does not speak so"
+      by: "Oldfather, as Bowman reports him"
+      refs: ["bowman1946:oldfather-tone", oldfather1938]
+      steps:
+        - p: "Unless Socrates wanted to die, the speech that he gave tried to win an acquittal."
+        - p: "The speech in the Apology is defiant and does not try to win an acquittal."
+        - so: "Unless Socrates wanted to die, the speech in the Apology is not the speech that he gave."
+          from: [1, 2]
+      notes:
+        - label: "Other defences of Socrates"
+          text: >-
+            Oldfather adds that the surviving defences of Socrates by different writers do not agree, although many
+            people would have remembered a real speech [^bowman1946:oldfather-tone].
+        - label: "Bowman’s reply"
+          text: >-
+            Bowman answers that the tone speaks for the speech, since the Socrates of the other dialogues would not
+            escape death at the price of truth [^bowman1946:tone-genuine].
+        - label: "A silent Socrates?"
+          text: >-
+            Gomperz, as reported [^gomperz1936], points to Plato’s Gorgias, where Socrates is told that he would
+            stand helpless in court [^bowman1946:gomperz-gorgias].
+    - label: "No record, but an answer to the orators"
+      by: "Mársico"
+      refs: ["marsico2021:not-a-record", "marsico2021:real-man", "marsico2021:many-defences"]
+      steps:
+        - p: "The Apology resembles an earlier written speech, an orator’s defence of a mythical hero, too closely for chance."
+          refs: ["marsico2021:real-man", "marsico2021:palamedes"]
+        - p: "A work that resembles an earlier written speech too closely for chance is probably a composition of its writer and no record."
+          kind: unstated
+        - so: "The Apology is probably a composition of its writer and no record."
+          from: [1, 2]
+          refs: ["marsico2021:not-a-record"]
+      notes:
+        - label: "Many defences of Socrates"
+          text: >-
+            Several authors wrote a defence of Socrates, Xenophon and Lysias among them
+            [^marsico2021:many-defences].
+        - label: "Bolzani agrees on the oracle"
+          text: >-
+            Bolzani takes the story of the oracle for Plato’s construction, and counts the written conversations of
+            Socrates, as Aristotle did, among works of imitation [^bolzani2008:constructed].
+        - label: "A real man in place of a hero"
+          text: >-
+            In the place of the mythical hero Palamedes, whom the orator Gorgias defends, Plato sets a
+            real man, Mársico points out [^marsico2021:real-man].
+    - label: "The question can stay open"
+      by: "Hülsz, following Stokes"
+      refs: ["hulsz2003:not-a-transcript", "hulsz2003:start-from-plato", stokes1992]
+      steps:
+        - p: "Nobody may take it for granted that Socrates gave the speech in the Apology, or that he did not."
+          refs: ["hulsz2003:not-a-transcript"]
+        - p: "What is certain about the Apology is that Plato is its author."
+          refs: ["hulsz2003:start-from-plato", stokes1992]
+        - p: "Readers of a work ought to start from what is certain about it and to leave open what nobody may take for granted."
+          kind: unstated
+        - so: "Readers of the Apology ought to start from the fact that Plato is its author, and to leave open whether Socrates gave the speech."
+          from: [1, 2, 3]
+      notes:
+        - label: "The last part of the speech"
+          text: >-
+            Some scholars doubt that a condemned man could speak to the jurors again after the sentence. Obarrio, as a
+            reviewer reports, accepts the last part as historical [^arrebola2018:third-speech].
+        - label: "Written for readers"
+          text: >-
+            Menezes da Costa and Ribeiro: the means of the speech are not enough to win in court and are enough to
+            win the reader [^menezes2024:for-readers].
+        - label: "Two things not to be assumed"
+          text: >-
+            The trial and the execution happened, Hülsz writes, so nobody may assume that Plato invented the content of the speech. To take the work for a lightly retouched transcript would be just
+            as naive [^hulsz2003:not-a-transcript].

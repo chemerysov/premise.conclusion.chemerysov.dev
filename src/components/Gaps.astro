@@ -1,0 +1,13 @@
+---
+// What is missing or weak in the works that the arguments of one work rest on.
+import type { Topic } from "../lib/content";
+
+interface Props {
+	topic: Topic;
+}
+const { topic } = Astro.props;
+---
+
+<ul data-part="gaps">
+	{topic.gaps.map((line) => <li>{line}</li>)}
+</ul>

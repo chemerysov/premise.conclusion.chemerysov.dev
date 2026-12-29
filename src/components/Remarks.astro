@@ -1,0 +1,26 @@
+---
+// The notes of an argument or an entry, in one line of small type. A note
+// opens under the line it stands in, so notes never stand in running text.
+import NoteTip from "./NoteTip.astro";
+import type { Mode, Note, Numbers, Topic } from "../lib/content";
+
+interface Props {
+	topic: Topic;
+	notes: Note[];
+	mode: Mode;
+	numbers: Numbers;
+}
+const { topic, notes, mode, numbers } = Astro.props;
+---
+
+{
+	notes.length > 0 && (
+		<p class="src remarks">
+			{notes.map((note) => (
+				<>
+					<NoteTip topic={topic} note={note} mode={mode} numbers={numbers} />{" "}
+				</>
+			))}
+		</p>
+	)
+}

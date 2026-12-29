@@ -1,0 +1,11 @@
+---
+// The works that the site sets out, each a link to its page.
+import Base from "../../layouts/Base.astro";
+import WorkLinks from "../../components/WorkLinks.astro";
+import { topics } from "../../lib/content";
+---
+
+<Base title="Works" description="The works of philosophy set out on the site as premises and conclusions">
+	<h1>Works</h1>
+	<WorkLinks topics={topics} />
+</Base>

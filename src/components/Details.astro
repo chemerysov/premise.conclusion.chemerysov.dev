@@ -1,0 +1,63 @@
+---
+// The references of one page: the exact place in a work, what the work says
+// there, and the legal basis for reading the work and for giving its content.
+// A work that was not read is named as a whole. The button under a reference
+// takes the reader back to the place they came from.
+import { anchor, shortName, source, split, terms, type Numbers, type Topic } from "../lib/content";
+
+interface Props {
+	topic: Topic;
+	numbers: Numbers;
+}
+const { topic, numbers } = Astro.props;
+const items = [...numbers].map(([ref, n]) => {
+	const [id, key] = split(ref);
+	const work = source(topic, id);
+	return { ref, n, work, place: key ? topic.references[id][key] : undefined, licence: work.licence ? terms(work.licence) : undefined };
+});
+---
+
+<ol class="sources details">
+	{
+		items.map(({ ref, n, work, place, licence }) => (
+			<li id={anchor(ref)} data-reference={ref}>
+				<span class="num">[{n}]</span>
+				<div>
+					<a href={`#src-${work.id}`}>{shortName(work)}</a>
+					{place?.at && (work.kind === "primary" ? <> {place.at}</> : <>, {place.at}</>)}
+					{place?.quote && <>: “{place.quote}” (Jowett’s translation)</>}
+					{place?.says && <>. {place.says}</>}
+					{!place && <>. Not read by AI.</>}
+					{work.kind !== "reported" && (
+						<span class="label">
+							{work.abstract && <>Only the abstract was read. </>}
+							{licence ? (
+								<>
+									Legal basis for reading: {work.licence}, <a href={licence.url}>{licence.section}</a>. Legal basis for restating:{" "}
+									{licence.changes && (
+										<>
+											<a href={licence.url}>{licence.changes}</a> of the licence, and{" "}
+										</>
+									)}
+									<a href="/legal/#restating">ideas are not protected by copyright</a>.
+								</>
+							) : work.silent ? (
+								<>
+									Legal basis for reading: no open licence is stated; <a href="/legal/#research">non-commercial research</a>. Legal basis for restating:{" "}
+									<a href="/legal/#restating">ideas are not protected by copyright</a>.
+								</>
+							) : (
+								<>
+									Legal basis for reading and {work.kind === "primary" ? "quoting" : "restating"}: <a href="/legal/#copyright-term">out of copyright</a>.
+								</>
+							)}
+						</span>
+					)}
+					<button type="button" class="back" hidden>
+						Back
+					</button>
+				</div>
+			</li>
+		))
+	}
+</ol>

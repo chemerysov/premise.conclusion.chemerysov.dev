@@ -1,0 +1,534 @@
+# The running text that leads into every argument and out of it, in the order of
+# the page of the work; the rules are explained in ../02-crito/transitions.yaml.
+
+arguments:
+  # Why a philosopher is ready to die
+  no-suicide:
+    before: >-
+      Early in the conversation comes a message for somebody who is absent. [[d:evenus|Evenus]], a poet, has asked why Socrates, who had never written poetry before, has begun to make verses in prison
+      [^plato:evenus-asks]. Socrates explains that a dream often told him to make music, and that he wants to be sure of having obeyed the dream [^plato:make-music]. Evenus should be told to follow him soon, if he is
+      wise.
+
+
+      The message sounds like advice to die. Yet Socrates adds that Evenus must not take his own life, and Cebes asks how both can be meant. If death is good for a philosopher, why should a philosopher wait for
+      somebody else to bring it?
+    after: >-
+      A philosopher therefore has to wait for death, however willing he is to die. The reason that Socrates gives, that human beings belong to the gods, soon turns against him.
+  wise-should-grieve:
+    before: >-
+      Cebes finds that the care of the gods proves too much. Suppose that a servant has the best master in the world. Such a servant would be foolish to look forward to leaving the house.
+    after: If Cebes is right, the calm of Socrates on the day of his death is foolish.
+  good-masters-there:
+    before: >-
+      Socrates is pleased that Cebes does not yield easily, and takes the doubt seriously. Cebes would be right, Socrates admits, if the dead had no masters, or bad ones.
+    after: >-
+      What Socrates believes about the gods explains why he does not grieve, and still gives his friends no reason to believe the same. For the friends he has to begin further back.
+  death-separation:
+    before: >-
+      A defence of the willingness to die has to begin with what dying is. People speak of death as an end, a loss or a sleep, and each word already contains a judgement. Socrates looks for a plain description to which Simmias can agree.
+    after: Whether the soul in fact still exists after death is left open for the moment.
+  soul-over-body:
+    before: >-
+      If death parts the soul from the body, much depends on which of the two a person cares about. Socrates asks about simple things first, such as food and drink, love, fine clothes and shoes. Everybody has to eat, but not everybody makes eating the purpose of life.
+    after: What a philosopher does in life thus resembles what death does.
+  practises-dying:
+    before: >-
+      The definition of death can now be laid beside the life of a philosopher. The thought that a person can prepare for death by the way he lives was not new. The [[d:orphics|Orphics]] were religious groups who traced
+      their teaching to the singer Orpheus and wanted to purify the soul [^burnet1911:purification], and mysteries were secret ceremonies that promised a better lot after death. Socrates finds a hidden meaning in the promise
+      [^plato:founders-of-mysteries].
+    after: A philosopher is willing to die, and has also been preparing for death for years.
+  absurd-to-fear:
+    before: >-
+      From the lifelong practice follows how a philosopher should feel when death arrives. Suppose that somebody trains for a journey all his life, and on the morning of the departure refuses to leave the house.
+    after: >-
+      Socrates has defended his good cheer from the side of what a philosopher does. The same defence can be made from the side of what a philosopher wants.
+  body-hinders:
+    before: >-
+      What a philosopher wants is knowledge. Whoever has tried to think in pain, in fear or after a heavy meal knows that the body can hinder thought. Socrates goes further and mistrusts even the eyes and the
+      ears, through which people believe that they learn everything.
+    after: What troubles the soul in thinking comes from the body, so the trouble lasts as long as the soul has a body.
+  forms-by-thought:
+    before: >-
+      The senses would fail a philosopher even if they never deceived him. Eyes see a just judge or a beautiful face. What makes the one just and the other beautiful is nothing that eyes can see. Socrates
+      asks Simmias whether there is such a thing as justice itself, and Simmias agrees at once.
+    after: The best objects of knowledge can only be thought, and the body has no part in thinking.
+  no-pure-knowledge:
+    before: >-
+      The hindrance of the body and the nature of what a philosopher wants to know lead to one result. Even an hour of undisturbed thought is sooner or later broken off by hunger or by some noise.
+    after: If a philosopher ever attains what he seeks, he does not attain it in life.
+  wisdom-after-death:
+    before: >-
+      What life cannot give, death might. For most people death takes away what they love. For somebody who loves knowledge, and whom the body has always kept from it, death takes away the hindrance.
+    after: >-
+      The hope has a condition, that the soul still exists after death, and most of the conversation will be about the condition. Before that, Socrates says something about courage.
+  ordinary-virtue:
+    before: >-
+      Courage and temperance, which means self-control, are two of the virtues that Plato discusses most, above all in [[d:republic-work|the Republic]], his long work on justice in a city and in the soul. Many people who are no philosophers face death bravely, soldiers above all, and many control their desires. Socrates claims all the same that only a philosopher is really brave and temperate, and he asks what makes
+      other people so.
+    after: Most people are brave out of fear and temperate out of love of pleasure.
+  true-virtue:
+    before: >-
+      Something is therefore wrong with virtue that lacks wisdom. A person who gives up one pleasure to get a greater one, or bears one pain to avoid a worse one, behaves like a buyer at a market.
+    after: >-
+      Wisdom is what a philosopher hopes to find after death, and is also what makes his virtue in life real. With wisdom the defence of Socrates ends, and the doubts of his friends begin.
+
+  # The first three proofs
+  opposites-from-opposites:
+    before: >-
+      Socrates starts with an old teaching about the dead, and soon widens the question to everything that changes. A child grows, iron cools, a sleeper wakes up. In each case something is now what it was not before, and Socrates
+      asks what it was before.
+    after: Life and death are left out of the examples so far.
+  living-from-dead:
+    before: >-
+      Socrates lets Cebes apply the rule himself. First Socrates names one pair of opposites, sleeping and waking, describes how each comes from the other, and asks Cebes to do the same for life and death.
+    after: Socrates adds a second reason for the same rule.
+  without-circle:
+    before: >-
+      Everybody can see that the living die, and nobody has seen the dead return. Socrates asks what the world would look like if the way led in one direction only. A comparison comes from
+      [[d:anaxagoras|Anaxagoras]], a philosopher of the fifth century BC, who taught that everything was once mixed together, until mind began to order it.
+    after: If the argument holds, life and death move in a circle, in which each of the two always comes from the other.
+  souls-in-hades:
+    before: >-
+      From the return of the dead Socrates draws the conclusion about the soul. Whoever comes back from a journey must have been somewhere in the meantime, and the same question is asked about the soul of a dead person before the soul is born again.
+    after: >-
+      The first proof leaves open what a soul without a body is like, and whether such a soul can think. A soul that only existed, without knowing anything, would be little comfort to Socrates.
+  equal-itself-other:
+    before: >-
+      Cebes himself recalls a second reason, a teaching that Socrates often repeats: learning is [[d:recollection|recollection]], being reminded of something known before. In [[d:meno-work|the Meno]], another work of Plato, Socrates questions a slave who has
+      never learned geometry, and leads him to the answer of a geometrical problem.
+
+
+      Simmias asks to be reminded of the argument, and Socrates takes the simplest example he can find, equality. People call two sticks equal, or two stones. No two sticks are exactly equal, and still everybody understands
+      what is said of them.
+    after: The equal itself is no thing that anybody has seen.
+  known-before-senses:
+    before: >-
+      Two sticks can still make a person think of the equal itself. Suppose that somebody looks at a portrait and says that it is not quite like the sitter. Nobody can say so who has never met the sitter.
+    after: The next question is how early the equal itself is known.
+  known-before-birth:
+    before: >-
+      Most of what people know they have learned at some time, from parents, at school or by looking. Socrates looks for the time at which the equal itself was learned. Children see and hear from birth, so that there is no time in life before the senses were at work.
+    after: The knowledge is older than the life of the person who has it.
+  learning-is-recollecting:
+    before: >-
+      The same premise explains what happens when people learn. Many people know the moment in which something suddenly becomes clear, as if they had known it all along.
+    after: Whoever accepts the forms accepts that learning is recollecting, and Socrates will remind Simmias of it [[a:attunement-against-recollection|later]].
+  soul-before-birth:
+    before: >-
+      Knowledge needs somebody who has it. If the knowledge is older than the body, then so is whoever had it.
+    after: The second proof looks back to the time before birth and says nothing yet about the time after death.
+  before-and-after:
+    before: >-
+      Simmias and Cebes notice that only half of what they asked for has been proved, the time before birth and not the time after death. A lamp that was burning before it was carried into the room can still go out in the room.
+    after: >-
+      Socrates suspects that the two friends are still afraid, like children who think that the wind will blow the soul away. For the child in them he adds a third proof.
+  soul-like-unseen:
+    before: >-
+      A cloud of dust can be scattered by the wind, because it consists of many grains. Socrates asks what kind of thing can be scattered at all, and divides everything there is into two kinds, what can be
+      seen and what cannot.
+    after: Being unseen is only one point of likeness.
+  soul-steady:
+    before: >-
+      The soul also behaves differently according to what it is occupied with. Whoever tries to follow many changing things at once grows dizzy. Whoever thinks about something that stays the same, such as a truth about numbers, grows calm.
+    after: The kinship shows itself whenever a person thinks without the senses.
+  soul-rules-body:
+    before: >-
+      Soul and body also stand to each other as ruler and servant. A person decides to get up, and the legs obey. To rule was for the Greeks the business of the gods, and to obey the business of human beings.
+    after: The three comparisons point in the same direction.
+  soul-nearly-indissoluble:
+    before: >-
+      The comparisons can now be used against the fear that the soul is scattered. Falling apart happens to things that have been put together. Socrates mentions the bodies that the Egyptians embalm, which last for a very long
+      time. The soul, he thinks, should last at least as long.
+    after: Socrates goes on as if the point were settled, and describes what becomes of souls.
+  impure-soul-returns:
+    before: >-
+      A soul can become more like the body or less like it, and its fate depends on which it has become. What Socrates tells now is partly serious and partly comic, with donkeys, wolves and bees.
+    after: How a soul becomes bodily is still to be explained.
+  pleasure-nails-soul:
+    before: >-
+      Everybody knows that pleasures can ruin a person’s health or fortune. Socrates thinks of a worse harm that nobody notices. In great joy or great pain nothing seems as real as what causes it, and everything
+      else is forgotten.
+    after: >-
+      Philosophers thus have a reason of their own to be moderate and brave. With the fate of the souls, the first half of the conversation ends.
+
+  # The doubts of Simmias and Cebes
+  simmias-lyre:
+    before: >-
+      Simmias speaks first. A lyre is a small harp, and its strings give the right sounds only when they are stretched in the right relation to each other. Such a right tension is called an
+      [[d:attunement|attunement]], in Greek harmonia, which Jowett translates as “harmony”.
+
+
+      Simmias thinks of the body as such an instrument, tuned between hot and cold, wet and dry. What Socrates has said about the soul, that it is unseen and divine, could then be said of the attunement too. Nobody can see it, it is beautiful and even divine, and the lyre is only wood and strings. And yet nobody believes that the attunement
+      lives on when the lyre is broken.
+    after: Socrates finds the doubt a strong one and wants to hear Cebes as well.
+  cebes-cloak:
+    before: >-
+      Cebes does not share the idea of an attunement. The soul, he grants, is stronger than the body and lasts longer. For his doubt he takes an old weaver who has just died. Somebody might
+      point to the weaver’s last cloak, which is still whole, and argue that the weaver must be alive too, since a man lasts longer than a cloak.
+    after: A soul that lasts longer than a body is still not a soul that lasts for ever.
+  cebes-demand:
+    before: Cebes concludes what a proof would have to achieve. To last long is not enough, nor even to have lived many times before.
+    after: The friends are shaken, and Phaedo remembers how kindly Socrates took it.
+  no-hatred-of-arguments:
+    before: >-
+      Proofs that had seemed certain have been shaken, and Socrates sees a danger in it. The danger is the [[d:misology|hatred of arguments]], a distrust of all reasoning after too many arguments have turned out to be false
+      [^plato:misologists]. Whoever has been deceived by several friends may in the end trust nobody. In the same way a person who has often been convinced and then disappointed may give up arguing altogether.
+    after: With the warning given, Socrates turns to the doubts.
+  attunement-against-recollection:
+    before: >-
+      Socrates answers Simmias first, and asks what is left of the earlier proofs. Simmias and Cebes still accept that learning is recollecting, and that the soul was therefore there before birth.
+    after: The first answer convinces Simmias at once.
+  attunement-no-vice:
+    before: >-
+      The first answer holds only for somebody who believes in recollection. Socrates therefore also looks at the attunement by itself. Some people are good and others bad, and whoever says what a soul is must leave room for the
+      difference.
+    after: Differences between good and bad people count against the attunement.
+  soul-opposes-body:
+    before: >-
+      Thirsty people sometimes do not drink, because a doctor has forbidden it or because others need the water more. Socrates asks what in such people refuses the drink.
+    after: What gives orders to the body cannot be a mere state of the body.
+  soul-no-attunement:
+    before: Simmias agrees with every one of the answers.
+    after: The doubt of Cebes remains, and it leads much further.
+
+  # The answer to Cebes
+  natural-causes-fail:
+    before: >-
+      Socrates tells the story of his youth. As a young man he was eager for what was then called the investigation of nature, and wanted to know why each thing comes to be, why it perishes and why it exists. The more he
+      asked, the less he understood, even in the simplest cases. One of them is how one and one become two. Two pebbles are two once they lie side by side, and a pebble that is broken in half is also two.
+    after: Socrates gave up asking in such a way.
+  mind-orders-for-best:
+    before: >-
+      Then a new hope appeared. Somebody read aloud from a book by Anaxagoras that mind orders everything [^plato:mind-disposer]. A mind acts for reasons. Whoever asks why a table stands by the window
+      can be told that the light is better there.
+    after: Socrates expected to be told why it is best for the earth to be where it is.
+  bones-not-cause:
+    before: >-
+      The book disappointed Socrates. Anaxagoras spoke of mind at the beginning, and then explained everything by air, water and the like. Socrates makes the mistake clear with himself as the
+      example. Socrates is sitting on a bed in prison, and somebody asks why.
+    after: Explanations of the kind that Socrates wanted could not be found anywhere.
+  look-in-what-is-said:
+    before: >-
+      Socrates had to find a way of his own, and calls it a [[d:second-voyage|second voyage]]. The Greek expression is used for what one does when the first way fails, such as rowing when there is no wind
+      [^silva2025b:second-best].
+    after: The strongest statement that Socrates knows is that the forms exist.
+  beautiful-by-beauty:
+    before: >-
+      Cebes already knows the forms from the earlier proofs. New is what they are now used for. Asked why a flower is beautiful, most people would speak of its colour or its shape. Another flower has another colour and another shape,
+      and is beautiful as well.
+    after: The forms are now causes, and Socrates can begin the last proof.
+  opposite-not-its-opposite:
+    before: >-
+      Socrates starts from people who are tall and short. Simmias stands in height between Socrates, who is shorter, and Phaedo, who is taller. So Simmias has both tallness and shortness in him, each in comparison with somebody else.
+    after: The rule holds for whatever is itself an opposite.
+  bearers-exclude-too:
+    before: >-
+      Some things are not opposites themselves and still always bring one of two opposites with them. Snow is not the same as cold, but wherever there is snow there is cold, and snow is never hot.
+    after: The rule can now be applied to the soul, which is itself no opposite of anything.
+  soul-deathless:
+    before: >-
+      Socrates asks Cebes a few short questions. What makes a body hot, they agree, is fire in the body. Asked what makes a body alive, Cebes answers that a soul in the body does. For a Greek the answer was almost a matter of
+      language, since the word for soul, psyche, also means the life that leaves a dying person.
+    after: One possibility is still left, for snow never becomes warm and melts all the same.
+  soul-imperishable:
+    before: >-
+      Something can keep off its opposite by going away, and also by perishing. Snow perishes. For the soul everything now depends on which of the two it does when death comes.
+    after: Cebes says that he is convinced [^plato:cebes-convinced].
+  philosopher-cheerful:
+    before: >-
+      The proofs can now be joined with the defence that Socrates gave at the beginning. In the morning he had said what a philosopher may hope for if the soul outlives the body. The “if” has been the subject of
+      the whole day.
+    after: Socrates turns from what the soul is to how a person should look after it.
+
+  # How to live, and how Socrates dies
+  care-for-soul:
+    before: >-
+      A proof that the soul never dies might seem to be a comfort for everybody. Socrates points out that the proof is no comfort for some. Whoever has to live in a house for ever will look after it differently from somebody who stays for a night.
+    after: The soul has a journey before it, and Socrates describes the places on the way.
+  earth-needs-no-support:
+    before: >-
+      Socrates begins with the shape of the world. People had long asked what holds the earth up, and had thought of water, of air and of a giant called Atlas.
+    after: The earth is also much larger than people think.
+  we-live-in-hollows:
+    before: >-
+      Around the Mediterranean Sea, Socrates says, people live like frogs around a pond. Most Greek cities lay on its coasts. Socrates imagines how small the known world would look from above.
+    after: Below the hollows run the rivers of the world of the dead, where souls are judged.
+  noble-risk:
+    before: >-
+      The story of the earth and the dead goes far beyond anything that has been proved. Socrates has told of lakes of fire, of rivers and of judges, and says himself how much of it he would vouch for.
+    after: >-
+      The day is nearly over, and [[d:crito-person|Crito]], an old and wealthy friend of Socrates, has a practical question. In [[a:crito/crito-case|the work named after him]] he had offered Socrates an escape from the
+      prison, and now he will look after him to the end and close his eyes [^plato:closed-his-eyes].
+  body-not-socrates:
+    before: >-
+      Socrates wants to bathe before he drinks the poison, to spare the women the work of washing a dead body. Crito asks how they are to bury him.
+    after: The friends have an hour left with him.
+  no-gain-in-delay:
+    before: >-
+      The sun is still on the mountains when Socrates asks for the cup. Others, Crito says, have taken the poison late, after a last meal in the company of friends.
+    after: >-
+      Socrates drinks, lies down and covers his face. The last words of Socrates are for Crito: they owe a cock to [[d:asclepius|Asclepius]], the Greek god of healing, in whose sanctuary the sick slept in the hope of
+      waking up cured [^burnet1911:we-owe].
+
+  # Questions about the work as a whole
+  proofs-together:
+    before: >-
+      Readers have asked since antiquity why Socrates goes from one proof to the next. A mathematician who has proved something does not prove it again in another way, unless the first proof was not good enough. A lawyer, on
+      the other hand, brings as many reasons as he can.
+    after: Whatever the proofs achieve together, one may ask for whom they achieve it.
+  who-survives:
+    before: >-
+      The fear of death is a fear for oneself. Somebody who is told that the matter of his body will last for ever is not comforted, and perhaps the soul that the last proof speaks of is no more himself than the matter is.
+    after: Plato does not raise the question himself.
+  socrates-or-plato:
+    before: >-
+      Socrates wrote nothing, and the dialogue is a work of Plato. What Socrates says about the soul could be the belief for which he died calmly, or a theory that Plato worked out years later and put into the mouth of his teacher.
+    after: The answer decides how much the dialogue tells about the real last day.
+  apology-or-phaedo:
+    before: >-
+      A few weeks before his death Socrates had spoken about death in public. In court he left open what comes afterwards and said that either way there is nothing to fear. In prison he argues all day for one of the two
+      possibilities.
+    after: In both works Socrates meets death without fear.
+  cock-for-asclepius:
+    before: >-
+      Already half cold, Socrates uncovers his face and speaks once more. After a day of proofs one would expect a sentence about the soul, and Socrates speaks of a debt.
+    after: Crito promises to pay the debt and asks whether there is anything else, and Socrates no longer answers.
+
+inside:
+  no-suicide:
+    questions:
+      - - "Socrates hints at a secret teaching, in which human beings are kept in a certain place and may not run away. The Greek word for the place, [[d:phroura|phroura]], can mean a guard post, from which a soldier must not run away, or a prison [^burnet1911:prison]. The first meaning makes life a duty, and the second a punishment."
+        - "Burnet collects how other ancient writers used the word and the picture."
+        - "Milione asks what human beings do in the place where they are kept."
+        - "Espinas compares other works of Plato, in which the gods look after human beings as after animals."
+  wise-should-grieve:
+    objections:
+      - ~
+      - "Socrates answers step 3 by saying where he expects to go."
+  death-separation:
+    objections:
+      - ~
+      - "Sobrinho, and Gerson as Huang reports him, look at what step 1 takes for granted."
+  soul-over-body:
+    questions:
+      - - "Socrates speaks as if a philosopher had no use for food, drink and love. But Plato’s works show him at drinking parties, and he is the father of three sons."
+        - "Motta looks at what Socrates does in the opening scene."
+        - "Marques asks what Socrates can sensibly be asking for."
+  practises-dying:
+    objections:
+      - ~
+      - "Protopopova denies step 3, because the word “separation” is used for two things."
+    questions:
+      - - "A living philosopher still has a body, so the separation has to be explained."
+        - "Andrade compares two groups of philosophers for whom Socrates speaks in the work."
+        - "Casnati finds that the work itself uses the word “death” in more than one way."
+        - "Marino López asks what the dead and the philosophers have in common, and finds an answer in the [[d:forms|forms]]. A form is what is meant by “beauty itself” or “justice itself”: one thing that is the same in all beautiful or all just things, cannot be seen, and never changes. Socrates also speaks of the forms [[a:forms-by-thought|where he asks what the senses can reach]], and the later proofs rest on them."
+  absurd-to-fear:
+    objections:
+      - "The defence has been attacked at both of its premises."
+      - "Archer-Hind and Rahmati point out what step 2 needs in order to comfort anybody."
+      - "Brisson asks who says that the life described in step 1 is the right preparation."
+    questions:
+      - - "Socrates defends his good cheer before he has argued that the soul survives."
+        - "Giménez asks how much a hope has to rest on."
+      - - "The argument can also be turned round, from the feeling to the person."
+        - "Socrates draws the conclusion himself."
+  body-hinders:
+    objections:
+      - ~
+      - "Chambers denies that step 3 can be applied to the body as a whole."
+  true-virtue:
+    questions:
+      - - "The picture of the coin does not say what wisdom does with what a person feels. A wise person could have no fears and pleasures left, or could have them in the right measure."
+        - "Bravo compares the Phaedo with Plato’s Protagoras, where wisdom measures pleasures against each other."
+  opposites-from-opposites:
+    objections:
+      - "The rule sounds simple, and both of its premises hide a difficulty. Some opposites leave room for something between them, and the words “come from” have more than one meaning."
+      - "Rahmati attacks step 2 by separating two kinds of opposites."
+      - "Taylor, following Aristotle, asks what it means that one thing comes “out of” another."
+  living-from-dead:
+    objections:
+      - "Critics have asked whether experience bears the conclusion out."
+      - "[[d:tertullian|Tertullian]] was a Christian writer in Carthage, in the north of Africa, around 200 AD, who attacked Plato’s teaching of rebirth. As Filipowicz reports him, Tertullian counts the living."
+      - "Protopopova thinks that the rule in step 1 persuades the listeners only because of the example of sleep."
+  without-circle:
+    versions:
+      - "Socrates has also made the point more briefly."
+      - "Socrates appeals to an even balance in nature."
+    objections:
+      - ~
+      - "Bossi denies step 2, because life does not have to come from the dead."
+      - "Tertullian, whom Filipowicz reports, looks at changes that everybody knows."
+  souls-in-hades:
+    objections:
+      - ~
+      - "Atasever and Bossi ask what the circle in nature shows about the single person in step 1."
+    questions:
+      - - "Many readers think that the first proof fails if it stands alone. Whether Socrates himself meant it to stand alone is another matter."
+        - "Huang proposes to read the proof as less than a proof."
+  known-before-senses:
+    objections:
+      - "Everything in the second proof depends on the comparison of equal things with the equal itself."
+      - "Carrasco denies that step 1 fits the equal itself."
+      - "Dorter, whom Carrasco reports, denies the shortcoming of equal things in step 2."
+      - "Oliveira answers for Socrates that comparing things already needs the idea."
+    questions:
+      - - "Most people have never thought about the equal itself. If they know it all the same, they do not know that they do."
+        - "Trabattoni and Santos, against Scott, look at what the proof is for."
+  known-before-birth:
+    objections:
+      - ~
+      - "Simmias suggests a third time, the moment of birth itself."
+  learning-is-recollecting:
+    objections:
+      - "The saying has been attacked for what it implies about the first learning and about forgetting."
+      - "Casertano follows the saying back in time."
+      - "Tertullian, whom Filipowicz reports, turns the high rank of the soul against step 2."
+  soul-before-birth:
+    versions:
+      - "The proof has a shorter form."
+      - "Cebes gives the shorter form when he recalls the teaching."
+    objections:
+      - "Critics have offered other explanations of the knowledge, and evidence against an earlier life."
+      - "Rahmati, with Descartes and Leibniz in mind, looks for another source of the knowledge in step 1."
+      - "The Roman poet [[d:lucretius|Lucretius]] set out in a long poem the teaching of the Greek philosopher Epicurus, who had taught, about a hundred years after Socrates, that the soul consists of atoms and ends with the body. As Novak reports him, Lucretius turns to memory."
+    questions:
+      - - "Readers who accept the argument still differ about what it proves."
+        - "Ritchie takes recollecting as a picture of what knowledge is."
+  before-and-after:
+    objections:
+      - ~
+      - "Bostock, whom Atasever reports, asks for the ground of step 2."
+  soul-like-unseen:
+    objections:
+      - ~
+      - "Archer-Hind asks how much the likeness shows about lasting for ever."
+  soul-steady:
+    objections:
+      - ~
+      - "Cornelli takes the description of the confused soul at its word."
+  soul-rules-body:
+    objections:
+      - ~
+      - "Archer-Hind finds the comparison with the gods weaker still."
+  soul-nearly-indissoluble:
+    versions:
+      - "Socrates reaches the same goal by another way."
+      - "Socrates adds a comparison with the dead body."
+    objections:
+      - "Most critics call the third proof the weakest, and they attack it at different places."
+      - "Bostock and Apolloni, whom Milione reports, object to a single word."
+      - "Apolloni, whom Huang reports, denies the unstated step 5."
+      - "Rahmati grants that the soul has no parts and asks what follows."
+    questions:
+      - - "Several readers think that the proof has another purpose."
+        - "Altman and Milione read it as advice."
+        - "Socrates has said that the fear of death should be charmed away by a song every day [^plato:child-within]. Protopopova hears such a charm in the proof."
+        - "Taylor looks at the good for which the soul lives."
+  impure-soul-returns:
+    objections:
+      - ~
+      - "Tertullian, whom Filipowicz reports, thinks of the animals and denies step 2 for them."
+  pleasure-nails-soul:
+    objections:
+      - ~
+      - "Motta asks how far step 5 can go."
+    questions:
+      - - "Socrates will soon see that his friends are still afraid."
+        - "Giménez finds the explanation in what Socrates says about pleasure."
+  simmias-lyre:
+    versions:
+      - "The doubt begins with the third proof itself."
+      - "Simmias first shows what is wrong with the third proof."
+  no-hatred-of-arguments:
+    questions:
+      - - "Socrates blames a lack of skill, and scholars have looked for further causes."
+        - "Giménez looks at what disappointed people feel."
+        - "Marren asks why Socrates tells so many stories between the arguments."
+      - - "Socrates admits that he is not impartial. A man who is about to die would like to believe that he will live on."
+        - "Socrates weighs what follows in either case."
+  attunement-no-vice:
+    objections:
+      - ~
+      - "Casertano doubts step 2, because the comparison between souls and attunements can be turned round."
+  soul-opposes-body:
+    objections:
+      - ~
+      - "Dorter, whom Atasever reports, asks in step 2 whether thirst belongs to the body at all."
+  look-in-what-is-said:
+    questions:
+      - - "The name “second voyage” has been understood in different ways."
+        - "Silva collects other places where the expression stands."
+      - - "Socrates says that he could not learn what he most wanted to know."
+        - "Vázquez asks what exactly Socrates could not learn."
+  beautiful-by-beauty:
+    objections:
+      - ~
+      - "Aristotle, as Vázquez explains the objection, thinks of things that change."
+    questions:
+      - - "The forms do nothing, and yet Socrates calls them causes. A cause, in the usual sense of the word, is something that happens or somebody who acts."
+        - "Wiitala compares them with a rule."
+  opposite-not-its-opposite:
+    objections:
+      - ~
+      - "One of the listeners, whose name Phaedo has forgotten, remembers the first proof."
+      - "Socrates, in his answer to the listener, praises the courage of the question."
+  bearers-exclude-too:
+    objections:
+      - ~
+      - "Altman examines one of the further examples that Socrates gives, the number one."
+  soul-deathless:
+    objections:
+      - ~
+      - "Justin, whom Chambers and Brodsky report, denies in step 2 that life belongs to the soul."
+  soul-imperishable:
+    objections:
+      - "The last step from “immortal” to “imperishable” has often been attacked. In English the two words mean nearly the same. In the proof “immortal” has so far meant only that a soul is never dead, as snow is never hot."
+      - "Bossi turns the example of fire against step 2."
+      - "Shorey looks at the word “deathless” behind step 2."
+      - "Stone, in defence of Socrates, sees a difference between the soul and snow."
+    questions:
+      - - "Whoever hopes for a life after death hopes for it as a person, with memories and friends."
+        - "Baumgartner and Shorey miss the person in the last proof."
+      - - "Everybody has agreed, and still some doubt remains."
+        - "Socrates and Simmias agree about what is left to do."
+  philosopher-cheerful:
+    objections:
+      - ~
+      - "Taylor reminds the reader of the weak point in the support for step 2."
+  earth-needs-no-support:
+    objections:
+      - ~
+      - "Aristotle, whom Couprie reports, ridicules step 3."
+  noble-risk:
+    questions:
+      - - "Socrates calls it a noble risk to believe in something like the story, and does not say why."
+        - "Bossi looks at what the belief does for the living."
+        - "Jucksch looks at how carefully Socrates has chosen."
+  proofs-together:
+    versions:
+      - "The answers begin with the proofs themselves, with the listeners or with what Socrates wants to reach."
+      - "Archer-Hind and Ritchie look at how the proofs follow each other."
+      - "Huang looks at the two friends whom Socrates has to convince."
+      - "Baumgartner and Xavier look at what Simmias and Socrates say about certainty."
+  who-survives:
+    versions:
+      - "Three answers go together with three ways of reading the dialogue."
+      - "Archer-Hind and Shorey keep to what the proofs say."
+      - "Xavier and Brisson start from what Socrates tells about the dead."
+      - "Baumgartner looks for a middle way in the teaching of rebirth."
+  socrates-or-plato:
+    versions:
+      - "One side trusts the dialogue as a report, and the other side reads it as a work of literature."
+      - "Burnet and Taylor think of the first readers."
+      - "Poddis compares the last hour with what the poison really does."
+  apology-or-phaedo:
+    versions:
+      - "Nobody denies that the two works sound different."
+      - "Guimarães compares the speech before the court with the proof that [[a:soul-imperishable|the soul is immortal]]."
+      - "Rahmati, who agrees with Rowe, and Burnet look at who is listening."
+  cock-for-asclepius:
+    versions:
+      - "The sentence has been explained since antiquity, and no explanation is accepted by everybody. The work tells of nobody who was cured, and mentions one person who was ill, Plato himself."
+      - "Archer-Hind follows a very old reading."
+      - "Costa and Cornelli think of everybody in the room."

@@ -1,0 +1,1150 @@
+# kind: primary (Plato's text), read (read by AI: whole, or only the abstract
+# where "abstract: true" says so) and reported (not read by AI; known through
+# works read). Details of works not read are given as the works read give them.
+# "silent: true" marks a work that states no open licence; "terms" then says
+# what its site states.
+
+- id: plato
+  kind: primary
+  author: "Plato"
+  title: "Crito"
+  detail: "translated by Benjamin Jowett; Project Gutenberg"
+  url: "https://www.gutenberg.org/ebooks/1657"
+  basis: "out of copyright. The translator died in 1893, more than 70 years ago, and the translation was first printed in 1871, more than 95 years ago"
+  read: "full text"
+  checked: "2026-12-25"
+  short: "Plato, Crito"
+
+- id: apology
+  kind: primary
+  author: "Plato"
+  title: "Apology"
+  detail: "translated by Benjamin Jowett; Project Gutenberg"
+  url: "https://www.gutenberg.org/ebooks/1656"
+  basis: "out of copyright. The translator died in 1893, more than 70 years ago, and the translation was first printed in 1871, more than 95 years ago"
+  read: "full text"
+  checked: "2026-12-27"
+  short: "Plato, Apology"
+
+- id: kuninski2011
+  kind: read
+  author: "Tomasz Kuniński"
+  title: "Platona Kriton. Wokół obywatelskiego nieposłuszeństwa i politycznego zobowiązania (Plato’s Crito on Civil Disobedience and Political Obligations)"
+  year: 2011
+  detail: "Peitho. Examina Antiqua 1 (2), 139–158; in Polish"
+  url: "https://pressto.amu.edu.pl/index.php/peitho/article/download/7842/7844"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://pressto.amu.edu.pl/index.php/peitho/about"
+  licenceNote: "The journal states the licence."
+  read: "full text"
+  checked: "2026-12-25"
+  short: "Kuniński (2011)"
+
+- id: domaradzki2011
+  kind: read
+  author: "Mikołaj Domaradzki"
+  title: "Defiance, Persuasion or Conformity? The Argument in Plato’s Apology and Crito"
+  year: 2011
+  detail: "Peitho. Examina Antiqua 1 (2), 111–121"
+  url: "https://pressto.amu.edu.pl/index.php/peitho/article/download/7840/7842"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://pressto.amu.edu.pl/index.php/peitho/about"
+  licenceNote: "The journal states the licence."
+  read: "full text"
+  checked: "2026-12-25"
+  short: "Domaradzki (2011)"
+
+- id: komorowska2011
+  kind: read
+  author: "Joanna Komorowska"
+  title: "Why Not Escape? On the Hosiotes in Plato’s Crito"
+  year: 2011
+  detail: "Peitho. Examina Antiqua 1 (2), 169–182"
+  url: "https://pressto.amu.edu.pl/index.php/peitho/article/download/7844/7846"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://pressto.amu.edu.pl/index.php/peitho/about"
+  licenceNote: "The journal states the licence."
+  read: "full text"
+  checked: "2026-12-25"
+  short: "Komorowska (2011)"
+
+- id: liebersohn2015a
+  kind: read
+  author: "Yosef Z. Liebersohn"
+  title: "Socrates, wake up! An analysis and exegesis of the “preface” in Plato’s Crito (43a1–b9)"
+  year: 2015
+  detail: "Plato Journal 15, 29–40"
+  url: "https://impactum-journals.uc.pt/platojournal/article/download/2183-4105_15_2/2086"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://impactum-journals.uc.pt/platojournal/article/view/2183-4105_15_2"
+  read: "full text"
+  checked: "2026-12-25"
+  short: "Liebersohn (2015), “Socrates, wake up!”"
+
+- id: liebersohn2015b
+  kind: read
+  author: "Yosef Z. Liebersohn"
+  title: "Persuasion, Justice and Democracy in Plato’s Crito"
+  year: 2015
+  detail: "Peitho. Examina Antiqua 1 (6), 147–166"
+  url: "https://pressto.amu.edu.pl/index.php/peitho/article/download/8362/8250"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://pressto.amu.edu.pl/index.php/peitho/about"
+  licenceNote: "The journal states the licence."
+  read: "full text"
+  checked: "2026-12-25"
+  short: "Liebersohn (2015), “Persuasion, Justice and Democracy”"
+
+- id: liebersohn2023
+  kind: read
+  author: "Yosef Z. Liebersohn"
+  title: "Crito’s Social Circles in Plato’s Crito"
+  year: 2023
+  detail: "Classica et Mediaevalia 72, 37–80"
+  url: "https://tidsskrift.dk/classicaetmediaevalia/article/download/137098/181539"
+  licence: "CC BY 3.0"
+  licenceUrl: "https://tidsskrift.dk/classicaetmediaevalia/en/article/view/137098"
+  read: "full text"
+  checked: "2026-12-25"
+  short: "Liebersohn (2023)"
+
+- id: liebersohn2024
+  kind: read
+  author: "Yosef Z. Liebersohn"
+  title: "Speech, Personification, and Friendship in Plato’s Crito"
+  year: 2024
+  detail: "Plato Journal 25, 119–129"
+  url: "https://impactum-journals.uc.pt/platojournal/article/download/12608/9960"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://impactum-journals.uc.pt/platojournal/article/view/12608"
+  read: "full text"
+  checked: "2026-12-25"
+  short: "Liebersohn (2024)"
+
+- id: gabor2018
+  kind: read
+  author: "Octavian Gabor"
+  title: "Justice between Mercy and Revenge in Sophocles’ Antigone and Plato’s Crito"
+  year: 2018
+  detail: "Lexicon Philosophicum 6, 35–53"
+  url: "https://lexicon.cnr.it/ojs/index.php/LP/article/download/599/439"
+  licence: "CC BY-NC-SA 4.0"
+  licenceUrl: "https://lexicon.cnr.it/ojs/index.php/LP/article/view/599"
+  licenceNote: "The page of the work names two licences, and the stricter one is taken."
+  read: "full text"
+  checked: "2026-12-25"
+  short: "Gabor (2018)"
+
+- id: solans2020
+  kind: read
+  author: "Miquel Solans Blasco"
+  title: "Saber, principios y deliberación. Una interpretación del saber moral en el Critón de Platón"
+  year: 2020
+  detail: "Pensamiento 76 (288), 5–29; in Spanish"
+  url: "https://revistas.comillas.edu/pensamiento/article/download/8889/11867"
+  licence: "CC BY-NC-ND 4.0"
+  licenceUrl: "https://revistas.comillas.edu/pensamiento/es/article/view/8889"
+  licenceNote: "The licence gives no right to share a changed version (“produce and reproduce, but not Share, Adapted Material”, section 2(a)(1)(B)), so the work is summarised loosely and not translated."
+  read: "full text"
+  checked: "2026-12-25"
+  short: "Solans Blasco (2020)"
+
+- id: motta2018
+  kind: read
+  author: "Guilherme Domingues da Motta and Silvia Regina da Silva Barros da Cunha"
+  title: "O Críton de Platão e a dignidade do direito"
+  year: 2018
+  detail: "Prometeus 11 (27), 199–215; in Portuguese"
+  url: "https://periodicos.ufs.br/prometeus/article/download/7548/7223"
+  licence: "CC BY-NC-ND"
+  licenceUrl: "https://periodicos.ufs.br/prometeus/about"
+  licenceNote: "The journal states the licence without a version number. The licence gives no right to share a changed version, so the work is summarised loosely and not translated."
+  read: "full text"
+  checked: "2026-12-25"
+  short: "Motta and Cunha (2018)"
+
+- id: alvarez2022
+  kind: read
+  author: "Cecilia Soledad Álvarez"
+  title: "¿Cómo justificar la decisión de morir en una celda? La utilización del recurso retórico de personificación de Las Leyes en Critón 50a–54c"
+  year: 2022
+  detail: "conference paper, Universidad Nacional de La Plata; in Spanish"
+  url: "https://sedici.unlp.edu.ar/bitstream/handle/10915/161740/Documento_completo.pdf?sequence=1"
+  licence: "CC BY-NC-SA 4.0"
+  licenceUrl: "https://sedici.unlp.edu.ar/handle/10915/161740"
+  read: "full text"
+  checked: "2026-12-25"
+  short: "Álvarez (2022)"
+
+- id: rivadeneyra2026
+  kind: read
+  author: "Roberto Rivadeneyra"
+  title: "Critón 43b10–11. Πλημμελής: afinación y justicia"
+  year: 2026
+  detail: "Plato Journal 27, 59–74; in Spanish"
+  url: "https://impactum-journals.uc.pt/platojournal/article/download/17695/12200"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://impactum-journals.uc.pt/platojournal/article/view/17695"
+  read: "full text"
+  checked: "2026-12-25"
+  short: "Rivadeneyra (2026)"
+
+- id: munoz2026
+  kind: read
+  author: "Antonio Muñoz Ballesta"
+  title: "Sobre el Critón. Notas acerca de la justicia, la permanencia y el contrato silencioso"
+  year: 2026
+  detail: "essay without references, deposited on Zenodo; in Spanish"
+  url: "https://zenodo.org/records/23842373"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://zenodo.org/records/23842373"
+  read: "full text"
+  checked: "2026-12-25"
+  short: "Muñoz Ballesta (2026)"
+
+- id: hohenstaufen2024
+  kind: read
+  author: "Friedrich Hohenstaufen (pen name)"
+  title: "«Критон» Платона: обзор диалога (О должном)"
+  year: 2024
+  detail: "critical overview without references, first published on the site Echafaud, deposited on Zenodo; in Russian"
+  url: "https://zenodo.org/records/25300666"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://zenodo.org/records/25300666"
+  read: "full text"
+  checked: "2026-12-25"
+  short: "Hohenstaufen (2024)"
+
+- id: levystone2019
+  kind: read
+  author: "David Lévystone"
+  title: "What Rules and Laws does Socrates Obey?"
+  year: 2019
+  detail: "Tópicos 57, 399–430"
+  url: "https://scielo.org.mx/j/trf/a/CcwBhjMd8fg3W9K8RCYy5kp/?lang=en"
+  licence: "CC BY-NC-SA 4.0"
+  licenceUrl: "https://scielo.org.mx/j/trf/a/CcwBhjMd8fg3W9K8RCYy5kp/?lang=en"
+  licenceNote: "The page of the work names CC BY-NC 4.0 and its file CC BY-NC-SA 4.0; the stricter one is taken."
+  read: "full text"
+  checked: "2026-12-26"
+  short: "Lévystone (2019)"
+
+- id: marcou2020
+  kind: read
+  author: "Andreas Marcou"
+  title: "Obedience and Disobedience in Plato’s Crito and the Apology: Anticipating the Democratic Turn of Civil Disobedience"
+  year: 2020
+  detail: "The Journal of Ethics 25, 339–359"
+  url: "https://knowledge.lancashire.ac.uk/id/eprint/38473/"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://knowledge.lancashire.ac.uk/id/eprint/38473/"
+  read: "full text"
+  checked: "2026-12-26"
+  short: "Marcou (2020)"
+
+- id: toledo2006
+  kind: read
+  author: "Plínio Fernandes Toledo"
+  title: "As razões de Sócrates ou o conflito de modelos no Críton de Platão: uma polêmica"
+  year: 2006
+  detail: "Prisma Jurídico 5, 257–274; in Portuguese"
+  url: "https://periodicos.uninove.br/prisma/article/view/614"
+  licence: "CC BY-NC-SA 4.0"
+  licenceUrl: "https://periodicos.uninove.br/prisma/article/view/614"
+  read: "full text"
+  checked: "2026-12-26"
+  short: "Toledo (2006)"
+
+- id: warren2023
+  kind: read
+  author: "James Warren"
+  title: "Forms of Agreement in Plato’s Crito"
+  year: 2023
+  detail: "Proceedings of the Aristotelian Society 123 (1), 26–50"
+  url: "https://doi.org/10.1093/arisoc/aoad003"
+  licence: "CC BY-NC 4.0"
+  licenceUrl: "https://www.repository.cam.ac.uk/items/44f7771b-518a-4322-83cd-a8f034b0e563"
+  licenceNote: "The page that was read has no page numbers, so places are given by part."
+  read: "full text"
+  checked: "2026-12-26"
+  short: "Warren (2023)"
+
+- id: colen2013
+  kind: read
+  author: "José Colen"
+  title: "Porque obedecer às leis? Reler o Críton de Platão"
+  year: 2013
+  detail: "Diário de Bordo 5, 1–37; in Portuguese"
+  url: "https://hdl.handle.net/1822/55946"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://hdl.handle.net/1822/55946"
+  read: "full text"
+  checked: "2026-12-26"
+  short: "Colen (2013)"
+
+- id: magoja2015
+  kind: read
+  author: "Eduardo Esteban Magoja"
+  title: "El significado de la prosopopeya de las Leyes en el Critón de Platón"
+  year: 2015
+  detail: "Anales del Seminario de Historia de la Filosofía 32 (1), 11–39; in Spanish"
+  url: "https://revistas.ucm.es/index.php/ASHF/article/view/48678"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://revistas.ucm.es/index.php/ASHF/article/view/48678"
+  read: "full text"
+  checked: "2026-12-26"
+  short: "Magoja (2015)"
+
+- id: magoja2017
+  kind: read
+  author: "Eduardo Esteban Magoja"
+  title: "¿Obedecer las leyes?: utilitarismo, retórica forense y autoridad en el Critón de Platón (50a6–50b5)"
+  year: 2017
+  detail: "Tópicos 53, 411–434; in Spanish"
+  url: "https://revistas.up.edu.mx/topicos/article/view/815"
+  licence: "CC BY-NC-SA 4.0"
+  licenceUrl: "https://api.crossref.org/works/10.21555/top.v0i53.815"
+  licenceNote: "The licence stands in the record that the publisher deposited with the index Crossref."
+  read: "full text"
+  checked: "2026-12-26"
+  short: "Magoja (2017)"
+
+- id: garciamaynez1974
+  kind: read
+  author: "Eduardo García Máynez"
+  title: "Tesis del Critón sobre el deber de obediencia a las leyes del Estado y las sentencias de sus jueces"
+  year: 1974
+  detail: "Diánoia 20, 10–22; in Spanish"
+  url: "https://dianoia.filosoficas.unam.mx/index.php/dianoia/article/view/990"
+  licence: "CC BY-NC-ND 4.0"
+  licenceUrl: "https://dianoia.filosoficas.unam.mx/index.php/dianoia/article/view/990"
+  licenceNote: "The licence gives no right to share a changed version, so the work is summarised loosely and not translated."
+  read: "full text"
+  checked: "2026-12-26"
+  short: "García Máynez (1974)"
+
+- id: jedan2010
+  kind: read
+  author: "Christoph Jedan"
+  title: "Sokrates und die deliberative Demokratie"
+  year: 2010
+  detail: "Peitho. Examina Antiqua 1 (1), 31–43; in German"
+  url: "https://pressto.amu.edu.pl/index.php/peitho/article/download/7693/7693"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://pressto.amu.edu.pl/index.php/peitho/about"
+  licenceNote: "The journal states the licence."
+  read: "full text"
+  checked: "2026-12-26"
+  short: "Jedan (2010)"
+
+- id: bezus2024
+  kind: read
+  author: "Pablo Bezus"
+  title: "La obligación política en Platón como un problema de doble vía: perspectivas desde Apología, Critón y República"
+  year: 2024
+  detail: "Revista de Filosofía (La Plata) 54 (2), e113; in Spanish"
+  url: "https://doi.org/10.24215/29533392e113"
+  licence: "CC BY-NC-SA 4.0"
+  licenceUrl: "https://www.rdf.fahce.unlp.edu.ar/article/download/RdFe113/20350"
+  read: "full text"
+  checked: "2026-12-26"
+  short: "Bezus (2024)"
+
+# No open licence is stated where the work is published. Read under the
+# exceptions for research ("silent: true"); "terms" says what was looked at.
+
+- id: wasmuth2020
+  kind: read
+  silent: true
+  author: "Ellisif Wasmuth"
+  title: "Why Socrates’ Legs Didn’t Run Off to Megara: Moral Deliberation in Plato’s Crito"
+  year: 2020
+  detail: "Phronesis 65 (4), 380–413; read in the accepted version, which has page numbers of its own"
+  url: "https://repository.essex.ac.uk/27904/"
+  terms: "The repository of the University of Essex offers the accepted version to every reader. The record names no licence and the file carries no notice of rights; the footer of the repository’s pages reads “© 2023 University of Essex. All rights reserved”."
+  read: "full text"
+  checked: "2026-12-26"
+  short: "Wasmuth (2020)"
+
+- id: tilleczek2024
+  kind: read
+  silent: true
+  author: "William Tilleczek"
+  title: "Between Authority and Care: Plato’s Crito as Defense of the Philosophical Life"
+  year: 2024
+  detail: "Dionysius 39, 97–129"
+  url: "https://ojs.library.dal.ca/dionysius/article/view/12200"
+  terms: "The journal offers the text to every reader and says nothing about reuse."
+  read: "full text"
+  checked: "2026-12-26"
+  short: "Tilleczek (2024)"
+
+- id: depaoli2017
+  kind: read
+  silent: true
+  author: "Beatriz de Paoli"
+  title: "Um sonho homérico no Críton de Platão"
+  year: 2017
+  detail: "Anais de Filosofia Clássica 11 (21), 16–28; in Portuguese"
+  url: "https://revistas.ufrj.br/index.php/FilosofiaClassica/article/view/13453"
+  terms: "The journal offers the text to every reader and says nothing about reuse."
+  read: "full text"
+  checked: "2026-12-26"
+  short: "De Paoli (2017)"
+
+- id: woodruff2022
+  kind: read
+  silent: true
+  author: "Paul Woodruff"
+  title: "Plato’s Shorter Ethical Works"
+  year: 2022
+  detail: "Stanford Encyclopedia of Philosophy, first published in 2005"
+  url: "https://plato.stanford.edu/entries/plato-ethics-shorter/"
+  terms: "The terms of the site give each user a licence “to read, download, make copies, print, search, or link to the full text of each SEP entry” and do not mention AI. Only the parts on the Crito were read."
+  read: "the parts on the Crito"
+  checked: "2026-12-26"
+  short: "Woodruff (2022)"
+
+- id: lane2023
+  kind: read
+  silent: true
+  author: "Melissa Lane"
+  title: "Ancient Political Philosophy"
+  year: 2023
+  detail: "Stanford Encyclopedia of Philosophy, first published in 2010"
+  url: "https://plato.stanford.edu/entries/ancient-political/"
+  terms: "The terms of the site give each user a licence “to read, download, make copies, print, search, or link to the full text of each SEP entry” and do not mention AI. Only the parts on the Crito were read."
+  read: "the parts on the Crito"
+  checked: "2026-12-26"
+  short: "Lane (2023)"
+
+- id: dagger2021
+  kind: read
+  silent: true
+  author: "Richard Dagger and David Lefkowitz"
+  title: "Political Obligation"
+  year: 2021
+  detail: "Stanford Encyclopedia of Philosophy, first published in 2007"
+  url: "https://plato.stanford.edu/entries/political-obligation/"
+  terms: "The terms of the site give each user a licence “to read, download, make copies, print, search, or link to the full text of each SEP entry” and do not mention AI. Only the parts on the Crito were read."
+  read: "the parts on the Crito"
+  checked: "2026-12-26"
+  short: "Dagger and Lefkowitz (2021)"
+
+- id: nails2022
+  kind: read
+  silent: true
+  author: "Debra Nails and S. Sara Monoson"
+  title: "Socrates"
+  year: 2022
+  detail: "Stanford Encyclopedia of Philosophy, first published in 2005"
+  url: "https://plato.stanford.edu/entries/socrates/"
+  terms: "The terms of the site give each user a licence “to read, download, make copies, print, search, or link to the full text of each SEP entry” and do not mention AI. Only the parts on the Crito were read."
+  read: "the parts on the Crito"
+  checked: "2026-12-26"
+  short: "Nails and Monoson (2022)"
+
+# Only the abstract could be read. "abstract: true" says so wherever the work is named.
+
+- id: feldman2022
+  kind: read
+  abstract: true
+  author: "Sarah Feldman"
+  title: "Common Ground or Double Bind? The Possibility of Dialogue in Plato’s Crito"
+  year: 2022
+  detail: "Areté 36, 21–44"
+  url: "https://doi.org/10.18800/arete.2022ext.002"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://api.crossref.org/works/10.18800/arete.2022ext.002"
+  licenceNote: "The licence and the abstract stand in the record that the publisher deposited with the index Crossref."
+  read: "abstract"
+  checked: "2026-12-26"
+  short: "Feldman (2022)"
+
+- id: ogali2023
+  kind: read
+  abstract: true
+  author: "Matthew Dayi Ogali"
+  title: "Plato’s Crito and the Contradictions of Modern Citizenship"
+  year: 2023
+  detail: "International Journal of Philosophy 11 (2), 17–27"
+  url: "https://www.sciencepublishinggroup.com/article/10.11648/j.ijp.20231102.12"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://www.sciencepublishinggroup.com/article/10.11648/j.ijp.20231102.12"
+  read: "abstract"
+  checked: "2026-12-26"
+  short: "Ogali (2023)"
+
+# Not read by AI. Known here through the works named in "via".
+
+- id: kraut1984
+  kind: reported
+  author: "Richard Kraut"
+  title: "Socrates and the State"
+  detail: "Princeton, 1984"
+  via: [kuninski2011, domaradzki2011, komorowska2011, liebersohn2015b, liebersohn2023, liebersohn2024, solans2020, colen2013, marcou2020, wasmuth2020, tilleczek2024]
+  short: "Kraut (1984)"
+
+- id: weiss1998
+  kind: reported
+  author: "Roslyn Weiss"
+  title: "Socrates Dissatisfied: An Analysis of Plato’s Crito"
+  detail: "Oxford, 1998"
+  via: [domaradzki2011, liebersohn2015a, liebersohn2015b, liebersohn2023, gabor2018, alvarez2022, solans2020]
+  short: "Weiss (1998)"
+
+- id: vlastos1974
+  kind: reported
+  author: "Gregory Vlastos"
+  title: "Socrates on Political Obedience and Disobedience"
+  detail: "The Yale Review 63 (1974), 517–534"
+  via: [kuninski2011, domaradzki2011, levystone2019]
+  short: "Vlastos (1974)"
+
+- id: vlastos1991
+  kind: reported
+  author: "Gregory Vlastos"
+  title: "Socrates’ Rejection of Retaliation"
+  detail: "in Socrates, Ironist and Moral Philosopher, 1991, 179–199"
+  via: [kuninski2011, gabor2018, liebersohn2015b, liebersohn2023]
+  short: "Vlastos (1991)"
+
+- id: vlastos1994
+  kind: reported
+  author: "Gregory Vlastos"
+  title: "Socratic Studies"
+  detail: "Cambridge, 1994, with the essay “The Historical Socrates and Athenian Democracy”"
+  via: [gabor2018, domaradzki2011, motta2018, jedan2010]
+  short: "Vlastos (1994)"
+
+- id: vlastos1985
+  kind: reported
+  author: "Gregory Vlastos"
+  title: "Happiness and Virtue in Socrates’ Moral Theory"
+  detail: "Topoi 4 (1985), 3–22"
+  via: [solans2020]
+  short: "Vlastos (1985)"
+
+- id: woozley1980
+  kind: reported
+  author: "A. D. Woozley"
+  title: "Socrates on Disobeying the Law"
+  detail: "in G. Vlastos (ed.), The Philosophy of Socrates, 1980, 299–318"
+  via: [kuninski2011]
+  short: "Woozley (1980)"
+
+- id: woozley1979
+  kind: reported
+  author: "A. D. Woozley"
+  title: "Law and Obedience: The Arguments of Plato’s Crito"
+  detail: "Chapel Hill and London, 1979"
+  via: [liebersohn2015a, liebersohn2015b, liebersohn2023, magoja2017]
+  short: "Woozley (1979)"
+
+- id: stokes2005
+  kind: reported
+  author: "Michael C. Stokes"
+  title: "Dialectic in Action: An Examination of Plato’s Crito"
+  detail: "Swansea, 2005"
+  via: [liebersohn2015a, liebersohn2015b, liebersohn2023, gabor2018, solans2020]
+  short: "Stokes (2005)"
+
+- id: foucault
+  kind: reported
+  author: "Michel Foucault"
+  title: "Le Courage de la vérité"
+  detail: "lectures at the Collège de France, 1983–1984; Paris, 2008 or 2009, as Tilleczek cites the book"
+  via: [tilleczek2024]
+  short: "Foucault"
+
+- id: zuckert2009
+  kind: reported
+  author: "Catherine H. Zuckert"
+  title: "Plato’s Philosophers: The Coherence of the Dialogues"
+  detail: "Chicago, 2009"
+  via: [tilleczek2024]
+  short: "Zuckert (2009)"
+
+- id: harte1999
+  kind: reported
+  author: "Verity Harte"
+  title: "Conflicting Values in Plato’s Crito"
+  detail: "Archiv für Geschichte der Philosophie 81 (1999), 117–147"
+  via: [liebersohn2015b, liebersohn2023, komorowska2011, wasmuth2020, tilleczek2024]
+  short: "Harte (1999)"
+
+- id: bostock1990
+  kind: reported
+  author: "David Bostock"
+  title: "The Interpretation of Plato’s Crito"
+  detail: "Phronesis 35 (1990), 1–20"
+  via: [domaradzki2011, komorowska2011, wasmuth2020, levystone2019]
+  short: "Bostock (1990)"
+
+- id: brickhouse1984
+  kind: reported
+  author: "Thomas C. Brickhouse and Nicholas D. Smith"
+  title: "Socrates and Obedience to the Law"
+  detail: "Apeiron 18 (1984), 10–17; Lévystone cites it with their paper of 1985, The Formal Charges Against Socrates"
+  via: [levystone2019]
+  short: "Brickhouse and Smith (1984)"
+
+- id: mulgan1972
+  kind: reported
+  author: "R. G. Mulgan"
+  title: "Socrates and Authority"
+  detail: "Greece and Rome 19 (1972), 208–212"
+  via: [levystone2019]
+  short: "Mulgan (1972)"
+
+- id: hegel
+  kind: reported
+  author: "G. W. F. Hegel"
+  title: "Lectures on the History of Philosophy"
+  detail: "the part on Socrates, quoted by Lévystone in Haldane’s translation"
+  via: [levystone2019]
+  short: "Hegel"
+
+- id: romilly2001
+  kind: reported
+  author: "Jacqueline de Romilly"
+  title: "La loi dans la pensée grecque"
+  detail: "Paris, first printed in 1971; cited by Lévystone in the printing of 2001"
+  via: [levystone2019]
+  short: "De Romilly (2001)"
+
+- id: barker1977
+  kind: reported
+  author: "A. Barker"
+  title: "Why Did Socrates Refuse to Escape?"
+  detail: "Phronesis 22 (1977), 13–28"
+  via: [levystone2019]
+  short: "Barker (1977)"
+
+- id: brickhouse2004
+  kind: reported
+  author: "Thomas C. Brickhouse and Nicholas D. Smith"
+  title: "Routledge Philosophy Guidebook to Plato and the Trial of Socrates"
+  detail: "New York, 2004"
+  via: [marcou2020]
+  short: "Brickhouse and Smith (2004)"
+
+- id: heinze2018
+  kind: reported
+  author: "Eric Heinze"
+  title: "The Constitution of the Constitution"
+  detail: "in Rancière and the Possibility of Law, London, 2018"
+  via: [marcou2020]
+  short: "Heinze (2018)"
+
+- id: brickhouse2006
+  kind: reported
+  author: "Thomas C. Brickhouse and Nicholas D. Smith"
+  title: "Socrates and the Laws of Athens"
+  detail: "Philosophy Compass 1 (2006), 564–570"
+  via: [wasmuth2020]
+  short: "Brickhouse and Smith (2006)"
+
+- id: hatzistavrou2013
+  kind: reported
+  author: "A. Hatzistavrou"
+  title: "Crito’s Failure to Deliberate Socratically"
+  detail: "Classical Quarterly 63 (2013), 580–594"
+  via: [wasmuth2020]
+  short: "Hatzistavrou (2013)"
+
+- id: panagiotou1987
+  kind: reported
+  author: "S. Panagiotou"
+  title: "Justified Disobedience in the Crito?"
+  detail: "in Justice, Law and Method in Plato and Aristotle, Edmonton, 1987, 35–50"
+  via: [wasmuth2020]
+  short: "Panagiotou (1987)"
+
+- id: gowder2015
+  kind: reported
+  author: "M. Gowder"
+  title: "What the Laws Demand of Socrates—and of Us"
+  detail: "The Monist 98 (2015), 360–374"
+  via: [wasmuth2020, marcou2020]
+  short: "Gowder (2015)"
+
+- id: brickhouse1994
+  kind: reported
+  author: "Thomas C. Brickhouse and Nicholas D. Smith"
+  title: "Plato’s Socrates"
+  detail: "Oxford, 1994"
+  via: [domaradzki2011, solans2020]
+  short: "Brickhouse and Smith (1994)"
+
+- id: young1974
+  kind: reported
+  author: "Gary Young"
+  title: "Socrates and Obedience"
+  detail: "Phronesis 19 (1974), 1–29"
+  via: [komorowska2011, alvarez2022, liebersohn2024, solans2020]
+  short: "Young (1974)"
+
+- id: miller1996
+  kind: reported
+  author: "Mitchell Miller"
+  title: "“The Arguments I Seem to Hear”: Argument and Irony in the Crito"
+  detail: "Phronesis 41 (1996), 121–137"
+  via: [liebersohn2023, domaradzki2011]
+  short: "Miller (1996)"
+
+- id: allen1972
+  kind: reported
+  author: "R. E. Allen"
+  title: "Law and Justice in Plato’s Crito"
+  detail: "Journal of Philosophy (1972), 557–567"
+  via: [liebersohn2015b, liebersohn2023]
+  short: "Allen (1972)"
+
+- id: allen1980
+  kind: reported
+  author: "R. E. Allen"
+  title: "Socrates and Legal Obligation"
+  detail: "Minneapolis, 1980"
+  via: [liebersohn2015b, liebersohn2023, wasmuth2020, magoja2017, colen2013]
+  short: "Allen (1980)"
+
+- id: steadman2006
+  kind: reported
+  author: "G. D. Steadman"
+  title: "The Unity of Plato’s Crito"
+  detail: "The Classical Journal 101 (2006), 361–382"
+  via: [solans2020, magoja2015, colen2013]
+  short: "Steadman (2006)"
+
+- id: lane1998
+  kind: reported
+  author: "Melissa Lane"
+  title: "Argument and Agreement in Plato’s Crito"
+  detail: "History of Political Thought 19 (1998), 313–330"
+  via: [solans2020, warren2023, wasmuth2020]
+  short: "Lane (1998)"
+
+- id: kahn1992
+  kind: reported
+  author: "Charles Kahn"
+  title: "Vlastos’s Socrates"
+  detail: "Phronesis 37 (1992), 233–258"
+  via: [solans2020]
+  short: "Kahn (1992)"
+
+- id: kahn1998
+  kind: reported
+  author: "Charles H. Kahn"
+  title: "Plato and the Socratic Dialogue: The Philosophical Use of a Literary Form"
+  detail: "Cambridge, 1998"
+  via: [domaradzki2011]
+  short: "Kahn (1998)"
+
+- id: moore2011
+  kind: reported
+  author: "Ch. Moore"
+  title: "Socratic Persuasion in the Crito"
+  detail: "British Journal for the History of Philosophy 19 (2011), 1021–1046"
+  via: [liebersohn2024, liebersohn2015b]
+  short: "Moore (2011)"
+
+- id: garcianovo1990
+  kind: reported
+  author: "Elsa García Novo"
+  title: "Ocaso y alba de Sócrates. Pl. Cr. 43a1–46a8"
+  detail: "Cuadernos de filología clásica 24 (1990), 127–134"
+  via: [rivadeneyra2026]
+  short: "García Novo (1990)"
+
+- id: thesleff1982
+  kind: reported
+  author: "H. Thesleff"
+  title: "Studies in Platonic Chronology"
+  detail: "1982"
+  via: [hohenstaufen2024]
+  short: "Thesleff (1982)"
+
+- id: thomason2012
+  kind: reported
+  author: "S. Thomason"
+  title: "Law, Philosophy, and Civil Disobedience: The Laws’ Speech in Plato’s ‘Crito’"
+  detail: "2012; an online text, as Álvarez cites it"
+  via: [alvarez2022]
+  short: "Thomason (2012)"
+
+- id: stone1988
+  kind: reported
+  author: "I. F. Stone"
+  title: "The Trial of Socrates"
+  detail: "cited by Motta and Cunha in the Portuguese translation, O Julgamento de Sócrates, São Paulo, 1988"
+  via: [motta2018]
+  short: "Stone (1988)"
+
+- id: burnet1924
+  kind: read
+  author: "John Burnet"
+  title: "Plato’s Euthyphro, Apology of Socrates and Crito"
+  year: 1924
+  detail: "edition with notes, Oxford, Clarendon Press"
+  url: "https://archive.org/details/PlatosEuthyphroApologyOfSocratesAndCritoJohnBurneted."
+  basis: "out of copyright. The author died in 1928, more than 70 years ago, and the book was printed in 1924, more than 95 years ago"
+  read: "the notes on the Crito at 44b and 47d"
+  checked: "2026-12-28"
+  short: "Burnet (1924)"
+
+- id: noussan1974
+  kind: reported
+  author: "L. Noussan-Lettry"
+  title: "Spekulatives Denken in Platons Frühschriften: Apologie und Kriton"
+  detail: "Freiburg im Breisgau, 1974"
+  via: [solans2020]
+  short: "Noussan-Lettry (1974)"
+
+- id: kahn1979
+  kind: reported
+  author: "Charles H. Kahn"
+  title: "The Art and Thought of Heraclitus"
+  detail: "Cambridge, 1979; also “Pre-Platonic Ethics”, in S. Everson (ed.), Ethics, Cambridge, 1998, 27–48"
+  via: [solans2020]
+  short: "Kahn (1979)"
+
+- id: taylor1926
+  kind: read
+  author: "A. E. Taylor"
+  title: "Plato: The Man and His Work"
+  year: 1926
+  detail: "London, Methuen"
+  url: "https://archive.org/details/in.ernet.dli.2015.476421"
+  basis: "out of copyright. The author died in 1945, more than 70 years ago, and the book was printed in 1926, more than 95 years ago"
+  read: "pages 169 to 171, on the Crito"
+  checked: "2026-12-28"
+  short: "Taylor (1926)"
+
+- id: gaus
+  kind: reported
+  author: "Hermann Gaus"
+  title: "Philosophischer Handkommentar zu den Dialogen Platos"
+  detail: "part 1, second half; cited by García Máynez without a year"
+  via: [garciamaynez1974]
+  short: "Gaus"
+
+- id: fowler1966
+  kind: reported
+  author: "Harold North Fowler"
+  title: "Introduction to the Crito"
+  detail: "in his translation of the Euthyphro, Apology, Crito, Phaedo and Phaedrus, Loeb Classical Library; cited by García Máynez in the printing of 1966"
+  via: [garciamaynez1974]
+  short: "Fowler (1966)"
+
+- id: barker
+  kind: reported
+  author: "Ernest Barker"
+  title: "The Politics of Aristotle, translated with an introduction"
+  detail: "Oxford; cited by García Máynez in the printing of 1968"
+  via: [garciamaynez1974]
+  short: "Barker"
+
+- id: euben1978
+  kind: reported
+  author: "J. P. Euben"
+  title: "Philosophy and Politics in Plato’s Crito"
+  detail: "Political Theory 6 (1978), 149–172"
+  via: [magoja2015]
+  short: "Euben (1978)"
+
+- id: adam
+  kind: reported
+  author: "James Adam"
+  title: "Plato: Crito"
+  detail: "edition with notes, Cambridge, first printed in 1888"
+  via: [magoja2015, depaoli2017, liebersohn2015b, liebersohn2023]
+  short: "Adam (1888)"
+
+- id: guarinoni2008
+  kind: reported
+  author: "R. V. Guarinoni"
+  title: "Sócrates, San Pablo y la obediencia al derecho"
+  detail: "Anuario de Filosofía Jurídica y Social 28, Buenos Aires, 2008, 331–345"
+  via: [magoja2015]
+  short: "Guarinoni (2008)"
+
+- id: colaiaco2001
+  kind: reported
+  author: "James A. Colaiaco"
+  title: "Socrates against Athens: Philosophy on Trial"
+  detail: "London, 2001"
+  via: [magoja2015, solans2020]
+  short: "Colaiaco (2001)"
+
+- id: eggerslan2010
+  kind: reported
+  author: "Conrado Eggers Lan"
+  title: "Platón. Critón"
+  detail: "translation with notes, Buenos Aires, 2010"
+  via: [magoja2015]
+  short: "Eggers Lan (2010)"
+
+- id: martin1970
+  kind: reported
+  author: "Rex Martin"
+  title: "Socrates on Disobedience to Law"
+  detail: "The Review of Metaphysics 24 (1970), 21–38"
+  via: [magoja2015, kuninski2011, levystone2019]
+  short: "Martin (1970)"
+
+- id: garver2012
+  kind: reported
+  author: "Eugene Garver"
+  title: "Plato’s Crito on the Nature of Persuasion and Obedience"
+  detail: "Polis 29 (2012), 1–20"
+  via: [liebersohn2015b, liebersohn2023, liebersohn2024, magoja2015]
+  short: "Garver (2012)"
+
+- id: greenberg1965
+  kind: reported
+  author: "N. A. Greenberg"
+  title: "Socrates’ Choice in the Crito"
+  detail: "Harvard Studies in Classical Philology 70 (1965), 45–82"
+  via: [domaradzki2011, komorowska2011]
+  short: "Greenberg (1965)"
+
+- id: erler2007
+  kind: reported
+  author: "Michael Erler"
+  title: "Platon"
+  detail: "in H. Flashar (ed.), Grundriss der Geschichte der Philosophie. Die Philosophie der Antike 2/2, Basel, 2007"
+  via: [domaradzki2011]
+  short: "Erler (2007)"
+
+- id: colson1985
+  kind: reported
+  author: "D. D. Colson"
+  title: "On Appealing to Athenian Law to Justify Socrates’ Disobedience"
+  detail: "Apeiron 19 (1985), 133–151"
+  via: [domaradzki2011]
+  short: "Colson (1985)"
+
+- id: colson1989
+  kind: reported
+  author: "D. D. Colson"
+  title: "Crito 51A–C: To What Does Socrates Owe Obedience?"
+  detail: "Phronesis 34 (1989), 27–55"
+  via: [domaradzki2011, magoja2015]
+  short: "Colson (1989)"
+
+- id: dyson1978
+  kind: reported
+  author: "M. Dyson"
+  title: "The Structure of the Laws’ Speech in Plato’s Crito"
+  detail: "The Classical Quarterly 28 (1978), 427–436"
+  via: [domaradzki2011]
+  short: "Dyson (1978)"
+
+- id: farrell1978
+  kind: reported
+  author: "D. Farrell"
+  title: "Illegal Actions, Universal Maxims, and the Duty to Obey the Law: The Case for Civil Authority in the Crito"
+  detail: "Political Theory 6 (1978), 173–189"
+  via: [liebersohn2023]
+  short: "Farrell (1978)"
+
+- id: weinrib1982
+  kind: reported
+  author: "R. Weinrib"
+  title: "Obedience to the Law in Plato’s Crito"
+  detail: "American Journal of Jurisprudence 27 (1982), 85–108"
+  via: [liebersohn2023, liebersohn2024]
+  short: "Weinrib (1982)"
+
+- id: ober
+  kind: reported
+  author: "Josiah Ober"
+  title: "Socrates and Democratic Athens"
+  detail: "in D. R. Morrison (ed.), The Cambridge Companion to Socrates, 2011, 138–178; Álvarez quotes an earlier online version"
+  via: [alvarez2022, motta2018, liebersohn2023]
+  short: "Ober (2011)"
+
+- id: ober1998
+  kind: reported
+  author: "Josiah Ober"
+  title: "Political Dissent in Democratic Athens: Intellectual Critics of Popular Rule"
+  detail: "Princeton, 1998"
+  via: [komorowska2011]
+  short: "Ober (1998)"
+
+- id: walker1988
+  kind: reported
+  author: "A. D. M. Walker"
+  title: "Political Obligation and the Argument from Gratitude"
+  detail: "Philosophy and Public Affairs 17 (1988), 191–211"
+  via: [kuninski2011, bezus2024]
+  short: "Walker (1988)"
+
+- id: simmons1979
+  kind: reported
+  author: "A. John Simmons"
+  title: "Moral Principles and Political Obligations"
+  detail: "Princeton, 1979"
+  via: [kuninski2011]
+  short: "Simmons (1979)"
+
+- id: simmons1996
+  kind: reported
+  author: "A. John Simmons"
+  title: "Associative Political Obligations"
+  detail: "Ethics 106 (1996), 247–273"
+  via: [kuninski2011]
+  short: "Simmons (1996)"
+
+- id: klosko
+  kind: reported
+  author: "George Klosko"
+  title: "Political Obligation and Gratitude; The Principle of Fairness and Political Obligation"
+  detail: "Philosophy and Public Affairs 18 (1989), 352–358; Rowman & Littlefield, 2003"
+  via: [kuninski2011]
+  short: "Klosko (1989, 2003)"
+
+- id: nozick
+  kind: reported
+  author: "Robert Nozick"
+  title: "Anarchy, State, and Utopia"
+  detail: "cited by Kuniński in the Polish translation of 1999"
+  via: [kuninski2011]
+  short: "Nozick"
+
+- id: wood1996
+  kind: reported
+  author: "E. M. Wood and N. Wood"
+  title: "Socrates on Democracy: A Reply to Gregory Vlastos"
+  detail: "in W. J. Prior (ed.), Socrates: Critical Assessments, Routledge, 1996, 45–68"
+  via: [kuninski2011]
+  short: "Wood and Wood (1996)"
+
+- id: dagger2007
+  kind: reported
+  author: "Richard Dagger"
+  title: "Political Obligation"
+  detail: "Stanford Encyclopedia of Philosophy, 2007"
+  via: [kuninski2011]
+  short: "Dagger (2007)"
+
+- id: rawls
+  kind: reported
+  author: "John Rawls"
+  title: "A Theory of Justice"
+  detail: "cited by Kuniński in the Polish translation; also “Justice as Fairness”, Philosophical Review 67 (1958)"
+  via: [kuninski2011]
+  short: "Rawls"
+
+- id: hart
+  kind: reported
+  author: "H. L. A. Hart"
+  title: "Are There Any Natural Rights?"
+  detail: "Philosophical Review 64, 175–191; dated 1950 by Kuniński"
+  via: [kuninski2011]
+  short: "Hart"
+
+- id: popper
+  kind: reported
+  author: "Karl Popper"
+  title: "The Open Society and Its Enemies, volume 1"
+  detail: "cited by Colen in the London printing of 2003"
+  via: [colen2013]
+  short: "Popper"
+
+- id: gomperz
+  kind: reported
+  author: "Theodor Gomperz"
+  title: "Greek Thinkers"
+  detail: "cited by Colen in the London printing of 1964"
+  via: [colen2013]
+  short: "Gomperz"
+
+- id: berlin2005
+  kind: reported
+  author: "Isaiah Berlin"
+  title: "The Birth of Greek Individualism"
+  detail: "in Liberty, Oxford, 2005"
+  via: [colen2013]
+  short: "Berlin (2005)"
+
+- id: havelock1983
+  kind: reported
+  author: "Eric A. Havelock"
+  title: "Essays in Ancient Greek Philosophy, volume 2"
+  detail: "Albany, 1983, 160–161, as Colen cites it"
+  via: [colen2013]
+  short: "Havelock (1983)"
+
+- id: strauss1983
+  kind: reported
+  author: "Leo Strauss"
+  title: "On Plato’s Apology of Socrates and Crito"
+  detail: "in Studies in Platonic Political Philosophy, Chicago, 1983"
+  via: [colen2013, tilleczek2024]
+  short: "Strauss (1983)"
+
+- id: brown2006
+  kind: reported
+  author: "Lesley Brown"
+  title: "Did Socrates Agree to Obey the Laws of Athens?"
+  detail: "in L. Judson and V. Karasmanis (eds.), Remembering Socrates, Oxford, 2006, 72–87"
+  via: [warren2023]
+  short: "Brown (2006)"
+
+- id: kramer1988
+  kind: reported
+  author: "Scott Kramer"
+  title: "Socrates’ Dream: Crito 44a–b"
+  detail: "The Classical Journal 83 (1988), 193–197"
+  via: [depaoli2017]
+  short: "Kramer (1988)"
+
+- id: mcneal1992
+  kind: reported
+  author: "Richard A. McNeal"
+  title: "Law and Rhetoric in the Crito"
+  detail: "Frankfurt, 1992"
+  via: [magoja2015]
+  short: "McNeal (1992)"
+
+- id: dasti2007
+  kind: reported
+  author: "Matthew R. Dasti"
+  title: "The Crito’s ‘Integrity’"
+  detail: "Apeiron 40 (2007), 123–140"
+  via: [magoja2015]
+  short: "Dasti (2007)"
+
+- id: smith1973
+  kind: reported
+  author: "M. B. E. Smith"
+  title: "Is There a Prima Facie Obligation to Obey the Law?"
+  detail: "1973; reprinted in W. A. Edmundson (ed.), The Duty to Obey the Law, 1999, 75–106"
+  via: [magoja2017]
+  short: "Smith (1973)"
+
+- id: rosen1973
+  kind: reported
+  author: "F. Rosen"
+  title: "Obligation and Friendship in Plato’s Crito"
+  detail: "Political Theory 1 (1973), 307–316"
+  via: [bezus2024]
+  short: "Rosen (1973)"
+
+- id: locke
+  kind: reported
+  author: "John Locke"
+  title: "Second Treatise of Government"
+  detail: "cited by Bezus in a Spanish translation of 2015"
+  via: [bezus2024]
+  short: "Locke"
+
+- id: shklar2019
+  kind: reported
+  author: "Judith Shklar"
+  title: "On Political Obligation"
+  detail: "New Haven, 2019"
+  via: [bezus2024]
+  short: "Shklar (2019)"

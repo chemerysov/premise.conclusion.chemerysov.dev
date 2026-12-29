@@ -1,0 +1,2693 @@
+# Every argument is a short list of steps. A step is a premise (p) or a
+# conclusion (so) drawn from the numbered steps in "from". What "kind", "at",
+# "refs", "why" and "also" mean, and how versions, objections, questions and
+# notes are built, is said at the head of ../02-crito/arguments.yaml.
+#
+# Euthyphro's view and Socrates' view are kept apart: what follows only from
+# what Euthyphro believes about the gods says so in a note.
+
+# ───────── Part 1. Euthyphro's case against his father ─────────
+
+- id: killed-unjustly
+  title: "Euthyphro’s father killed a man unjustly"
+  passage: "4b–d, 9a"
+  speaker: "Euthyphro"
+  aim: "Why Euthyphro calls the death of a hired man an unjust killing by his own father."
+  steps:
+    - p: "Euthyphro’s father had a hired man tied up and thrown into a ditch."
+      kind: text
+      at: "4c"
+      refs: ["plato:the-ditch"]
+      notes:
+        - label: "What the hired man had done"
+          text: >-
+            The hired man worked for Euthyphro’s family on their farm on the island of Naxos. Drunk
+            and angry, the hired man had killed a slave of the family [^plato:the-ditch]. Naxos had
+            Athenian settlers, and Euthyphro’s father was one of the settlers [^pascual2020:homicide-suit].
+    - p: "The hired man died of being tied up, in cold and hunger, before religious law had spoken through its interpreters."
+      kind: text
+      at: "4c–d, 9a"
+      refs: ["plato:cold-and-hunger", "plato:what-proof"]
+      notes:
+        - label: "The interpreters of religious law"
+          text: >-
+            Three officials in Athens, the exegetes, told people how to proceed in difficult cases of
+            bloodshed [^heidel1902:exegetes]. Burnet holds that Euthyphro’s father acted quite
+            correctly in sending to ask them [^burnet1924:sent-to-ask].
+    - p: "Whoever has a man tied up kills him unjustly if he dies of being tied up before religious law has spoken."
+      kind: unstated
+    - so: "Euthyphro’s father killed the hired man unjustly."
+      from: [1, 2, 3]
+      at: "4b–d"
+      refs: ["plato:justly-slain"]
+  notes:
+    - label: "Why step 3 is added"
+      text: >-
+        Euthyphro says that the only question is whether a man was killed justly, and then tells how
+        the hired man died [^plato:justly-slain]. Why the death was unjust, Euthyphro does not say.
+        Step 3 takes the reason from the one detail that Socrates repeats later: the hired man died
+        before the answer of the interpreters came [^plato:what-proof].
+  objections:
+    - label: "The father did not kill anybody"
+      by: "Euthyphro’s family, in Plato’s text; as Burnet explains their plea"
+      refs: ["burnet1924:family-pleas", "plato:family-angry"]
+      against: 3
+      steps:
+        - p: "The hired man died of hunger, cold and his bonds, and nobody put him to death."
+          at: "4d"
+        - p: "Whoever is put to death by nobody is killed by nobody."
+          kind: unstated
+        - so: "The hired man was killed by nobody."
+          from: [1, 2]
+      notes:
+        - label: "The second plea of the family"
+          text: >-
+            The family add that the dead man was himself a killer, about whom nobody need trouble
+            [^plato:family-angry]. Burnet explains the second plea by religious law: to kill a
+            killer removes pollution and creates none [^burnet1924:family-pleas]. Panagiotou, as
+            Gilley reports [^panagiotou1974], answers with an Attic law under which whoever killed
+            a murderer was liable like the killer of an Athenian. Gilley quotes the law with some
+            of its words left out [^gilley2019:attic-law].
+
+- id: pollution-same
+  title: "Whoever lives with an unjust killer, and does nothing, is polluted too"
+  passage: "4b–c"
+  speaker: "Euthyphro"
+  aim: "Why Euthyphro finds it ridiculous to ask whether the dead man was a relative."
+  steps:
+    - p: "Whoever kills a man unjustly is polluted by the killing, whether the dead man was a relative of his or a stranger."
+      kind: text
+      at: "4b"
+      refs: ["plato:no-distinction", "burnet1924:stranger-or-kin"]
+      notes:
+        - label: "What pollution is"
+          text: >-
+            Pollution, in Greek miasma, is a stain with three marks, of which it nearly always has
+            some and usually all: it makes a person unfit to enter a temple, it passes from one
+            person to another, and it brings dangers that are not of ordinary origin. So Parker
+            explains, whom Gilley quotes [^parker2011][^gilley2019:miasma]. Boháček calls the fear
+            of pollution a pillar of Greek religion: the harm reaches the family, the clan and at
+            last the whole city [^bohacek2015:miasma].
+        - label: "One step beyond Athenian custom"
+          text: >-
+            Socrates takes it for granted that only the killing of a relative would bring a son to prosecute
+            his father [^plato:strides-in-wisdom]. Adam holds that Euthyphro goes one step beyond ordinary
+            Athenian morality by counting the pollution as equal for relatives and strangers, and that Plato
+            agrees with the step [^adam1890:one-step].
+    - p: "Whoever knowingly lives with a man polluted by a killing, and does not cleanse both by prosecuting him, shares the pollution."
+      kind: text
+      at: "4c"
+      refs: ["plato:justly-slain"]
+    - so: "Whoever knowingly lives with a man who has killed unjustly, a relative or a stranger, and does not prosecute him, shares the pollution."
+      from: [1, 2]
+      at: "4b–c"
+      refs: ["plato:no-distinction", "plato:justly-slain"]
+  questions:
+    - q: "Whom does Euthyphro want to save from pollution, himself or his father?"
+      answers:
+        - label: "Euthyphro himself"
+          by: "Banicki"
+          refs: ["banicki2011:real-reason"]
+          steps:
+            - p: "Euthyphro names several reasons, and of the reasons his own stain from living with a killer seems the most sincere."
+              at: "4c"
+            - p: "Whoever names several reasons, of which his own stain from living with a killer seems the most sincere, probably acts for his own sake."
+              kind: unstated
+            - so: "Euthyphro probably acts for his own sake."
+              from: [1, 2]
+          notes:
+            - label: "A self-regarding motive"
+              text: >-
+                Adam likewise finds the motive of Euthyphro mostly self-regarding
+                [^adam1890:one-step]. Taylor suggests that by reporting the killing Euthyphro passes
+                the responsibility on to the officials, and can then live with his father as before
+                [^taylor1926:information].
+        - label: "Euthyphro’s father as well"
+          by: "Gilley"
+          refs: ["gilley2019:for-the-father", "gilley2019:only-prosecution"]
+          steps:
+            - p: "By traditional custom Euthyphro could cleanse himself without any court, by keeping away from the killer and sacrificing."
+            - p: "Euthyphro prosecutes his father, the killer, over pollution."
+              at: "4a"
+            - p: "A son who prosecutes his father over pollution, when he could cleanse himself without any court, acts for his father as well."
+              kind: unstated
+            - so: "Euthyphro acts for his father as well."
+              from: [1, 2, 3]
+          notes:
+            - label: "A son’s duty, differently understood"
+              text: >-
+                For Gilley Euthyphro does no less for his father than a son should. Euthyphro believes that
+                only a prosecution can cleanse his father, and that as a son he is bound to cleanse him
+                [^gilley2019:only-prosecution].
+
+- id: zeus-example
+  title: "The example of Zeus, who punished his own father"
+  passage: "5d–6a"
+  speaker: "Euthyphro"
+  aim: "Why Euthyphro thinks that people who blame him contradict what they say about the gods."
+  steps:
+    - p: "Zeus, the best and most just god, rightly punished his father for doing wrong."
+      kind: text
+      at: "5e–6a"
+      refs: ["plato:zeus-bound"]
+      notes:
+        - label: "The story of Zeus and his father"
+          text: >-
+            In the old stories Cronos swallowed his children, and his son Zeus put him in chains. Cronos in
+            his turn had mutilated his own father, Uranus [^plato:zeus-bound]. Euthyphro says that people
+            believe the story, and are nevertheless angry with Euthyphro [^plato:inconsistent].
+    - p: "If the best and most just god rightly punished his father for doing wrong, any son may rightly punish his father for doing wrong."
+      kind: scholars
+      refs: ["adam1890:one-rule", "pascual2020:one-canon"]
+    - so: "Any son may rightly punish his father for doing wrong."
+      from: [1, 2]
+      at: "5e–6a"
+      refs: ["plato:zeus-bound", "plato:inconsistent"]
+  notes:
+    - label: "Aristophanes had used the same story"
+      text: >-
+        In the Clouds, a comedy by Aristophanes that ridicules Socrates, the case of Zeus and his
+        father is brought up to excuse wrongdoing. Adam holds that Euthyphro, unlike the speaker in the
+        comedy, uses the story in complete sincerity [^adam1890:sincere].
+  objections:
+    - label: "Socrates does not believe such stories"
+      by: "Socrates, in Plato’s text"
+      against: 1
+      arg: doubt-stories
+    - label: "Why follow Zeus and not another god?"
+      by: "Rodríguez"
+      refs: ["rodriguez2014:which-god", "rodriguez2014:choosing-zeus"]
+      against: 2
+      steps:
+        - p: "The gods of the stories act in opposite ways."
+        - p: "Whoever follows one god, when the gods of the stories act in opposite ways, needs a standard for choosing the god."
+        - p: "Euthyphro follows Zeus and gives no standard for choosing Zeus."
+        - p: "Whoever needs a standard for choosing the god he follows, and gives none, follows the god arbitrarily."
+          kind: unstated
+        - so: "Euthyphro follows Zeus arbitrarily."
+          from: [1, 2, 3, 4]
+      notes:
+        - label: "An answer given in advance"
+          text: >-
+            Strauss, as Rodríguez reports, finds the question in a way answered in advance: Euthyphro calls
+            Zeus the best and most just of the gods. Rodríguez replies that Euthyphro then owes
+            the standard by which he judges Zeus so [^strauss][^rodriguez2014:choosing-zeus].
+
+- id: euthyphro-case
+  title: "Euthyphro: a son ought to prosecute his father for killing"
+  passage: "4a–6a"
+  speaker: "Euthyphro, a seer"
+  aim: "The reasons Euthyphro gives for taking his own father to court, with the premises Euthyphro leaves unsaid."
+  steps:
+    - p: "Euthyphro’s father killed the hired man unjustly."
+      kind: text
+      at: "4b–d"
+      refs: ["plato:the-ditch", "plato:cold-and-hunger"]
+      why: killed-unjustly
+    - p: "Whoever knowingly lives with a man who has killed unjustly, a relative or a stranger, and does not prosecute him, shares the pollution."
+      kind: text
+      at: "4b–c"
+      refs: ["plato:justly-slain"]
+      why: pollution-same
+    - p: "Euthyphro knowingly lives with his father."
+      kind: text
+      at: "4b–c"
+      refs: ["plato:justly-slain"]
+    - p: "Whoever would share the pollution of a killing unless he prosecuted the killer ought to prosecute the killer."
+      kind: unstated
+      also: [zeus-example]
+    - so: "Euthyphro ought to prosecute his father."
+      from: [1, 2, 3, 4]
+      at: "4b–e"
+      refs: ["plato:justly-slain"]
+  notes:
+    - label: "Could Euthyphro bring the case at all?"
+      text: >-
+        In Athens only near relatives of the dead, or the master of a dead slave, could prosecute a
+        killing [^burnet1924:who-may-prosecute]. Burnet concludes that the King Archon, the official
+        in charge, in the end refused the case [^burnet1924:non-suited]. Adam notes that Plato nowhere
+        says that the case was accepted [^adam1890:not-received]. Gilley, following Panagiotou, thinks
+        the case legally sound [^panagiotou1974][^gilley2019:attic-law].
+    - label: "A tragedy in an ordinary family"
+      text: >-
+        Egan compares the case with the Oresteia of Aeschylus, in which Orestes has to avenge his
+        father on his own mother. In both, a child is moved by piety to proceed against a parent, and is
+        charged with impiety towards the parent for it [^egan1983:parallel]. With a small farm and a
+        labourer in place of a royal house, the Euthyphro can for Egan be read as a comic imitation of
+        a tragedy [^egan1983:pastiche].
+    - label: "Punishment as a help to the guilty"
+      text: >-
+        Grote points out that in Plato’s Gorgias Socrates himself says that a man ought to accuse even
+        his own father, since punishment cures the wrongdoer [^grote1865:gorgias]. Adam contrasts
+        the mostly self-regarding motive of Euthyphro with the view of Plato, who would have friends
+        prosecuted for their own good
+        [^adam1890:corrective][^adam1890:one-step].
+  objections:
+    - label: "A son who prosecutes his father is impious"
+      by: "Euthyphro’s family, in Plato’s text"
+      against: 4
+      arg: family-objects
+    - label: "So grave a step needs full weighing first"
+      by: "Adler and Vasiliou, as Gilley reports them"
+      refs: ["adler2008", "gilley2019:negligent", "gilley2019:which-son"]
+      against: 4
+      steps:
+        - p: "By prosecuting, Euthyphro may bring about the unjust execution of his own father."
+        - p: "Whoever may bring about the unjust execution of his own father ought not to act without weighing what speaks against the act."
+        - p: "Euthyphro does not weigh that the act may be impious towards his father, which speaks against the act."
+        - so: "Euthyphro ought not to act as he does, without weighing what speaks against the act."
+          from: [1, 2, 3]
+      notes:
+        - label: "The reply of Gilley"
+          text: >-
+            Gilley answers that waiting is more dangerous, if Euthyphro is right, than acting is if Euthyphro
+            is wrong. Pollution was most often said to endanger the killer himself. A son who believes so
+            fears more for his father’s state than for his father’s punishment [^gilley2019:negligent].
+
+- id: family-objects
+  title: "The family: a son who prosecutes his father is impious"
+  passage: "4d–e"
+  speaker: "Euthyphro’s father and family"
+  aim: "Why Euthyphro’s relatives, and probably most Athenians, call his prosecution impious."
+  steps:
+    - p: "Whoever fails in the respect that a son owes his father is impious."
+      kind: scholars
+      refs: ["pascual2020:parents", "woodruff2022:family"]
+      also: [crito/parents]
+      notes:
+        - label: "Parents and gods"
+          text: >-
+            To honour the gods and one’s parents was the basic rule of common Greek morality
+            [^pascual2020:gods-and-parents]. In Plato’s Crito, too, Socrates lets the laws of Athens
+            say that violence against a parent is impious.
+    - p: "A son who prosecutes his father for murder fails in the respect that a son owes his father."
+      kind: scholars
+      refs: ["pascual2020:parents", "woodruff2022:shocked"]
+    - so: "A son who prosecutes his father for murder is impious."
+      from: [1, 2]
+      at: "4d–e"
+      refs: ["plato:family-angry"]
+  notes:
+    - label: "Euthyphro’s answer to his family"
+      text: >-
+        Euthyphro answers that his relatives do not know what the gods think about piety and impiety
+        [^plato:how-little-they-know]. Burnet reads the answer as an appeal from human judgment to a
+        divine law that Euthyphro claims to know [^burnet1924:divine-law].
+    - label: "A question for debate"
+      text: >-
+        Aristotle, in his book on debate, the Topics, gives as an example the question whether one
+        ought to obey one’s parents or the laws when the two disagree. Soloviev finds the case of
+        Euthyphro in the question, and takes it for one that was debated in Plato’s school
+        [^soloviev2023:parents-or-laws].
+
+- id: doubt-stories
+  title: "Socrates doubts the stories of fighting gods"
+  passage: "6a–c"
+  speaker: "Socrates"
+  aim: "Why Socrates cannot accept that gods wrong one another, as Euthyphro believes."
+  steps:
+    - p: "The gods are perfectly good."
+      kind: scholars
+      refs: ["gilley2019:good-gods", "pascual2020:postulates"]
+    - p: "If the gods are perfectly good, no story in which gods wrong one another is true."
+      kind: unstated
+    - so: "No story in which gods wrong one another is true."
+      from: [1, 2]
+      at: "6a–c"
+      refs: ["plato:cannot-away", "plato:know-nothing-of-gods"]
+  notes:
+    - label: "What Socrates says himself"
+      text: >-
+        Socrates says only that he finds such stories hard to accept, and that he knows nothing about
+        the matter [^plato:cannot-away][^plato:know-nothing-of-gods]. Scholars take the first premise
+        from other works of Plato, above all the Republic [^adam1890:republic].
+    - label: "Is the doubt the reason for the charge?"
+      text: >-
+        Socrates guesses that he is charged with impiety because he doubts the stories
+        [^plato:cannot-away]. Burnet takes the guess for no more than a guess: nobody in Athens could
+        be prosecuted for not believing the poets, and it was nothing unusual to reject such tales
+        [^burnet1924:only-guess].
+    - label: "The robe of Athena"
+      text: >-
+        Every four years, at a great festival, the Athenians carried a new robe to the temple of
+        Athena. The battle of the gods and the giants was embroidered on the robe
+        [^heidel1902:robe]. Socrates names the robe when he asks whether Euthyphro really believes in
+        war among the gods [^plato:gods-at-war].
+  versions:
+    - label: "Gods who are never mistaken do not quarrel"
+      by: "Cox, following McPherran"
+      refs: ["cox2020:gods-cannot-err"]
+      steps:
+        - p: "If gods quarrelled, the gods would quarrel about what is just and good."
+          at: "7c–e"
+        - p: "If gods quarrelled about what is just and good, some gods would be mistaken about what is just and good."
+        - p: "No god is mistaken about what is just and good."
+        - so: "The gods do not quarrel."
+          from: [1, 2, 3]
+      notes:
+        - label: "How firmly Socrates holds the third premise"
+          text: >-
+            Socrates nowhere states that no god is mistaken. Cox takes the doubt of Socrates about
+            the quarrels as a hint that he believes so [^cox2020:gods-cannot-err].
+    - label: "Socrates attacks the tragic poets too"
+      by: "Egan"
+      refs: ["egan1983:poets", "egan1983:truth"]
+      steps:
+        - p: "Euthyphro stands in the dialogue for the tragic poets."
+        - p: "Socrates attacks Euthyphro for speaking of piety, like the tragic poets, without asking what piety is."
+        - p: "Whoever attacks a man who stands for the tragic poets attacks the tragic poets as well."
+          kind: unstated
+        - so: "Socrates attacks the tragic poets as well."
+          from: [1, 2, 3]
+
+# ───────── Part 2. What Socrates asks for, and the first answer ─────────
+
+- id: laughed-or-hated
+  title: "Athens laughs at Euthyphro and is angry with Socrates"
+  passage: "3c–e"
+  speaker: "Socrates"
+  aim: "Why the Athenians put Socrates on trial for his wisdom and do not prosecute Euthyphro."
+  steps:
+    - p: "The Athenians are angry with a man for his wisdom only when they think that he makes others wise like himself."
+      kind: text
+      at: "3c–d"
+      refs: ["plato:thought-wise"]
+    - p: "The Athenians do not think that Euthyphro makes others wise like himself."
+      kind: text
+      at: "3d"
+      refs: ["plato:pouring-out"]
+    - p: "The Athenians are angry with Socrates for his wisdom."
+      kind: text
+      at: "3c–e"
+      refs: ["plato:in-earnest"]
+      also: [apology/slander-origin]
+    - so: "The Athenians are not angry with Euthyphro for his wisdom, and think that Socrates makes others wise like himself."
+      from: [1, 2, 3]
+      at: "3c–e"
+      refs: ["plato:thought-wise", "plato:pouring-out"]
+  notes:
+    - label: "Socrates does not deny teaching here"
+      text: >-
+        Socrates says that he pours himself out to everybody and would even pay for a listener
+        [^plato:pouring-out]. In Plato’s Apology Socrates denies that he is anybody’s teacher. Wallace
+        proposes that the portrait in the Euthyphro is truer to history than later ones
+        [^wallace2018:not-deny-teaching].
+    - label: "The divine sign"
+      text: >-
+        Euthyphro supposes that Socrates is charged because of his divine sign, a voice that sometimes
+        holds Socrates back [^plato:sign]. Burnet warns that the supposition is only Euthyphro’s
+        [^burnet1924:sign].
+
+- id: exact-knowledge
+  title: "Euthyphro claims to know exactly what is pious"
+  passage: "4a–5a, 15d"
+  speaker: "Socrates and Euthyphro"
+  aim: "Why Socrates may treat Euthyphro as an expert on piety."
+  steps:
+    - p: "Euthyphro prosecutes his own father without any fear of doing something impious."
+      kind: text
+      at: "4e"
+      refs: ["plato:not-afraid"]
+    - p: "Whoever prosecutes his own father without any fear of doing something impious claims to know exactly what is pious."
+      kind: text
+      at: "4a–b, 4e, 15d"
+      refs: ["plato:strides-in-wisdom", "plato:never-have-charged"]
+    - so: "Euthyphro claims to know exactly what is pious."
+      from: [1, 2]
+      at: "4e–5a"
+      refs: ["plato:exact-knowledge"]
+  notes:
+    - label: "What Euthyphro does for a living"
+      text: >-
+        Euthyphro is a seer, a man who foretells the future and knows about rites, and he speaks about
+        the gods in the assembly of the citizens, where people laugh at him [^plato:laughed-at]. Pascual
+        explains Plato’s choice of Euthyphro by the profession: a seer passed for a man who knows what
+        the gods want [^pascual2020:why-euthyphro].
+
+- id: why-ask
+  title: "Socrates does well to ask Euthyphro what piety is"
+  passage: "5a–d"
+  speaker: "Socrates"
+  aim: "Why Socrates, on his way to his own trial, wants to become Euthyphro’s pupil."
+  steps:
+    - p: "Socrates is charged with impiety."
+      kind: text
+      at: "2a–3b, 5c"
+      refs: ["plato:impeachment", "plato:new-gods"]
+      also: [laughed-or-hated, apology/written-charge-fails]
+    - p: "Euthyphro claims to know exactly what is pious."
+      kind: text
+      at: "4e–5a"
+      refs: ["plato:exact-knowledge"]
+      why: exact-knowledge
+    - p: "Whoever is charged with impiety does well to ask a man who claims to know exactly what is pious what piety is."
+      kind: text
+      at: "5a–c"
+      refs: ["plato:disciple", "plato:indict-teacher"]
+    - so: "Socrates does well to ask Euthyphro what piety is."
+      from: [1, 2, 3]
+      at: "5a–d"
+      refs: ["plato:disciple", "plato:tell-me"]
+  notes:
+    - label: "The irony of the request"
+      text: >-
+        Socrates proposes that Meletus, his accuser, should prosecute Euthyphro, the teacher, in place of
+        Socrates, the pupil [^plato:indict-teacher]. Zecchin de Fasano hears irony in the offer of the old
+        Socrates to become a pupil, and a memory of the comedy the Clouds, in which a father and a son clash
+        over what the son has learned [^zecchin2016:pupil].
+    - label: "The same question for the accuser"
+      text: >-
+        Grote adds that the questions Socrates puts to Euthyphro apply to Meletus as well: he
+        brings a capital charge of impiety, and has never examined what piety is [^grote1865:meletus-too].
+  questions:
+    - q: "Does Socrates listen to Euthyphro at all?"
+      answers:
+        - label: "Less and less"
+          by: "Rossetti, partly following Kohan"
+          refs: ["rossetti2011:own-world", "rossetti2011:asymmetry"]
+          steps:
+            - p: "Early in the conversation Socrates attends closely to Euthyphro, and later keeps unsettling him by a plan of his own."
+            - p: "Whoever keeps unsettling the other speaker by a plan of his own aims at surprising more than at listening."
+              kind: unstated
+            - so: "Later in the conversation Socrates aims at surprising more than at listening."
+              from: [1, 2]
+          notes:
+            - label: "A modern demand"
+              text: >-
+                Rossetti adds that calm listening seems to have become an ideal only in the
+                twentieth century [^rossetti2011:modern-value], and that being unsettled could also free a person from habit [^rossetti2011:emancipating].
+        - label: "Socrates uses only what Euthyphro grants"
+          by: "I U"
+          refs: ["hew2007:assent", "hew2007:art-of-examination"]
+          steps:
+            - p: "Socrates builds every refutation only on statements to which Euthyphro has agreed."
+            - p: "Whoever builds a refutation only on what the other has agreed to examines what the other believes."
+            - so: "By every refutation Socrates examines what Euthyphro believes."
+              from: [1, 2]
+
+- id: standard
+  title: "Whoever knows the form of piety has a standard"
+  passage: "5d, 6e"
+  speaker: "Socrates"
+  aim: "What Socrates wants to do with the answer: tell of any act whether the act is pious."
+  steps:
+    - p: "The one form of piety is found in every pious act and in no impious act."
+      kind: text
+      at: "5d"
+      refs: ["plato:always-the-same"]
+    - p: "Whoever knows what is found in every pious act and in no impious act has a standard for telling whether an act is pious."
+      kind: text
+      at: "6e"
+      refs: ["plato:standard"]
+    - so: "Whoever knows the one form of piety has a standard for telling whether an act is pious."
+      from: [1, 2]
+      at: "6e"
+      refs: ["plato:standard"]
+  notes:
+    - label: "A pattern to look at"
+      text: >-
+        The Greek word for the standard is paradeigma, a pattern or model. Lorenz sees a practical use in
+        the present case: whether Euthyphro acts piously cannot be separated from whether he is right
+        against his family [^lorenz2025:model].
+
+- id: one-form
+  title: "What an answer to the question “What is piety?” has to name"
+  passage: "5d, 6d–e"
+  speaker: "Socrates, with the agreement of Euthyphro"
+  aim: "Why Socrates is satisfied with no answer that leaves out what makes every pious act pious."
+  steps:
+    - p: "One form makes all pious acts pious."
+      kind: text-scholars
+      at: "5d, 6d–e"
+      refs: ["plato:always-the-same", "plato:one-idea", "lorenz2025:dative"]
+      notes:
+        - label: "What “form” means here"
+          text: >-
+            Socrates uses two Greek words, idea and eidos, which Jowett translates as “idea”
+            [^plato:one-idea]. Heidel understands by both the characteristic that makes a thing what it is
+            [^heidel1902:idea]. Whether more is meant is [[a:forms-here|disputed]]. In Plato’s Phaedo
+            Socrates says in like words that [[a:phaedo/beautiful-by-beauty|beautiful things are beautiful
+            through beauty itself]].
+    - p: "If one form makes all things of a kind what they are, an answer tells what the kind is only by naming the form."
+      kind: text-scholars
+      at: "6d"
+      refs: ["plato:general-idea", "woodruff2022:requirements"]
+      also: [standard]
+    - so: "An answer tells what piety is only by naming the one form that makes all pious acts pious."
+      from: [1, 2]
+      at: "6d–e"
+      refs: ["plato:general-idea", "plato:one-idea"]
+  notes:
+    - label: "Why Socrates asks"
+      text: >-
+        The question has a purpose: Socrates [[a:why-ask|says]] that he wants to learn from Euthyphro what
+        piety is, in order to answer the charge of impiety [^plato:tell-me].
+    - label: "Three demands on an answer"
+      text: >-
+        Woodruff finds three demands on an answer: it holds for every pious act, it holds for nothing else,
+        and it explains why pious acts are pious [^woodruff2022:requirements]. González Varela finds four in
+        the words with which Socrates asks, among them that piety is the opposite of impiety
+        [^gonzalezvarela2026:four-requirements].
+    - label: "Another Socrates"
+      text: >-
+        The writer Xenophon also described Socrates. In Xenophon’s account, Grote points out, a person
+        acts piously by following the law of his own city, so that there would be many standards and
+        no one form. For Grote the search for one form is in the spirit of Plato, and not
+        of the Socrates whom Xenophon describes [^grote1865:xenophon].
+
+- id: example-fails
+  title: "The first answer: “piety is doing as I am doing”"
+  passage: "5d–6e"
+  speaker: "Socrates, against Euthyphro"
+  aim: "Why an example of a pious act does not tell what piety is."
+  steps:
+    - p: "Euthyphro’s first answer names only one kind of pious act, the prosecution of wrongdoers."
+      kind: text
+      at: "5d–e"
+      refs: ["plato:as-i-am-doing"]
+      also: [why-ask]
+    - p: "The prosecution of wrongdoers is only one of many kinds of pious act."
+      kind: text
+      at: "6d"
+      refs: ["plato:many-pious-acts"]
+    - p: "An answer that names only one of many kinds of pious act does not name the one form that makes all pious acts pious."
+      kind: text-scholars
+      at: "6d"
+      refs: ["plato:general-idea", "burnet1924:enumeration"]
+    - p: "An answer tells what piety is only by naming the one form that makes all pious acts pious."
+      kind: text
+      at: "6d–e"
+      refs: ["plato:general-idea"]
+      why: one-form
+    - so: "Euthyphro’s first answer does not tell what piety is."
+      from: [1, 2, 3, 4]
+      at: "6d"
+      refs: ["plato:general-idea"]
+  notes:
+    - label: "The mistake in terms of logic"
+      text: >-
+        Adam describes the mistake as turning a sentence round. From “to prosecute a wrongdoer is pious”
+        it does not follow that piety is to prosecute a wrongdoer [^adam1890:conversion].
+    - label: "A beginner’s mistake"
+      text: >-
+        Other people whom Socrates questions make the same mistake, for example in Plato’s Laches and
+        Meno [^burnet1924:confusion]. Grote excuses the mistake: hardly anybody had yet thought about
+        definitions, and an example is easier to give [^grote1865:example-easier].
+  questions:
+    - q: "Is there a rule behind the example?"
+      answers:
+        - label: "Yes: be like the gods"
+          by: "Rodríguez, following Strauss"
+          refs: ["rodriguez2014:imitation"]
+          steps:
+            - p: "Euthyphro justifies his act by the act of a god, Zeus."
+              at: "5e–6a"
+            - p: "Whoever justifies his act by the act of a god treats piety as doing what the gods do."
+            - so: "Euthyphro treats piety as doing what the gods do."
+              from: [1, 2]
+          notes:
+            - label: "What the gods do and what they say"
+              text: >-
+                Strauss, as Rodríguez reports, finds the rule new: ordinary Greeks thought it
+                pious to do what the gods tell people to do, and not what the gods themselves
+                do [^strauss][^rodriguez2014:imitation].
+        - label: "Yes, but a list of cases is still no definition"
+          by: "Burnet"
+          refs: ["burnet1924:enumeration"]
+          steps:
+            - p: "Euthyphro names murder and temple robbery and adds “any similar crime”."
+              at: "5d–e"
+            - p: "Whoever names cases and adds “any similar crime” is looking for something general by listing cases."
+            - p: "Even a complete list of cases does not say what makes the cases alike."
+            - so: "Euthyphro is looking for something general in a way that does not say what makes the cases alike."
+              from: [1, 2, 3]
+
+# ───────── Part 3. The second answer: what is dear to the gods ─────────
+
+- id: enemies-differ
+  title: "What makes enemies is a difference about right and wrong"
+  passage: "7b–d"
+  speaker: "Socrates"
+  aim: "Why nobody becomes an enemy over a calculation, and why anybody may over justice."
+  steps:
+    - p: "Nobody becomes an enemy over a difference that counting, measuring or weighing can settle."
+      kind: text
+      at: "7b–c"
+      refs: ["plato:sums-and-scales"]
+    - p: "Counting, measuring or weighing can settle every difference except a difference about what is just, good or honourable."
+      kind: text-scholars
+      at: "7c–d"
+      refs: ["plato:matters-of-enmity", "taylor1926:no-scale"]
+    - so: "Nobody becomes an enemy over a difference, except over a difference about what is just, good or honourable."
+      from: [1, 2]
+      at: "7c–d"
+      refs: ["plato:matters-of-enmity"]
+  notes:
+    - label: "A measure for right and wrong"
+      text: >-
+        Burnet supposes that the passage shows how Socrates came to ethics: by asking whether something
+        could do for right and wrong what counting and weighing do for number and weight
+        [^burnet1924:measure]. Taylor adds that a true knowledge of good would turn heated quarrels into calculations [^taylor1926:no-scale].
+    - label: "The one man who understands"
+      text: >-
+        Grote notes a difference from Plato’s Crito, in which
+        [[a:crito/one-who-understands|one man who understands]] right and wrong is to be trusted. In the
+        Euthyphro nobody has a standard that settles the matter [^grote1865:one-man].
+
+- id: gods-disagree
+  title: "The gods disagree about right and wrong"
+  passage: "6b–c, 7b–e"
+  speaker: "Socrates, from what Euthyphro believes"
+  aim: "What follows about the gods if the gods fight one another as the poets say."
+  steps:
+    - p: "Some gods become enemies over a difference."
+      kind: text
+      at: "6b–c, 7b"
+      refs: ["plato:gods-at-war", "plato:gods-differ"]
+      notes:
+        - label: "Whose belief step 1 is"
+          text: >-
+            Euthyphro believes in the wars of the gods, and Socrates only takes the belief over
+            [^plato:gods-at-war]. Burnet notes the caution of Socrates, who says “if the gods differ at
+            all”, and calls the refutation one that is aimed at Euthyphro alone
+            [^burnet1924:ad-hominem].
+    - p: "Nobody becomes an enemy over a difference, except over a difference about what is just, good or honourable."
+      kind: text
+      at: "7c–d"
+      refs: ["plato:matters-of-enmity"]
+      why: enemies-differ
+    - so: "Some gods differ about what is just, good or honourable."
+      from: [1, 2]
+      at: "7d–e"
+      refs: ["plato:no-quarrel-without"]
+
+- id: loved-and-hated
+  title: "What one god loves another god hates"
+  passage: "7e–8a"
+  speaker: "Socrates, from what Euthyphro believes"
+  aim: "Why the same act can be dear to one god and hateful to another."
+  steps:
+    - p: "Some gods differ about what is just, good or honourable."
+      kind: text
+      at: "7d–e"
+      refs: ["plato:no-quarrel-without"]
+      why: gods-disagree
+    - p: "Whenever gods differ about what is just, good or honourable, some act seems right to one god and wrong to another."
+      kind: text
+      at: "7e–8a"
+      refs: ["plato:hated-and-loved"]
+    - p: "Every god loves what seems right to him, and hates what seems wrong to him."
+      kind: text
+      at: "7e"
+      refs: ["plato:love-what-seems-good"]
+    - so: "Some acts are loved by one god and hated by another."
+      from: [1, 2, 3]
+      at: "8a"
+      refs: ["plato:hated-and-loved"]
+  notes:
+    - label: "Zeus, Cronos, Hephaestus and Hera"
+      text: >-
+        Socrates gives examples: the punishment of a father may please Zeus and displease Cronos, whom his
+        son Zeus put in chains [^plato:agreeable-to-zeus]. Hephaestus took revenge on his mother Hera, who
+        had thrown him out of heaven, by binding her to a golden throne [^burnet1924:hephaestus].
+    - label: "Orestes"
+      text: >-
+        In the Oresteia of Aeschylus the son Orestes kills his mother, who had killed his father. Some
+        gods pursue Orestes and other gods defend him [^egan1983:oresteia]. Egan holds that tragedy
+        had long shown acts that are both pious and impious [^egan1983:commonplace].
+
+- id: all-gods-agree
+  title: "Euthyphro’s reply: all the gods condemn his father"
+  passage: "8b"
+  speaker: "Euthyphro"
+  aim: "Why Euthyphro thinks that the quarrels of the gods do not touch his own case."
+  steps:
+    - p: "Every god holds that whoever kills a man unjustly ought to be punished."
+      kind: text
+      at: "8b"
+      refs: ["plato:all-would-agree"]
+    - p: "Every god holds that Euthyphro’s father killed the hired man unjustly."
+      kind: unstated
+      also: [killed-unjustly]
+    - so: "Every god holds that Euthyphro’s father ought to be punished."
+      from: [1, 2]
+      at: "8b"
+      refs: ["plato:all-would-agree"]
+  notes:
+    - label: "Why step 2 is added"
+      text: >-
+        Euthyphro states only the general rule, that nobody may kill unjustly and go unpunished
+        [^plato:all-would-agree]. Step 2 applies the rule to his father, and Socrates asks for the proof of
+        exactly the added step [^plato:what-proof].
+    - label: "A circle in the reply"
+      text: >-
+        Taylor finds a circle in the reply. Euthyphro explains right acts as the acts that all the gods
+        approve of, and the acts that all the gods approve of as the right acts
+        [^taylor1926:circle].
+  objections:
+    - label: "The step that needs a proof"
+      by: "Socrates, in Plato’s text"
+      against: 2
+      arg: no-proof
+
+- id: quarrel-over-the-act
+  title: "A quarrel over punishing a killer is about whether the killing was unjust"
+  passage: "8b–e"
+  speaker: "Socrates, with the agreement of Euthyphro"
+  aim: "Why agreement that wrongdoers should be punished settles no single case."
+  steps:
+    - p: "No quarrel, among gods or people, is about whether unjust killers ought to be punished."
+      kind: text
+      at: "8b–e"
+      refs: ["plato:deny-guilt", "plato:neither-god-nor-man"]
+    - p: "Every quarrel over the punishment of a killer is about whether unjust killers ought to be punished or about whether the killing was unjust."
+      kind: text
+      at: "8c–e"
+      refs: ["plato:deny-guilt", "plato:about-particulars"]
+    - so: "Every quarrel over the punishment of a killer, among gods or people, is about whether the killing was unjust."
+      from: [1, 2]
+      at: "8d–e"
+      refs: ["plato:about-particulars"]
+  notes:
+    - label: "Agreement in words, dispute over cases"
+      text: >-
+        Grote holds that Socrates was the first to draw attention to the matter: people share the
+        feelings that go with words such as “just”, and disagree widely about which acts the words fit
+        [^grote1865:unanimity].
+
+- id: no-proof
+  title: "Euthyphro owes a proof that all the gods condemn his father"
+  passage: "8d–9b"
+  speaker: "Socrates"
+  aim: "Why it is not enough to say that the gods hate unjust killing."
+  steps:
+    - p: "Every quarrel over the punishment of a killer, among gods or people, is about whether the killing was unjust."
+      kind: text
+      at: "8d–e"
+      refs: ["plato:about-particulars"]
+      why: quarrel-over-the-act
+    - p: "The gods may quarrel over the punishment of Euthyphro’s father, who killed the hired man."
+      kind: text
+      at: "8d–e"
+      refs: ["plato:about-particulars"]
+      also: [gods-disagree]
+    - p: "Whoever says that every god holds a killing unjust, when the gods may quarrel about whether it was unjust, owes a proof."
+      kind: text
+      at: "9a–b"
+      refs: ["plato:what-proof"]
+    - p: "Euthyphro says that every god holds the killing of the hired man unjust."
+      kind: text
+      at: "8b, 9b"
+      refs: ["plato:all-would-agree", "plato:prove-to-me"]
+      also: [all-gods-agree]
+    - so: "Euthyphro owes a proof that every god holds the killing of the hired man unjust."
+      from: [1, 2, 3, 4]
+      at: "9a–b"
+      refs: ["plato:what-proof", "plato:prove-to-me"]
+  notes:
+    - label: "What Euthyphro answers"
+      text: >-
+        Euthyphro says that a proof would be a long task, though he could give one
+        [^plato:prove-to-me]. Socrates then does not insist, because even a proof about one killing would not
+        tell what piety is [^plato:nothing-more-known].
+
+- id: some-god-fails
+  title: "Pious is not whatever some god loves"
+  passage: "6e–8b"
+  speaker: "Socrates, against Euthyphro"
+  aim: "Why the love of one god or another cannot be what piety is."
+  steps:
+    - p: "Some acts are loved by one god and hated by another."
+      kind: text
+      at: "8a"
+      refs: ["plato:hated-and-loved"]
+      why: loved-and-hated
+      also: [no-proof]
+    - p: "If piety is what some god loves, impiety is what some god hates."
+      kind: text
+      at: "6e–7a"
+      refs: ["plato:dear-to-the-gods", "plato:opposites"]
+    - p: "No act is both pious and impious."
+      kind: text
+      at: "7a, 8a–b"
+      refs: ["plato:opposites", "plato:not-answered"]
+    - p: "A false answer does not tell what piety is."
+      kind: unstated
+    - so: "The answer that piety is what some god loves does not tell what piety is."
+      from: [1, 2, 3, 4]
+      at: "8a–b"
+      refs: ["plato:not-answered"]
+  notes:
+    - label: "Why Socrates praises the answer first"
+      text: >-
+        Socrates calls the second answer the sort of answer he wanted [^plato:dear-to-the-gods]. The answer
+        names something general that might belong to every pious act [^lorenz2025:welcome]. Heidel thinks
+        that almost every Greek would have accepted the answer [^heidel1902:almost-all-greeks].
+  versions:
+    - label: "Being loved by this or that god is too unstable to be piety"
+      by: "González Varela"
+      refs: ["gonzalezvarela2026:unstable"]
+      steps:
+        - p: "If the gods are at war, being loved by this or that god changes with the god in question."
+        - p: "What changes with the god in question is not the same in every pious act."
+        - p: "Piety is the same in every pious act."
+          at: "5d"
+        - so: "If the gods are at war, piety is not being loved by this or that god."
+          from: [1, 2, 3]
+    - label: "The answer gives no standard"
+      by: "González Varela"
+      refs: ["gonzalezvarela2026:no-model"]
+      steps:
+        - p: "If one god loves an act and another god hates it, the love of a god does not settle whether the act is pious."
+        - p: "Piety is something that settles of every act whether the act is pious."
+          at: "6e"
+        - so: "If one god loves an act and another god hates it, piety is not the love of a god."
+          from: [1, 2]
+  objections:
+    - label: "No god defends an unjust killer"
+      by: "Euthyphro, in Plato’s text"
+      against: 1
+      arg: all-gods-agree
+    - label: "Socrates does not believe his own first premise"
+      by: "Geach, as Wallace reports him"
+      refs: ["geach1966", "wallace2018:geach"]
+      against: 1
+      steps:
+        - p: "Socrates refutes the answer by quarrels among the gods."
+          at: "7b–8b"
+        - p: "Socrates does not believe the stories of quarrels among the gods."
+          at: "6a–c"
+        - p: "Whoever refutes an answer by what he does not believe leaves it doubtful how much he has shown."
+          kind: unstated
+        - so: "Socrates leaves it doubtful how much he has shown."
+          from: [1, 2, 3]
+    - label: "Reply: the answer is Euthyphro’s, and so is the belief"
+      by: "Taylor"
+      refs: ["taylor1926:valid-against-him"]
+      steps:
+        - p: "Euthyphro believes in quarrels among the gods and offers the answer himself."
+          at: "6b–7a"
+        - p: "An objection drawn from what a man believes holds against him if he offers the answer himself."
+        - p: "The objection of Socrates is drawn from the belief in quarrels among the gods."
+          kind: unstated
+        - so: "The objection of Socrates holds against Euthyphro."
+          from: [1, 2, 3]
+    - label: "An act may be pious for one god and impious for another"
+      by: "the philosopher Protagoras, as Adam imagines his answer"
+      refs: ["adam1890:protagoras"]
+      against: 3
+      steps:
+        - p: "An act is pious for the gods who think the act pious, and impious for the gods who think the act impious."
+        - p: "Some gods think an act pious that other gods think impious."
+          kind: unstated
+        - so: "Some act is pious for some gods and impious for other gods."
+          from: [1, 2]
+      notes:
+        - label: "Who Protagoras was"
+          text: >-
+            Protagoras, a travelling teacher older than Socrates, held that things are for each person as
+            they seem to the person. Adam says only that Protagoras would have accepted the conclusion that
+            Socrates calls impossible [^adam1890:protagoras].
+        - label: "Pious in one respect and impious in another"
+          text: >-
+            González Varela points to Orestes, who killed his mother because she had killed his
+            father. The act can plausibly be called pious and impious at the same time, even where
+            all the gods agree [^gonzalezvarela2026:orestes].
+
+# ───────── Part 4. The amended answer: what all the gods love ─────────
+
+- id: act-before-state
+  title: "A thing is loved because somebody loves it"
+  passage: "10a–c"
+  speaker: "Socrates, with the agreement of Euthyphro"
+  aim: "Why the loving comes first, and being a loved thing comes after."
+  steps:
+    - p: "A thing is a carried thing because somebody carries it, and nobody carries it because it is a carried thing."
+      kind: text
+      at: "10b"
+      refs: ["plato:carrying", "plato:visible-because-seen"]
+    - p: "What holds of carried things and carrying holds of loved things and loving."
+      kind: text
+      at: "10c"
+      refs: ["plato:state-follows-act", "plato:loved-state"]
+    - so: "A thing is a loved thing because somebody loves it, and nobody loves it because it is a loved thing."
+      from: [1, 2]
+      at: "10c"
+      refs: ["plato:loved-state", "burnet1924:thing-loved"]
+  notes:
+    - label: "Leading and seeing"
+      text: >-
+        Socrates also names what is led and what is seen: a thing is a seen thing because somebody sees it
+        [^plato:visible-because-seen]. In Socrates’ time there were no names yet for the active and the
+        passive form of a verb, so that Socrates has to explain the difference by examples
+        [^burnet1924:no-grammar].
+    - label: "What the translations hide"
+      text: >-
+        The Greek has two forms where English has only “is carried”: one for what happens to a thing, the
+        other for the state the thing is in. Cohen, as Dottori reports, blames part of the obscurity of the
+        passage on the translations [^cohen1971][^dottori2011:translations].
+  objections:
+    - label: "“Because” means something else with love"
+      by: "some interpreters, as Dottori reports them"
+      refs: ["dottori2011:other-because"]
+      against: 2
+      steps:
+        - p: "A thing is loved for reasons that lie in the thing or in the person who loves."
+        - p: "A thing is not carried for reasons of the kind for which a thing is loved."
+        - p: "If loving has reasons of a kind that carrying does not have, not everything that holds of carrying holds of loving."
+          kind: unstated
+        - so: "Not everything that holds of carrying holds of loving."
+          from: [1, 2, 3]
+    - label: "Reply: probably no reason of a person’s mind is meant"
+      by: "Lorenz, agreeing with Sharvy, Wolfsdorf and Evans"
+      refs: ["lorenz2025:metaphysical", "lorenz2025:two-facts"]
+      steps:
+        - p: "In “a thing is a loved thing because somebody loves it”, “because” probably names what explains a fact, whatever anybody has in mind."
+        - p: "If “because” probably names what explains a fact, whatever anybody has in mind, “because” probably names no person’s reason."
+          kind: unstated
+        - so: "In “a thing is a loved thing because somebody loves it”, “because” probably names no person’s reason."
+          from: [1, 2]
+      notes:
+        - label: "How sure Lorenz is"
+          text: >-
+            Lorenz calls the reading the best hypothesis: the explanations in the passage hold
+            between facts, whatever anybody thinks or intends [^lorenz2025:metaphysical].
+
+- id: loved-because-pious
+  title: "The gods love a pious act because the act is pious"
+  passage: "10d"
+  speaker: "Socrates and Euthyphro"
+  aim: "What Euthyphro admits when he is asked why the gods love a pious act."
+  steps:
+    - p: "The gods love every pious act for a reason."
+      kind: scholars
+      refs: ["taylor1926:intelligible-reason", "lorenz2025:reason-presupposed"]
+    - p: "If the gods love a pious act for a reason, the reason is that the act is pious."
+      kind: text
+      at: "10d"
+      refs: ["plato:loved-because-holy"]
+    - so: "The gods love every pious act because the act is pious."
+      from: [1, 2]
+      at: "10d"
+      refs: ["plato:loved-because-holy"]
+  notes:
+    - label: "Euthyphro’s “yes”"
+      text: >-
+        Euthyphro gives no reason for his answer: asked whether the gods love the pious because it is
+        pious or for some other reason, he says that there is no other reason
+        [^plato:loved-because-holy].
+  questions:
+    - q: "Why does Euthyphro agree so easily?"
+      answers:
+        - label: "Because he thinks of just acts"
+          by: "Glucker"
+          refs: ["glucker1993:just-acts", "glucker1993:worship"]
+          steps:
+            - p: "Euthyphro, who agrees, probably thinks of pious acts as just acts."
+            - p: "Whoever probably thinks of pious acts as just acts probably finds it easy to agree that the gods love pious acts for being pious."
+              kind: unstated
+            - so: "Euthyphro probably finds it easy to agree that the gods love pious acts for being pious."
+              from: [1, 2]
+          notes:
+            - label: "Prayer and sacrifice are different"
+              text: >-
+                A just act has worth whether or not a god loves the act. Glucker thinks that
+                the agreement would make no sense for prayer and sacrifice, which are
+                pointless without gods to receive them. The agreement should therefore not be
+                used later against prayer and sacrifice [^glucker1993:worship].
+
+- id: not-pious-because-loved
+  title: "No act is pious because the gods love the act"
+  passage: "10a–d"
+  speaker: "Socrates, with the agreement of Euthyphro"
+  aim: "The answer to the most famous question of the work: is an act pious because the gods love it, or do the gods love it because it is pious?"
+  steps:
+    - p: "If one thing is so because of a second, the second is not so because of the first."
+      kind: scholars
+      refs: ["lorenz2025:two-facts", "lorenz2025:hierarchy"]
+      also: [act-before-state]
+    - p: "The gods love every pious act because the act is pious."
+      kind: text
+      at: "10d"
+      refs: ["plato:loved-because-holy"]
+      why: loved-because-pious
+    - so: "No pious act is pious because the gods love the act."
+      from: [1, 2]
+      at: "10d"
+      refs: ["plato:loved-because-holy", "plato:the-question"]
+  notes:
+    - label: "The Euthyphro dilemma"
+      text: >-
+        The question that Socrates asks is known as the Euthyphro dilemma: is an act pious because the gods
+        love the act, or do the gods love the act because it is pious [^plato:the-question]? Later thinkers
+        asked the question about one God, and about what is right instead of what is pious
+        [^burnet1924:scholastics].
+    - label: "What is at stake"
+      text: >-
+        For Heidel a duty is at stake. If an act were pious because the gods love it, the first thing to
+        find out would be what the gods love. If the gods love an act because it is pious, the act is pious
+        even without their love [^heidel1902:stakes].
+    - label: "An answer that could be taken back"
+      text: >-
+        Asked next whether the pious is loved because it is pious, and is not pious because it is
+        loved, Euthyphro says only that it seems so. Lorenz holds that Euthyphro could still have
+        withdrawn the second half, although he agrees firmly when he is asked again
+        [^lorenz2025:weak-assent].
+  versions:
+    - label: "The one “because” excludes the other"
+      by: "Cox"
+      refs: ["cox2020:cannot-both"]
+      steps:
+        - p: "If the gods love an act because it is pious, the act is pious before the gods love it."
+        - p: "If an act is pious because the gods love it, the act is not pious before the gods love it."
+        - so: "The gods do not love an act because it is pious if the act is pious because the gods love it."
+          from: [1, 2]
+      notes:
+        - label: "Which of the two has to be abandoned"
+          text: >-
+            Cox adds that the contradiction alone does not say which of the two statements is false. Socrates
+            decides against the answer that piety is what all the gods love [^cox2020:socrates-picks].
+  objections:
+    - label: "Both can be true, as with a good hammer"
+      by: "Koehn"
+      refs: ["koehn2011:hammer", "koehn2011:both"]
+      against: 1
+      steps:
+        - p: "A good hammer is wanted because it is good."
+        - p: "A good hammer is good in part because of what people want to do with hammers."
+        - so: "A good hammer is wanted because it is good, and is good in part because of what people want to do with hammers."
+          from: [1, 2]
+    - label: "Euthyphro could answer the other way"
+      by: "Fanticelli"
+      refs: ["fanticelli2015:apple", "fanticelli2015:other-answer"]
+      against: 2
+      steps:
+        - p: "An apple is probably good because somebody finds the apple good."
+        - p: "If an apple is probably good because somebody finds the apple good, an act may be pious because the gods love the act."
+          kind: unstated
+        - so: "An act may be pious because the gods love the act."
+          from: [1, 2]
+    - label: "Socrates tests an answer and need not take a side"
+      by: "Bolzani Filho"
+      refs: ["bolzani2008:tests"]
+      against: 3
+      steps:
+        - p: "Socrates only has to show that Euthyphro’s answer does not withstand the question."
+        - p: "Whoever only has to show that an answer does not withstand a question need not take a side in the question."
+        - so: "Socrates need not take a side in the question."
+          from: [1, 2]
+      notes:
+        - label: "The Socrates of the Apology"
+          text: >-
+            Bolzani Filho supposes all the same that the Socrates of Plato’s Apology would agree that the god
+            loves the pious because it is pious [^bolzani2008:apology].
+
+- id: god-dear-because-loved
+  title: "What is dear to the gods is dear because the gods love it"
+  passage: "10d–e"
+  speaker: "Socrates, with the agreement of Euthyphro"
+  aim: "What makes a thing dear to the gods."
+  steps:
+    - p: "A thing is a loved thing because somebody loves it, and nobody loves it because it is a loved thing."
+      kind: text
+      at: "10c"
+      refs: ["plato:loved-state"]
+      why: act-before-state
+    - p: "What holds of loved things and loving holds of things dear to the gods and the love of the gods."
+      kind: text
+      at: "10d–e"
+      refs: ["plato:dear-because-loved"]
+    - so: "A thing is dear to the gods because the gods love it, and the gods love nothing because it is dear to the gods."
+      from: [1, 2]
+      at: "10e"
+      refs: ["plato:dear-because-loved", "plato:two-different-things"]
+
+- id: pious-not-god-dear
+  title: "The pious and what is dear to the gods are two different things"
+  passage: "10d–11a"
+  speaker: "Socrates"
+  aim: "Why the two names cannot be names for one and the same thing."
+  steps:
+    - p: "The gods love every pious act because the act is pious."
+      kind: text
+      at: "10d–e"
+      refs: ["plato:loved-because-holy"]
+      why: loved-because-pious
+    - p: "The gods love nothing because it is dear to the gods."
+      kind: text
+      at: "10e"
+      refs: ["plato:two-different-things"]
+      also: [god-dear-because-loved]
+    - p: "If “pious” and “dear to the gods” name the same thing, acts loved because pious are loved because dear to the gods."
+      kind: text
+      at: "10e–11a"
+      refs: ["plato:if-the-same"]
+    - p: "There are many pious acts."
+      kind: text
+      at: "6d"
+      refs: ["plato:many-pious-acts"]
+    - so: "“Pious” and “dear to the gods” do not name the same thing."
+      from: [1, 2, 3, 4]
+      at: "10e–11a"
+      refs: ["plato:if-the-same", "plato:one-to-be-loved"]
+  notes:
+    - label: "Worthy of love, or only loved"
+      text: >-
+        Socrates sums up: what is dear to the gods is of a kind to be loved because the gods love it,
+        and the pious is loved because it is of a kind to be loved [^plato:one-to-be-loved]. Lorenz
+        explains the Greek expression for “of a kind to be loved” by its two meanings, “loved” and
+        “worthy of love” [^lorenz2025:worthy].
+    - label: "Things that are both"
+      text: >-
+        Socrates does not deny that a pious act is dear to the gods. What Socrates denies is that the
+        two expressions can be exchanged for each other [^burnet1924:interchange].
+    - label: "What the difference does not yet prove"
+      text: >-
+        A thing and its essence are never quite the same, since the essence explains the thing. Lorenz
+        concludes that the difference of the pious and the god-dear does not by itself prove that what is
+        dear to the gods is not the essence of the pious. The proof lies in [[a:not-what-makes-pious|the
+        argument about what makes acts pious]] [^lorenz2025:essence-differs].
+  versions:
+    - label: "The same argument from the other side"
+      by: "Socrates, in Plato’s text"
+      refs: ["plato:if-the-same", "koehn2011:second-half"]
+      steps:
+        - p: "Pious acts are dear to the gods because the gods love them."
+          at: "10e"
+        - p: "If “pious” and “dear to the gods” name the same thing, pious acts are pious for the reason that makes them dear."
+          at: "11a"
+        - p: "Pious acts are not pious because the gods love them."
+          at: "11a"
+        - p: "There are many pious acts."
+          at: "6d"
+        - so: "“Pious” and “dear to the gods” do not name the same thing."
+          from: [1, 2, 3, 4]
+    - label: "The two stand at different places in an explanation"
+      by: "Lorenz"
+      refs: ["lorenz2025:hierarchy", "lorenz2025:not-the-same"]
+      steps:
+        - p: "In the explanation of the love of the gods, being pious stands first and being dear to the gods stands last."
+        - p: "What stands first in an explanation and what stands last in the explanation are not the same."
+        - so: "Being pious and being dear to the gods are not the same."
+          from: [1, 2]
+      notes:
+        - label: "The three places"
+          text: >-
+            Being pious explains why the gods love an act, and the love of the gods explains why the act is
+            dear to the gods. Neither explanation can be turned round [^lorenz2025:hierarchy].
+  objections:
+    - label: "One name cannot always be put for another"
+      by: "Koehn, who leaves the question open"
+      refs: ["koehn2011:motive"]
+      against: 3
+      steps:
+        - p: "“The gods love a pious act because it is pious” may name the motive of the gods."
+        - p: "Where a sentence may name a motive, a second name for the same thing may make the sentence false."
+        - so: "In “the gods love a pious act because it is pious”, a second name for the same thing may make the sentence false."
+          from: [1, 2]
+      notes:
+        - label: "Koehn’s own judgment"
+          text: >-
+            Koehn leaves open whether the exchange of names is a mistake. Even then, Koehn holds, the question
+            has force: whoever says that to be good is only to be loved by the gods cannot say that the gods
+            love the good for its goodness [^koehn2011:still-force].
+    - label: "Reply: behind the motive stands what a thing is"
+      by: "Dottori"
+      refs: ["dottori2011:third-cause", "dottori2011:essence"]
+      steps:
+        - p: "“Because” in the argument probably names, behind the motive, what makes a thing the thing it is."
+        - p: "If “because” probably names what makes a thing the thing it is, two names for the same thing can probably be exchanged."
+          kind: unstated
+        - so: "In the argument two names for the same thing can probably be exchanged."
+          from: [1, 2]
+  questions:
+    - q: "Is the argument sound?"
+      answers:
+        - label: "Yes, wholly"
+          by: "Heidel, and Adam in nearly the same words"
+          refs: ["heidel1902:correct", "adam1890:correct"]
+          steps:
+            - p: "If the pious were the same as the god-dear, the gods would love the god-dear because it is god-dear."
+            - p: "The gods do not love the god-dear because it is god-dear."
+            - so: "The pious is not the same as the god-dear."
+              from: [1, 2]
+        - label: "Too subtle, and perhaps not conclusive"
+          by: "Grote"
+          refs: ["grote1865:over-subtle", "grote1865:carried"]
+          steps:
+            - p: "The argument rests on a difference between “is carried” and “is a carried thing”."
+            - p: "The difference between “is carried” and “is a carried thing” is hard to see."
+            - p: "An argument that rests on a difference that is hard to see is too subtle."
+              kind: unstated
+            - so: "The argument is too subtle."
+              from: [1, 2, 3]
+          notes:
+            - label: "A century of scholarly articles"
+              text: >-
+                Wolfsdorf, as Dottori reports, lists Brown and Geach among the scholars who
+                find the argument faulty, and Hall, Anderson, Allen, Cohen and Paxson among
+                its defenders [^wolfsdorf2005][^dottori2011:survey]. Heidel grants that the
+                passage is bewildering, and doubts that anybody in Plato’s day had clearly
+                told the ideas in it apart [^heidel1900:bewildering].
+            - label: "The doubt of Grote"
+              text: >-
+                “Is carried” may mark the beginning of an act and “is a carried thing” its
+                continuance. In such a sense, Grote says, the conclusion need not follow
+                [^grote1865:carried].
+
+- id: not-what-makes-pious
+  title: "Being loved by the gods is not what makes an act pious"
+  passage: "10d–11b"
+  speaker: "Socrates"
+  aim: "Why the love of the gods is something that happens to a pious act, and not what piety is."
+  steps:
+    - p: "No pious act is pious because the gods love the act."
+      kind: text
+      at: "10d–e"
+      refs: ["plato:loved-because-holy"]
+      why: not-pious-because-loved
+    - p: "If a form makes all pious acts pious, every pious act is pious because of the form."
+      kind: text-scholars
+      at: "6d–e"
+      refs: ["plato:general-idea", "lorenz2025:essence-explains"]
+    - p: "There are many pious acts."
+      kind: text
+      at: "6d"
+      refs: ["plato:many-pious-acts"]
+    - so: "Being loved by the gods is not the form that makes all pious acts pious."
+      from: [1, 2, 3]
+      at: "11a–b"
+      refs: ["plato:attribute-only"]
+  notes:
+    - label: "What a thing is, what happens to it"
+      text: >-
+        Socrates says that Euthyphro has named only an attribute of the pious and not its essence
+        [^plato:attribute-only]. The Greek words are pathos, what happens to a thing, and ousia, what
+        the thing is. Adam finds here probably the first place in Greek literature where the two are
+        clearly told apart [^adam1890:first-time]. For Burnet it is the first in Attic prose, so far
+        as is known [^burnet1924:ousia].
+    - label: "The three sides of a triangle"
+      text: >-
+        Woodruff compares a triangle. Three straight sides make a figure a triangle; that triangles please
+        people who love geometry is true, and makes nothing a triangle [^woodruff2022:triangle].
+    - label: "Why the text takes the longer way"
+      text: >-
+        Socrates shows first that the pious and the god-dear are two things, and only then says that
+        Euthyphro has missed the essence. Lorenz finds the first step unnecessary for the second, and
+        explains the detour by tactics: Euthyphro is brought to accept every step before he sees where the
+        steps lead [^lorenz2025:detour].
+  objections:
+    - label: "The gods may still contribute to what is pious"
+      by: "Koehn"
+      refs: ["koehn2011:no-control-shown", "koehn2011:influence"]
+      against: 4
+      steps:
+        - p: "The argument shows only that being pious is not the same as being loved by the gods."
+        - p: "An argument that shows only that two things are not the same leaves open whether the gods influence what is pious."
+        - so: "The argument leaves open whether the gods influence what is pious."
+          from: [1, 2]
+      notes:
+        - label: "Influence without a decree"
+          text: >-
+            The gods could influence what is pious without deciding it by their mere will, for
+            example through human nature or through the surroundings of human life
+            [^koehn2011:influence].
+
+- id: all-gods-fails
+  title: "Piety is not what all the gods love"
+  passage: "9c–11b"
+  speaker: "Socrates, against Euthyphro"
+  aim: "Why the answer fails even when all the gods agree."
+  steps:
+    - p: "Being loved by the gods is not the form that makes all pious acts pious."
+      kind: text
+      at: "11a–b"
+      refs: ["plato:attribute-only"]
+      why: not-what-makes-pious
+      also: [pious-not-god-dear]
+    - p: "The answer that piety is what all the gods love names nothing but being loved by the gods."
+      kind: text
+      at: "9e, 11a"
+      refs: ["plato:all-gods-love"]
+    - p: "An answer tells what piety is only by naming the one form that makes all pious acts pious."
+      kind: text
+      at: "6d–e"
+      refs: ["plato:general-idea"]
+      why: one-form
+    - so: "The answer that piety is what all the gods love does not tell what piety is."
+      from: [1, 2, 3]
+      at: "11a–b"
+      refs: ["plato:attribute-only"]
+  notes:
+    - label: "Who amends the answer"
+      text: >-
+        Socrates himself proposes to amend the answer: what all the gods love is pious, what all the gods hate
+        is impious, and what some love and others hate is neither or both [^plato:amendment]. Euthyphro
+        accepts the change [^plato:all-gods-love].
+    - label: "Towards one God"
+      text: >-
+        Heidel sees in the change a hint: if religion is to support morality, the many quarrelling
+        gods must in effect become one [^heidel1902:monotheism]. A Polish writer of the nineteenth
+        century, probably Jan Adamski, as Mróz reports, held that the answer can be kept once there is
+        only one God [^mroz2011:adamski]. Rodríguez replies that one God is not enough: a single god
+        as divided as the gods of tragedy would carry the quarrel within himself
+        [^rodriguez2014:one-god].
+    - label: "Agreement does not make the gods right"
+      text: >-
+        De Bravo Delorme adds that even gods who all agree need not be judges who cannot err
+        [^debravo2019:not-infallible]. Weiss, whom Wallace reports, draws the doubt from the quarrels: gods
+        who quarrel about so much are poor judges even where they agree
+        [^weiss1986][^wallace2018:weiss].
+  versions:
+    - label: "An answer about one act says nothing about all acts"
+      by: "Burnet"
+      refs: ["burnet1924:one-act-only"]
+      steps:
+        - p: "The hatred of all the gods for one unjust killing shows at most that the one killing is impious."
+          at: "9c"
+        - p: "What shows at most that one act is impious does not tell what makes all impious acts impious."
+        - so: "The hatred of all the gods for one unjust killing does not tell what makes all impious acts impious."
+          from: [1, 2]
+    - label: "Agreement by chance is not enough"
+      by: "Rodríguez"
+      refs: ["rodriguez2014:two-agreements", "rodriguez2014:principle"]
+      steps:
+        - p: "Either all the gods agree by chance, or all the gods agree because something above their wills binds every god."
+        - p: "What piety is cannot rest on an agreement by chance, which can end at any time."
+        - so: "If what piety is rests on the agreement of all the gods, something above their wills binds every god."
+          from: [1, 2]
+
+- id: dear-fails
+  title: "Piety is not what is dear to the gods"
+  passage: "6e–11b"
+  speaker: "Socrates, against Euthyphro"
+  aim: "Why the second answer fails, whether one god is meant or all the gods."
+  steps:
+    - p: "“Dear to the gods” means either “loved by some god” or “loved by all the gods”."
+      kind: text
+      at: "6e–7a, 9d–e"
+      refs: ["plato:dear-to-the-gods", "plato:amendment"]
+    - p: "The answer that piety is what some god loves does not tell what piety is."
+      kind: text
+      at: "8a–b"
+      refs: ["plato:not-answered"]
+      why: some-god-fails
+    - p: "The answer that piety is what all the gods love does not tell what piety is."
+      kind: text
+      at: "11a–b"
+      refs: ["plato:attribute-only"]
+      why: all-gods-fails
+    - so: "The answer that piety is what is dear to the gods does not tell what piety is."
+      from: [1, 2, 3]
+      at: "11a–b"
+      refs: ["plato:attribute-only"]
+  notes:
+    - label: "Statues that walk away"
+      text: >-
+        Euthyphro complains that whatever they say walks away and will not stay where they put it
+        [^plato:walk-away]. Socrates thinks of Daedalus, a craftsman of legend whose statues could move, and
+        jokingly calls Daedalus his ancestor [^plato:daedalus]. Each of the two blames the other for the
+        movement [^plato:keep-them-fixed].
+
+# ───────── Part 5. The third answer: a part of justice ─────────
+
+- id: fear-and-shame
+  title: "Shame is a part of fear"
+  passage: "12a–c"
+  speaker: "Socrates, against a poet"
+  aim: "An example, before the conversation turns to justice, of how one thing is a part of another."
+  steps:
+    - p: "All shame is fear, the fear of a bad reputation."
+      kind: text
+      at: "12b–c"
+      refs: ["plato:reverence-with-fear"]
+    - p: "Not all fear is shame, as the fear of poverty and disease shows."
+      kind: text
+      at: "12b"
+      refs: ["plato:fear-without-reverence"]
+    - p: "If everything of one kind is of another kind, but not the other way round, the first is a part of the second."
+      kind: text
+      at: "12c"
+      refs: ["plato:part-of-fear"]
+    - so: "Shame is a part of fear."
+      from: [1, 2, 3]
+      at: "12c"
+      refs: ["plato:part-of-fear"]
+  notes:
+    - label: "The verse of the poet"
+      text: >-
+        Socrates turns round an old verse, which says that where there is fear there is also shame
+        [^plato:the-poet]. The verse comes from the Cypria, a poem attributed to Stasinus and not to Homer
+        [^burnet1924:cypria]. Heidel remarks that Socrates bends the meaning of the poet for his own purpose
+        [^heidel1902:poet].
+    - label: "Odd numbers"
+      text: >-
+        Socrates gives a second example: the odd is a part of number, since every odd number is a
+        number and not every number is odd [^plato:part-of-fear]. Soloviev points out that Aristotle
+        later rejected the example: odd is not a kind of number, but what sets some numbers apart from
+        others [^soloviev2023:odd-numbers].
+    - label: "The Greek word"
+      text: >-
+        The Greek word is aidos, which Jowett translates as “reverence” [^plato:reverence-with-fear]. The word
+        means both the shame that keeps a person from an act and respect for somebody. Adam finds good shame
+        so close to piety that the example is not chosen by accident [^adam1890:shame].
+
+- id: part-of-justice
+  title: "Piety is a part of justice"
+  passage: "11e–12d"
+  speaker: "Socrates, with the agreement of Euthyphro"
+  aim: "Why the search goes on inside justice."
+  steps:
+    - p: "Everything pious is just."
+      kind: text
+      at: "11e–12a"
+      refs: ["plato:all-pious-just"]
+    - p: "Not everything just is pious."
+      kind: text
+      at: "12c–d"
+      refs: ["plato:part-of-justice"]
+    - p: "If everything of one kind is of another kind, but not the other way round, the first is a part of the second."
+      kind: text
+      at: "12c–d"
+      refs: ["plato:part-of-justice"]
+      also: [fear-and-shame]
+    - so: "Piety is a part of justice."
+      from: [1, 2, 3]
+      at: "12d"
+      refs: ["plato:part-of-justice"]
+  notes:
+    - label: "An unusual thought"
+      text: >-
+        Heidel says that most Greeks set piety beside justice, as duties to the gods beside duties to
+        people, and that Plato does so himself in the Protagoras and the Gorgias, where he speaks as
+        people commonly did. To make piety a part of justice is for Heidel a sign of Plato’s
+        originality [^heidel1902:coordinate]. Adam had pointed out that the Greek word for “just” was
+        wide enough to mean “right” [^adam1890:wide-just].
+    - label: "The most valuable suggestion"
+      text: >-
+        Adam calls the thought that piety is a part of justice the most valuable positive teaching of the work
+        [^adam1890:most-valuable].
+  objections:
+    - label: "Two virtues that cannot be told apart"
+      by: "Taylor"
+      refs: ["taylor1926:unity", "taylor1926:one-service"]
+      against: 2
+      steps:
+        - p: "Every virtue is knowledge of what is good."
+        - p: "Whatever is knowledge of what is good covers the whole of right conduct."
+        - p: "Piety and justice are virtues."
+          kind: unstated
+        - so: "Piety and justice each cover the whole of right conduct."
+          from: [1, 2, 3]
+      notes:
+        - label: "Piety without honesty"
+          text: >-
+            Euthyphro, like most people, believes in several separate virtues, so that a person could be
+            strong in religion and weak in honesty. From the standpoint of Socrates, Taylor says, such a
+            person is impossible [^taylor1926:unity].
+    - label: "One unknown explained by another"
+      by: "Grote"
+      refs: ["grote1865:no-help"]
+      steps:
+        - p: "People quarrel without end about justice."
+          at: "7c–d"
+        - p: "To explain one thing by another about which people quarrel without end does not help to define the first."
+        - so: "To explain piety by justice does not help to define piety."
+          from: [1, 2]
+
+- id: care-improves
+  title: "Care makes better whatever is cared for"
+  passage: "13a–c"
+  speaker: "Socrates, with the agreement of Euthyphro"
+  aim: "What the word “care” means when one speaks of horses, dogs and cattle."
+  steps:
+    - p: "The care of horses, dogs and cattle makes the animals better."
+      kind: text
+      at: "13a–b"
+      refs: ["plato:horses-dogs", "plato:attention-benefits"]
+    - p: "What the care of horses, dogs and cattle does for the animals, all care does for whatever is cared for."
+      kind: text
+      at: "13b–c"
+      refs: ["plato:attention-benefits"]
+    - so: "All care makes better whatever is cared for."
+      from: [1, 2]
+      at: "13b–c"
+      refs: ["plato:attention-benefits"]
+  objections:
+    - label: "Care for a god is another kind of care"
+      by: "Taylor and Dottori, on the Greek word"
+      refs: ["taylor1926:therapeia", "dottori2011:unfair"]
+      against: 2
+      steps:
+        - p: "The Greek word for care also names worship, the care that people give a god."
+        - p: "Worship does not make better the god who is cared for."
+        - so: "Not everything that the Greek word for care names makes better whatever is cared for."
+          from: [1, 2]
+      notes:
+        - label: "Clearing up a word with two meanings"
+          text: >-
+            Burnet and Heidel read the questions of Socrates about care as an attempt to clear up a word
+            with two meanings [^burnet1924:ambiguity][^heidel1902:ambiguity]. Dottori finds Socrates not
+            quite fair to Euthyphro [^dottori2011:unfair].
+
+- id: no-god-better
+  title: "Nobody makes a god better"
+  passage: "13c"
+  speaker: "Socrates and Euthyphro"
+  aim: "Why Euthyphro at once denies that a pious act improves a god."
+  steps:
+    - p: "The gods are already in the best condition."
+      kind: scholars
+      refs: ["adam1890:best-condition", "pascual2020:postulates"]
+    - p: "Nothing makes better what is already in the best condition."
+      kind: unstated
+    - so: "No pious act makes any god better."
+      from: [1, 2]
+      at: "13c"
+      refs: ["plato:no-god-better"]
+  notes:
+    - label: "To help is not to improve"
+      text: >-
+        Cox points out that one can help somebody without making the helped person better, for example
+        by lending money. As Cox reads the text, Euthyphro denies only that pious acts improve the
+        gods, so that a service that helps the gods stays possible. Most other scholars understand
+        Euthyphro to deny that people can benefit the gods at all [^cox2020:help-not-improve].
+
+- id: care-fails
+  title: "Piety is not care that people give the gods"
+  passage: "12e–13d"
+  speaker: "Socrates, against Euthyphro"
+  aim: "Why the first explanation of the part of justice that is piety does not hold."
+  steps:
+    - p: "All care makes better whatever is cared for."
+      kind: text
+      at: "13b–c"
+      refs: ["plato:attention-benefits"]
+      why: care-improves
+    - p: "If piety is care for the gods, some pious acts are care for a god."
+      kind: text
+      at: "12e–13c"
+      refs: ["plato:attends-to-gods"]
+    - p: "No pious act makes any god better."
+      kind: text
+      at: "13c"
+      refs: ["plato:no-god-better"]
+      why: no-god-better
+    - p: "A false answer does not tell what piety is."
+      kind: unstated
+    - so: "The answer that piety is care for the gods does not tell what piety is."
+      from: [1, 2, 3, 4]
+      at: "13c–d"
+      refs: ["plato:no-god-better"]
+  notes:
+    - label: "Euthyphro’s most careful answer"
+      text: >-
+        Euthyphro has said that piety is the part of justice that attends to the gods, and that the
+        rest of justice attends to people [^plato:attends-to-gods]. Burnet says that Euthyphro at last
+        gives an answer that is correct in form: it names the wider kind, justice, and what sets piety
+        apart within the kind [^burnet1924:correct-form].
+
+- id: service-has-result
+  title: "Every service helps to bring something about"
+  passage: "13d–e"
+  speaker: "Socrates, with the agreement of Euthyphro"
+  aim: "What Socrates hears in Euthyphro’s word “service”."
+  steps:
+    - p: "Service to a doctor, a shipbuilder or a housebuilder helps to bring something about: health, a ship or a house."
+      kind: text
+      at: "13d–e"
+      refs: ["plato:service-has-product"]
+    - p: "What holds of service to a doctor, a shipbuilder or a housebuilder holds of all service."
+      kind: text
+      at: "13d–e"
+      refs: ["plato:service-has-product", "pascual2020:service-result"]
+    - so: "All service helps to bring something about."
+      from: [1, 2]
+      at: "13e"
+      refs: ["plato:fair-work"]
+  objections:
+    - label: "A slave’s service is something else"
+      by: "Weiss, as Cox reports her"
+      refs: ["weiss1986", "cox2020:slave-model"]
+      against: 2
+      steps:
+        - p: "The service that Euthyphro has in mind is that of a slave who wants to win his master’s favour."
+        - p: "The service that Socrates has in mind is that of an apprentice who helps to make something."
+        - p: "What holds of an apprentice’s service need not hold of a slave’s service."
+          kind: unstated
+        - so: "What holds of the service that Socrates has in mind need not hold of the service that Euthyphro has in mind."
+          from: [1, 2, 3]
+
+- id: service-unanswered
+  title: "Euthyphro does not say what the service to the gods brings about"
+  passage: "13d–14c"
+  speaker: "Socrates, against Euthyphro"
+  aim: "Why the word “service” alone does not tell what piety is."
+  steps:
+    - p: "All service helps to bring something about."
+      kind: text
+      at: "13d–e"
+      refs: ["plato:service-has-product"]
+      why: service-has-result
+    - p: "If all service helps to bring something about, calling piety service to the gods tells what piety is only by naming the result."
+      kind: text
+      at: "13e, 14b–c"
+      refs: ["plato:fair-work", "plato:turned-aside"]
+    - p: "Euthyphro calls piety service to the gods without naming the result."
+      kind: text
+      at: "13d–14b"
+      refs: ["plato:servants-masters", "plato:fair-work", "plato:please-by-sacrifice"]
+    - so: "Euthyphro’s answer that piety is service to the gods does not tell what piety is."
+      from: [1, 2, 3]
+      at: "14b–c"
+      refs: ["plato:turned-aside"]
+  notes:
+    - label: "Many fine things"
+      text: >-
+        Asked what fine work the gods do with the help of people, Euthyphro says only “many”
+        [^plato:fair-work]. Socrates answers that the same is true of a general or a farmer, and that the main
+        work of each is easily named: victory, and food from the earth [^plato:general-and-farmer].
+    - label: "So near, and turned aside"
+      text: >-
+        Socrates says that Euthyphro turned aside just when he was about to say what piety is
+        [^plato:turned-aside]. Many scholars take the remark as a hint that
+        [[a:hidden-answer|the true answer lies here]]. Burnet takes the remark as irony
+        [^burnet1924:ironical].
+    - label: "Not refuted, only left behind"
+      text: >-
+        Cox stresses that the answer is never refuted: Euthyphro will not say what piety brings about, and
+        speaks of prayer and sacrifice instead [^cox2020:abandoned].
+
+- id: asking-and-giving
+  title: "Prayer and sacrifice are asking and giving"
+  passage: "14b–d"
+  speaker: "Socrates, with the agreement of Euthyphro"
+  aim: "What Euthyphro’s last answer says when its two words, prayer and sacrifice, are explained."
+  steps:
+    - p: "Euthyphro’s last answer is that piety is knowing how to please the gods by prayer and sacrifice."
+      kind: text
+      at: "14b"
+      refs: ["plato:please-by-sacrifice"]
+    - p: "To pray is to ask the gods for something, and to sacrifice is to give the gods something."
+      kind: text
+      at: "14c"
+      refs: ["plato:asking-and-giving"]
+    - so: "On Euthyphro’s last answer, piety is knowing how to please the gods by asking and giving."
+      from: [1, 2]
+      at: "14c–d"
+      refs: ["plato:asking-and-giving"]
+  notes:
+    - label: "What piety saves"
+      text: >-
+        Euthyphro adds that such piety saves families and cities, and that impiety ruins them
+        [^plato:please-by-sacrifice]. Heidel calls the thought a commonplace, since a Greek city was founded on
+        its religion [^heidel1902:commonplace].
+    - label: "A like answer elsewhere"
+      text: >-
+        Heidel finds common Greek opinion in the answer. In the memories of Socrates that Xenophon wrote
+        down, Socrates himself accepts a definition of piety that is close to Euthyphro’s
+        [^heidel1902:xenophon].
+    - label: "More than pleasing"
+      text: >-
+        The Greek word translated as “pleasing” belongs to charis, a favour that is given and returned. Cox
+        therefore reads the last answer so: piety is knowing how to keep up the exchange of favours between
+        people and gods [^cox2020:charis].
+
+- id: trade
+  title: "Piety as a trade between gods and people"
+  passage: "14d–e"
+  speaker: "Socrates, with the reluctant agreement of Euthyphro"
+  aim: "Why asking and giving begin to look like buying and selling."
+  steps:
+    - p: "On Euthyphro’s last answer, piety is knowing how to please the gods by asking and giving."
+      kind: text
+      at: "14c–d"
+      refs: ["plato:asking-and-giving"]
+      why: asking-and-giving
+    - p: "To please the gods by asking and giving is to ask for what one needs, and to give what the gods want in return."
+      kind: text
+      at: "14d–e"
+      refs: ["plato:giving-what-is-wanted"]
+    - p: "To ask for what one needs, and to give what the gods want in return, is to trade with the gods."
+      kind: text
+      at: "14e"
+      refs: ["plato:doing-business"]
+    - so: "On Euthyphro’s last answer, piety is knowing how to trade with the gods."
+      from: [1, 2, 3]
+      at: "14e"
+      refs: ["plato:doing-business"]
+  notes:
+    - label: "Whose word “trade” is"
+      text: >-
+        Socrates brings in the word. Euthyphro lets him use it if he likes, and Socrates answers that he
+        likes only what is true [^plato:doing-business][^cox2020:both-hold-back].
+    - label: "An exchange of favours"
+      text: >-
+        Mikalson, as Kearney reports, describes the bond between Greeks and their gods as an exchange of
+        favours and not of goods of equal value, since no gift of a human being can match the gift of a god
+        [^mikalson2005][^kearney2015:favours].
+    - label: "More than a slip of Euthyphro"
+      text: >-
+        For Banicki the quick answer “a kind of trade” is not due only to slowness of understanding. Piety
+        seems really to be a transaction for Euthyphro, in which people and gods both want to have
+        something [^banicki2011:transaction].
+  objections:
+    - label: "A gift is not a purchase"
+      by: "Cox"
+      refs: ["cox2020:birthday"]
+      against: 3
+      steps:
+        - p: "Some correct giving is the giving of a birthday present."
+        - p: "The giving of a birthday present is not commercial exchange."
+        - so: "Some correct giving is not commercial exchange."
+          from: [1, 2]
+    - label: "Rightly understood, the giver works together with God"
+      by: "Taylor"
+      refs: ["taylor1926:worthy-trade", "taylor1926:one-honour"]
+      steps:
+        - p: "Whoever gives the gift that God accepts lives a life that cares for the soul."
+        - p: "Whoever lives a life that cares for the soul works together with God."
+        - so: "Whoever gives the gift that God accepts works together with God."
+          from: [1, 2]
+
+- id: gods-gain-nothing
+  title: "The gods gain nothing from what people give"
+  passage: "14e–15a"
+  speaker: "Socrates and Euthyphro"
+  aim: "Why the exchange between gods and people is one-sided."
+  steps:
+    - p: "The gods lack nothing."
+      kind: scholars
+      refs: ["pascual2020:postulates", "cox2020:gods-sufficient"]
+    - p: "Whoever lacks nothing gains nothing from what others give."
+      kind: unstated
+    - so: "The gods gain nothing from what people give."
+      from: [1, 2]
+      at: "15a"
+      refs: ["plato:no-benefit-to-gods"]
+  notes:
+    - label: "Who says so in the text"
+      text: >-
+        Socrates says that people have no good thing that does not come from the gods, and asks what the gods
+        get in return [^plato:no-good-thing]. Euthyphro answers with a question: does Socrates think that the
+        gods gain anything [^plato:no-benefit-to-gods]? Cox observes that Socrates never answers
+        [^cox2020:no-reply].
+    - label: "An uneven exchange was nothing strange"
+      text: >-
+        The Greeks took it for proper that a weaker side gave honour, praise or tokens and received
+        far greater goods in return. Cox concludes that the uneven exchange between people and gods
+        would have seemed ordinary, and not absurd [^cox2020:uneven].
+  objections:
+    - label: "What the gods want may still need people"
+      by: "Cox"
+      refs: ["cox2020:epiphanes", "cox2020:insight"]
+      against: 3
+      steps:
+        - p: "The gods want people to have wisdom."
+        - p: "People have wisdom only if people learn and teach one another."
+        - p: "In a sense, what the gods want needs whatever it cannot come about without."
+          kind: unstated
+        - so: "In a sense, what the gods want needs people who learn and teach one another."
+          from: [1, 2, 3]
+      notes:
+        - label: "No lack in the gods"
+          text: >-
+            Cox says only that there is perhaps a sense in which the help of people is indispensable. The
+            gods lack nothing by it: no god could simply bestow wisdom, since wisdom comes only by
+            one’s own learning [^cox2020:insight][^cox2020:epiphanes].
+
+- id: back-to-dear
+  title: "The last answer comes back to what is dear to the gods"
+  passage: "15a–c"
+  speaker: "Socrates, with the agreement of Euthyphro"
+  aim: "What is left of prayer and sacrifice once the gods gain nothing from gifts."
+  steps:
+    - p: "On Euthyphro’s last answer, either the gods gain from what people give, or an act is pious because it is dear to the gods."
+      kind: text-scholars
+      at: "15a–b"
+      refs: ["plato:honour-and-pleasing", "plato:nothing-dearer", "cox2020:two-questions"]
+      also: [trade]
+    - p: "The gods gain nothing from what people give."
+      kind: text
+      at: "15a"
+      refs: ["plato:no-benefit-to-gods"]
+      why: gods-gain-nothing
+    - so: "On Euthyphro’s last answer, an act is pious because it is dear to the gods."
+      from: [1, 2]
+      at: "15b–c"
+      refs: ["plato:nothing-dearer", "plato:round-in-a-circle"]
+  notes:
+    - label: "Honour and thanks"
+      text: >-
+        Euthyphro says that the gods receive honour and what pleases them [^plato:honour-and-pleasing]. Asked
+        whether piety is then pleasing to the gods but neither useful nor dear, he says that nothing is dearer
+        [^plato:nothing-dearer].
+    - label: "What the circle is"
+      text: >-
+        Socrates says that the conversation has gone round in a circle [^plato:round-in-a-circle]. Ooms explains
+        that nobody has argued in a circle, with the conclusion hidden among the premises: a new answer has
+        only taken the shape of one that was rejected before [^ooms2013:circle].
+  objections:
+    - label: "Euthyphro could have answered otherwise"
+      by: "Cox, who sets the objection aside again"
+      refs: ["cox2020:only-a-quality"]
+      against: 1
+      steps:
+        - p: "Euthyphro could have called being dear to the gods only an attribute of pious acts."
+        - p: "Whoever calls being dear to the gods only an attribute need not say that being dear to the gods makes an act pious."
+        - so: "Euthyphro could have called being dear to the gods an attribute, and need not have said that it makes an act pious."
+          from: [1, 2]
+      notes:
+        - label: "Why Cox sets the objection aside"
+          text: >-
+            Euthyphro, says Cox, had meant his words as a definition, and Socrates takes them so
+            in good faith [^cox2020:only-a-quality]. McPherran, as Cox reports, finds no strictly
+            logical ground for the return to “dear” [^mcpherran2003][^cox2020:undermotivated].
+
+- id: last-answer-fails
+  title: "Prayer and sacrifice do not tell what piety is"
+  passage: "14b–15c"
+  speaker: "Socrates, against Euthyphro"
+  aim: "Why Euthyphro’s last answer fails together with an earlier one."
+  steps:
+    - p: "On Euthyphro’s last answer, an act is pious because it is dear to the gods."
+      kind: text
+      at: "15b"
+      refs: ["plato:nothing-dearer"]
+      why: back-to-dear
+    - p: "The answer that piety is what is dear to the gods does not tell what piety is."
+      kind: text
+      at: "15b–c"
+      refs: ["plato:round-in-a-circle"]
+      why: dear-fails
+    - p: "An answer on which acts are pious because dear to the gods is the answer that piety is what is dear to the gods."
+      kind: text
+      at: "15c"
+      refs: ["plato:one-is-wrong"]
+    - so: "Euthyphro’s last answer does not tell what piety is."
+      from: [1, 2, 3]
+      at: "15c"
+      refs: ["plato:one-is-wrong"]
+  notes:
+    - label: "One of two statements must be abandoned"
+      text: >-
+        Socrates leaves a choice: either the two of them were wrong before, when they agreed that the
+        pious and the god-dear are different, or they are wrong now [^plato:one-is-wrong]. Ooms adds
+        that the call of Socrates to go back to the first question is not taken up
+        [^ooms2013:two-ways].
+  versions:
+    - label: "The same fault under another name"
+      by: "Cox"
+      refs: ["cox2020:same-flaw"]
+      steps:
+        - p: "The last answer makes a gift pious because the gods require it, whatever the gift is."
+        - p: "The answer that piety is what all the gods love makes an act pious because the gods love it, whatever the act is."
+        - p: "An answer that makes something pious whatever the thing is does not say what is pious about a pious thing."
+        - so: "Neither the last answer nor the answer that piety is what all the gods love says what is pious about a pious thing."
+          from: [1, 2, 3]
+  objections:
+    - label: "The agreement was made about just acts, not about prayer"
+      by: "Glucker"
+      refs: ["glucker1993:worship", "glucker1993:not-valid"]
+      against: 2
+      steps:
+        - p: "The refutation of what is dear to the gods rests on the agreement that the gods love a pious act because it is pious."
+        - p: "The agreement that the gods love a pious act because it is pious makes sense for just acts, and not for prayer and sacrifice."
+        - p: "A refutation is not valid for prayer and sacrifice if it rests on an agreement that makes no sense for prayer and sacrifice."
+        - so: "The refutation of what is dear to the gods is not valid for prayer and sacrifice."
+          from: [1, 2, 3]
+
+- id: justice-part-fails
+  title: "Euthyphro does not say which part of justice piety is"
+  passage: "11e–15c"
+  speaker: "Socrates, against Euthyphro"
+  aim: "Why the search inside justice ends without an answer as well."
+  steps:
+    - p: "Euthyphro explains piety, as a part of justice, by care for the gods, by service to the gods, or by his last answer."
+      also: [part-of-justice]
+      kind: text
+      at: "12e–14b"
+      refs: ["plato:attends-to-gods", "plato:servants-masters", "plato:please-by-sacrifice"]
+    - p: "The answer that piety is care for the gods does not tell what piety is."
+      kind: text
+      at: "13c–d"
+      refs: ["plato:no-god-better"]
+      why: care-fails
+    - p: "Euthyphro’s answer that piety is service to the gods does not tell what piety is."
+      kind: text
+      at: "14b–c"
+      refs: ["plato:turned-aside"]
+      why: service-unanswered
+    - p: "Euthyphro’s last answer does not tell what piety is."
+      kind: text
+      at: "15c"
+      refs: ["plato:one-is-wrong"]
+      why: last-answer-fails
+    - so: "No explanation of piety as a part of justice that Euthyphro gives tells what piety is."
+      from: [1, 2, 3, 4]
+      at: "15c"
+      refs: ["plato:begin-again"]
+
+# ───────── Part 6. What follows ─────────
+
+- id: no-answer
+  title: "No answer that Euthyphro gives tells what piety is"
+  passage: "5c–15c"
+  speaker: "Socrates"
+  aim: "The result of the whole conversation."
+  steps:
+    - p: "Every answer that Euthyphro gives is his first answer, “dear to the gods”, or an explanation of piety as a part of justice."
+      kind: text
+      at: "5d, 6e, 12e"
+      refs: ["plato:as-i-am-doing", "plato:dear-to-the-gods", "plato:attends-to-gods"]
+    - p: "Euthyphro’s first answer does not tell what piety is."
+      kind: text
+      at: "6d"
+      refs: ["plato:general-idea"]
+      why: example-fails
+    - p: "The answer that piety is what is dear to the gods does not tell what piety is."
+      kind: text
+      at: "11a–b"
+      refs: ["plato:attribute-only"]
+      why: dear-fails
+    - p: "No explanation of piety as a part of justice that Euthyphro gives tells what piety is."
+      kind: text
+      at: "15c"
+      refs: ["plato:begin-again"]
+      why: justice-part-fails
+    - so: "No answer that Euthyphro gives tells what piety is."
+      from: [1, 2, 3, 4]
+      at: "15c–d"
+      refs: ["plato:begin-again"]
+  notes:
+    - label: "How the conversation ends"
+      text: >-
+        Socrates wants to begin again [^plato:begin-again], and says that Euthyphro has to be held fast like
+        Proteus, a sea god who changes his shape so as not to answer [^plato:proteus]. Euthyphro says that he is
+        in a hurry and goes [^plato:in-a-hurry].
+    - label: "Who Proteus stands for"
+      text: >-
+        De Bravo Delorme thinks that Proteus stands for the thing sought and not for Euthyphro: piety
+        itself has slipped away from every description [^debravo2019:proteus].
+
+- id: does-not-know
+  title: "Euthyphro does not know exactly what is pious"
+  passage: "15c–16a"
+  speaker: "Socrates, with irony"
+  aim: "What the failure of every answer shows about the claim with which Euthyphro began."
+  steps:
+    - p: "No answer that Euthyphro gives tells what piety is."
+      kind: text
+      at: "15c–d"
+      refs: ["plato:begin-again"]
+      why: no-answer
+    - p: "Whoever knew exactly what is pious would, when asked again and again what piety is, give an answer that tells what piety is."
+      kind: scholars
+      refs: ["woodruff2022:teach"]
+    - p: "Euthyphro is asked again and again what piety is."
+      kind: text
+      at: "5d, 6d, 9c–d, 11b, 15c"
+      refs: ["plato:tell-me", "plato:begin-again"]
+    - so: "Euthyphro does not know exactly what is pious."
+      from: [1, 2, 3]
+      at: "15d–e"
+      refs: ["plato:never-have-charged", "plato:lost-hope"]
+  notes:
+    - label: "What Socrates says instead"
+      text: >-
+        Socrates does not call Euthyphro ignorant. Socrates says that Euthyphro must surely know, or he
+        would never have dared to accuse his old father [^plato:never-have-charged]. The praise is ironic:
+        Euthyphro has shown that he does not know.
+  objections:
+    - label: "One can know a thing without being able to define it"
+      by: "Geach, as Wallace and Woodruff report him"
+      refs: ["geach1966", "wallace2018:fallacy", "woodruff2022:geach"]
+      against: 2
+      steps:
+        - p: "Many things can be known without a definition."
+        - p: "If many things can be known without a definition, a failure to define piety does not show that Euthyphro knows no pious act."
+        - so: "A failure to define piety does not show that Euthyphro knows no pious act."
+          from: [1, 2]
+      notes:
+        - label: "The “Socratic fallacy”"
+          text: >-
+            Geach calls the opposite belief the Socratic fallacy: that nobody knows an example of
+            a thing without knowing what the thing is [^wallace2018:fallacy]. Woodruff suggests
+            that a charitable reading would let Socrates demand a definition only from whoever
+            claims the knowledge of an expert, and calls the matter open [^woodruff2022:expert].
+        - label: "An ancient complaint"
+          text: >-
+            Theopompus, a historian younger than Plato, made a like objection: had nobody before
+            Plato talked about the good and the just, or had all of them used empty words
+            [^grote1865:theopompus]?
+
+- id: prosecution-risk
+  title: "By prosecuting his father Euthyphro risks doing wrong"
+  passage: "4e, 15d"
+  speaker: "Socrates"
+  aim: "What the search for piety means for the case that Euthyphro is about to bring."
+  steps:
+    - p: "Euthyphro does not know exactly what is pious."
+      kind: text
+      at: "15d"
+      refs: ["plato:never-have-charged"]
+      why: does-not-know
+    - p: "Euthyphro prosecutes his own father."
+      kind: text
+      at: "4a"
+      refs: ["plato:my-father"]
+    - p: "Whoever prosecutes his own father without knowing exactly what is pious risks doing wrong in the sight of the gods."
+      kind: text
+      at: "4e, 15d"
+      refs: ["plato:not-afraid", "plato:never-have-charged"]
+      also: [family-objects]
+    - so: "Euthyphro risks doing wrong in the sight of the gods."
+      from: [1, 2, 3]
+      at: "15d"
+      refs: ["plato:never-have-charged"]
+  notes:
+    - label: "Not shown to be wrong"
+      text: >-
+        Socrates does not say that the prosecution is impious, only that Euthyphro would need certainty
+        [^plato:never-have-charged]. How the case ended is unknown, as Gilley notes: Plato never returns to
+        the case [^gilley2019:never-returns].
+    - label: "A step outside the text"
+      text: >-
+        Shannon draws a rule from the passage: where it is in doubt whether an act is pious, the act is to be
+        treated as impious until good reasons are given [^shannon2011:default].
+  questions:
+    - q: "Does Euthyphro give up the case?"
+      answers:
+        - label: "Probably, if an ancient report is right"
+          by: "the ancient writer Diogenes Laertius, as Heidel cites him"
+          refs: ["heidel1902:diogenes", "diogenes"]
+          steps:
+            - p: "Diogenes Laertius, an ancient writer, says that Socrates turned a Euthyphro away from prosecuting his father."
+            - p: "The Euthyphro of whom Diogenes Laertius speaks is the Euthyphro of the dialogue."
+            - p: "If Diogenes Laertius says that Socrates turned a Euthyphro away from prosecuting, Socrates probably did so."
+              kind: unstated
+            - so: "Socrates probably turned the Euthyphro of the dialogue away from prosecuting his father."
+              from: [1, 2, 3]
+          notes:
+            - label: "How good the report is"
+              text: >-
+                Heidel remarks that Diogenes Laertius mistakes the charge, and does not say whether the
+                case was really dropped [^heidel1902:diogenes].
+            - label: "McPherran on Plato’s meaning"
+              text: >-
+                McPherran, as Wallace reports, holds that Plato wants readers to think that Euthyphro gave
+                up the case [^mcpherran2002][^wallace2018:dropped].
+            - label: "A guess from the refutations"
+              text: >-
+                The author I U guesses that Euthyphro will go on asking what piety is before he does
+                anything that may be impious, but finds no firm support in the text
+                [^hew2007:will-ask].
+        - label: "There is nothing to find out"
+          by: "Wallace"
+          refs: ["wallace2018:fiction"]
+          steps:
+            - p: "Euthyphro is a character in a work of fiction by Plato."
+            - p: "What a character in a work of fiction does after the work ends is settled only if the author writes it."
+            - p: "Plato does not write what Euthyphro does after the work ends."
+            - so: "What Euthyphro does after the work ends is not settled."
+              from: [1, 2, 3]
+          notes:
+            - label: "Did the case take place?"
+              text: >-
+                Taylor, with Burnet, thinks that the prosecution must have happened, since it
+                is too strange to have been invented [^taylor1926:historical]. Egan answers
+                that strangeness proves nothing, or the story of Orestes would be history too
+                [^egan1983:not-historical].
+
+# ───────── Part 7. Questions about the work as a whole ─────────
+
+- id: hidden-answer
+  title: "Does the Euthyphro hold an answer that it does not state?"
+  passage: "13d–14c"
+  speaker: "The works read"
+  aim: "Whether Plato lets the reader find what piety is, although Euthyphro does not."
+  lead: >-
+    The work ends without saying what piety is. Many scholars still look for an answer, most of them where
+    Socrates says that Euthyphro turned aside: at the question what the gods bring about with people as
+    their helpers.
+  versions:
+    - label: "Yes: the answer that nobody refutes"
+      by: "Heidel"
+      refs: ["heidel1900:unrefuted-principle", "heidel1900:third-not-refuted"]
+      steps:
+        - p: "In the Euthyphro, a work of Plato, only the answer that piety is service to the gods is left unrefuted."
+        - p: "The answer that a work of Plato leaves unrefuted is probably the answer that Plato wants the reader to find."
+        - so: "The answer that Plato wants the reader to find is probably that piety is service to the gods."
+          from: [1, 2]
+      notes:
+        - label: "What the gods and people bring about"
+          text: >-
+            Heidel names the good itself, made real in human society [^heidel1900:realisation-of-good]. For
+            Adam the Euthyphro, read by itself, points to a good result without a name. From other works of
+            Plato he adds the name: perfect goodness of life, in the knowledge of being God’s instrument
+            [^adam1890:good-result]. Taylor names order and good in the world, to which people add by caring
+            for souls [^taylor1926:great-work].
+        - label: "An older idea"
+          text: >-
+            Heidel credits Socher, who wrote in 1820, with having connected the service to the
+            gods with the service of which Socrates speaks in Plato’s Apology
+            [^heidel1900:apology-service].
+        - label: "The way of Adam"
+          text: >-
+            Adam, with Bonitz, starts from the one important question that is left unanswered:
+            what the gods bring about with people as their servants. The answer to the question is
+            for Adam what piety is [^adam1890:bonitz].
+    - label: "Yes: the answer stands in the Apology"
+      by: "Cox, following C. C. W. Taylor and Vlastos"
+      refs: ["cox2020:apology-service", "cox2020:good-souls", "vlastos1991"]
+      steps:
+        - p: "The questioning of people by Socrates is, as he says in Plato’s Apology, a service to the god."
+        - p: "The questioning of people by Socrates aims at good souls."
+        - p: "What a service to the god aims at is what people and the gods bring about together."
+          kind: unstated
+        - so: "Good souls are what people and the gods bring about together."
+          from: [1, 2, 3]
+      notes:
+        - label: "The service in the Apology"
+          text: >-
+            The page of the Apology sets out [[a:apology/serving-the-god|how Socrates serves the god]] and
+            [[a:apology/soul-first|why the soul comes first]].
+        - label: "Piety in one sentence"
+          text: >-
+            Vlastos, as Motta reports, reads the Euthyphro and the Apology together: the piety of
+            Socrates may well be doing service to the god for the good of human beings
+            [^vlastos1991][^motta2015:vlastos-formula].
+        - label: "May one work explain the other?"
+          text: >-
+            Boháček objects that nothing in the Euthyphro expects a reader to know the Apology
+            [^bohacek2015:no-apology].
+        - label: "Two difficulties that Cox sees"
+          text: >-
+            Whoever is helped seems to be better off than without the help, and the gods of
+            Socrates cannot be made better off [^cox2020:tension]. And if the good of examining
+            souls is reason enough to examine them, to call it service to the gods seems to add
+            nothing [^cox2020:adds-nothing].
+    - label: "Yes: piety is no special skill"
+      by: "Burnet"
+      refs: ["burnet1924:no-answer-possible", "burnet1924:condition-of-soul"]
+      steps:
+        - p: "Every good result that a skill could bring about is already brought about by some skill other than piety."
+        - p: "If piety were a special skill, piety would bring about a good result that no other skill brings about."
+        - so: "Piety is no special skill."
+          from: [1, 2]
+      notes:
+        - label: "What piety is instead"
+          text: >-
+            Burnet takes the positive result to be that piety is a condition of the soul. The
+            result is stated nowhere, and suggests itself to readers who know what Socrates
+            taught. In Plato’s Theaetetus the end of human life is to become as like God as
+            possible, which means to become just and holy with wisdom
+            [^burnet1924:condition-of-soul].
+    - label: "Yes: piety cannot be told apart from justice"
+      by: "Taylor, and many scholars whom Woodruff reports"
+      refs: ["woodruff2022:unity", "taylor1926:negative-end"]
+      steps:
+        - p: "All virtues are one and the same knowledge of what is good."
+        - p: "No definition tells apart what is one and the same."
+        - p: "Piety and justice are virtues."
+          kind: unstated
+        - so: "No definition tells piety apart from justice."
+          from: [1, 2, 3]
+      notes:
+        - label: "Another reading that Woodruff reports"
+          text: >-
+            Woodruff also reports the view of other scholars, with a reference to a paper of his
+            own, that piety is the duty owed to the gods to cultivate every virtue in the soul
+            [^woodruff2022:duty].
+    - label: "Yes: just acts are the care that gods want"
+      by: "Dottori"
+      refs: ["dottori2011:true-gifts"]
+      steps:
+        - p: "To care for the gods is to honour the gods."
+        - p: "People honour the gods by truthful speech and just acts."
+        - so: "People care for the gods by truthful speech and just acts."
+          from: [1, 2]
+      notes:
+        - label: "What Euthyphro says and does not see"
+          text: >-
+            Euthyphro says that piety is to say and do what pleases the gods, and passes at once to prayer
+            and sacrifice. Dottori finds the essence of piety in the saying and doing, and in prayer and
+            sacrifice only what happens to it [^dottori2011:saying-and-doing].
+    - label: "No: Socrates does not know either"
+      by: "Grote"
+      refs: ["grote1865:ignorance-real", "grote1865:no-tenable"]
+      steps:
+        - p: "Socrates says that he does not know what piety is."
+        - p: "What Socrates says that he does not know, Socrates really does not know."
+        - so: "Socrates really does not know what piety is."
+          from: [1, 2]
+      notes:
+        - label: "Against the search for a hidden answer"
+          text: >-
+            Grote rejects the scholars who think that Socrates only pretends not to know. Nowhere
+            in Plato does Grote find a definition of piety that would stand
+            [^grote1865:no-tenable]. The questions of Socrates are hard and often have no answer,
+            and his gift is to expose bad definitions, not to give good ones
+            [^grote1865:hard-questions].
+        - label: "Is the ignorance feigned?"
+          text: >-
+            Shorey thinks it highly improbable that the failure at the end marks the point that
+            Plato’s own thought had reached. Everywhere in his works Plato writes like somebody
+            who knows how definitions are used and that words such as “just” have several meanings
+            [^shorey1903:not-his-limit].
+
+- id: forms-here
+  title: "Does Socrates already mean Plato’s Forms?"
+  passage: "5d, 6d–e"
+  speaker: "The works read"
+  aim: "In later works Plato teaches that the just or the beautiful exists by itself, apart from every just or beautiful thing. Such a thing is called a Form."
+  lead: >-
+    Socrates asks Euthyphro for the one form of piety. In later works of Plato the same Greek words name the
+    Forms, things that exist by themselves, such as [[a:phaedo/forms-by-thought|justice itself and beauty
+    itself]] in the Phaedo.
+  versions:
+    - label: "Yes: the words are those of the later works"
+      by: "Burnet"
+      refs: ["burnet1924:forms", "burnet1924:without-demur"]
+      steps:
+        - p: "The Euthyphro uses the words “idea”, “eidos” and “pattern” exactly as the later works of Plato do."
+        - p: "In the later works of Plato the words “idea”, “eidos” and “pattern” name the Forms."
+        - p: "Words that are used exactly as in later works name what they name in the later works."
+          kind: unstated
+        - so: "In the Euthyphro the words “idea”, “eidos” and “pattern” name the Forms."
+          from: [1, 2, 3]
+      notes:
+        - label: "Understood at once"
+          text: >-
+            Euthyphro accepts the words without a question, although he has difficulty with much simpler things
+            later [^burnet1924:without-demur]. Taylor concludes that Plato from the first shows Socrates as
+            speaking so and being understood [^taylor1926:understood].
+        - label: "Shorey on Plato’s constant teaching"
+          text: >-
+            Shorey sets the wording of the Euthyphro beside passages of the Phaedo, the Republic
+            and the Meno that agree with it [^shorey1903:parallels]. The language must be presumed
+            to mean what it means elsewhere, and the lack of a stated theory in one work proves
+            nothing [^shorey1903:same-language].
+    - label: "No: nothing is said of separate existence"
+      by: "Zeller, and Heidel with him"
+      refs: ["zeller1876:threshold", "zeller1876:not-separate", "heidel1902:untechnical"]
+      steps:
+        - p: "Plato’s teaching about the Forms says that forms exist apart from the things people see."
+        - p: "The Euthyphro does not even hint that forms exist apart from the things people see."
+        - p: "A work that does not even hint at what a teaching says does not hold the teaching."
+          kind: unstated
+        - so: "The Euthyphro does not hold Plato’s teaching about the Forms."
+          from: [1, 2, 3]
+      notes:
+        - label: "On the threshold"
+          text: >-
+            Zeller sees Plato at the edge of the teaching of Socrates about general concepts, and
+            not yet beyond it [^zeller1876:threshold]. Grote likewise holds that the Euthyphro
+            stays among single cases, and looks for what is common to them [^grote1865:not-forms].
+    - label: "Not yet, but the later teaching grew from here"
+      by: "Adam"
+      refs: ["adam1890:no-ideas", "adam1890:link"]
+      steps:
+        - p: "Plato’s teaching about the Forms grew chiefly out of the definitions that Socrates looked for."
+        - p: "The Euthyphro shows a use for the definitions that Socrates looked for: to serve as patterns."
+        - p: "A work that shows a use for the thing out of which a teaching grew is a link in the growth of the teaching."
+          kind: unstated
+        - so: "The Euthyphro is a link in the growth of Plato’s teaching about the Forms."
+          from: [1, 2, 3]
+      notes:
+        - label: "Koehn leaves the matter open"
+          text: >-
+            Koehn writes “form” with a small letter, because it is not clear how far the teaching is
+            developed in the Euthyphro [^koehn2011:small-letter].
+
+- id: gods-and-right
+  title: "Does the Euthyphro show that right and wrong do not depend on the gods?"
+  passage: "10a–11b"
+  speaker: "The works read"
+  aim: "The question whether an act is pious because the gods love the act, or loved because it is pious, is still asked about God and what is right."
+  lead: >-
+    Socrates brings Euthyphro to agree that [[a:not-pious-because-loved|no pious act is pious because the gods
+    love it]]. How much follows for right and wrong in general is disputed.
+  versions:
+    - label: "Yes: duty does not depend on the will of a god"
+      by: "Heidel"
+      refs: ["heidel1902:autonomy", "heidel1900:autonomy"]
+      steps:
+        - p: "The gods love an act because it is pious, and no act is pious because the gods love it."
+          at: "10d"
+        - p: "If no act is pious because the gods love it, what is a duty does not depend on the will of a god."
+        - so: "What is a duty does not depend on the will of a god."
+          from: [1, 2]
+      notes:
+        - label: "When the answer of Euthyphro could be accepted"
+          text: >-
+            Heidel sees no serious objection to calling virtue obedience to the will of God on two
+            conditions: God is rational and free from caprice, and the will of God can never part from
+            the good. Neither thought was current in Plato’s time [^heidel1902:two-conditions].
+    - label: "Yes: the gods themselves are bound"
+      by: "Vlastos, as Motta reports him"
+      refs: ["vlastos1991", "motta2015:essence-binds", "motta2015:moral-gods"]
+      steps:
+        - p: "Socrates holds that piety is what it is, whatever the gods prefer."
+        - p: "Whoever holds that piety is what it is, whatever the gods prefer, holds piety to be a standard for gods and people alike."
+        - so: "Socrates holds piety to be a standard for gods and people alike."
+          from: [1, 2]
+      notes:
+        - label: "What a city could make of such gods"
+          text: >-
+            Gods who are bound to do good are no longer the gods whom the city worships. Vlastos,
+            as Motta reports, thinks that such a belief may well have supported the charge of
+            impiety [^motta2015:charge]. Pascual sees civic religion weakened: if the gods love
+            the pious only because it is pious, their will cannot settle what is pious
+            [^pascual2020:civic-religion].
+        - label: "Motta’s objection"
+          text: >-
+            Motta finds it one-sided to say that Socrates first knew human goodness and then extended it to the
+            gods. The way may also have led from the gods to human beings [^motta2015:reverse].
+    - label: "No: only that piety is not the same as being loved"
+      by: "Koehn"
+      refs: ["koehn2011:no-control-shown", "koehn2011:influence"]
+      steps:
+        - p: "The argument shows only that being pious and being loved by the gods are not the same."
+        - p: "An argument that shows only that two things are not the same leaves open whether the first depends on the second."
+        - so: "The argument leaves open whether being pious depends on being loved by the gods."
+          from: [1, 2]
+      notes:
+        - label: "What Koehn finds false all the same"
+          text: >-
+            Koehn still rejects the view that “good” means “commanded or loved by the gods”. To
+            call something good is to praise it, and to say that somebody loves it is not yet
+            praise [^koehn2011:praise].
+    - label: "The question holds for one God as well"
+      by: "Burnet"
+      refs: ["burnet1924:one-god"]
+      steps:
+        - p: "The question whether an act is pious because it is loved does not turn on whether the gods agree."
+        - p: "A question that does not turn on whether the gods agree can be asked about one God as well."
+        - so: "The question whether an act is pious because it is loved can be asked about one God as well."
+          from: [1, 2]
+      notes:
+        - label: "Later answers"
+          text: >-
+            Taylor names Hobbes and Locke for the view that acts are right because they are commanded, and
+            Cudworth against the view [^taylor1926:hobbes].
+    - label: "For a God who knows all, the two halves coincide"
+      by: "Søvik"
+      refs: ["sovik2023:coincide", "sovik2023:defined"]
+      steps:
+        - p: "God wants the good because the good is good."
+        - p: "The good is defined as what God wants."
+        - p: "If God wants the good because it is good, and the good is defined as what God wants, the question’s two halves coincide."
+        - so: "The question’s two halves coincide."
+          from: [1, 2, 3]
+      notes:
+        - label: "Not Plato’s own question"
+          text: >-
+            Søvik speaks about the modern form of the question, and only for his own definitions.
+            God is a being who knows all and feels with everybody, and the good is what such a
+            being would want. Nothing becomes good by being wanted, not even by God
+            [^sovik2023:defined]. Plato’s Socrates speaks of many gods who may
+            disagree [^sovik2023:polytheism].
+
+- id: whose-religion
+  title: "Does Euthyphro stand for the religion of Athens?"
+  passage: "3b–5a"
+  speaker: "The works read"
+  aim: "Whether Plato shows in Euthyphro the beliefs of the people who condemned Socrates, or those of an outsider."
+  lead: >-
+    Euthyphro believes every story about the gods, and his own family thinks him impious. Scholars disagree on
+    whether his beliefs were those of the city.
+  versions:
+    - label: "Yes: the common belief, held and acted on"
+      by: "Adam and Grote, and Heidel with them"
+      refs: ["adam1890:orthodox", "grote1865:believer", "heidel1902:orthodox"]
+      steps:
+        - p: "Euthyphro believes what other Athenians believe about the gods, and also acts on the belief."
+        - p: "Whoever believes what other Athenians believe about the gods, and also acts on the belief, stands for the common belief taken seriously."
+        - so: "Euthyphro stands for the common belief taken seriously."
+          from: [1, 2]
+      notes:
+        - label: "The point against Athens"
+          text: >-
+            Socrates was accused of setting sons against their fathers. Adam reads Plato’s reply so: the
+            religion of the Athenians themselves, lived out by Euthyphro, makes a son prosecute his father
+            [^adam1890:apologetic].
+        - label: "More than his neighbours"
+          text: >-
+            Grote adds that Euthyphro believes all that orthodox Athenians usually believed about
+            the gods, and more besides [^grote1865:believer].
+    - label: "No: he is a member of a sect"
+      by: "Burnet, and Taylor with him"
+      refs: ["burnet1924:sectary", "burnet1924:fellow-heretic", "taylor1926:not-orthodox"]
+      steps:
+        - p: "The Athenians laugh at what Euthyphro says about the gods."
+          at: "3c"
+        - p: "Euthyphro sides with Socrates, and counts himself among the people whom the city slanders."
+          at: "3b–c"
+        - p: "Whoever sides with Socrates, and says about the gods what the Athenians laugh at, does not stand for the religion of Athens."
+        - so: "Euthyphro does not stand for the religion of Athens."
+          from: [1, 2, 3]
+      notes:
+        - label: "A religion of deeds"
+          text: >-
+            Burnet adds that the religion of Athens was a matter of practice. Nobody had to believe any story
+            about the gods, so that there was no orthodox belief to stand for [^burnet1924:practice].
+    - label: "Nearly: a common fear in an uncommon case"
+      by: "Boháček"
+      refs: ["bohacek2015:miasma", "bohacek2015:not-irrational"]
+      steps:
+        - p: "Euthyphro prosecutes his own father from the fear of pollution."
+        - p: "The fear of pollution belongs to a view of life that all of Greek public life shares."
+        - p: "Whoever acts from what belongs to a view of life that all of Greek public life shares can hardly be called irrational."
+        - so: "Euthyphro, in prosecuting his own father, can hardly be called irrational."
+          from: [1, 2, 3]
+      notes:
+        - label: "How far Euthyphro stands from his neighbours"
+          text: >-
+            Boháček calls the case itself unusual, and understands that it catches the interest of
+            Socrates [^bohacek2015:unusual]. Between the view of most Athenians and the view of
+            Euthyphro the difference is fairly small [^bohacek2015:not-irrational].
+        - label: "Gilley: a view at the edge"
+          text: >-
+            For Gilley the claim of Euthyphro is itself unusual. The Greeks had no single teaching about
+            which acts pollute, so that Euthyphro can make his claim. But the reaction to Euthyphro shows
+            that his view stood at the edge of Greek belief [^gilley2019:fringe].
+
+- id: defence-of-socrates
+  title: "Is the Euthyphro a defence of Socrates?"
+  passage: "2a–3e, 5a–c, 15d–16a"
+  speaker: "The works read"
+  aim: "Socrates was tried and put to death for impiety. Whether Plato wrote the Euthyphro to answer the charge is disputed."
+  lead: >-
+    The conversation about piety takes place at the door of the official before whom Socrates has to answer a
+    charge of impiety. The author, Plato, was a follower of Socrates.
+  versions:
+    - label: "Yes: blind faith, not free thought, turns the son against the father"
+      by: "Grote"
+      refs: ["grote1865:clouds", "grote1865:answer-to-meletus"]
+      steps:
+        - p: "In the comedy the Clouds free thought, the teaching of Socrates, turns a son against his father."
+        - p: "In the Euthyphro faith in the old stories turns a son against his father."
+        - p: "A work in which faith does what free thought does in a comedy turns the reproach of the comedy back."
+        - so: "The Euthyphro turns the reproach of the comedy the Clouds back."
+          from: [1, 2, 3]
+      notes:
+        - label: "The reproach in the Apology"
+          text: >-
+            In Plato’s Apology Socrates names the same comedy as [[a:apology/old-charge-false|the source of
+            the old charge]] against him.
+        - label: "Socrates is surprised"
+          text: >-
+            Heidel adds that Socrates was often charged with setting sons against their parents.
+            The surprise of Socrates at a son who prosecutes his father answers the charge
+            [^heidel1900:surprise].
+        - label: "Why not a conversation with Meletus?"
+          text: >-
+            The accuser Meletus would have been the natural partner in a conversation about piety. Tralka, a
+            Polish teacher whom Mróz reports, answered in 1897 that Meletus was too ignorant for the irony
+            of Socrates. Euthyphro boasts of knowing divine matters. Mróz adds that the work can so be read
+            as an introduction to the Apology [^mroz2011:tralka].
+    - label: "Yes: jurors cannot judge what an expert cannot explain"
+      by: "Heidel"
+      refs: ["heidel1900:jury"]
+      steps:
+        - p: "Euthyphro, an expert in religion, cannot say what piety is, although Socrates helps him."
+        - p: "If an expert cannot say what piety is, a jury chosen by lot can hardly say what piety is."
+        - p: "Whoever can hardly say what piety is can hardly judge a charge of impiety well."
+        - so: "A jury chosen by lot can hardly judge a charge of impiety well."
+          from: [1, 2, 3]
+      notes:
+        - label: "The jury of Socrates"
+          text: >-
+            The jury that condemned Socrates was chosen by lot from the citizens. The page of the Apology
+            sets out [[a:apology/why-condemned|why the jury condemned Socrates]].
+    - label: "Yes: Socrates is no sectarian"
+      by: "Burnet, as Taylor reports and follows him"
+      refs: ["taylor1926:apologetic"]
+      steps:
+        - p: "Socrates was seen in the company of ascetic believers, a sect that told stories about the gods like those of Euthyphro."
+        - p: "The Euthyphro shows that Socrates is far from believing stories about the gods like those of Euthyphro."
+          at: "6a–c"
+        - p: "A work that shows a man to be far from believing stories told by a sect in whose company he was seen defends him."
+          kind: unstated
+        - so: "The Euthyphro defends Socrates."
+          from: [1, 2, 3]
+    - label: "Yes, but not the best one"
+      by: "Wallace"
+      refs: ["wallace2018:not-deny-teaching", "wallace2018:first-portrait", "wallace2018:unpleasant"]
+      steps:
+        - p: "In the Euthyphro Socrates looks down on the dead labourer, a poor man, and does not deny being a teacher."
+        - p: "A work in which Socrates looks down on a poor man, and does not deny being a teacher, is not his best defence."
+        - so: "The Euthyphro is not the best defence of Socrates."
+          from: [1, 2]
+      notes:
+        - label: "A first attempt, broken off"
+          text: >-
+            Wallace guesses that Plato saw the weakness, broke the Euthyphro off and wrote the Apology instead
+            [^wallace2018:first-portrait].
+    - label: "More than a defence: Plato does not soften Socrates"
+      by: "Motta and Cunha"
+      refs: ["motta2015:nothing-veiled", "motta2018:honesty"]
+      steps:
+        - p: "In the Euthyphro Plato lets Socrates say things about religion that might support the charge against Socrates."
+        - p: "A writer who wants only to defend Socrates does not let Socrates say things that might support the charge against Socrates."
+        - so: "In the Euthyphro Plato does not want only to defend Socrates."
+          from: [1, 2]
+
+- id: why-no-end
+  title: "Why does the conversation end without an answer?"
+  passage: "11b–e, 15b–16a"
+  speaker: "The works read"
+  aim: "Euthyphro leaves in a hurry when Socrates wants to begin again."
+  lead: >-
+    Every answer has failed, and Socrates is ready to start once more. What the open ending is for, scholars
+    explain in different ways.
+  versions:
+    - label: "To shake false certainty"
+      by: "Grote"
+      refs: ["grote1865:elenchus", "grote1865:war-on-persuasion"]
+      steps:
+        - p: "The questions of Socrates bring out that people do not know what they feel sure of."
+        - p: "Bringing out that people do not know what they feel sure of is worth while without a new answer."
+        - so: "The questions of Socrates are worth while without a new answer."
+          from: [1, 2]
+    - label: "To let the other examine himself"
+      by: "I U"
+      refs: ["hew2007:art-of-examination", "hew2007:go-on"]
+      steps:
+        - p: "At the end of the Euthyphro Socrates offers to go on with the examination of Euthyphro."
+        - p: "An offer to go on with the examination of a man calls on the man to go on examining what he thinks he knows."
+          kind: unstated
+        - so: "The offer at the end of the Euthyphro calls on Euthyphro to go on examining what he thinks he knows."
+          from: [1, 2]
+    - label: "Because nobody knows enough to do violence for piety"
+      by: "Sales de Lima"
+      refs: ["matos2026:certainty", "matos2026:honest-ending"]
+      steps:
+        - p: "Whoever would be justified in doing violence in the name of piety knows exactly what piety is."
+        - p: "As the open ending shows, nobody in the conversation knows exactly what piety is."
+        - so: "Nobody in the conversation would be justified in doing violence in the name of piety."
+          from: [1, 2]
+    - label: "Because asking is itself the piety of Socrates"
+      by: "De Bravo Delorme"
+      refs: ["debravo2019:begin-again", "debravo2019:asking"]
+      steps:
+        - p: "The piety of Socrates consists in asking what piety is, in the knowledge that human wisdom has limits."
+        - p: "What consists in asking what piety is, in the knowledge that human wisdom has limits, does not end with an answer."
+          kind: unstated
+        - so: "The piety of Socrates does not end with an answer."
+          from: [1, 2]
+    - label: "To show philosophy in the place of tragedy"
+      by: "Egan"
+      refs: ["egan1983:quest", "egan1983:replacement"]
+      steps:
+        - p: "The tragic poets told of acts both pious and impious, and did not ask what piety is."
+        - p: "The Euthyphro asks what piety is."
+        - p: "A work that asks what piety is, when the tragic poets did not, puts philosophy in the place of tragedy."
+        - so: "The Euthyphro puts philosophy in the place of tragedy."
+          from: [1, 2, 3]
+
+- id: when-written
+  title: "When was the Euthyphro written, and is it by Plato?"
+  passage: "The whole work"
+  speaker: "The works read"
+  aim: "Nothing outside the work gives a date, so that scholars argue from its language, its teaching and the facts it mentions."
+  lead: >-
+    Socrates was put to death in 399 BC. No ancient report says when Plato wrote the Euthyphro.
+  versions:
+    - label: "Early among the works of Plato"
+      by: "Adam and Burnet"
+      refs: ["adam1890:date", "burnet1924:date"]
+      steps:
+        - p: "The language and form of the Euthyphro are those of Plato’s earlier works."
+        - p: "A work in the language and form of Plato’s earlier works was probably written early."
+        - so: "The Euthyphro was probably written early."
+          from: [1, 2]
+      notes:
+        - label: "Before the trial?"
+          text: >-
+            Heidel reports that most scholars placed the work when the trial was first threatened, since it
+            touches lightly on the danger [^heidel1900:light-tone]. Zeller thinks of a time rather earlier
+            than the Apology, or of the time of the trial itself [^zeller1876:date]. Grote rejects a date
+            before the trial: the work would have made the position of Socrates much worse
+            [^grote1865:not-before-trial].
+        - label: "How early"
+          text: >-
+            Burnet finds nothing that speaks against the years soon after the death of Socrates
+            [^burnet1924:date]. Adam puts the Euthyphro considerably later than the Crito
+            [^adam1890:date].
+        - label: "Lutosławski’s count of words"
+          text: >-
+            Lutosławski, as Mróz reports, compared the style of Plato’s works by counting. Lutosławski put
+            the Euthyphro among the earliest, soon after the death of Socrates
+            [^lutoslawski1897][^mroz2011:lutoslawski].
+    - label: "Some years later, after the Apology"
+      by: "Heidel"
+      refs: ["heidel1900:naxos", "heidel1900:after-apology"]
+      steps:
+        - p: "Plato knowingly sets the case of Euthyphro years too late, beside the trial of Socrates."
+        - p: "If Plato knowingly sets the case of Euthyphro years too late, Plato wrote the Euthyphro when readers no longer noticed the false date."
+        - p: "If Plato wrote the Euthyphro when readers no longer noticed the false date, Plato wrote it a considerable number of years after the trial."
+          kind: unstated
+        - so: "Plato wrote the Euthyphro a considerable number of years after the trial of Socrates."
+          from: [1, 2, 3]
+      notes:
+        - label: "Why the case comes too late"
+          text: >-
+            Athens lost the island of Naxos in 404 BC, so that the hired man must have died there at least
+            four years before the trial in 399 BC. A case over a killing had to be brought almost at once.
+            Heidel supposes that Plato moved the case on purpose, for a dramatic effect. Readers soon after
+            the trial would have noticed the false date, and the effect would have been lost
+            [^heidel1900:naxos].
+        - label: "Burnet’s reply"
+          text: >-
+            Burnet answers that the courts seem to have been practically inactive until 401 BC and
+            that a case over a killing was open to long delay, so that the dates can be right
+            [^burnet1924:naxos].
+    - label: "Late, and probably by a pupil"
+      by: "Soloviev"
+      refs: ["soloviev2023:not-plato", "soloviev2020:school", "soloviev2020:late-themes"]
+      steps:
+        - p: "The Euthyphro takes up questions discussed late in Plato’s life, and depends on other works."
+        - p: "A work that takes up questions discussed late in Plato’s life, and depends on other works, is probably a pupil’s late work."
+        - so: "The Euthyphro is probably a pupil’s late work."
+          from: [1, 2]
+      notes:
+        - label: "Why Soloviev thinks of a pupil"
+          text: >-
+            Soloviev judges by the style of the Euthyphro and by its dependence on other works,
+            such as Plato’s Theaetetus [^soloviev2023:not-plato]. What the Euthyphro says of piety
+            and justice runs beside the Laws, Plato’s last work, and Soloviev takes it for an
+            exercise of the school on a theme of the Laws [^soloviev2023:laws].
+        - label: "The road from the Theaetetus"
+          text: >-
+            At the end of Plato’s Theaetetus Socrates says that he has to go to the porch of the
+            King Archon to answer Meletus. The Euthyphro finds him there. Soloviev counts the link
+            among the signs that the works of the late group belong together
+            [^soloviev2020:porch].
+        - label: "An old doubt"
+          text: >-
+            Few ancient writers mention the Euthyphro. The scarcity was one reason why Ueberweg, a scholar
+            of the nineteenth century, thought the work a forgery
+            [^ueberweg][^glucker1993:ancient-evidence]. Zeller, Adam and Heidel defend it as Plato’s
+            [^zeller1876:genuine][^adam1890:genuine][^heidel1900:genuine].

@@ -1,0 +1,986 @@
+# kind: primary (Plato's text), read (read by AI: whole, unless "read" says
+# otherwise) and reported (not read by AI; known through works read). The
+# parts are explained in ../02-crito/sources.yaml.
+
+- id: plato
+  kind: primary
+  author: "Plato"
+  title: "Phaedo"
+  detail: "translated by Benjamin Jowett; Project Gutenberg"
+  url: "https://www.gutenberg.org/ebooks/1658"
+  basis: "out of copyright. The translator died in 1893, more than 70 years ago, and the translation was first printed in 1871, more than 95 years ago"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Plato, Phaedo"
+
+- id: burnet1911
+  kind: read
+  author: "John Burnet"
+  title: "Plato’s Phaedo, edited with introduction and notes"
+  year: 1911
+  detail: "Oxford, Clarendon Press"
+  url: "https://archive.org/details/cu31924026679484"
+  basis: "out of copyright. The author died in 1928, more than 70 years ago, and the book was printed in 1911, more than 95 years ago"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Burnet (1911)"
+
+- id: taylor1926
+  kind: read
+  author: "A. E. Taylor"
+  title: "Plato: The Man and His Work"
+  year: 1926
+  detail: "London, Methuen"
+  url: "https://archive.org/details/platomanhiswork0000aeta_m1i5"
+  basis: "out of copyright. The author died in 1945, more than 70 years ago, and the book was printed in 1926, more than 95 years ago"
+  read: "the chapter on the Phaedo, pages 174–208"
+  checked: "2026-12-28"
+  short: "Taylor (1926)"
+
+- id: archerhind1883
+  kind: read
+  author: "R. D. Archer-Hind"
+  title: "The Phaedo of Plato, edited with introduction, notes and appendices"
+  year: 1883
+  detail: "London, Macmillan"
+  url: "https://archive.org/details/phaedofoplato00platuoft"
+  basis: "out of copyright. The author died in 1910, more than 70 years ago, and the book was printed in 1883, more than 95 years ago"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Archer-Hind (1883)"
+
+- id: shorey1903
+  kind: read
+  author: "Paul Shorey"
+  title: "The Unity of Plato’s Thought"
+  year: 1903
+  detail: "Chicago, University of Chicago Press"
+  url: "https://archive.org/details/unityofplatostho00shorrich"
+  basis: "out of copyright. The author died in 1934, more than 70 years ago, and the book was printed in 1903, more than 95 years ago"
+  read: "the parts on the Phaedo and the soul"
+  checked: "2026-12-28"
+  short: "Shorey (1903)"
+
+- id: ritchie1886
+  kind: read
+  author: "D. G. Ritchie"
+  title: "On Plato’s Phaedo"
+  year: 1886
+  detail: "Mind 11 (43), 353–376"
+  url: "https://zenodo.org/records/2092654"
+  basis: "out of copyright. The author died in 1903, more than 70 years ago, and the article was printed in 1886, more than 95 years ago"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Ritchie (1886)"
+
+- id: espinas1895
+  kind: read
+  author: "Alfred Espinas"
+  title: "Du sens du mot φρουρά, Phédon, 62 b"
+  year: 1895
+  detail: "Archiv für Geschichte der Philosophie 8 (4), 449–454; in French"
+  url: "https://doi.org/10.1515/agph.1895.8.4.449"
+  basis: "out of copyright. The author died in 1922, more than 70 years ago, and the article was printed in 1895, more than 95 years ago"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Espinas (1895)"
+
+- id: huang2026
+  kind: read
+  author: "Minxing Huang"
+  title: "Immortality of the Soul in the First Half of Phaedo"
+  year: 2026
+  detail: "Plato Journal 27, 27–42"
+  url: "https://impactum-journals.uc.pt/platojournal/article/view/16211"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://impactum-journals.uc.pt/platojournal/article/view/16211"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Huang (2026)"
+
+- id: rahmati2006
+  kind: read
+  author: "Enshaollah Rahmati"
+  title: "Jāvdānegī-ye nafs: ta’ammolī dar mohāvere-ye Fāydun-e Aflātun (Immortality of the Soul: A Reflection on Plato’s Phaedo)"
+  year: 2006
+  detail: "Philosophical-Theological Research 7 (4), 79–118; in Persian"
+  url: "https://pfk.qom.ac.ir/article_290.html"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://pfk.qom.ac.ir/article_290.html"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Rahmati (2006)"
+
+- id: couprie2006
+  kind: read
+  author: "Dirk L. Couprie"
+  title: "Some Remarks on the Earth in Plato’s Phaedo"
+  year: 2005
+  detail: "Hyperboreus 11 (2), 192–204"
+  url: "https://bop.unibe.ch/Hyperboreus/article/view/13613"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://bop.unibe.ch/Hyperboreus/article/view/13613"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Couprie (2005)"
+
+- id: bossi2015
+  kind: read
+  author: "Beatriz Bossi"
+  title: "La esperanza de Sócrates: ¿cuestión de argumentos o encantamientos? (Notas al Fedón)"
+  year: 2016
+  detail: "Archai 16, 147–182; in Spanish"
+  url: "https://impactum-journals.uc.pt/archai/article/view/17485"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://impactum-journals.uc.pt/archai/article/view/17485"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Bossi (2016)"
+
+- id: atasever2026
+  kind: read
+  author: "Zeynep Atasever"
+  title: "Phaidon’da Bir Felsefe Sahnesi: Ölüm ve Yaşam"
+  year: 2026
+  detail: "Rasyonalist Dergisi 1 (1), 37–50; in Turkish"
+  url: "https://zenodo.org/records/18642335"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://zenodo.org/records/18642335"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Atasever (2026)"
+
+- id: santos2016
+  kind: read
+  author: "José Trindade Santos"
+  title: "Observações sobre “o igual” e “os iguais”: Fédon 72e–77a"
+  year: 2016
+  detail: "Archai 17, 119–135; in Portuguese"
+  url: "https://impactum-journals.uc.pt/archai/article/view/17461"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://impactum-journals.uc.pt/archai/article/view/17461"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Santos (2016)"
+
+- id: milione2020
+  kind: read
+  author: "Vitor de Simoni Milione"
+  title: "O passo 62b do Fédon: a proibição do suicídio e o enigma da phrourá"
+  year: 2020
+  detail: "Archai 28, e02803; in Portuguese"
+  url: "https://impactum-journals.uc.pt/archai/article/view/_28_3"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://impactum-journals.uc.pt/archai/article/view/_28_3"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Milione (2020)"
+
+- id: milione2024
+  kind: read
+  author: "Vitor de Simoni Milione"
+  title: "Para além da dicotomia entre corpo e alma: notas sobre o “argumento da afinidade” (77e–80d) no Fédon de Platão"
+  year: 2024
+  detail: "Archai 34, e03421; in Portuguese"
+  url: "https://impactum-journals.uc.pt/archai/article/view/13921"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://impactum-journals.uc.pt/archai/article/view/13921"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Milione (2024)"
+
+- id: marques2015
+  kind: read
+  author: "Marcelo Marques"
+  title: "A troca de prazeres e dores no Fédon"
+  year: 2016
+  detail: "Archai 16, 223–262; in Portuguese"
+  url: "https://impactum-journals.uc.pt/archai/article/view/17488"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://impactum-journals.uc.pt/archai/article/view/17488"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Marques (2016)"
+
+- id: marino2003
+  kind: read
+  author: "Antonio Marino López"
+  title: "La filosofía: amor de la verdad y práctica de morir"
+  year: 2003
+  detail: "Theoría 14–15, 99–114; in Spanish"
+  url: "https://revistas.filos.unam.mx/index.php/theoria/article/view/306"
+  licence: "CC BY-NC-ND 4.0"
+  licenceUrl: "https://api.crossref.org/works/10.22201/ffyl.16656415p.2003.14-15.306"
+  licenceNote: "The licence stands in the record that the publisher deposited with the index Crossref. The licence gives no right to share a changed version, so the work is summarised loosely and not translated."
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Marino (2003)"
+
+- id: vazquez2020
+  kind: read
+  author: "Daniel Vázquez"
+  title: "Teleology, Causation and the Atlas Motif in Plato’s Phaedo"
+  year: 2020
+  detail: "ΣΧΟΛΗ 14 (1), 82–103"
+  url: "https://doi.org/10.25205/1995-4328-2020-14-1-82-103"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://classics.nsu.ru/schole/index.htm"
+  licenceNote: "The journal states the licence."
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Vázquez (2020)"
+
+- id: protopopova2021
+  kind: read
+  author: "Irina Protopopova"
+  title: "«Метафизика» и «феноменология» у Платона («Федон»)"
+  year: 2021
+  detail: "ΣΧΟΛΗ 15 (1), 342–353; in Russian"
+  url: "https://doi.org/10.25205/1995-4328-2021-15-1-342-353"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://classics.nsu.ru/schole/index.htm"
+  licenceNote: "The journal states the licence."
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Protopopova (2021)"
+
+- id: pawowski2021
+  kind: read
+  author: "Kazimierz Pawłowski"
+  title: "Socrates’ “Swan Song” in Plato’s Phaedo: Socrates’ “Secret Doctrine” about Death and Eternity"
+  year: 2021
+  detail: "ΣΧΟΛΗ 15 (2), 595–610"
+  url: "https://doi.org/10.25205/1995-4328-2021-15-2-595-610"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://classics.nsu.ru/schole/index.htm"
+  licenceNote: "The journal states the licence."
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Pawłowski (2021)"
+
+- id: motta2016
+  kind: read
+  author: "Guilherme Domingues da Motta"
+  title: "Seria o platonismo uma negação da vida?"
+  year: 2016
+  detail: "Archai 17, 95–118; in Portuguese"
+  url: "https://impactum-journals.uc.pt/archai/article/view/17460"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://impactum-journals.uc.pt/archai/article/view/17460"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Motta (2016)"
+
+- id: gimenez2019
+  kind: read
+  author: "José Antonio Giménez Salinas"
+  title: "El páthos de Sócrates: esperanza y confianza en el Fedón"
+  year: 2019
+  detail: "Síntesis. Revista de Filosofía 2 (1), 1–22; in Spanish"
+  url: "https://sintesis.uai.cl/index.php/intusfilosofia/article/view/277"
+  licence: "CC BY-SA 4.0"
+  licenceUrl: "https://sintesis.uai.cl/index.php/intusfilosofia/article/view/277"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Giménez (2019)"
+
+- id: filipowicz2010
+  kind: read
+  author: "Adam M. Filipowicz"
+  title: "Chrześcijaństwo a reinkarnacja i metempsychoza w świetle polemiki Tertuliana z Platonem"
+  year: 2010
+  detail: "Vox Patrum 55, 189–212; in Polish"
+  url: "https://czasopisma.kul.pl/index.php/vp/article/view/4335"
+  licence: "CC BY-ND 4.0"
+  licenceUrl: "https://czasopisma.kul.pl/index.php/vp/article/view/4335"
+  licenceNote: "The licence gives no right to share a changed version, so the work is summarised loosely and not translated."
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Filipowicz (2010)"
+
+- id: casertano2016
+  kind: read
+  author: "Giovanni Casertano"
+  title: "A reminiscência no Fédon"
+  year: 2016
+  detail: "Archai 18, 17–73; in Portuguese"
+  url: "https://impactum-journals.uc.pt/archai/article/view/17433"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://impactum-journals.uc.pt/archai/article/view/17433"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Casertano, A reminiscência (2016)"
+
+- id: casertano2016b
+  kind: read
+  author: "Giovanni Casertano"
+  title: "Alma, morte e imortalidade"
+  year: 2016
+  detail: "Archai 17, 137–157; in Portuguese"
+  url: "https://impactum-journals.uc.pt/archai/article/view/17462"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://impactum-journals.uc.pt/archai/article/view/17462"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Casertano, Alma (2016)"
+
+- id: casertano2014
+  kind: read
+  author: "Giovanni Casertano"
+  title: "Discurso lógico e exigência ética no Fédon"
+  year: 2014
+  detail: "Hypnos 32 (1), 1–19; in Portuguese"
+  url: "https://hypnos.org.br/index.php/hypnos/article/view/93"
+  licence: "CC BY-NC-SA 4.0"
+  licenceUrl: "https://hypnos.org.br/index.php/hypnos/article/view/93"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Casertano (2014)"
+
+- id: carrasco2011
+  kind: read
+  author: "Nemrod Carrasco Nicola"
+  title: "Aprender a recordar: el dilema del Fedón"
+  year: 2011
+  detail: "Revista Filosofía UIS 10 (2), 111–133; in Spanish"
+  url: "https://revistas.uis.edu.co/index.php/revistafilosofiauis/article/view/2847"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://revistas.uis.edu.co/index.php/revistafilosofiauis/article/view/2847"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Carrasco (2011)"
+
+- id: brisson2002
+  kind: read
+  author: "Luc Brisson"
+  title: "A prova pela morte: um estudo sobre o Fédon de Platão"
+  year: 2002
+  detail: "Hypnos 9, 9–38; in Portuguese"
+  url: "https://hypnos.org.br/index.php/hypnos/article/view/130"
+  licence: "CC BY-NC-SA 4.0"
+  licenceUrl: "https://hypnos.org.br/index.php/hypnos/article/view/130"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Brisson (2002)"
+
+- id: baumgartner1987
+  kind: read
+  author: "Hans Michael Baumgartner"
+  title: "Niezniszczalność duszy. Argumenty Platona przeciwko ostatecznej śmierci człowieka w dialogu „Fedon”"
+  year: 1987
+  detail: "Acta Universitatis Lodziensis. Folia Philosophica 4, 35–45; in Polish"
+  url: "https://czasopisma.uni.lodz.pl/philosophica/article/view/17534"
+  licence: "CC BY-NC-ND 4.0"
+  licenceUrl: "https://czasopisma.uni.lodz.pl/philosophica/article/view/17534"
+  licenceNote: "The licence gives no right to share a changed version, so the work is summarised loosely and not translated."
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Baumgartner (1987)"
+
+- id: altman2021
+  kind: read
+  author: "William H. F. Altman"
+  title: "Plato’s Phaedo and “the Art of Glaucus”: Transcending the Distortions of Developmentalism"
+  year: 2021
+  detail: "Archai 31, e03119"
+  url: "https://impactum-journals.uc.pt/archai/article/view/8919"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://impactum-journals.uc.pt/archai/article/view/8919"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Altman (2021)"
+
+- id: wiitala2022
+  kind: read
+  author: "Michael Wiitala"
+  title: "Causes in Plato’s Phaedo"
+  year: 2022
+  detail: "Plato Journal 23, 37–50"
+  url: "https://impactum-journals.uc.pt/platojournal/article/view/8617"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://impactum-journals.uc.pt/platojournal/article/view/8617"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Wiitala (2022)"
+
+- id: trabattoni2019
+  kind: read
+  author: "Franco Trabattoni"
+  title: "Reminiscência e metafísica em Platão"
+  year: 2019
+  detail: "Archai 26, e02607; in Portuguese"
+  url: "https://impactum-journals.uc.pt/archai/article/view/1984-249X_26_7"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://impactum-journals.uc.pt/archai/article/view/1984-249X_26_7"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Trabattoni (2019)"
+
+- id: stone2018
+  kind: read
+  author: "Sophia Stone"
+  title: "Μονάς and ψυχή in the Phaedo"
+  year: 2018
+  detail: "Plato Journal 18, 55–69"
+  url: "https://impactum-journals.uc.pt/platojournal/article/view/2183-4105_18_5"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://impactum-journals.uc.pt/platojournal/article/view/2183-4105_18_5"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Stone (2018)"
+
+- id: novak1998
+  kind: read
+  author: "Maria da Glória Novak"
+  title: "Platão, a transmigração das almas e Tito Lucrécio Caro"
+  year: 1998
+  detail: "Letras Clássicas 2, 67–82; in Portuguese"
+  url: "https://revistas.usp.br/letrasclassicas/pt_BR/article/view/73731"
+  licence: "CC BY-NC 4.0"
+  licenceUrl: "https://revistas.usp.br/letrasclassicas/pt_BR/article/view/73731"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Novak (1998)"
+
+- id: andrade1998
+  kind: read
+  author: "Rachel Gazolla de Andrade"
+  title: "O “realismo” platônico: uma resposta possível no Fédon ou sobre a imortalidade da alma"
+  year: 1998
+  detail: "Letras Clássicas 2, 127–140; in Portuguese"
+  url: "https://revistas.usp.br/letrasclassicas/pt_BR/article/view/73734"
+  licence: "CC BY-NC 4.0"
+  licenceUrl: "https://revistas.usp.br/letrasclassicas/pt_BR/article/view/73734"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Andrade (1998)"
+
+- id: jucksch2000
+  kind: read
+  author: "Yasmin Tamara Jucksch"
+  title: "Sócrates e os palaioí lógoi no Fédon de Platão"
+  year: 2016
+  detail: "Diaphonía 2 (2), 15–25; in Portuguese"
+  url: "https://e-revista.unioeste.br/index.php/diaphonia/pt_BR/article/view/15950"
+  licence: "CC BY-NC-SA 4.0"
+  licenceUrl: "https://e-revista.unioeste.br/index.php/diaphonia/pt_BR/article/view/15950"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Jucksch (2016)"
+
+- id: casnati2021
+  kind: read
+  author: "María Gabriela Casnati"
+  title: "Phrónesis en Fedón y Protréptico"
+  year: 2021
+  detail: "Stylos 30, 81–100; in Spanish"
+  url: "https://erevistas.uca.edu.ar/index.php/STY/es/article/view/3932"
+  licence: "CC BY-NC-SA 4.0"
+  licenceUrl: "https://erevistas.uca.edu.ar/index.php/STY/es/article/view/3932"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Casnati (2021)"
+
+- id: xavier2016
+  kind: read
+  author: "Dennys Garcia Xavier"
+  title: "O agnosticismo platônico no Fédon de Platão"
+  year: 2016
+  detail: "Archai 17, 159–172; in Portuguese"
+  url: "https://impactum-journals.uc.pt/archai/article/view/17463"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://impactum-journals.uc.pt/archai/article/view/17463"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Xavier (2016)"
+
+- id: sobrinho2015
+  kind: read
+  author: "Rubens Nunes Sobrinho"
+  title: "A transmigração da causalidade no Fédon de Platão"
+  year: 2016
+  detail: "Archai 16, 263–303; in Portuguese"
+  url: "https://impactum-journals.uc.pt/archai/article/view/17489"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://impactum-journals.uc.pt/archai/article/view/17489"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Sobrinho (2016)"
+
+- id: cornelli2015
+  kind: read
+  author: "Gabriele Cornelli"
+  title: "A alma-camaleão e sua plasticidade: dualismos platônicos no Fédon"
+  year: 2016
+  detail: "Archai 16, 203–222; in Portuguese"
+  url: "https://impactum-journals.uc.pt/archai/article/view/17487"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://impactum-journals.uc.pt/archai/article/view/17487"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Cornelli (2016)"
+
+- id: bernabe2015
+  kind: read
+  author: "Alberto Bernabé Pajares"
+  title: "Fedón, 69c: ¿por qué los βάκχοι son los verdaderos filósofos?"
+  year: 2016
+  detail: "Archai 16, 117–145; in Spanish"
+  url: "https://impactum-journals.uc.pt/archai/article/view/17484"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://impactum-journals.uc.pt/archai/article/view/17484"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Bernabé (2016)"
+
+- id: silva2025b
+  kind: read
+  author: "André Luiz Braga da Silva"
+  title: "A filosofia como uma “segunda navegação” no Fédon de Platão"
+  year: 2025
+  detail: "Diaphonía 11 (2), 33–53; in Portuguese"
+  url: "https://e-revista.unioeste.br/index.php/diaphonia/pt_BR/article/view/35731"
+  licence: "CC BY-NC-SA 4.0"
+  licenceUrl: "https://e-revista.unioeste.br/index.php/diaphonia/pt_BR/article/view/35731"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Silva (2025)"
+
+- id: runia2018
+  kind: read
+  author: "David T. Runia"
+  title: "La recepción del Fedón de Platón en Filón de Alejandría"
+  year: 2016
+  detail: "Circe de clásicos y modernos 20 (2), 91–112; in Spanish"
+  url: "https://cerac.unlpam.edu.ar/index.php/circe/es/article/view/2388"
+  licence: "CC BY-NC-SA 4.0"
+  licenceUrl: "https://cerac.unlpam.edu.ar/index.php/circe/es/article/view/2388"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Runia (2016)"
+
+- id: qomi2018
+  kind: read
+  author: "Mohammad Bagher Qomi and Mahdi Qavam Safari"
+  title: "Plato Seeking for “One Real Explanation” in Phaedo"
+  year: 2018
+  detail: "Journal of Philosophical Investigations 12 (24), 219–240"
+  url: "http://philosophy.tabrizu.ac.ir/article_7998.html"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://philosophy.tabrizu.ac.ir/journal/about?lang=en"
+  licenceNote: "The journal states the licence."
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Qomi and Safari (2018)"
+
+- id: marrades1993
+  kind: read
+  author: "Julián Marrades Millet and Vicente Sanfélix"
+  title: "Naturaleza y alcance del método lógico del Fedón"
+  year: 1993
+  detail: "Revista de Filosofía 6 (10), 267–284; in Spanish"
+  url: "https://revistas.ucm.es/index.php/RESF/es/article/view/RESF9393220267A"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://revistas.ucm.es/index.php/RESF/es/article/view/RESF9393220267A"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Marrades and Sanfélix (1993)"
+
+- id: gutierrez2021
+  kind: read
+  author: "Alejandro Mauro Gutiérrez"
+  title: "Sobre la muerte y la inmortalidad del alma: una comparación entre Axíoco y Fedón"
+  year: 2021
+  detail: "Hypnos 47, 170–190; in Spanish"
+  url: "https://hypnos.org.br/index.php/hypnos/article/view/641"
+  licence: "CC BY-NC-SA 4.0"
+  licenceUrl: "https://hypnos.org.br/index.php/hypnos/article/view/641"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Gutiérrez (2021)"
+
+- id: chambers2024
+  kind: read
+  author: "Matthew Lawrence Chambers"
+  title: "Plato’s Shadow: The Encroaching Doctrine of the Soul’s Immortality in the Early Church"
+  year: 2024
+  detail: "Humanities 13 (3), 77"
+  url: "https://www.mdpi.com/2076-0787/13/3/77"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://www.mdpi.com/2076-0787/13/3/77"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Chambers (2024)"
+
+- id: bravo2016
+  kind: read
+  author: "Francisco Bravo"
+  title: "Virtudes falsas y placeres falsos en el “Fedón” de Platón"
+  year: 2016
+  detail: "Hypnos 37, 173–182; in Spanish"
+  url: "https://hypnos.org.br/index.php/hypnos/article/view/490"
+  licence: "CC BY-NC-SA 4.0"
+  licenceUrl: "https://hypnos.org.br/index.php/hypnos/article/view/490"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Bravo (2016)"
+
+- id: araujo2012
+  kind: read
+  author: "Hugo Filgueiras de Araújo"
+  title: "Alma, formas e senso-percepção no Fédon de Platão"
+  year: 2012
+  detail: "Hypnos 28, 170–182; in Portuguese"
+  url: "https://hypnos.org.br/index.php/hypnos/article/view/204"
+  licence: "CC BY-NC-SA 4.0"
+  licenceUrl: "https://hypnos.org.br/index.php/hypnos/article/view/204"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Araújo (2012)"
+
+- id: romero2024
+  kind: read
+  author: "Fernando García Romero"
+  title: "Sobre el uso de expresiones proverbiales en el Fedón de Platón"
+  year: 2023
+  detail: "Cuadernos de Filología Clásica. Estudios griegos e indoeuropeos 33, 141–156; in Spanish"
+  url: "https://revistas.ucm.es/index.php/CFCG/es/article/view/88159"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://revistas.ucm.es/index.php/CFCG/es/article/view/88159"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "García Romero (2023)"
+
+- id: rishsefid2024
+  kind: read
+  author: "Sajjad Rish-Sefid, Somayeh Zakeri and Ahmad Beheshti Mehr"
+  title: "Explaining the Relationship between Voluntary Death and Knowledge and Ethics in the Reflections of Plato and Sadra"
+  year: 2024
+  detail: "History of Islamic Philosophy 3 (2), 123–149; in Persian"
+  url: "https://hpi.aletaha.ac.ir/article_196154.html"
+  licence: "CC BY-NC 4.0"
+  licenceUrl: "https://hpi.aletaha.ac.ir/article_196154.html"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Rish-Sefid and others (2024)"
+
+- id: rachid2022
+  kind: read
+  author: "Rodolfo José Rocha Rachid"
+  title: "Reminiscência e alma remêmora no Fédon de Platão"
+  year: 2021
+  detail: "Trans/Form/Ação 44 (4), 327–348; in Portuguese"
+  url: "https://www.scielo.br/j/trans/a/nbMY8CvbK8VsdvJrypYRXxf/?lang=pt"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://www.scielo.br/j/trans/a/nbMY8CvbK8VsdvJrypYRXxf/?lang=pt"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Rachid (2021)"
+
+- id: poddis2010
+  kind: read
+  author: "José Gonçalves Poddis"
+  title: "A narrativa da morte: Platão e a morte filosófica"
+  year: 2010
+  detail: "Nuntius Antiquus 6, 67–78; in Portuguese"
+  url: "https://periodicos.ufmg.br/index.php/nuntius_antiquus/article/view/17247"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://periodicos.ufmg.br/index.php/nuntius_antiquus/article/view/17247"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Poddis (2010)"
+
+- id: petraki2021
+  kind: read
+  author: "Zacharoula Petraki"
+  title: "Hero-cult in Plato’s Phaedo, Republic and the Laws"
+  year: 2021
+  detail: "Synthesis 28 (2), e106"
+  url: "https://www.synthesis.fahce.unlp.edu.ar/article/view/syne106"
+  licence: "CC BY-NC-SA 4.0"
+  licenceUrl: "https://www.synthesis.fahce.unlp.edu.ar/article/view/syne106"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Petraki (2021)"
+
+- id: oliveira2021
+  kind: read
+  author: "Samuel José Oliveira"
+  title: "Platons Begriff der ἀνάμνησις im Phaidon"
+  year: 2021
+  detail: "Revista Filosófica de Coimbra 30 (60), 289–316; in German"
+  url: "https://impactum-journals.uc.pt/rfc/article/view/8221"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://impactum-journals.uc.pt/rfc/article/view/8221"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Oliveira (2021)"
+
+- id: miranda2013
+  kind: read
+  author: "João Paulo Miranda"
+  title: "O filósofo, o sensível e o inteligível no Fédon"
+  year: 2013
+  detail: "Griot 7 (1), 115–122; in Portuguese"
+  url: "https://periodicos.ufrb.edu.br/index.php/griot/pt_BR/article/view/545"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://periodicos.ufrb.edu.br/index.php/griot/pt_BR/article/view/545"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Miranda (2013)"
+
+- id: marren2024
+  kind: read
+  author: "Marina Marren and Kevin C. Marren"
+  title: "The Mythological Aspect of Plato’s Phaedo as Disclosing the Soul’s Ontological Significance"
+  year: 2024
+  detail: "Philosophies 9 (3), 89"
+  url: "https://www.mdpi.com/2409-9287/9/3/89"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://www.mdpi.com/2409-9287/9/3/89"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Marren and Marren (2024)"
+
+- id: lucena2015
+  kind: read
+  author: "Maria Gorette Bezerra de Lucena"
+  title: "Redobro e purificação da alma no Fédon de Platão"
+  year: 2016
+  detail: "Prometeus 9 (19), 163–176; in Portuguese"
+  url: "https://periodicos.ufs.br/prometeus/article/view/4455"
+  licence: "CC BY-NC-ND"
+  licenceUrl: "https://periodicos.ufs.br/prometeus/about"
+  licenceNote: "The journal states the licence. The licence gives no right to share a changed version, so the work is summarised loosely and not translated."
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Lucena (2016)"
+
+- id: guimaraes2024
+  kind: read
+  author: "Leonardo Guimarães da Costa"
+  title: "Platão e Epicteto contra o medo de μορμολύκεια"
+  year: 2024
+  detail: "Prometeus 16 (44), 239–251; in Portuguese"
+  url: "https://periodicos.ufs.br/prometeus/article/view/19544"
+  licence: "CC BY-NC-ND"
+  licenceUrl: "https://periodicos.ufs.br/prometeus/about"
+  licenceNote: "The journal states the licence. The licence gives no right to share a changed version, so the work is summarised loosely and not translated."
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Guimarães (2024)"
+
+- id: larivee2024
+  kind: read
+  author: "Annie Larivée"
+  title: "What Socrates Learned From Parmenides. Part 2. Hypothesis, Antilogy, and Philosophical Self-Defense in the Phaedo"
+  year: 2024
+  detail: "Organon 56, 119–138"
+  url: "https://ejournals.eu/en/journal/organon/article/what-socrates-learned-from-parmenides-part-2-hypothesis-antilogy-and-philosophical-self-defense-in-the-phaedo"
+  licence: "CC BY-NC-ND 4.0"
+  licenceUrl: "https://ejournals.eu/en/journal/organon/article/what-socrates-learned-from-parmenides-part-2-hypothesis-antilogy-and-philosophical-self-defense-in-the-phaedo"
+  licenceNote: "The licence gives no right to share a changed version, so the work is summarised loosely and not translated."
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Larivée (2024)"
+
+- id: hiscock2019
+  kind: read
+  author: "Matthew Hiscock"
+  title: "The Frame of the Phaedo"
+  year: 2019
+  detail: "Greek, Roman, and Byzantine Studies 59, 86–108"
+  url: "https://grbs.library.duke.edu/index.php/grbs/article/view/16157"
+  licence: "CC BY 3.0"
+  licenceUrl: "https://grbs.library.duke.edu/index.php/grbs/article/view/16157"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Hiscock (2019)"
+
+- id: gomes2026
+  kind: read
+  author: "Gustavo Laet Gomes"
+  title: "Socrates’ Experience with Naturalism as Depicted in the Phaedo"
+  year: 2026
+  detail: "Journal of Ancient Philosophy 20 (2), 1–26"
+  url: "https://revistas.usp.br/filosofiaantiga/en/article/view/242445"
+  licence: "CC BY-NC 4.0"
+  licenceUrl: "https://revistas.usp.br/filosofiaantiga/en/article/view/242445"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Gomes (2026)"
+
+- id: freire2017
+  kind: read
+  author: "João Batista Freire"
+  title: "A cosmologia de Anaximandro e a simetria em Platão: noções de justa medida no Fédon 108e"
+  year: 2016
+  detail: "Primordium 1 (2), 143–154; in Portuguese"
+  url: "https://seer.ufu.br/index.php/primordium/article/view/39054"
+  licence: "CC BY-NC-ND 4.0"
+  licenceUrl: "https://seer.ufu.br/index.php/primordium/article/view/39054"
+  licenceNote: "The licence gives no right to share a changed version, so the work is summarised loosely and not translated."
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Freire (2016)"
+
+- id: florez2016
+  kind: read
+  author: "Alfonso Flórez Flórez"
+  title: "“Los dos veces siete”: Baquílides y el Fedón de Platón"
+  year: 2016
+  detail: "Universitas Philosophica 33 (67), 53–72; in Spanish"
+  url: "https://revistas.javeriana.edu.co/index.php/vniphilosophica/article/view/17367"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://revistas.javeriana.edu.co/index.php/vniphilosophica/article/view/17367"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Flórez (2016)"
+
+- id: costa2024
+  kind: read
+  author: "Leonardo Guimarães da Costa and Gabriele Cornelli"
+  title: "O medo da morte e a misologia no Fédon de Platão"
+  year: 2024
+  detail: "Hypnos 52, 119–139; in Portuguese"
+  url: "https://hypnos.org.br/index.php/hypnos/article/view/662"
+  licence: "CC BY-NC-SA 4.0"
+  licenceUrl: "https://hypnos.org.br/index.php/hypnos/article/view/662"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Costa and Cornelli (2024)"
+
+- id: cornelli2017
+  kind: read
+  author: "Sussumo Matsui and Gabriele Cornelli"
+  title: "O tratado pseudo-hipocrático Sobre as Carnes e o testemunho do Fédon"
+  year: 2017
+  detail: "Humanitas 70, 25–36; in Portuguese"
+  url: "https://impactum-journals.uc.pt/humanitas/article/view/_70_2"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://impactum-journals.uc.pt/humanitas/article/view/_70_2"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Matsui and Cornelli (2017)"
+
+- id: castaneda1971
+  kind: read
+  author: "Héctor-Neri Castañeda"
+  title: "El análisis de Platón de las relaciones y de los hechos relacionales en el Fedón"
+  year: 1971
+  detail: "Crítica 5 (14), 3–18; in Spanish"
+  url: "https://critica.filosoficas.unam.mx/index.php/critica/article/view/110"
+  licence: "CC BY-NC-ND 4.0"
+  licenceUrl: "https://critica.filosoficas.unam.mx/index.php/critica/article/view/110"
+  licenceNote: "The licence gives no right to share a changed version, so the work is summarised loosely and not translated."
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Castañeda (1971)"
+
+- id: camino2023
+  kind: read
+  author: "Jeremías Camino"
+  title: "Estudio antropológico y semiótico del mito final del diálogo Fedón"
+  year: 2023
+  detail: "Nuevo Itinerario 19 (2), 35–53; in Spanish"
+  url: "https://revistas.unne.edu.ar/index.php/nit/article/view/6999"
+  licence: "CC BY-NC 4.0"
+  licenceUrl: "https://revistas.unne.edu.ar/index.php/nit/article/view/6999"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Camino (2023)"
+
+- id: brodsky2023
+  kind: read
+  author: "Alexander I. Brodsky"
+  title: "The Russian “Anti-Phaedo”: On Some Receptions of Plato’s “Phaedo” in Russian Philosophy and Literature of the 18th–20th Centuries"
+  year: 2023
+  detail: "Discourses of Ethics 4 (20), 55–80"
+  url: "https://cyberleninka.ru/article/n/the-russian-anti-phaedo-on-some-receptions-of-platos-phaedo-in-russian-philosophy-and-literature-of-the-18th-20th-centuries"
+  licence: "CC BY-NC 4.0"
+  licenceUrl: "https://cyberleninka.ru/article/n/the-russian-anti-phaedo-on-some-receptions-of-platos-phaedo-in-russian-philosophy-and-literature-of-the-18th-20th-centuries"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Brodsky (2023)"
+
+- id: lorenz2024
+  kind: read
+  author: "Hendrik Lorenz"
+  title: "Ancient Theories of Soul"
+  year: 2024
+  detail: "Stanford Encyclopedia of Philosophy"
+  url: "https://plato.stanford.edu/entries/ancient-soul/"
+  silent: true
+  terms: "The terms of the site give each user a licence “to read, download, make copies, print, search, or link to the full text of each SEP entry” and do not mention AI. Only the part on the Phaedo was read."
+  read: "the part on the Phaedo"
+  checked: "2026-12-28"
+  short: "Lorenz (2024)"
+
+- id: silverman2014
+  kind: read
+  author: "Allan Silverman"
+  title: "Plato’s Middle Period Metaphysics and Epistemology"
+  year: 2014
+  detail: "Stanford Encyclopedia of Philosophy"
+  url: "https://plato.stanford.edu/entries/plato-metaphysics/"
+  silent: true
+  terms: "The terms of the site give each user a licence “to read, download, make copies, print, search, or link to the full text of each SEP entry” and do not mention AI. Only the part on the Phaedo was read."
+  read: "the part on the Phaedo"
+  checked: "2026-12-28"
+  short: "Silverman (2014)"
+
+- id: dorter1972
+  kind: reported
+  author: "Kenneth Dorter"
+  title: "Equality, Recollection, and Purification"
+  detail: "Phronesis 17, 1972, 198–218"
+  via: [carrasco2011]
+  short: "Dorter (1972)"
+
+- id: dorter1982
+  kind: reported
+  author: "Kenneth Dorter"
+  title: "Plato’s Phaedo: An Interpretation"
+  detail: "University of Toronto Press, 1982"
+  via: [atasever2026]
+  short: "Dorter (1982)"
+
+- id: scott1995
+  kind: reported
+  author: "Dominic Scott"
+  title: "Recollection and Experience"
+  detail: "Cambridge University Press, 1995"
+  via: [trabattoni2019, santos2016]
+  short: "Scott (1995)"
+
+- id: ackrill1973
+  kind: reported
+  author: "J. L. Ackrill"
+  title: "Anamnesis in the Phaedo: Remarks on 73c–75c"
+  detail: "in Exegesis and Argument, Assen, 1973, 177–195"
+  via: [santos2016, carrasco2011]
+  short: "Ackrill (1973)"
+
+- id: bostock1986
+  kind: reported
+  author: "David Bostock"
+  title: "Plato’s Phaedo"
+  detail: "Oxford, Clarendon Press, 1986"
+  via: [atasever2026, milione2024, stone2018]
+  short: "Bostock (1986)"
+
+- id: apolloni1996
+  kind: reported
+  author: "David Apolloni"
+  title: "Plato’s Affinity Argument for the Immortality of the Soul"
+  detail: "Journal of the History of Philosophy 34 (1), 1996, 5–32"
+  via: [milione2024, huang2026]
+  short: "Apolloni (1996)"
+
+- id: rowe1997
+  kind: reported
+  author: "Christopher Rowe"
+  title: "Plato: Aesthetics and Psychology"
+  detail: "in Routledge History of Philosophy 1, 1997, 425–455"
+  via: [rahmati2006]
+  short: "Rowe (1997)"

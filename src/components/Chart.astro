@@ -1,0 +1,926 @@
+---
+// The chart of a whole work, in boxes: black for the main forms of the
+// arguments, blue for those of the central arguments of the work, grey for their other versions and for the objections and answers
+// that stand beside them, red for the argument or the entry being read
+// or under the pointer, a lighter red for everything that argument rests on,
+// and ochre for a statement elsewhere whose argument is one of these, drawn
+// there a second time. A premise for which no argument is given is not drawn. Every
+// box leads to its argument.
+//
+// The chart stands beside the text of a page and stays in view. On the
+// landing page, whose first sections are full screens, it stands in each
+// screen and grows: the central argument in its main form, the other arguments
+// of the work, the other versions with the objections and answers, the
+// questions about the work. Beside the text the grey entries are left out,
+// and those of an argument come in while the argument is read or under the
+// pointer. On a narrow
+// screen a tab in the bar opens it. When the pointer rests on a box, the
+// argument of the box is laid over the text in an abridged form and its
+// steps are numbered in the chart, each number inside its box.
+//
+// Without the script the whole chart is shown once, above the text. The chart
+// repeats what the text says, so readers of the text alone are spared it.
+import { surveys, toArgument, topics, type Mode, type Topic } from "../lib/content";
+import layout from "../lib/layout.js?raw";
+import { rests, shape, tree, type Part } from "../lib/tree";
+
+interface Props {
+	topic: Topic;
+	mode: Mode;
+	// The title of each column of the chart, shown where the chart stands in a full screen.
+	titles?: Record<Part, string>;
+}
+const { topic, mode, titles } = Astro.props;
+const whole = tree(topic);
+const earlier = [tree(topic, ["central"], false), tree(topic, ["other", "central"], false), tree(topic, ["other", "central"], true)];
+const place = new Map(whole.cells.map((cell, i) => [cell.key, i]));
+// For the script: the size of a box, and for each state of the chart its size,
+// its columns, and the place of every box in the order of the whole chart, or
+// 0 where the state does not show the box. The last state is the page itself.
+const data = {
+	// The page of this work, and the pages of the others with their names.
+	here: topic.base,
+	others: Object.fromEntries([...topics, ...surveys].filter((other) => other !== topic).map((other) => [other.base, other.title])),
+	shape: [shape.w, shape.h, shape.across, shape.down, shape.apart, shape.column],
+	steps: [...earlier, whole].map((drawn, s) => ({
+		size: [drawn.width, drawn.height],
+		columns: drawn.columns.map((column) => [column.part, column.x, column.width]),
+		// An argument that two statements rest on can stand under another of them in an earlier state: the boxes whose
+		// parent differs there, with the place of that parent.
+		up: s === 3 ? undefined : Object.fromEntries(drawn.cells.filter((cell) => cell.parent !== undefined && cell.parent !== whole.cells[place.get(cell.key)!].parent).map((cell) => [place.get(cell.key), place.get(cell.parent!)])),
+		at:
+			s === 3
+				? undefined
+				: whole.cells.map((cell) => {
+						const found = drawn.cells.find((other) => other.key === cell.key);
+						return found && !found.leaf ? [found.x, found.y] : 0;
+					}),
+	})),
+};
+// The room that every state of the chart needs, whatever is selected, worked out by the layout that the browser uses.
+const chartLayout = new Function(`${layout}; return chartLayout;`)();
+const inBrowser = chartLayout(
+	whole.cells.map((cell) => ({ parent: cell.parent === undefined ? -1 : place.get(cell.parent), part: cell.parent === undefined ? cell.part : null, other: cell.version, leaf: cell.leaf, own: cell.own, show: cell.show })),
+	{ ...data, steps: data.steps.map((state) => ({ ...state, at: state.at ?? whole.cells.map((cell) => (cell.leaf ? 0 : 1)) })) },
+	true,
+);
+// By the number of the state, with a "b" where the entries beside the arguments are left out.
+const rooms = { ...Object.fromEntries([0, 1, 2, 3].map((state) => [state, inBrowser.room(state, false)])), "3b": inBrowser.room(3, true) };
+const edge = 0.4;
+const middle = shape.h / 2;
+const turn = shape.w + shape.across / 2;
+---
+
+<div class="scene" id="chart" aria-hidden="true">
+	{
+		titles &&
+			whole.columns.map((column) => (
+				<p class="scene-title" data-part={column.part}>
+					{titles[column.part]}
+				</p>
+			))
+	}
+	<svg class="boxes" viewBox={`${-edge} ${-edge} ${whole.width + edge * 2} ${whole.height + edge * 2}`}>
+		<g class="view">
+			{
+				whole.cells.map((cell) => (
+					<g
+						class:list={["n", { leaf: cell.leaf, other: cell.version, alone: cell.alone, open: cell.open, twin: cell.copy, added: cell.added, central: cell.central }]}
+						data-p={cell.parent === undefined ? -1 : place.get(cell.parent)}
+						data-of={cell.of.join(" ")}
+						data-show={cell.show}
+						data-step={cell.step}
+						data-own={cell.own}
+						data-index={cell.index}
+						data-part={cell.parent === undefined ? cell.part : undefined}
+						transform={`translate(${cell.x} ${cell.y})`}
+					>
+						<path class="in" d={`M${-shape.across / 2} ${middle}H0`} />
+						<circle class="in" cx={-shape.across / 2} cy={middle} r="0.17" />
+						{cell.parent !== undefined && <path class="out" d={`M${shape.w} ${middle}H${turn}`} />}
+						{cell.parent !== undefined && <path class:list={["up", { grey: cell.grey }]} d="M0 0V1" transform={`translate(${turn} ${middle}) scale(1 ${cell.run})`} />}
+						<a href={cell.show.includes("~") ? toArgument(topic, cell.arg, mode).replace(/#.*$/, `#${cell.show}`) : toArgument(topic, cell.arg, mode)} tabindex="-1">
+							<title>{cell.version ? `${cell.whose}: ${cell.text}` : cell.text}</title>
+							<rect width={shape.w} height={shape.h} />
+						</a>
+					</g>
+				))
+			}
+		</g>
+		{/* The argument of another work that a link in the text leads to: a block with the name of the work, framed twice, as is the box that the link belongs to. */}
+		<g class="abroad">
+			<rect class="ring" />
+			<rect class="ring" />
+			<rect class="block" />
+			<text />
+		</g>
+	</svg>
+	<a class="shut" href="#top">Close</a>
+	<script type="application/json" class="scene-data" set:html={JSON.stringify({ ...data, rooms })} />
+	<script type="application/json" class="scene-rests" set:html={JSON.stringify(rests(topic))} />
+</div>
+
+<script is:inline set:html={layout} />
+<script is:inline>
+	// Holds the chart in place while the page scrolls and fits it into its room: beside the words of a full screen, beside the
+	// text, or, on a narrow screen, above the words of a screen or in the sheet that the tab of the bar opens. Marks the argument
+	// being read. When the pointer rests on a box, lays the argument of the box over the text, marks it in the chart with
+	// everything it rests on, and numbers its steps; a click near a box follows the box. The text stands after the chart in the
+	// page. The chart is set as soon as everything that decides its first form has been read (the screens of a landing page,
+	// which stand before the text), so that it never waits for a long page; what the text adds is taken in once the whole page
+	// has been read. If anything fails, the page is left as it is without the script.
+	(function () {
+		var scene = document.querySelector(".scene");
+		if (!scene) return;
+		var whole = scene.querySelector("svg").getAttribute("viewBox");
+		var root = document.documentElement;
+		root.classList.add("grown");
+		var begun = false;
+		function begin() {
+			if (begun) return;
+			begun = true;
+			try {
+				start();
+				scene.classList.add("ready");
+			} catch (error) {
+				root.classList.remove("grown");
+				scene.querySelector("svg").setAttribute("viewBox", whole);
+				scene.querySelector(".view").removeAttribute("style");
+				throw error;
+			}
+		}
+		// The text begins after the chart and after the screens of a landing page.
+		function set() {
+			if (!document.querySelector(".split") && document.readyState === "loading") return false;
+			begin();
+			return true;
+		}
+		if (!set()) {
+			var watch = window.MutationObserver
+				? new MutationObserver(function () {
+						if (set()) watch.disconnect();
+					})
+				: null;
+			if (watch) watch.observe(root, { childList: true, subtree: true });
+			document.addEventListener("DOMContentLoaded", function () {
+				if (watch) watch.disconnect();
+				begin();
+			});
+		}
+
+		function start() {
+			var data = JSON.parse(scene.querySelector(".scene-data").textContent);
+			var rests = JSON.parse(scene.querySelector(".scene-rests").textContent);
+			var W = data.shape[0];
+			var H = data.shape[1];
+			var across = data.shape[2];
+			var down = data.shape[3];
+			var gap = data.shape[5];
+			// Where the boxes stand is worked out in src/lib/layout.js.
+			var layout;
+			var svg = scene.querySelector("svg");
+			var view = svg.querySelector(".view");
+			var titles = scene.querySelectorAll(".scene-title");
+			// What stands in the text: read once at the start, and again when the whole page has been read.
+			var screens, after, reads, store;
+			function gather() {
+				screens = document.querySelectorAll(".screen");
+				after = document.querySelector(".split");
+				reads = document.querySelectorAll("[data-reads]");
+				store = document.querySelector(".peeks");
+			}
+			gather();
+			if (document.readyState === "loading")
+				document.addEventListener("DOMContentLoaded", function () {
+					gather();
+					arrange(true);
+				});
+			var top = document.querySelector(".top");
+			var tab = document.querySelector(".tab-chart");
+			var wide = window.matchMedia("(min-width: 72em)");
+			var groups = svg.querySelectorAll(".n");
+			var cells = [];
+			var last = [];
+			for (var i = 0; i < groups.length; i++) {
+				var group = groups[i];
+				var title = group.querySelector("title");
+				var link = group.querySelector("a");
+				var place = group.getAttribute("transform").match(/-?[\d.]+/g);
+				cells.push({
+					group: group,
+					link: link,
+					up: group.querySelector(".up"),
+					parent: +group.getAttribute("data-p"),
+					i: i,
+					other: group.classList.contains("other"),
+					leaf: group.classList.contains("leaf"),
+					part: group.getAttribute("data-part"),
+					twin: group.classList.contains("twin"),
+					of: group.getAttribute("data-of").split(" "),
+					arg: link.getAttribute("href").split("#")[1].split("~")[0],
+					show: group.getAttribute("data-show"),
+					step: +group.getAttribute("data-step"),
+					own: group.getAttribute("data-own"),
+					index: +group.getAttribute("data-index"),
+					deep: 0,
+					at: null,
+				});
+				last.push([+place[0], +place[1]]);
+				title.parentNode.removeChild(title);
+			}
+			// A premise for which no argument is given has no place of its own in any state.
+			for (var l = 0; l < cells.length; l++) if (cells[l].leaf) last[l] = 0;
+			data.steps[3].at = last;
+			for (var c = 0; c < cells.length; c++) cells[c].deep = cells[c].parent < 0 ? 0 : cells[cells[c].parent].deep + 1;
+			// Where a box first appears, for a box that waits with nothing to grow out of.
+			function first(i) {
+				for (var s = 0; s < 4; s++) if (data.steps[s].at[i]) return data.steps[s].at[i];
+				return cells[i].parent >= 0 ? first(cells[i].parent) : [0, 0];
+			}
+			// On the screens of the landing page a selection is made by the pointer alone: without one, as on a phone, nothing
+			// comes in there, and room kept for it would only set the chart off its middle.
+			layout = chartLayout(cells, data, Boolean(window.matchMedia) && window.matchMedia("(hover: hover) and (pointer: fine)").matches);
+			// The screen being read (0 to 3), or 4 once the text after the screens has come up; the state of the chart that is
+			// drawn; whether the sheet of a narrow screen is open; and how a unit of the chart is set on the screen.
+			var step = -1;
+			var shown = -1;
+			var sheet = false;
+			var camera = { across: 1, down: 1, x: 0, y: 0 };
+			svg.removeAttribute("viewBox");
+			// Whether the other versions, objections and answers are left out, as they are beside the text: then those of the
+			// selected argument stand in the chart while it is selected, as its premises without an argument do.
+			var bare = false;
+			// What the pointer is on, or else what a link under it leads to or what is being read, is selected, one form at a
+			// time: the argument being read closes while the pointer is on another one, so that nothing the reader has
+			// scrolled to can crowd what the pointer shows. "grip" is the box that the pointer came to and where it stood then.
+			var chosen = "";
+			var grip = null;
+			var held = null;
+			var gauges = [];
+			// The room of the chart on the screen, in units of the chart: from which height to which the boxes may stand.
+			var space = null;
+
+			function selected() {
+				return held ? held.show : hint || read || "";
+			}
+			function lay(state) {
+				// Beside the chart the paper is free below, down to the foot of the window, and on a screen of the landing page
+				// above as well, up to the titles of the columns.
+				var paper = space && space.state === state && wide.matches && !sheet ? [step === 4 ? Infinity : space.top, space.foot] : null;
+				return layout.lay(state, bare, selected(), grip, paper);
+			}
+
+			// Sets the boxes of a state. From one state to the next the boxes glide, the deeper ones later; where boxes only
+			// come in or go out for what is selected or for the choice under the chart, the change takes a third of a second.
+			function show(next, quick) {
+				var at = lay(next);
+				var kids = {};
+				scene.classList.toggle("quick", Boolean(quick));
+				for (var i = 0; i < cells.length; i++) {
+					var cell = cells[i];
+					var to = at[i];
+					// A box that was out of sight and stays so is set without any motion: several hundred of them would
+					// otherwise move along with every change, unseen.
+					var idle = !to && !cell.at ? "none" : "";
+					cell.group.style.transitionProperty = idle;
+					if (cell.up) cell.up.style.transitionProperty = idle;
+					if (to) {
+						cell.group.style.transitionDelay = cell.at || quick || shown < 0 ? "0s" : Math.min(cell.deep, 9) * 0.05 + "s";
+						if (layout.above(next, i) >= 0) (kids[layout.above(next, i)] = kids[layout.above(next, i)] || []).push(cell);
+					} else {
+						// A box that is not shown waits inside the nearest box it supports, or where it will first stand.
+						var j = layout.above(next, i);
+						while (j >= 0 && !at[j]) j = layout.above(next, j);
+						to = j >= 0 ? at[j] : first(i);
+						cell.group.style.transitionDelay = "";
+						if (cell.up) cell.up.style.transform = "translate(" + (W + across / 2) + "px," + H / 2 + "px) scale(1,0)";
+					}
+					cell.at = at[i] || null;
+					cell.group.style.transform = "translate(" + to[0] + "px," + to[1] + "px)";
+					cell.group.classList.toggle("gone", !at[i]);
+				}
+				// Each line runs to the next box on the way to the level of the statement, grey unless it carries a step of the main form.
+				for (var k = 0; k < cells.length; k++) {
+					var list = kids[k];
+					cells[k].group.classList.toggle("open", Boolean(list));
+					if (!list) continue;
+					var level = at[k][1];
+					list.sort(function (a, b) {
+						return a.at[1] - b.at[1];
+					});
+					for (var n = 0; n < list.length; n++) {
+						var y = list[n].at[1];
+						var run = y === level ? 0 : y < level ? Math.min(n + 1 < list.length ? list[n + 1].at[1] : level, level) - y : Math.max(n > 0 ? list[n - 1].at[1] : level, level) - y;
+						var grey = cells[k].other;
+						if (!grey) {
+							grey = true;
+							for (var m = y < level ? 0 : n; m < (y < level ? n + 1 : list.length); m++) if (!list[m].other) grey = false;
+						}
+						list[n].up.style.transform = "translate(" + (W + across / 2) + "px," + H / 2 + "px) scale(1," + run + ")";
+						list[n].up.classList.toggle("grey", grey);
+					}
+				}
+				shown = next;
+			}
+
+			// Fits what is drawn into its room. In a full screen the chart keeps its proportions and stands in the middle of the
+			// room beside the words. Beside the text, and in the sheet of a narrow screen, it keeps its height and is pressed
+			// narrower.
+			function frame(rows) {
+				var size = layout.extent(shown, bare).size;
+				// The chart is fitted to the room that the largest selection needs, so that no selection moves it or takes a
+				// box out of its room.
+				var all = layout.span(shown, bare);
+				// In the sheet of a narrow screen the room is small and a box is pressed, not followed: the chart is fitted
+				// to what it shows, and never drawn larger than its fixed places need, so that most presses change nothing
+				// and only a large argument draws the chart closer together.
+				if (sheet) {
+					var rest = layout.still(shown, bare);
+					var fixed = [Infinity, -Infinity];
+					var shows = [Infinity, -Infinity];
+					for (var b = 0; b < cells.length; b++) {
+						if (rest[b]) fixed = [Math.min(fixed[0], rest[b][1]), Math.max(fixed[1], rest[b][1] + H)];
+						if (cells[b].at) shows = [Math.min(shows[0], cells[b].at[1]), Math.max(shows[1], cells[b].at[1] + H)];
+					}
+					// Four rows above and below are kept free, so that an argument of ordinary size changes nothing.
+					var free = 4 * (H + down);
+					all = [Math.min(fixed[0] - free, shows[0]), Math.max(fixed[1] + free, shows[1])];
+				}
+				size = [size[0], all[1] - all[0]];
+				var from = [0, all[0]];
+				var lines = layout.extent(shown, bare).columns;
+				var room = scene.getBoundingClientRect();
+				var rem = parseFloat(getComputedStyle(root).fontSize);
+				var edge = Math.max(0, (room.width - 66 * rem) / 2) + rem;
+				var full = step < 4 && !sheet;
+				// Room for two lines of a title over each column, or for as many lines as the longest title takes.
+				var line = titles.length ? parseFloat(getComputedStyle(titles[0]).lineHeight) : 0;
+				var band = wide.matches && full && titles.length ? line * (rows || 2) + 10 : 0;
+				var box;
+				if (sheet) box = { left: rem, right: room.width - rem, top: rem, bottom: room.height - 3.4 * rem };
+				// In the sheet the argument of a pressed box lies under the chart, which keeps the room above it.
+				if (sheet && held && veil && veil.classList.contains("shown")) box.bottom = veil.getBoundingClientRect().top - room.top - 0.7 * rem;
+				else if (!wide.matches) box = { left: rem, right: room.width - rem, top: 0.6 * rem, bottom: room.height - 0.6 * rem };
+				else if (full) box = { left: edge + 30 * rem, right: room.width - Math.min(edge, 2.5 * rem), top: 1.6 * rem + band, bottom: room.height - 1.6 * rem };
+				else {
+					// Beside the text the chart begins under the line that names the section being read, which comes and
+					// goes: room for the line is kept from the start, so that the chart never moves for it.
+					var run = parseFloat(getComputedStyle(root).getPropertyValue("--run")) || 0;
+					box = { left: edge + 43.6 * rem, right: room.width - edge, top: (run ? run + 0.8 : 1.4) * rem, bottom: room.height - 1.8 * rem };
+				}
+				// A few units are kept free for the premises that come in while an argument is selected.
+				var tall = (box.bottom - box.top) / (size[1] + 1.2);
+				var broad = Math.min((box.right - box.left) / (size[0] + 0.6), tall);
+				if (full) tall = broad;
+				// Beside the text and in the sheet the chart has more height than width to use: it is drawn taller, up to
+				// boxes that are nearly as tall as they are wide.
+				else tall = Math.min(tall, broad * 3.4);
+				var middle = full || sheet;
+				// Half of the room that is kept free lies above the chart, half below.
+				camera = { across: broad, down: tall, x: (middle ? (box.left + box.right - size[0] * broad) / 2 : box.right - size[0] * broad) - from[0] * broad, y: full ? (box.top + box.bottom - size[1] * tall) / 2 - from[1] * tall : box.top + (0.6 - from[1]) * tall };
+				view.style.transform = "translate(" + camera.x + "px," + camera.y + "px) scale(" + camera.across + "," + camera.down + ")";
+				// The room of the chart in its own units, and how far down the paper below it is free.
+				space = { state: shown, top: (box.top - camera.y) / camera.down, bottom: (box.bottom - camera.y) / camera.down, foot: (room.height - 0.4 * rem - camera.y) / camera.down, left: box.left, right: box.right };
+				var columns = {};
+				for (var i = 0; i < lines.length; i++) columns[lines[i][0]] = lines[i];
+				var furthest = 0;
+				for (var f = 0; f < lines.length; f++) furthest = Math.max(furthest, lines[f][1]);
+				var spare = room.width - rem - camera.x - furthest * camera.across;
+				var pull = spare < 11 * rem ? Math.min(11 * rem - spare, (gap - 1.5) * camera.across) : 0;
+				var most = 0;
+				for (var l = 0; l < titles.length; l++) {
+					var column = columns[titles[l].getAttribute("data-part")] || data.steps[3].columns[l];
+					// A title has the room up to the next column. The last one has the room up to the edge of the window and,
+					// where that is too little for two lines, some of the room between its column and the one before.
+					var beyond = Infinity;
+					for (var o = 0; o < lines.length; o++) if (lines[o][1] > column[1]) beyond = Math.min(beyond, lines[o][1]);
+					var start = camera.x + column[1] * camera.across - (beyond === Infinity ? pull : 0);
+					titles[l].style.left = start + "px";
+					titles[l].style.width = (beyond === Infinity ? room.width - rem - start : (beyond - column[1]) * camera.across - 1.6 * rem - (beyond === furthest ? pull : 0)) + "px";
+					// The titles start on one line, two lines above the chart, whether a title takes one line or two.
+					titles[l].style.top = camera.y + from[1] * camera.down - band + 2 + "px";
+					titles[l].classList.toggle("gone", !band || !columns[titles[l].getAttribute("data-part")]);
+					// How many lines the title takes at its new width, measured on a copy, since the title itself glides to its width.
+					if (band && columns[titles[l].getAttribute("data-part")]) {
+						if (!gauges[l]) {
+							gauges[l] = titles[l].cloneNode(true);
+							gauges[l].classList.add("gauge");
+							gauges[l].setAttribute("aria-hidden", "true");
+							gauges[l].style.cssText = "visibility:hidden;transition:none;pointer-events:none;left:0;top:0";
+							scene.appendChild(gauges[l]);
+						}
+						gauges[l].style.width = titles[l].style.width;
+						most = Math.max(most, Math.round(gauges[l].offsetHeight / line));
+					}
+				}
+				// A title that takes more lines than there is room for would lie over the boxes: the chart is fitted again
+				// under the room it needs.
+				if (band && most > (rows || 2) && (rows || 2) < 6) return frame(Math.min(most, 6));
+				number();
+				abroad();
+			}
+
+			// The screen whose words have come halfway up the room below the chart or beside it. A page without screens is all text.
+			function reached() {
+				if (!screens.length) return 4;
+				var bar = top.getBoundingClientRect().bottom;
+				var line = wide.matches ? bar + (window.innerHeight - bar) * 0.55 : scene.getBoundingClientRect().bottom + (window.innerHeight - scene.getBoundingClientRect().bottom) * 0.6;
+				var now = 0;
+				for (var i = 1; i < screens.length; i++) if (screens[i].getBoundingClientRect().top < line) now = i;
+				if (after && after.getBoundingClientRect().top < line) now = 4;
+				return now;
+			}
+			// What is being read, an argument or an entry inside it (another version, an objection, an answer): the last part
+			// whose top has come far enough up the screen; before that, the first part as soon as it shows. An entry
+			// that has left under the bar gives way to the argument around it, and an argument that has left to nothing.
+			function reading() {
+				var bar = top.getBoundingClientRect().bottom;
+				var now = null;
+				for (var i = 0; i < reads.length; i++) {
+					// An entry is short, so its turn comes at the middle of the screen, where the entry before it has been read.
+					if (reads[i].getBoundingClientRect().top > window.innerHeight * (reads[i].classList.contains("side") ? 0.5 : 0.66)) break;
+					now = reads[i];
+				}
+				if (!now && reads.length && reads[0].getBoundingClientRect().top < window.innerHeight) now = reads[0];
+				while (now && now.getBoundingClientRect().bottom <= bar) now = now.parentElement && now.parentElement.closest("[data-reads]");
+				return now ? now.getAttribute("data-reads") : "";
+			}
+			// Marks the boxes of one form of an argument, its main form or one of its other versions, and those of every
+			// argument it rests on, in their main forms. Every other version keeps its grey, and the other forms of the argument
+			// itself keep their own colour. A statement of another argument
+			// that rests on one of these, drawn there without its steps, is marked as a second drawing and not as a part.
+			function paint(id, form) {
+				// An objection or an answer is about the argument and does not rest on what the argument rests on.
+				var under = (id && !/~[oq]/.test(form || "") && rests[id]) || [];
+				for (var i = 0; i < cells.length; i++) {
+					var cell = cells[i];
+					var of = cell.of;
+					var owner = cell.own.split("~")[0];
+					var here = Boolean(id) && (cell.own === form || cell.show === form);
+					var rest = false;
+					if (id && !here && owner !== id && !cell.other) for (var j = 0; j < of.length; j++) if (under.indexOf(of[j]) >= 0) rest = true;
+					var copy = (here || rest) && cell.twin && owner !== id && under.indexOf(owner) < 0;
+					cell.group.classList.toggle("here", here && !copy);
+					cell.group.classList.toggle("rests", rest && !copy);
+					cell.group.classList.toggle("copy", copy);
+				}
+			}
+			var read = "";
+			var over = null;
+			// A box has been pressed and the page is on its way to the argument of the box; and where the pointer was then.
+			var going = false;
+			var parked = null;
+			// The argument that a link in the text under the pointer leads to. The chart shows it as the argument being read,
+			// and nothing is laid over the text, which the reader is looking at.
+			var hint = "";
+			var parting = 0;
+			// The link under the pointer that leads to another work: the name of the work, and the step that the link stands in, if any.
+			var out = null;
+			var sign = svg.querySelector(".abroad");
+			// Sets a frame of the sign, "by" pixels outside the box.
+			function outline(frame, box, by) {
+				frame.setAttribute("x", box.left - by);
+				frame.setAttribute("y", box.top - by);
+				frame.setAttribute("width", box.right - box.left + 2 * by);
+				frame.setAttribute("height", box.bottom - box.top + 2 * by);
+			}
+			// How far two boxes stand apart.
+			function apart(a, b) {
+				var x = Math.max(a.left - b.right, b.left - a.right, 0);
+				var y = Math.max(a.top - b.bottom, b.top - a.bottom, 0);
+				return Math.sqrt(x * x + y * y);
+			}
+			// Names the other work in a block on the free paper nearest to the box that the link belongs to: the premise or the
+			// conclusion of the step, or else the conclusion of the argument. A link that stands in no argument has no such box,
+			// and the block stands at the foot of the chart.
+			function abroad() {
+				var on = Boolean(out) && !held && !sheet && wide.matches;
+				sign.classList.toggle("shown", on);
+				if (!on) return;
+				var frames = sign.querySelectorAll("rect");
+				var text = sign.querySelector("text");
+				var taken = [];
+				var mine = null;
+				var lowest = null;
+				var highest = -2;
+				var step = out.step ? Array.prototype.indexOf.call(out.step.parentNode.children, out.step) : -1;
+				for (var i = 0; i < cells.length; i++) {
+					var cell = cells[i];
+					if (!cell.at) continue;
+					var left = camera.x + cell.at[0] * camera.across;
+					var top = camera.y + cell.at[1] * camera.down;
+					var box = { left: left, top: top, right: left + W * camera.across, bottom: top + H * camera.down };
+					taken.push(box);
+					if (!lowest || box.bottom > lowest.bottom) lowest = box;
+					// The conclusion is the last step of its form; a question has no steps, and its box has the number -1.
+					var nth = cell.own === hint && cell.index === step ? step : cell.show === hint ? cell.step : -2;
+					if (hint && !cell.twin && nth > -2 && (step < 0 ? nth > highest : nth === step)) {
+						mine = box;
+						highest = nth;
+					}
+					// The lines from the box to the one it supports.
+					var up = layout.above(shown, i);
+					if (up < 0 || !cells[up].at) continue;
+					var x = camera.x + (cell.at[0] + W + across / 2) * camera.across;
+					var ends = [top, camera.y + cells[up].at[1] * camera.down];
+					var half = (H * camera.down) / 2;
+					taken.push({ left: x, right: x, top: Math.min(ends[0], ends[1]) + half, bottom: Math.max(ends[0], ends[1]) + half });
+				}
+				text.textContent = out.name;
+				var rem = parseFloat(getComputedStyle(root).fontSize);
+				var size = { x: text.getComputedTextLength() + 0.9 * rem, y: 1.15 * rem };
+				var best = null;
+				var least = Infinity;
+				var foot = camera.y + space.foot * camera.down - 6;
+				for (var y = camera.y + space.top * camera.down; y + size.y < foot; y += 3)
+					for (var at = space.left; at + size.x < space.right; at += 3) {
+						var tried = { left: at, top: y, right: at + size.x, bottom: y + size.y };
+						var far = apart(tried, mine || lowest);
+						if (far >= least) continue;
+						for (var t = 0; t < taken.length && apart(tried, taken[t]) >= 0.6 * rem; t++);
+						if (t < taken.length) continue;
+						least = far;
+						best = tried;
+					}
+				if (!best) return sign.classList.remove("shown");
+				frames[0].style.display = mine ? "" : "none";
+				// Where the boxes stand close, the frame keeps to the middle of the gap between them.
+				if (mine) outline(frames[0], mine, Math.min(3, (down * camera.down) / 2, (across * camera.across) / 2 - 0.4));
+				outline(frames[1], best, 3);
+				outline(frames[2], best, 0);
+				text.setAttribute("x", (best.left + best.right) / 2);
+				text.setAttribute("y", (best.top + best.bottom) / 2);
+			}
+			// Sets the premises of what is selected into the chart, and takes those of what was selected out.
+			function choose() {
+				var now = selected() + (held ? " " + held.i : "");
+				if (now === chosen) return;
+				chosen = now;
+				// In the sheet of a narrow screen a box is pressed, not followed: it stands as it does alone.
+				grip = held && held.at && !sheet ? { i: held.i, y: held.at[1] } : null;
+				if (shown >= 0) show(shown, true);
+			}
+			// The marks of what a link under the pointer leads to, or else of what is being read, an argument or an entry beside it.
+			function trace() {
+				paint((hint || read).split("~")[0], hint || read);
+				abroad();
+			}
+			function mark() {
+				var id = step === 4 ? reading() : "";
+				if (id === read) return;
+				read = id;
+				if (held) return;
+				choose();
+				trace();
+			}
+			function arrange(still) {
+				var next = reached();
+				if (still) scene.classList.add("still");
+				if (next !== step || still) {
+					step = next;
+					var state = sheet ? 3 : Math.min(next, 3);
+					// The screens of the landing page show the other versions, objections and answers; beside the text and
+					// in the sheet of a narrow screen they are left out, and only those of what is selected come in.
+					var plainly = next === 4 || sheet;
+					if (state !== shown || plainly !== bare) {
+						bare = plainly;
+						show(state);
+					}
+					frame();
+					for (var s = 0; s < screens.length; s++) screens[s].classList.toggle("now", s === next);
+				}
+				mark();
+				if (still) {
+					void scene.offsetWidth;
+					scene.classList.remove("still");
+				}
+			}
+
+			// The argument of a box, laid over the text in an abridged form: over the words of a screen, or over the column of text.
+			var veil = null;
+			var lid = 0;
+			var wait = 0;
+			function peek(cell) {
+				var source = store && store.querySelector('template[data-peek="' + cell.show + '"]');
+				if (!source) return;
+				if (!veil) {
+					veil = document.createElement("div");
+					veil.className = "peek";
+					veil.setAttribute("aria-hidden", "true");
+					veil.appendChild(document.createElement("div"));
+					document.body.appendChild(veil);
+				}
+				clearTimeout(lid);
+				var inner = veil.firstChild;
+				if (veil.getAttribute("data-key") !== cell.show) {
+					inner.innerHTML = "";
+					inner.appendChild(source.content.cloneNode(true));
+					veil.setAttribute("data-key", cell.show);
+				}
+				var items = inner.querySelectorAll(".steps > li");
+				for (var i = 0; i < items.length; i++) items[i].classList.toggle("at", i === cell.step);
+				var now = document.querySelector(".screen.now .words");
+				var text = now && step < 4 ? now : document.querySelector(".split .column");
+				if (text && wide.matches) {
+					var frame = text.getBoundingClientRect();
+					var rem = parseFloat(getComputedStyle(root).fontSize);
+					veil.style.left = Math.max(0, frame.left - 2.4 * rem) + "px";
+					veil.style.width = frame.width + 4 * rem + "px";
+				} else veil.removeAttribute("style");
+				void veil.offsetWidth;
+				veil.classList.add("shown");
+			}
+			// The steps of the argument under the pointer, numbered as in the argument laid over the text. Each number is drawn
+			// in the chart itself, in the middle of its box and as tall as the box allows, so that it moves and grows with the
+			// box. The box under the pointer is drawn larger, and its number with it. Where the chart is pressed narrower, the
+			// numbers are drawn wider by as much, so that they keep their shape.
+			var numbered = [];
+			function number() {
+				for (var d = 0; d < numbered.length; d++) numbered[d].parentNode.removeChild(numbered[d]);
+				numbered = [];
+				if (!held) return;
+				for (var i = 0; i < cells.length; i++) {
+					var cell = cells[i];
+					if (!cell.at) continue;
+					var n = cell.own === held.show ? cell.index + 1 : cell.show === held.show && cell.step >= 0 ? cell.step + 1 : 0;
+					if (!n) continue;
+					// The height of a capital of the typeface is 0.727 of its size; a digit is as tall.
+					var size = Math.min(13 / camera.down, (H + (cell === over ? 3 / camera.down : 0)) * 0.92);
+					var text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+					text.setAttribute("class", "num" + (cell === over || !cell.group.classList.contains("leaf") ? "" : " hollow"));
+					text.setAttribute("x", W / 2);
+					text.setAttribute("y", H / 2 + size * 0.3635);
+					text.setAttribute("font-size", size);
+					text.setAttribute("transform", "translate(" + W / 2 + " 0) scale(" + camera.down / camera.across + " 1) translate(" + -W / 2 + " 0)");
+					text.textContent = n;
+					cell.group.appendChild(text);
+					numbered.push(text);
+				}
+			}
+			// A pointer that only passes over a box shows nothing: the argument, the marks and the numbers come after a moment on the box.
+			function point(cell) {
+				clearTimeout(wait);
+				wait = setTimeout(function () {
+					held = cell;
+					choose();
+					peek(cell);
+					paint(cell.arg, cell.show);
+					number();
+					abroad();
+				}, 130);
+			}
+			function leave() {
+				if (!over) return;
+				over.link.classList.remove("at");
+				over = null;
+				clearTimeout(wait);
+				if (!held) return;
+				held = null;
+				clearTimeout(lid);
+				lid = setTimeout(function () {
+					veil.classList.remove("shown");
+				}, 140);
+				choose();
+				trace();
+				number();
+			}
+
+			// The sheet of a narrow screen, which the tab of the bar opens and closes.
+			// In the sheet of a narrow screen a pressed box does not lead away at once: its argument is laid under the chart,
+			// which stays in view above it, and pressing the argument leads to its place in the text. Pressing anywhere else
+			// in the sheet takes the argument away again.
+			function pin(cell) {
+				if (over) over.link.classList.remove("at");
+				over = held = cell;
+				// The argument under the chart takes the foot of the sheet, where "Close" stands.
+				scene.classList.toggle("pinned", Boolean(cell));
+				if (!cell) {
+					clearTimeout(lid);
+					if (veil) veil.classList.remove("shown");
+					choose();
+					trace();
+					return frame();
+				}
+				cell.link.classList.add("at");
+				choose();
+				peek(cell);
+				veil.classList.add("tap");
+				// Each argument opens at its title, wherever the one before it was left.
+				veil.scrollTop = 0;
+				paint(cell.arg, cell.show);
+				frame();
+			}
+			function unfold(open) {
+				if (sheet === open) return;
+				if (!open && held) pin(null);
+				if (veil) veil.classList.remove("tap");
+				sheet = open;
+				scene.classList.toggle("open", open);
+				if (tab) tab.setAttribute("aria-expanded", String(open));
+				arrange(true);
+			}
+
+			arrange(true);
+			var waiting = false;
+			window.addEventListener(
+				"scroll",
+				function () {
+					if (!going) {
+						leave();
+						follow(null);
+					}
+					if (waiting) return;
+					waiting = true;
+					requestAnimationFrame(function () {
+						waiting = false;
+						arrange(false);
+					});
+				},
+				{ passive: true },
+			);
+			window.addEventListener("resize", function () {
+				if (wide.matches) unfold(false);
+				arrange(true);
+			});
+
+			// A link in the text that leads to an argument shows the argument in the chart, after the same moment as a box. One that
+			// leads to an argument of another work leaves the argument it stands in marked, and names the other work beside it.
+			var linked = null;
+			var soon = 0;
+			function follow(link) {
+				if (link === linked) return;
+				linked = link;
+				clearTimeout(soon);
+				soon = setTimeout(
+					function () {
+						var from = link && link.closest("[data-reads]");
+						var name = link ? data.others[link.getAttribute("href").split("#")[0]] : "";
+						var id = !link ? "" : name ? (from ? from.getAttribute("data-reads") : "") : link.getAttribute("href").split("#")[1];
+						if (id === hint && !name && !out) return;
+						hint = id;
+						out = name ? { name: name, step: link.closest(".steps > li") } : null;
+						if (held) return;
+						choose();
+						trace();
+					},
+					link ? 130 : 0,
+				);
+			}
+			function leads(event) {
+				var link = event.target.closest && event.target.closest("a[href]");
+				if (!link || link.closest(".scene, .top, .foot")) return null;
+				var to = link.getAttribute("href").split("#");
+				return to[1] && (data.others[to[0]] || ((!to[0] || to[0] === data.here) && rests[to[1]])) ? link : null;
+			}
+			document.addEventListener("mouseover", function (event) {
+				follow(leads(event));
+			});
+			document.addEventListener("focusin", function (event) {
+				follow(leads(event));
+			});
+			document.addEventListener("focusout", function () {
+				follow(null);
+			});
+
+			// The box under the pointer, or the nearest one within its own room.
+			function near(event) {
+				var room = scene.getBoundingClientRect();
+				var x = (event.clientX - room.left - camera.x) / camera.across;
+				var y = (event.clientY - room.top - camera.y) / camera.down;
+				var best = null;
+				var least = 1;
+				for (var i = 0; i < cells.length; i++) {
+					if (!cells[i].at) continue;
+					var far = Math.max(Math.abs(cells[i].at[0] + W / 2 - x) / (W + across), Math.abs(cells[i].at[1] + H / 2 - y) / (H + down));
+					if (far < least) {
+						least = far;
+						best = cells[i];
+					}
+				}
+				return best;
+			}
+			// The chart lies over the page and lets the pointer through, so the page is asked where the pointer is.
+			function free(event) {
+				var room = scene.getBoundingClientRect();
+				if (!room.height || event.clientY < room.top || event.clientY > room.bottom) return false;
+				return !(event.target.closest && event.target.closest(".top, .foot, .column, .words, .panel, .shut"));
+			}
+			// A pressed box on the page of the work: the page moves until the argument itself, or the entry, stands exactly where
+			// its abridged form lies over the text, and then the abridged form is taken away.
+			function go(cell, event) {
+				var href = cell.link.getAttribute("href");
+				if (href.charAt(0) !== "#" || sheet) return false;
+				var part = document.querySelector('.column [data-reads="' + cell.show + '"]');
+				if (!part) return false;
+				var mine = part.classList.contains("side") ? part.querySelector(".steps") : part.querySelector(".arg-body > .card > .steps") || part.querySelector("h2, h3, h4");
+				var laid = veil && veil.classList.contains("shown") && veil.getAttribute("data-key") === cell.show ? veil.querySelector(mine && mine.classList.contains("steps") ? ".steps" : ".peek-title") : null;
+				if (!mine) return false;
+				var bar = top.getBoundingClientRect().bottom;
+				// Where nothing lies over the text, the argument or the entry comes to the top of the room under the bar.
+				if (!laid) mine = part;
+				var to = laid ? laid.getBoundingClientRect().top : bar + 1.2 * parseFloat(getComputedStyle(root).fontSize);
+				var by = mine.getBoundingClientRect().top - to;
+				history.pushState(null, "", href);
+				going = true;
+				// The pointer still rests on the box when the page has arrived: nothing opens again until the pointer moves.
+				parked = { x: event.clientX, y: event.clientY };
+				clearTimeout(wait);
+				// The page moves in its own time, a little longer for a longer way, and never jumps unless motion is unwanted.
+				var calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+				var from = window.pageYOffset;
+				var began = Date.now();
+				var time = calm ? 0 : Math.max(380, Math.min(760, 380 + Math.abs(by) * 0.04));
+				var watch = function () {
+					var done = time ? Math.min(1, (Date.now() - began) / time) : 1;
+					var eased = done < 0.5 ? 4 * done * done * done : 1 - Math.pow(-2 * done + 2, 3) / 2;
+					window.scrollTo(0, from + by * eased);
+					if (done < 1) return requestAnimationFrame(watch);
+					going = false;
+					if (over) over.link.classList.remove("at");
+					over = null;
+					held = null;
+					clearTimeout(lid);
+					if (veil) veil.classList.remove("shown");
+					read = "";
+					mark();
+					choose();
+					trace();
+					number();
+					// The argument lights up for a moment where it has come to stand.
+					if (window.settle) window.settle(part.querySelector(".arg-body > .card") || part);
+				};
+				requestAnimationFrame(watch);
+				return true;
+			}
+			document.addEventListener("mousemove", function (event) {
+				// In the sheet nothing follows the pointer: a box is pressed there.
+				if (going || sheet) return;
+				if (parked) {
+					if (Math.abs(event.clientX - parked.x) + Math.abs(event.clientY - parked.y) < 5) return;
+					parked = null;
+				}
+				var cell = free(event) ? near(event) : null;
+				// Between two boxes the pointer crosses empty paper: inside the chart the argument is kept for a moment, so
+				// that a box which its boxes have pushed aside is still there when the pointer arrives.
+				if (cell === over) return void (parting = clearTimeout(parting));
+				if (!cell) {
+					var room = view.getBoundingClientRect();
+					var inside = over && event.clientX > room.left - 24 && event.clientX < room.right + 24 && event.clientY > room.top - 24 && event.clientY < room.bottom + 24;
+					if (!inside) {
+						parting = clearTimeout(parting);
+						return leave();
+					}
+					if (!parting)
+						parting = setTimeout(function () {
+							parting = 0;
+							leave();
+						}, 450);
+					return;
+				}
+				parting = clearTimeout(parting);
+				if (over) over.link.classList.remove("at");
+				over = cell;
+				cell.link.classList.add("at");
+				number();
+				point(cell);
+			});
+			document.addEventListener("click", function (event) {
+				var target = event.target;
+				if (tab && target.closest(".tab-chart")) {
+					event.preventDefault();
+					return unfold(!sheet);
+				}
+				if (target.closest(".shut")) {
+					event.preventDefault();
+					return unfold(false);
+				}
+				if (sheet && held && veil && veil.contains(target)) {
+					event.preventDefault();
+					var place = held.link.getAttribute("href");
+					unfold(false);
+					return location.assign(place);
+				}
+				if (sheet && !scene.contains(target)) return unfold(false);
+				if (event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || !free(event)) return;
+				var cell = target.closest(".n") ? null : target.closest("a, button, summary") ? undefined : near(event);
+				if (cell === undefined) return;
+				// The box that was pressed itself, or the one nearest to the click.
+				var pressed = cell;
+				if (!pressed && target.closest(".n")) for (var p = 0; p < cells.length; p++) if (cells[p].group === target.closest(".n")) pressed = cells[p];
+				if (sheet) {
+					event.preventDefault();
+					return pin(pressed || null);
+				}
+				if (pressed && go(pressed, event)) return event.preventDefault();
+				if (cell) location.assign(cell.link.getAttribute("href"));
+			});
+			// Pressing a box neither moves the focus to it nor starts dragging its link.
+			svg.addEventListener("mousedown", function (event) {
+				if (event.target.closest && event.target.closest("a")) event.preventDefault();
+			});
+			document.addEventListener("keydown", function (event) {
+				if (event.key === "Escape") unfold(false);
+			});
+		}
+	})();
+</script>

@@ -1,0 +1,117 @@
+# What the page of Plato's Apology is made of, apart from the arguments; the
+# parts are explained in ../02-crito/topic.yaml.
+
+slug: apology
+philosopher: plato
+philosopherName: Plato
+short: "Apology"
+when: "Socrates’ trial"
+passage: "Apology 17a–42a"
+summary: >-
+  Socrates answers his accusers before a court of Athens and refuses to give up
+  philosophy.
+primary: plato
+done: "2026-12-27"
+
+intro: >-
+  In 399 BC the philosopher Socrates, seventy years old, is brought before a court of some five hundred citizens of Athens. The charge is that he corrupts the young and does not believe
+  in the gods of the city, and the accuser asks for his death. The work, written by Plato, a follower of Socrates, is the speech in which Socrates defends himself. “Apology” here means a
+  defence and not an excuse. The speech has three parts, for the law fixed no penalty in such a trial: the jurors first vote on guilt, then accuser and accused each propose a penalty, and the jurors vote
+  for one of the two [^nails2022:trial-procedure]. Plato has also told what came after the trial. In [[d:crito-work|the Crito]] an old friend offers Socrates an escape from prison, and
+  Socrates imagines how [[d:the-laws-of-athens|the laws of Athens]] would come to him and speak like persons.
+
+key: [true-speaker, charges-fail, keep-philosophising, city-loses, private-life, no-penalty, rather-die, no-evil, sons-justice]
+central: [charges-fail, keep-philosophising]
+disputes: [knows-nothing, law-and-obedience, why-condemned, wanted-acquittal, historical-speech]
+replies: []
+
+parts:
+  - title: "What Socrates answers to the charges"
+    intro: >-
+      Three men have brought Socrates to court. [[d:meletus|Meletus, Anytus and Lycon]] are their names. Meletus, a poet of whom little else is known, brought the written charge; Anytus, a politician, and Lycon,
+      a speaker, supported him [^beys2010:meletus]. Plato leaves out the speeches of the three accusers [^nails2022:trial-procedure], and what the accusers said can only be guessed from what Socrates answers.
+
+
+      Socrates surprises his hearers at the start. Socrates has, he says, two sets of accusers, and the three men in court are the less dangerous one. Before them came many others, who have told stories about him for as
+      long as most of the jurors can remember. The old stories are what Socrates will answer first.
+    sections:
+      - title: "How Socrates asks to be judged"
+        until: true-speaker
+      - title: "The old charge: a man who studies the sky and teaches for money"
+        until: old-charge-untrue
+      - title: "The oracle of Delphi and what it means"
+        until: oracle-meaning
+      - title: "Where the bad name of Socrates comes from"
+        until: old-charge-false
+      - title: "The charge of corrupting the young"
+        until: meletus-careless
+      - title: "The charge of not believing in the gods"
+        until: atheism-contradiction
+      - title: "The charges together"
+        until: charges-fail
+  - title: "Why Socrates will not give up philosophy"
+    intro: >-
+      A defence could end with the charges. Socrates goes on, because somebody might put to him a question that no charge contains: is he not ashamed of a way of life that will probably lead to his death? For years he has asked people about things that they would rather not be asked about, and now his life is at stake. In his answer he speaks of a god, of death, of a hero and of war.
+    sections:
+      - title: "A task given by the god"
+        until: god-ordered
+      - title: "Why danger does not count"
+        until: soldier-post
+      - title: "The refusal"
+        until: keep-philosophising
+  - title: "What Socrates is to Athens"
+    intro: >-
+      Socrates has said what he owes to the god. Now he speaks of what he is worth to the city that is about to judge him. Athens had been the richest and most powerful city of Greece, and was proud of it even
+      after a lost war. Socrates tells its citizens that it needs him, and explains why he gives his advice in private and does not come forward to advise the whole city.
+    sections:
+      - title: "Who is harmed by the death of Socrates"
+        until: city-loses
+      - title: "Why Socrates never spoke before the assembly"
+        until: private-life
+  - title: "The penalty, and the end of the speech"
+    intro: >-
+      The jurors vote, and find Socrates guilty. From now on nothing that he says can clear him, and the speech changes its tone. Socrates proposes a penalty, and after the sentence he speaks once more, to the jurors who condemned him and to those who did not. What he says concerns his own deserts, his conduct in court and death.
+    sections:
+      - title: "What Socrates proposes in place of death"
+        until: no-penalty
+      - title: "Why Socrates does not regret his defence"
+        until: rather-die
+      - title: "What there is to hope for from death"
+        until: no-evil
+      - title: "A last request"
+        until: sons-justice
+  - title: "Questions about the work as a whole"
+    intro: >-
+      The Apology is probably the best-known speech of a defendant, and the defendant was condemned. Readers have asked ever since why the defence failed, and whether it was meant to succeed. Some questions concern
+      what Socrates says, others the jurors, and others the writer, since every word of the speech has come down through Plato.
+    sections:
+      - title: "What Socrates knows"
+        until: knows-nothing
+      - title: "Socrates and the law, here and in the Crito"
+        until: law-and-obedience
+      - title: "The verdict"
+        until: why-condemned
+      - title: "The speech and the man who gave it"
+        until: historical-speech
+
+gaps:
+  - >-
+    The books and commentaries that scholars cite most often on the Apology were not read: the edition
+    of de Strycker and Slings, Brickhouse and Smith’s Socrates on Trial, Reeve’s Socrates in the
+    Apology, Stokes’s commentary, and the essays of Vlastos and Burnyeat. None of them could be read under the
+    conditions of the site, so their views appear only as other works report them.
+  - >-
+    Little of the open research examines the questioning of Meletus step by step. The replies to the arguments
+    in that part of the speech therefore rest mainly on one paper, by Matos Júnior.
+  - >-
+    The famous sentence about the unexamined life is explained here after one scholar, Graham; the works read
+    hold no fuller discussion of it.
+  - >-
+    The other ancient defence of Socrates that survives, by Xenophon, was not read and appears only where the
+    works read mention it.
+  - >-
+    Several studies were not read, because their sites exclude AI or place a robot check in front of the text,
+    and one book because its own pages forbid copying.
+  - >-
+    Of two entries in the Stanford Encyclopedia of Philosophy only the parts on the Apology and the trial were
+    read.

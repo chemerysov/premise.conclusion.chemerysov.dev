@@ -1,0 +1,75 @@
+---
+// A numbered list of premises and conclusions. Numbers and the word "So" are
+// written out as text, so that they survive copying. A premise that has an
+// argument of its own is the link to that argument, apart from the names and
+// words in it, which lead to their own entries. Under each step, in small
+// type, stands where it comes from: the kind of source, the passage, the
+// numbers of the references, and the labels of any notes. Beside the list, a
+// line joins every conclusion to the steps it follows from.
+import Cites from "./Cites.astro";
+import NoteTip from "./NoteTip.astro";
+import { inline, kindLabel, list, plain, refsOfStep, shortName, source, split, toArgument, type Mode, type Numbers, type Step, type Topic } from "../lib/content";
+import { rails, shift } from "../lib/rails";
+
+interface Props {
+	topic: Topic;
+	steps: Step[];
+	mode: Mode;
+	numbers: Numbers;
+	// The references of the author whose argument this is, for steps that name none.
+	inherited?: string[];
+	// Abridged: the statements without links, and under each only where it comes from and whose reading it is.
+	bare?: boolean;
+}
+const { topic, steps, mode, numbers, inherited = [], bare = false } = Astro.props;
+const place = (at?: string) => (at ? (/^\d/.test(at) ? `${topic.short} ${at}` : at) : "");
+const origin = (step: Step) => {
+	const where = place(step.at);
+	if (step.p && step.kind) return step.kind === "unstated" ? kindLabel.unstated : [kindLabel[step.kind], where].filter(Boolean).join(", ");
+	return where;
+};
+const beside = rails(steps);
+// The scholars behind a step, by name, without the place in their work.
+const names = (refs: string[]) => [...new Set(refs.map((ref) => source(topic, split(ref)[0])).filter((work) => work.kind !== "primary").map(shortName))];
+---
+
+<ol class="steps" style={`--cols:${beside.cols}`}>
+	{
+		steps.map((step, i) => {
+			const refs = refsOfStep(step, inherited);
+			const from = origin(step);
+			const notes = bare ? [] : (step.notes ?? []);
+			const who = bare ? names(refs) : [];
+			return (
+				<li class:list={[step.so ? "so" : "p", { last: i === steps.length - 1, added: step.kind === "unstated" }]}>
+					{beside.rows[i].map((rail, col) => rail && <i class={`rail ${rail}`} style={`--c:${col};--y:${shift(beside.rows[i], rail) * 0.36}rem`} aria-hidden="true"><b /></i>)}
+					<span class="n">{i + 1}.</span>
+					<div class="t">
+						<p class="s">
+							{step.so && <span class="so-word">So, from {list(step.from!)}: </span>}
+							{bare ? <span>{plain((step.p ?? step.so)!)}</span> : <span set:html={inline(topic, (step.p ?? step.so)!, mode, numbers, step.why && toArgument(topic, step.why, mode))} />}
+						</p>
+						{bare && (from || who.length > 0) && (
+							<p class="src">
+								{from}
+								{from && who.length > 0 && " · "}
+								{who.join(", ")}
+							</p>
+						)}
+						{!bare && (from || refs.length > 0 || notes.length > 0) && (
+							<p class="src">
+								{from && <span class:list={["kind", step.kind]}>{from}</span>} <Cites refs={refs} numbers={numbers} />
+								{notes.map((note) => (
+									<>
+										{" "}
+										<NoteTip topic={topic} note={note} mode={mode} numbers={numbers} />
+									</>
+								))}
+							</p>
+						)}
+					</div>
+				</li>
+			);
+		})
+	}
+</ol>

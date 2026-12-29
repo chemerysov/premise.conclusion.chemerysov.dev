@@ -1,0 +1,1689 @@
+# The references behind the arguments, by work, as explained in
+# ../02-crito/references.yaml.
+
+plato:
+  possession:
+    at: "62b"
+    quote: "There is a doctrine whispered in secret that man is a prisoner who has no right to open the door and run away; this is a great mystery which I do not quite understand. Yet I too believe that the gods are our guardians, and that we are a possession of theirs."
+  ox-or-ass:
+    at: "62c"
+    quote: "And if one of your own possessions, an ox or an ass, for example, took the liberty of putting himself out of the way when you had given no intimation of your wish that he should die, would you not be angry with him, and would you not punish him if you could? Certainly, replied Cebes."
+  god-summons:
+    at: "62c"
+    quote: "there may be reason in saying that a man should wait, and not take his own life until God summons him, as he is now summoning me."
+  own-benefactor:
+    at: "62a"
+    quote: "why, when a man is better dead, he is not permitted to be his own benefactor, but must wait for the hand of another."
+  best-rulers:
+    at: "62d"
+    quote: "That the wisest of men should be willing to leave a service in which they are ruled by the gods who are the best of rulers, is not reasonable"
+  wise-sorrow:
+    at: "62e"
+    quote: "The wise man will want to be ever with him who is better than himself. … upon this view the wise man should sorrow and the fool rejoice at passing out of life."
+  too-ready:
+    at: "63a"
+    quote: "he thinks that you are too ready to leave us, and too ready to leave the gods whom you acknowledge to be our good masters."
+  defence:
+    at: "63b"
+    quote: "Then I must try to make a more successful defence before you than I did when before the judges."
+  other-gods:
+    at: "63b"
+    quote: "I am going to other gods who are wise and good (of which I am as certain as I can be of any such matters), and secondly (though I am not so sure of this last) to men departed, better than those whom I leave behind"
+  grieved-if-not:
+    at: "63b"
+    quote: "I ought to be grieved at death, if I were not persuaded in the first place that I am going to other gods who are wise and good"
+  good-hope:
+    at: "63c"
+    quote: "therefore I do not grieve as I might have done, for I have good hope that there is yet something remaining for the dead, and as has been said of old, some far better thing for the good than for the evil."
+  death-is-separation:
+    at: "64c"
+    quote: "Is it not the separation of soul and body? And to be dead is the completion of this; when the soul exists in herself, and is released from the body and the body is released from the soul, what is this but death?"
+  despise-pleasures:
+    at: "64d–e"
+    quote: "Ought the philosopher to care about the pleasures—if they are to be called pleasures—of eating and drinking? Certainly not … Instead of caring about them, does he not rather despise anything more than nature needs?"
+  concerned-with-soul:
+    at: "64e"
+    quote: "Would you not say that he is entirely concerned with the soul and not with the body? He would like, as far as he can, to get away from the body and to turn to the soul."
+  dissever:
+    at: "64e"
+    quote: "In matters of this sort philosophers, above all other men, may be observed in every sort of way to dissever the soul from the communion of the body."
+  good-as-dead:
+    at: "65a"
+    quote: "the rest of the world are of opinion that to him who has no sense of pleasure and no part in bodily pleasure, life is not worth having; and that he who is indifferent about them is as good as dead."
+  child:
+    at: "60a"
+    quote: "we found Socrates just released from chains, and Xanthippe, whom you know, sitting by him, and holding his child in her arms."
+  single-head:
+    at: "60b"
+    quote: "they are never present to a man at the same instant, and yet he who pursues either is generally compelled to take the other; their bodies are two, but they are joined by a single head."
+  inaccurate-witnesses:
+    at: "65b"
+    quote: "have sight and hearing any truth in them? Are they not, as the poets are always telling us, inaccurate witnesses? … in attempting to consider anything in company with the body she is obviously deceived."
+  hinderer:
+    at: "65a"
+    quote: "What again shall we say of the actual acquirement of knowledge?—is the body, if invited to share in the enquiry, a hinderer or a helper?"
+  none-trouble:
+    at: "65c"
+    quote: "thought is best when the mind is gathered into herself and none of these things trouble her—neither sounds nor sights nor pain nor any pleasure"
+  turmoil:
+    at: "66b–c"
+    quote: "For the body is a source of endless trouble to us by reason of the mere requirement of food; … it fills us full of loves, and lusts, and fears, and fancies of all kinds, and endless foolery"
+  whence-wars:
+    at: "66c"
+    quote: "Whence come wars, and fightings, and factions? whence but from the body and the lusts of the body? wars are occasioned by the love of money, and money has to be acquired for the sake and in the service of the body"
+  revealed-in-thought:
+    at: "65c"
+    quote: "Then must not true existence be revealed to her in thought, if at all? Yes."
+  absolute-justice:
+    at: "65d"
+    quote: "Is there or is there not an absolute justice? Assuredly there is. And an absolute beauty and absolute good? Of course."
+  never-with-eyes:
+    at: "65d"
+    quote: "But did you ever behold any of them with your eyes? Certainly not. Or did you ever reach them with any other bodily sense?"
+  mind-alone:
+    at: "66a"
+    quote: "he attains to the purest knowledge of them who goes to each with the mind alone, not introducing or intruding in the act of thought sight or any other sense together with reason"
+  always-breaking-in:
+    at: "66d"
+    quote: "even if we are at leisure and betake ourselves to some speculation, the body is always breaking in upon us, causing turmoil and confusion in our enquiries"
+  quit-of-body:
+    at: "66d"
+    quote: "It has been proved to us by experience that if we would have pure knowledge of anything we must be quit of the body—the soul in herself must behold things in themselves"
+  either-or:
+    at: "66e"
+    quote: "if while in company with the body, the soul cannot have pure knowledge, one of two things follows—either knowledge is not to be attained at all, or, if at all, after death."
+  real-philosophers:
+    at: "66b"
+    quote: "And when real philosophers consider all these things, will they not be led to make a reflection which they will express in words something like the following?"
+  parted-then:
+    at: "66e"
+    quote: "For then, and not till then, the soul will be parted from the body and exist in herself alone."
+  clear-light:
+    at: "67a"
+    quote: "we shall be pure and hold converse with the pure, and know of ourselves the clear light everywhere, which is no other than the light of truth.’ For the impure are not permitted to approach the pure."
+  great-reason-to-hope:
+    at: "67b"
+    quote: "there is great reason to hope that, going whither I go, when I have come to the end of my journey, I shall attain that which has been the pursuit of my life."
+  purification:
+    at: "67c"
+    quote: "And what is purification but the separation of the soul from the body, as I was saying before; the habit of the soul gathering and collecting herself into herself from all sides out of the body"
+  release-is-death:
+    at: "67d"
+    quote: "And this separation and release of the soul from the body is termed death? To be sure, he said. And the true philosophers, and they only, are ever seeking to release the soul."
+  practice-of-dying:
+    at: "67e"
+    quote: "And the true philosophers, Simmias, are always occupied in the practice of dying, wherefore also to them least of all men is death terrible."
+  ridiculous:
+    at: "67d–e"
+    quote: "there would be a ridiculous contradiction in men studying to live as nearly as they can in a state of death, and yet repining when it comes upon them."
+  very-absurd:
+    at: "68b"
+    quote: "For he will have a firm conviction that there and there only, he can find wisdom in her purity. And if this be true, he would be very absurd, as I was saying, if he were afraid of death."
+  earthly-love:
+    at: "68a"
+    quote: "Many a man has been willing to go to the world below animated by the hope of seeing there an earthly love, or wife, or son, and conversing with them."
+  lover-of-body:
+    at: "68b–c"
+    quote: "when you see a man who is repining at the approach of death, is not his reluctance a sufficient proof that he is not a lover of wisdom, but a lover of the body, and probably at the same time a lover of either money or power, or both?"
+  like-smoke:
+    at: "70a"
+    quote: "they fear that when she has left the body her place may be nowhere, and that on the very day of death she may perish and come to an end—immediately on her release from the body, issuing forth dispersed like smoke or air"
+  greater-evils:
+    at: "68d"
+    quote: "And do not courageous men face death because they are afraid of yet greater evils? That is quite true."
+  contradiction:
+    at: "68d"
+    quote: "For the courage and temperance of other men, if you will consider them, are really a contradiction."
+  strange-thing:
+    at: "68d–e"
+    quote: "Then all but the philosophers are courageous only from fear, and because they are afraid; and yet that a man should be courageous from fear, and because he is a coward, is surely a strange thing."
+  conquered-by-pleasure:
+    at: "69a"
+    quote: "in their desire to keep them, they abstain from some pleasures, because they are overcome by others"
+  through-intemperance:
+    at: "69a"
+    quote: "And that is what I mean by saying that, in a sense, they are made temperate through intemperance."
+  true-coin:
+    at: "69a–b"
+    quote: "is there not one true coin for which all things ought to be exchanged?—and that is wisdom; and only in exchange for this, and in company with this, is anything truly bought or sold, whether courage or temperance or justice."
+  shadow-of-virtue:
+    at: "69b"
+    quote: "But the virtue which is made up of these goods, when they are severed from wisdom and exchanged with one another, is a shadow of virtue only"
+  thyrsus-bearers:
+    at: "69c–d"
+    quote: "For ‘many,’ as they say in the mysteries, ‘are the thyrsus-bearers, but few are the mystics,’—meaning, as I interpret the words, ‘the true philosophers.’"
+  social-virtues:
+    at: "82a–b"
+    quote: "the happiest both in themselves and in the place to which they go are those who have practised the civil and social virtues which are called temperance and justice, and are acquired by habit and attention without philosophy and mind."
+  greater-from-less:
+    at: "70e–71a"
+    quote: "anything which becomes greater must become greater after being less. True. And that which becomes less must have been once greater and then have become less."
+  all-opposites:
+    at: "71a"
+    quote: "And is this true of all opposites? and are we convinced that all of them are generated out of opposites? Yes."
+  animals-and-plants:
+    at: "70d"
+    quote: "Then let us consider the whole question, not in relation to man only, but in relation to animals generally, and to plants, and to everything of which there is generation, and the proof will be easier."
+  life-opposite:
+    at: "71c"
+    quote: "is there not an opposite of life, as sleep is the opposite of waking? True, he said. And what is it? Death, he answered."
+  living-from-dead:
+    at: "71d"
+    quote: "What is generated from the living? The dead. And what from the dead? I can only say in answer—the living."
+  sleep-waking:
+    at: "71c"
+    quote: "The state of sleep is opposed to the state of waking, and out of sleeping waking is generated, and out of waking, sleeping"
+  ancient-doctrine:
+    at: "70c"
+    quote: "There comes into my mind an ancient doctrine which affirms that they go from hence into the other world, and returning hither, are born again from the dead."
+  how-born-again:
+    at: "70c"
+    quote: "Now if it be true that the living come from the dead, then our souls must exist in the other world, for if not, how could they have been born again?"
+  exist-in-some-place:
+    at: "72a"
+    quote: "this, if true, affords a most certain proof that the souls of the dead exist in some place out of which they come again."
+  one-leg:
+    at: "71e"
+    quote: "Shall we exclude the opposite process? And shall we suppose nature to walk on one leg only? Must we not rather assign to death some corresponding process of generation?"
+  straight-line:
+    at: "72b"
+    quote: "If generation were in a straight line only, and there were no compensation or circle in nature, no turn or return of elements into their opposites, then you know that all things would at last have the same form and pass into the same state"
+  swallowed-up:
+    at: "72c–d"
+    quote: "if all things which partook of life were to die, and after they were dead remained in the form of death, and did not come to life again, all would at last die, and nothing would be alive … must not all things at last be swallowed up in death?"
+  endymion:
+    at: "72c"
+    quote: "if there were no alternation of sleeping and waking, the tale of the sleeping Endymion would in the end have no meaning, … Or if there were composition only, and no division of substances, then the chaos of Anaxagoras would come again."
+  living-again:
+    at: "72d"
+    quote: "I am confident that there truly is such a thing as living again, and that the living spring from the dead, and that the souls of the dead are in existence, and that the good souls have a better portion than the evil."
+  force-or-intelligence:
+    at: "70b"
+    quote: "it requires a great deal of argument and many proofs to show that when the man is dead his soul yet exists, and has any force or intelligence."
+  at-another-time-unequal:
+    at: "74b"
+    quote: "Do not the same pieces of wood or stone appear at one time equal, and at another time unequal? That is certain."
+  real-equals:
+    at: "74b–c"
+    quote: "But are real equals ever unequal? or is the idea of equality the same as of inequality? Impossible, Socrates."
+  not-the-same:
+    at: "74c"
+    quote: "Then these (so-called) equals are not the same with the idea of equality? I should say, clearly not, Socrates."
+  previous-knowledge:
+    at: "74e"
+    quote: "he who makes this observation must have had a previous knowledge of that to which the other, although similar, was inferior? Certainly."
+  strive-to-attain:
+    at: "74e"
+    quote: "all these apparent equals strive to attain absolute equality, but fall short of it?"
+  known-previously:
+    at: "74e"
+    quote: "Then we must have known equality previously to the time when we first saw the material equals"
+  lyre:
+    at: "73d"
+    quote: "what is the feeling of lovers when they recognize a lyre, or a garment, or anything else which the beloved has been in the habit of using? Do not they, from knowing the lyre, form in the mind’s eye an image of the youth to whom the lyre belongs? And this is recollection."
+  like-or-unlike:
+    at: "74a"
+    quote: "And in all these cases, the recollection may be derived from things either like or unlike? It may be."
+  through-senses:
+    at: "75a"
+    quote: "this absolute equality has only been known, and can only be known, through the medium of sight or touch, or of some other of the senses"
+  as-soon-as-born:
+    at: "75b–c"
+    quote: "And did we not see and hear and have the use of our other senses as soon as we were born? Certainly."
+  not-only-equality:
+    at: "75d"
+    quote: "for we are not speaking only of equality, but of beauty, goodness, justice, holiness, and of all which we stamp with the name of essence in the dialectical process"
+  acquired-before-birth:
+    at: "75d"
+    quote: "Of all this we may certainly affirm that we acquired the knowledge before birth? We may."
+  moment-of-birth:
+    at: "76c"
+    quote: "Unless indeed you suppose, Socrates, that these notions are given us at the very moment of birth; for this is the only time which remains."
+  when-lost:
+    at: "76d"
+    quote: "when do we lose them? for they are not in us when we are born—that is admitted. Do we lose them at the moment of receiving them, or if not at what other time? No, Socrates, I perceive that I was unconsciously talking nonsense."
+  without-bodies:
+    at: "76c"
+    quote: "Then, Simmias, our souls must also have existed without bodies before they were in the form of man, and must have had intelligence."
+  no-force:
+    at: "76e"
+    quote: "then our souls must have had a prior existence, but if not, there would be no force in the argument?"
+  nothing-so-patent:
+    at: "77a"
+    quote: "For there is nothing which to my mind is so patent as that beauty, goodness, and the other notions of which you were just now speaking, have a most real and absolute existence"
+  favorite-doctrine:
+    at: "72e"
+    quote: "Your favorite doctrine, Socrates, that knowledge is simply recollection, if true, also necessarily implies a previous time in which we have learned that which we now recollect."
+  impossible-unless:
+    at: "73a"
+    quote: "But this would be impossible unless our soul had been in some place before existing in the form of man"
+  questions:
+    at: "73a–b"
+    quote: "If you put a question to a person in a right way, he will give a true answer of himself, but how could he do this unless there were knowledge and right reason already in him? And this is most clearly shown when he is taken to a diagram or to anything of that sort."
+  rightly-recollection:
+    at: "75e"
+    quote: "will not the process which we call learning be a recovering of the knowledge which is natural to us, and may not this be rightly termed recollection?"
+  simply-recollection:
+    at: "76a"
+    quote: "after birth, those who are said to learn only remember, and learning is simply recollection. Yes, that is quite true, Socrates."
+  render-account:
+    at: "76b"
+    quote: "you can decide whether he who has knowledge will or will not be able to render an account of his knowledge? … But do you think that every man is able to give an account of these very matters about which we are speaking? Would that they could, Socrates"
+  half-proven:
+    at: "77c"
+    quote: "about half of what was required has been proven; to wit, that our souls existed before we were born:—that the soul will exist after death as well as before birth is the other half of which the proof is still wanting"
+  two-together:
+    at: "77d"
+    quote: "But that proof, Simmias and Cebes, has been already given, said Socrates, if you put the two arguments together"
+  born-again:
+    at: "77d"
+    quote: "must she not after death continue to exist, since she has to be born again?"
+  without-the-body:
+    at: "114c"
+    quote: "such as have duly purified themselves with philosophy live henceforth altogether without the body"
+  seen-and-unseen:
+    at: "79a"
+    quote: "let us suppose that there are two sorts of existences—one seen, the other unseen. Let us suppose them. The seen is the changing, and the unseen is the unchanging? That may be also supposed."
+  always-what-they-are:
+    at: "78d–e"
+    quote: "are they each of them always what they are, having the same simple self-existent and unchanging forms, not admitting of variation at all, or in any way, or at any time? They must be always the same, Socrates, replied Cebes."
+  many-beautiful:
+    at: "78e"
+    quote: "what would you say of the many beautiful—whether men or horses or garments or any other things … The latter, replied Cebes; they are always in a state of change."
+  soul-not-seen:
+    at: "79b"
+    quote: "to which class is the body more alike and akin? Clearly to the seen—no one can doubt that. And is the soul seen or not seen? Not by man, Socrates."
+  more-like-unseen:
+    at: "79b–c"
+    quote: "Then the soul is more like to the unseen, and the body to the seen? That follows necessarily, Socrates."
+  like-a-drunkard:
+    at: "79c"
+    quote: "the soul too is then dragged by the body into the region of the changeable, and wanders and is confused; the world spins round her, and she is like a drunkard, when she touches change"
+  returning-into-herself:
+    at: "79d"
+    quote: "But when returning into herself she reflects, then she passes into the other world, the region of purity, and eternity, and immortality, and unchangeableness, … and being in communion with the unchanging is unchanging. And this state of the soul is called wisdom?"
+  infinitely-more-like:
+    at: "79e"
+    quote: "in the opinion of every one who follows the argument, the soul will be infinitely more like the unchangeable—even the most stupid person will not deny that."
+  nature-orders:
+    at: "80a"
+    quote: "When the soul and the body are united, then nature orders the soul to rule and govern, and the body to obey and serve."
+  divine-rules:
+    at: "80a"
+    quote: "Does not the divine appear to you to be that which naturally orders and rules, and the mortal to be that which is subject and servant? True."
+  resembles-divine:
+    at: "80a"
+    quote: "The soul resembles the divine, and the body the mortal—there can be no doubt of that, Socrates."
+  unchanging-uncompounded:
+    at: "78c"
+    quote: "And the uncompounded may be assumed to be the same and unchanging, whereas the compound is always changing and never the same."
+  uncompounded-indissoluble:
+    at: "78c"
+    quote: "Now the compound or composite may be supposed to be naturally capable, as of being compounded, so also of being dissolved; but that which is uncompounded, and that only, must be, if anything is, indissoluble."
+  almost-indissoluble:
+    at: "80b"
+    quote: "then is not the body liable to speedy dissolution? and is not the soul almost or altogether indissoluble?"
+  child-within:
+    at: "77e"
+    quote: "there is a child within us to whom death is a sort of hobgoblin; him too we must persuade not to be afraid when he is alone in the dark. Socrates said: Let the voice of the charmer be applied daily until you have charmed away the fear."
+  embalmed:
+    at: "80c–d"
+    quote: "For the body when shrunk and embalmed, as the manner is in Egypt, may remain almost entire through infinite ages; and even in decay, there are still some portions, such as the bones and ligaments, which are practically indestructible"
+  blown-away:
+    at: "80d–e"
+    quote: "that the soul, I repeat, if this be her nature and origin, will be blown away and destroyed immediately on quitting the body, as the many say? That can never be, my dear Simmias and Cebes."
+  open-to-attack:
+    at: "84c"
+    quote: "there are many points still open to suspicion and attack, if any one were disposed to sift the matter thoroughly."
+  fascinated-by-body:
+    at: "81b"
+    quote: "But the soul which has been polluted, and is impure at the time of her departure, and is the companion and servant of the body always, and is in love with and fascinated by the body and by the desires and pleasures of the body"
+  held-fast:
+    at: "81c"
+    quote: "She is held fast by the corporeal, which the continual association and constant care of the body have wrought into her nature."
+  imprisoned-again:
+    at: "81e"
+    quote: "they continue to wander until through the craving after the corporeal which never leaves them, they are imprisoned finally in another body."
+  asses:
+    at: "81e"
+    quote: "men who have followed after gluttony, and wantonness, and drunkenness, and have had no thought of avoiding them, would pass into asses and animals of that sort."
+  wolves:
+    at: "82a"
+    quote: "those who have chosen the portion of injustice, and tyranny, and violence, will pass into wolves, or into hawks and kites"
+  bees:
+    at: "82b"
+    quote: "they may be expected to pass into some gentle and social kind which is like their own, such as bees or wasps or ants, or back again into the form of man"
+  pure-soul:
+    at: "81a"
+    quote: "herself invisible, departs to the invisible world—to the divine and immortal and rational: thither arriving, she is secure of bliss … and for ever dwells, as they say of the initiated, in company with the gods"
+  ghosts:
+    at: "81c–d"
+    quote: "prowling about tombs and sepulchres, near which, as they tell us, are seen certain ghostly apparitions of souls which have not departed pure"
+  plainest-and-truest:
+    at: "83c"
+    quote: "when the feeling of pleasure or pain is most intense, every soul of man imagines the objects of this intense feeling to be then plainest and truest: but this is not so, they are really the things of sight."
+  greatest-evil:
+    at: "83c"
+    quote: "an evil greater far, which is the greatest and worst of all evils, and one of which he never thinks."
+  nail:
+    at: "83d"
+    quote: "each pleasure and pain is a sort of nail which nails and rivets the soul to the body, until she becomes like the body, and believes that to be true which the body affirms to be true"
+  abstains:
+    at: "83b–c"
+    quote: "the soul of the true philosopher thinks that she ought not to resist this deliverance, and therefore abstains from pleasures and desires and pains and fears, as far as she is able"
+  temperate-and-brave:
+    at: "83e"
+    quote: "this, Cebes, is the reason why the true lovers of knowledge are temperate and brave; and not for the reason which the world gives."
+  accomplice:
+    at: "82e"
+    quote: "by reason of lust had become the principal accomplice in her own captivity."
+  rubbed-leg:
+    at: "60b"
+    quote: "Socrates, sitting up on the couch, bent and rubbed his leg, saying, as he was rubbing: How singular is the thing called pleasure"
+  penelope:
+    at: "84a"
+    quote: "she will not ask philosophy to release her in order that when released she may deliver herself up again to the thraldom of pleasures and pains, doing a work only to be undone again, weaving instead of unweaving her Penelope’s web."
+  strung-body:
+    at: "86b–c"
+    quote: "such is our conception of the soul; and that when the body is in a manner strung and held together by the elements of hot and cold, wet and dry, then the soul is the harmony or due proportionate admixture of them."
+  perishes-at-once:
+    at: "86c"
+    quote: "whenever the strings of the body are unduly loosened or overstrained through disease or other injury, then the soul, though most divine, like other harmonies of music or of works of art, of course perishes at once"
+  first-to-perish:
+    at: "86d"
+    quote: "if any one maintains that the soul, being the harmony of the elements of the body, is first to perish in that which is called death, how shall we answer him?"
+  swans:
+    at: "85a–b"
+    quote: "men, because they are themselves afraid of death, slanderously affirm of the swans that they sing a lament at the last, not considering that no bird sings when cold, or hungry, or in pain … because they are sacred to Apollo, they have the gift of prophecy, and anticipate the good things of another world"
+  lyre-divine:
+    at: "85e–86a"
+    quote: "harmony is a thing invisible, incorporeal, perfect, divine, existing in the lyre which is harmonized, but that the lyre and the strings are matter and material, composite, earthy, and akin to mortality"
+  harmony-survives:
+    at: "86a–b"
+    quote: "when some one breaks the lyre, or cuts and rends the strings, then he who takes this view would argue as you do, and on the same analogy, that the harmony survives and has not perished"
+  weaver:
+    at: "87c–d"
+    quote: "the weaver aforesaid, having woven and worn many such coats, outlived several of them, and was outlived by the last; but a man is not therefore proved to be slighter and weaker than a coat."
+  wears-out-bodies:
+    at: "87d"
+    quote: "Now the relation of the body to the soul may be expressed in a similar figure; … He may argue in like manner that every soul wears out many bodies, especially if a man live many years."
+  last-garment:
+    at: "87e"
+    quote: "While he is alive the body deliquesces and decays, and the soul always weaves another garment and repairs the waste. But of course, whenever the soul perishes, she must have on her last garment, and this will survive her"
+  foolish-confidence:
+    at: "88b"
+    quote: "he who is confident about death has but a foolish confidence, unless he is able to prove that the soul is altogether immortal and imperishable."
+  confusion:
+    at: "88c"
+    quote: "When we had been so firmly convinced before, now to have our faith shaken seemed to introduce a confusion and uncertainty, not only into the previous argument, but into any future one"
+  echecrates:
+    at: "88d"
+    quote: "What argument can I ever trust again? For what could be more convincing than the argument of Socrates, which has now fallen into discredit?"
+  blames-arguments:
+    at: "90d"
+    quote: "instead of blaming himself and his own want of wit, because he is annoyed, should at last be too glad to transfer the blame from himself to arguments in general: and for ever afterwards should hate and revile them, and lose truth and the knowledge of realities."
+  not-yet-sound:
+    at: "90e"
+    quote: "Rather say that we have not yet attained to soundness in ourselves, and that we must struggle manfully and do our best to gain health of mind"
+  misologists:
+    at: "89d"
+    quote: "Lest we become misologists, he replied, no worse thing can happen to a man than this. For as there are misanthropists or haters of men, there are also misologists or haters of ideas, and both spring from the same cause"
+  no-skill:
+    at: "90b"
+    quote: "when a simple man who has no skill in dialectics believes an argument to be true which he afterwards imagines to be false, whether really false or not, and then another and another, he has no longer any faith left"
+  locks:
+    at: "89b"
+    quote: "To-day, he replied, and not to-morrow, if this argument dies and we cannot bring it to life again, you and I will both shave our locks"
+  gain-by-argument:
+    at: "91b"
+    quote: "if what I say is true, then I do well to be persuaded of the truth, but if there be nothing after death, still, during the short time that remains, I shall not distress my friends with lamentations, and my ignorance will not last, but will die with me, and therefore no harm will be done."
+  partisan:
+    at: "91a"
+    quote: "I am rather seeking to convince myself; to convince my hearers is a secondary matter with me."
+  not-of-socrates:
+    at: "91c"
+    quote: "I would ask you to be thinking of the truth and not of Socrates: agree with me, if I seem to you to be speaking the truth; or if not, withstand me might and main"
+  previously-existed:
+    at: "91e"
+    quote: "knowledge was recollection, and hence inferred that the soul must have previously existed somewhere else before she was enclosed in the body"
+  made-last:
+    at: "92c"
+    quote: "first the lyre, and the strings, and the sounds exist in a state of discord, and then harmony is made last of all, and perishes first."
+  which-retain:
+    at: "92c"
+    quote: "Which of them will you retain? I think, he replied, that I have a much stronger faith, Socrates, in the first of the two, which has been fully demonstrated to me, than in the latter, which has not been demonstrated at all, but rests only on probable and plausible grounds"
+  no-degrees-of-soul:
+    at: "93b"
+    quote: "is one soul in the very least degree more or less, or more or less completely, a soul than another? Not in the least."
+  equally-good:
+    at: "94a"
+    quote: "Then, if all souls are equally by their nature souls, all souls of all living creatures will be equally good? I agree with you, Socrates, he said."
+  another-harmony:
+    at: "93c"
+    quote: "will they say that here is another harmony, and another discord, and that the virtuous soul is harmonized, and herself being a harmony has another harmony within her, and that the vicious soul is inharmonical and has no harmony within her?"
+  equal-harmony:
+    at: "93d–e"
+    quote: "that which is not more or less a harmony is not more or less harmonized? True. … having neither more nor less of harmony or of discord, one soul has no more vice or virtue than another, if vice be discord and virtue harmony? Not at all more."
+  good-and-evil-souls:
+    at: "93b–c"
+    quote: "of two souls, one is said to have intelligence and virtue, and to be good, and the other to have folly and vice, and to be an evil soul: and this is said truly? Yes, truly."
+  cannot-be-true:
+    at: "94a–b"
+    quote: "these are the consequences which seem to follow from the assumption that the soul is a harmony? It cannot be true."
+  admits-degrees:
+    at: "93b"
+    quote: "a harmony admits of degrees, and is more of a harmony, and more completely a harmony, when more truly and fully harmonized"
+  only-follow:
+    at: "94c"
+    quote: "the soul, being a harmony, can never utter a note at variance with the tensions and relaxations and vibrations and other affections of the strings out of which she is composed; she can only follow, she cannot lead them?"
+  thirsty-body:
+    at: "94b"
+    quote: "when the body is hot and thirsty, does not the soul incline us against drinking? and when the body is hungry, against eating?"
+  opposing-coercing:
+    at: "94d"
+    quote: "almost always opposing and coercing them in all sorts of ways throughout life"
+  never-right:
+    at: "94e"
+    quote: "we can never be right in saying that the soul is a harmony, for we should contradict the divine Homer, and contradict ourselves."
+  odysseus:
+    at: "94d–e"
+    quote: "He beat his breast, and thus reproached his heart: Endure, my heart; far worse hast thou endured!"
+  fears-of-simmias:
+    at: "91d"
+    quote: "Simmias, if I remember rightly, has fears and misgivings whether the soul, although a fairer and diviner thing than the body, being as she is in the form of harmony, may not perish first."
+  harmonia-appeased:
+    at: "95a"
+    quote: "Thus much, said Socrates, of Harmonia, your Theban goddess, who has graciously yielded to us"
+  one-and-one:
+    at: "97a"
+    quote: "when one is added to one, the one to which the addition is made becomes two, … neither can I understand how the division of one is the way to make two"
+  different-cause:
+    at: "97a"
+    quote: "for then a different cause would produce the same effect,—as in the former instance the addition and juxtaposition of one to one was the cause of two, in this the separation and subtraction of one from the other would be the cause."
+  no-longer-satisfied:
+    at: "97b"
+    quote: "Nor am I any longer satisfied that I understand the reason why one or anything else is either generated or destroyed or is at all"
+  investigation-of-nature:
+    at: "96a–b"
+    quote: "When I was young, Cebes, I had a prodigious desire to know that department of philosophy which is called the investigation of nature … Is the blood the element with which we think, or the air, or the fire? or perhaps nothing of the kind—but the brain"
+  eyes-blind:
+    at: "96c"
+    quote: "I was fascinated by them to such a degree that my eyes grew blind to things which I had seemed to myself, and also to others, to know quite well"
+  tremendous-question:
+    at: "95e–96a"
+    quote: "You are raising a tremendous question, Cebes, involving the whole nature of generation and corruption"
+  mind-disposer:
+    at: "97b–c"
+    quote: "Then I heard some one reading, as he said, from a book of Anaxagoras, that mind was the disposer and cause of all, and I was delighted at this notion"
+  all-for-the-best:
+    at: "97c"
+    quote: "If mind is the disposer, mind will dispose all for the best, and put each particular in the best place"
+  what-is-best:
+    at: "97c"
+    quote: "if any one desired to find out the cause of the generation or destruction or existence of anything, he must find out what state of being or doing or suffering was best for that thing"
+  grievously-disappointed:
+    at: "98b"
+    quote: "how grievously was I disappointed! As I proceeded, I found my philosopher altogether forsaking mind or any other principle of order, but having recourse to air, and ether, and water, and other eccentricities."
+  megara-or-boeotia:
+    at: "98e–99a"
+    quote: "these muscles and bones of mine would have gone off long ago to Megara or Boeotia—by the dog they would, if they had been moved only by their own idea of what was best"
+  careless-speaking:
+    at: "99a–b"
+    quote: "to say that I do as I do because of them, and that this is the way in which mind acts, and not from the choice of the best, is a very careless and idle mode of speaking."
+  true-cause:
+    at: "98e"
+    quote: "the Athenians have thought fit to condemn me, and accordingly I have thought it better and more right to remain here and undergo my sentence"
+  cause-and-condition:
+    at: "99b"
+    quote: "I wonder that they cannot distinguish the cause from the condition, which the many, feeling about in the dark, are always mistaking and misnaming."
+  failed-to-learn:
+    at: "99c"
+    quote: "But as I have failed either to discover myself, or to learn of any one else, the nature of the best, I will exhibit to you, if you like, what I have found to be the second best mode of enquiring into the cause."
+  eclipse:
+    at: "99d–e"
+    quote: "as people may injure their bodily eye by observing and gazing on the sun during an eclipse, unless they take the precaution of only looking at the image reflected in the water … I was afraid that my soul might be blinded altogether if I looked at things with my eyes or tried to apprehend them by the help of the senses."
+  world-of-mind:
+    at: "99e"
+    quote: "And I thought that I had better have recourse to the world of mind and seek there the truth of existence."
+  strongest-principle:
+    at: "100a"
+    quote: "I first assumed some principle which I judged to be the strongest, and then I affirmed as true whatever seemed to agree with this, … and that which disagreed I regarded as untrue."
+  higher-principle:
+    at: "101d"
+    quote: "when you are further required to give an explanation of this principle, you would go on to assume a higher principle, and a higher, until you found a resting-place in the best of the higher"
+  raft:
+    at: "85d"
+    quote: "I would have him take the best and most irrefragable of human theories, and let this be the raft upon which he sails through life—not without risk, as I admit"
+  atlas:
+    at: "99c"
+    quote: "they rather expect to discover another Atlas of the world who is stronger and more everlasting and more containing than the good"
+  bloom-of-colour:
+    at: "100c–d"
+    quote: "if a person says to me that the bloom of colour, or form, or any such thing is a source of beauty, I leave all that, which is only confusing to me"
+  partakes-of-beauty:
+    at: "100c"
+    quote: "if there be anything beautiful other than absolute beauty should there be such, that it can be beautiful only in as far as it partakes of absolute beauty"
+  by-beauty:
+    at: "100d"
+    quote: "I stoutly contend that by beauty all beautiful things become beautiful."
+  absolute-beauty:
+    at: "100b"
+    quote: "first of all assume that there is an absolute beauty and goodness and greatness, and the like; grant me this, and I hope to be able to show you the nature of the cause, and to prove the immortality of the soul."
+  same-of-everything:
+    at: "100c"
+    quote: "and I should say the same of everything."
+  taller-by-a-head:
+    at: "101a–b"
+    quote: "and would also avoid the monstrous absurdity of supposing that the greater man is greater by reason of the head, which is small."
+  safest-answer:
+    at: "100d"
+    quote: "This appears to me to be the safest answer which I can give, either to myself or to another"
+  presence-or-participation:
+    at: "100d"
+    quote: "nothing makes a thing beautiful but the presence and participation of beauty in whatever way or manner obtained; for as to the manner I am uncertain"
+  greatness-in-us:
+    at: "102d"
+    quote: "greatness in us or in the concrete will never admit the small or admit of being exceeded: instead of this, one of two things will happen, either the greater will fly or retire before the opposite, which is the less, or at the approach of the less has already ceased to exist"
+  any-other-opposite:
+    at: "102e–103a"
+    quote: "nor can any other opposite which remains the same ever be or become its own opposite, but either passes away or perishes in the change."
+  simmias-between:
+    at: "102c–d"
+    quote: "therefore Simmias is said to be great, and is also said to be small, because he is in a mean between them, exceeding the smallness of the one by his greatness, and allowing the greatness of the other to exceed his smallness."
+  direct-contrary:
+    at: "103a"
+    quote: "is not this the direct contrary of what was admitted before—that out of the greater came the less and out of the less the greater, and that opposites were simply generated from opposites"
+  difference-in-cases:
+    at: "103b"
+    quote: "then we were speaking of opposites in the concrete, and now of the essential opposite which, as is affirmed, neither in us nor in nature can ever be at variance with itself"
+  never-without-oddness:
+    at: "104a"
+    quote: "three may be called by its proper name, and also be called odd, which is not the same with three"
+  fire-and-snow:
+    at: "103d"
+    quote: "at the advance of the heat, the snow will either retire or perish? Very true, he replied. And the fire too at the advance of the cold will either retire or perish"
+  three-never-even:
+    at: "104c"
+    quote: "Will not the number three endure annihilation or anything sooner than be converted into an even number, while remaining three? Very true, said Cebes."
+  general-conclusion:
+    at: "105a"
+    quote: "nothing which brings the opposite will admit the opposite of that which it brings, in that to which it is brought."
+  superior-answer:
+    at: "105c"
+    quote: "you will reply not heat (this is what I call the safe and stupid answer), but fire, a far superior answer"
+  bearing-life:
+    at: "105c–d"
+    quote: "whatever the soul possesses, to that she comes bearing life? Yes, certainly. And is there any opposite to life? There is, he said. And what is that? Death."
+  never-receive:
+    at: "105d"
+    quote: "Then the soul, as has been acknowledged, will never receive the opposite of what she brings. Impossible, replied Cebes."
+  the-immortal:
+    at: "105e"
+    quote: "what do we call the principle which does not admit of death? The immortal, he said."
+  soul-is-immortal:
+    at: "105e"
+    quote: "And does the soul admit of death? No. Then the soul is immortal? Yes, he said."
+  immortal-never-perishes:
+    at: "106d"
+    quote: "if the immortal, being eternal, is liable to perish, then nothing is imperishable. Yes, replied Socrates, and yet all men will agree that God, and the essential form of life, and the immortal in general, will never perish."
+  beyond-question:
+    at: "106e–107a"
+    quote: "beyond question, the soul is immortal and imperishable, and our souls will truly exist in another world!"
+  retires:
+    at: "106e"
+    quote: "Then when death attacks a man, the mortal portion of him may be supposed to die, but the immortal retires at the approach of death and is preserved safe and sound? True."
+  cebes-convinced:
+    at: "107a"
+    quote: "I am convinced, Socrates, said Cebes, and have nothing more to object"
+  first-principles:
+    at: "107b"
+    quote: "first principles, even if they appear certain, should be carefully considered; and when they are satisfactorily ascertained, then, with a sort of hesitating confidence in human reason, you may, I think, follow the course of the argument"
+  still-uncertain:
+    at: "107a–b"
+    quote: "I still feel and cannot help feeling uncertain in my own mind, when I think of the greatness of the subject and the feebleness of man."
+  manifestly-immortal:
+    at: "107c"
+    quote: "But now, inasmuch as the soul is manifestly immortal, there is no release or salvation from evil except the attainment of the highest virtue and wisdom."
+  good-bargain:
+    at: "107c"
+    quote: "If death had only been the end of all, the wicked would have had a good bargain in dying, for they would have been happily quit not only of their body, but of their own evil together with their souls."
+  what-care:
+    at: "107c"
+    quote: "if the soul is really immortal, what care should be taken of her, not only in respect of the portion of time which is called life, but of eternity!"
+  nurture-and-education:
+    at: "107d"
+    quote: "For the soul when on her progress to the world below takes nothing with her but nurture and education"
+  guide-of-souls:
+    at: "107d–e"
+    quote: "the genius of each individual, to whom he belonged in life, leads him to a certain place in which the dead are gathered together, … another guide brings them back again after many revolutions of ages."
+  round-body:
+    at: "108e–109a"
+    quote: "the earth is a round body in the centre of the heavens, and therefore has no need of air or any similar force to be a support"
+  equably-diffused:
+    at: "109a"
+    quote: "For that which, being in equipoise, is in the centre of that which is equably diffused, will not incline any way in any degree, but will always remain in the same state and not deviate."
+  bottom-of-the-sea:
+    at: "109c–d"
+    quote: "as if a creature who was at the bottom of the sea were to fancy that he was on the surface of the water, and that the sea was the heaven through which he saw the sun and the other stars"
+  hollows:
+    at: "109b"
+    quote: "everywhere on the face of the earth there are hollows of various forms and sizes, into which the water and the mist and the lower air collect."
+  feebleness:
+    at: "109d–e"
+    quote: "the air we call the heaven, in which we imagine that the stars move. But the fact is, that owing to our feebleness and sluggishness we are prevented from reaching the surface of the air"
+  head-out-of-water:
+    at: "109e"
+    quote: "like a fish who puts his head out of the water and sees this world, he would see a world beyond"
+  precious-stones:
+    at: "110d–e"
+    quote: "our highly-valued emeralds and sardonyxes and jaspers, and other gems, which are but minute fragments of them"
+  twelve-pieces:
+    at: "110b"
+    quote: "the earth, when looked at from above, is in appearance streaked like one of those balls which have leather coverings in twelve pieces, and is decked with various colours"
+  glorious-venture:
+    at: "114d"
+    quote: "inasmuch as the soul is shown to be immortal, he may venture to think, not improperly or unworthily, that something of the kind is true. The venture is a glorious one"
+  not-exactly-true:
+    at: "114d"
+    quote: "A man of sense ought not to say, nor will I be very confident, that the description which I have given of the soul and her mansions is exactly true."
+  comfort-himself:
+    at: "114d"
+    quote: "he ought to comfort himself with words like these, which is the reason why I lengthen out the tale."
+  neither-well-nor-ill:
+    at: "113d"
+    quote: "those who appear to have lived neither well nor ill, go to the river Acheron, and embarking in any vessels which they may find, are carried in them to the lake, and there they dwell and are purified"
+  tartarus:
+    at: "113e"
+    quote: "those who appear to be incurable by reason of the greatness of their crimes … such are hurled into Tartarus which is their suitable destiny, and they never come out."
+  victims:
+    at: "114a–b"
+    quote: "call upon the victims whom they have slain or wronged, to have pity on them, and to be kind to them, and let them come out into the lake."
+  mansions:
+    at: "114b–c"
+    quote: "such as have duly purified themselves with philosophy live henceforth altogether without the body, in mansions fairer still which may not be described"
+  good-cheer-about-soul:
+    at: "114d–e"
+    quote: "let a man be of good cheer about his soul, who having cast away the pleasures and ornaments of the body as alien to him and working harm rather than good, has sought after the pleasures of knowledge"
+  real-cheer:
+    at: "63e–64a"
+    quote: "the real philosopher has reason to be of good cheer when he is about to die, and that after death he may hope to obtain the greatest good in the other world."
+  depart-with-joy:
+    at: "67e–68a"
+    quote: "how inconsistent would they be if they trembled and repined, instead of rejoicing at their departure to that place where, when they arrive, they hope to gain that which in life they desired—and this was wisdom"
+  same-socrates:
+    at: "115c"
+    quote: "I cannot make Crito believe that I am the same Socrates who have been talking and conducting the argument; he fancies that I am the other Socrates whom he will soon see, a dead body—and he asks, How shall he bury me?"
+  burying-body-only:
+    at: "115e"
+    quote: "Be of good cheer, then, my dear Crito, and say that you are burying my body only"
+  get-hold-of-me:
+    at: "115c"
+    quote: "In any way that you like; but you must get hold of me, and take care that I do not run away from you."
+  surety:
+    at: "115d"
+    quote: "he was surety for me to the judges that I would remain, and you must be my surety to him that I shall not remain, but go away and depart"
+  take-care:
+    at: "115b"
+    quote: "Nothing particular, Crito, he replied: only, as I have always told you, take care of yourselves"
+  nothing-to-gain:
+    at: "117a"
+    quote: "I do not think that I should gain anything by drinking the poison a little later; I should only be ridiculous in my own eyes for sparing and saving a life which is already forfeit."
+  ship-to-delos:
+    at: "58a–b"
+    quote: "It is the ship in which, according to Athenian tradition, Theseus went to Crete when he took with him the fourteen youths, and was the saviour of them and of himself. And they were said to have vowed to Apollo at the time, that if they were saved they would send a yearly mission to Delos."
+  holy-season:
+    at: "58b–c"
+    quote: "the whole period of the voyage to and from Delos, beginning when the priest of Apollo crowns the stern of the ship, is a holy season, during which the city is not allowed to be polluted by public executions"
+  jailer:
+    at: "116d"
+    quote: "How charming the man is: since I have been in prison he has always been coming to see me"
+  prosper-my-journey:
+    at: "117c"
+    quote: "I may and must ask the gods to prosper my journey from this to the other world"
+  drinks-poison:
+    at: "117c"
+    quote: "Then raising the cup to his lips, quite readily and cheerfully he drank off the poison."
+  be-quiet:
+    at: "117d–e"
+    quote: "I have been told that a man should die in peace. Be quiet, then, and have patience."
+  hard-or-impossible:
+    at: "85c"
+    quote: "how hard or rather impossible is the attainment of any certainty about questions such as these in the present life."
+  plato-was-ill:
+    at: "59b"
+    quote: "Plato, if I am not mistaken, was ill."
+  sort-of-disease:
+    at: "95d"
+    quote: "her entrance into the human form may be a sort of disease which is the beginning of dissolution"
+  owe-a-cock:
+    at: "118a"
+    quote: "Crito, I owe a cock to Asclepius; will you remember to pay the debt?"
+  in-the-prison:
+    at: "57a"
+    quote: "Were you yourself, Phaedo, in the prison with Socrates on the day when he drank the poison? PHAEDO: Yes, Echecrates, I was."
+  no-clear-account:
+    at: "57a"
+    quote: "no Phliasian ever goes to Athens now, and it is a long time since any stranger from Athens has found his way hither; so that we had no clear account."
+  disciples-of-philolaus:
+    at: "61e"
+    quote: "And have you, Cebes and Simmias, who are the disciples of Philolaus, never heard him speak of this? Yes, but his language was obscure, Socrates."
+  closed-his-eyes:
+    at: "118a"
+    quote: "his eyes were set, and Crito closed his eyes and mouth."
+  evenus-asks:
+    at: "60d"
+    quote: "he wanted to know why you, who never before wrote a line of poetry, now that you are in prison are turning Aesop’s fables into verse, and also composing that hymn in honour of Apollo."
+  make-music:
+    at: "60e"
+    quote: "The same dream came to me sometimes in one form, and sometimes in another, but always saying the same or nearly the same words: ‘Cultivate and make music,’ said the dream."
+  swans-servant:
+    at: "85b"
+    quote: "And I too, believing myself to be the consecrated servant of the same God, and the fellow-servant of the swans"
+  founders-of-mysteries:
+    at: "69c"
+    quote: "The founders of the mysteries would appear to have had a real meaning"
+
+runia2018:
+  two-premises:
+    at: "p. 104"
+    says: "Philo would agree with the two premises that Socrates uses against suicide in the Phaedo: that the gods look after human beings, and that human beings are their property."
+  four-times:
+    at: "p. 96"
+    says: "The words “practice” and “to die” or “death” occur together four times in Philo and are an unmistakable echo of the Phaedo."
+
+milione2020:
+  anger-not-literal:
+    at: "p. 20"
+    says: "What Socrates says about divine anger and punishment should not be understood literally. Human beings belong to the gods because they have a task to carry out for them."
+  guard-post:
+    at: "pp. 18–19"
+    says: "The word phroura must name a place, and the talk of service to the gods a little later (62d) rules out a merely passive imprisonment. The fitting sense is a guard post."
+  owes-nothing:
+    at: "p. 20"
+    says: "A prisoner owes nothing to his jailer and has no reason to stay, while a guard is bound to the god by duty."
+  deserts-post:
+    at: "pp. 21, 24"
+    says: "To kill oneself is to give up a task set by the gods and to leave one’s post, not to flee from a prison. The gods lose their soldiers."
+  sentence-as-sign:
+    at: "p. 26"
+    says: "Socrates seems to see in the decision of the Athenians a clear sign that the gods release him from service. Socrates therefore does not hold that suicide is forbidden without exception."
+
+taylor1926:
+  not-committed:
+    at: "p. 178"
+    says: "The ban on suicide is Pythagorean, and the picture behind it is one of detention. Socrates does not bind himself to the picture."
+  senses-crude:
+    at: "pp. 180–181"
+    says: "The senses are crude, pains distract the mind, and none of the senses perceives the realities that science studies."
+  illusory:
+    at: "p. 183, note"
+    says: "Courage and temperance that are not joined to wisdom are not just incomplete, they are illusions, like the effects of scene-painting."
+  out-of:
+    at: "p. 185"
+    says: "“Out of” can be taken in two ways, as Aristotle showed. Heat is not a stuff of which the cold is made."
+  audience-grants:
+    at: "p. 185"
+    says: "The premises need only be such as the people present will grant."
+  something:
+    at: "pp. 184–186"
+    says: "Even if everything is granted, the soul turns out to be no more than “something” between one life and the next, and crude materialism could admit as much."
+  intelligent-before-birth:
+    at: "p. 188"
+    says: "If the forms exist, our souls existed before birth and were intelligent."
+  further-than-first:
+    at: "p. 186"
+    says: "The argument from recollection goes further than the one from opposites, since it speaks of intelligence and not of mere existence."
+  only-together:
+    at: "p. 184"
+    says: "The two arguments make a proof only together, and only of a survival as “something”, not of immortality."
+  abandons-circle:
+    at: "p. 186, note"
+    says: "Socrates later drops the idea that everything comes round again, because the soul of the righteous stays with the gods."
+  nearer-immutable:
+    at: "p. 190"
+    says: "The soul is unseen, and it is steady when it relies on thought among the forms, so it stands nearer to what does not change."
+  unchanging-incomposite:
+    at: "p. 189"
+    says: "One may reasonably hold that whatever keeps one and the same character in all circumstances has no parts, and that what always changes its character has parts. What has no parts is safe from being scattered."
+  deiformity:
+    at: "p. 189"
+    says: "Socrates wants to show that the soul is divine, and that it is indivisible only follows. Kant’s true remark that a soul could also perish by fading therefore does not affect him."
+  eternal-good:
+    at: "p. 192"
+    says: "A creature that lives well by living for an eternal good cannot be a mere thing of time and change."
+  philolaus:
+    at: "p. 194"
+    says: "The theory of Simmias probably comes from the medicine of Philolaus."
+  energy:
+    at: "p. 199"
+    says: "In modern terms, a mind that acts upon a body would spend energy that it cannot recover."
+  more-serious:
+    at: "p. 198"
+    says: "The difficulty raised by Cebes is far more serious than the one raised by Simmias."
+  moral-struggle:
+    at: "p. 198"
+    says: "The argument from the struggle of the soul with bodily desire is conclusive for a serious moralist, and it presupposes that moral differences are objective."
+  consistency:
+    at: "p. 201"
+    says: "A postulate with false or contradictory consequences is disproved. A postulate with consistent consequences is not yet proved."
+  slower-way:
+    at: "p. 201, note"
+    says: "“Second best” suggests a slower and more laborious way, and not one with worse results."
+  one-reason:
+    at: "p. 202"
+    says: "If one predicate is shared by many things, there must be one reason for it. A bright colour or a certain shape cannot be the reason why all beautiful things are beautiful."
+  never-explained:
+    at: "p. 202"
+    says: "The relation of a thing to its form, called presence, participation or communion, is nowhere explained."
+  retreats:
+    at: "p. 204"
+    says: "Neither a form nor the form in us admits its opposite. The form retreats or is annihilated when the opposite comes."
+  accepted:
+    at: "p. 206"
+    says: "Socrates demonstrates that “a dead soul” is a contradiction. Nothing demonstrates that the soul goes on living when the body dies, because the soul might be annihilated. The company simply accepts that the undying is imperishable, and this remains a matter of faith."
+  historical:
+    at: "p. 176"
+    says: "The conversation is historical in its essentials. Plato could not have misrepresented it to people who had been witnesses."
+
+archerhind1883:
+  hearsay:
+    at: "p. 55"
+    says: "The case against suicide does not go deep. Plato marks it as something heard from others and keeps it apart from the main argument."
+  missing-premise:
+    at: "p. 3"
+    says: "The defence takes for granted that the soul goes on as a conscious and intelligent being once it is parted from the body. Cebes points out the gap, and Socrates admits it."
+  secondary:
+    at: "p. 3"
+    says: "Immortality is a secondary matter in the Phaedo. Immortality has to be shown only because the main claim, that the wise man meets death gladly, depends on it."
+  two-popular:
+    at: "p. 186"
+    says: "Plato knows two kinds of virtue without philosophy. One is set up by ordinary people for its usefulness and is scorned, the other is laid down for ordinary people by philosophers and is praised."
+  first-law:
+    at: "p. 9"
+    says: "The first law behind the proof is that whatever has come to be in one of two opposite states has come out of the other."
+  second-law:
+    at: "p. 9"
+    says: "The second law behind the proof is that the sum of what exists is constant and that nothing comes from nothing. The dead soul therefore does not come to nothing and goes on existing."
+  only-existence:
+    at: "p. 10"
+    says: "The argument from opposites shows that the soul exists in the world of the dead, and does not show that it has power and intelligence there."
+  one-proof:
+    at: "p. 10"
+    says: "The argument from opposites gives existence and the argument from recollection gives intelligence. The two are one proof, as Plato says himself, and many scholars were wrong to count two."
+  invisible-not-eternal:
+    at: "p. 13"
+    says: "All that is eternal is invisible, but it does not follow that all that is invisible is eternal. An invisible soul is somewhat likely to be eternal, and no more."
+  divine-not-eternal:
+    at: "p. 13"
+    says: "The likeness to the divine, because the soul rules the body, is a still weaker reason. The soul may have many divine qualities without the divine quality of being eternal."
+  weaver:
+    at: "pp. 106–107"
+    says: "A weaver outlasts many coats and not the last. A soul may likewise wear out many bodies, even through many lives, and perish at some death."
+  destroys-case:
+    at: "pp. 13–14"
+    says: "The objection of Cebes destroys the theory in the form it has so far. What stands is existence before birth and, as strongly probable, great durability, and not that the soul cannot perish."
+  possibly-mortal:
+    at: "p. 17"
+    says: "None of the refutations helps to prove immortality, because the soul may still be mortal even if it is not this one mortal thing."
+  contained-opposites:
+    at: "p. 155"
+    says: "Some things are not opposites themselves and contain one, as three contains the odd, and so they exclude the other. The things that they form exclude it too: three things are never even."
+  deathless:
+    at: "p. 153"
+    says: "“Deathless” first means only that the soul does not admit death. A dead principle of life would be like cold fire. The conclusion that the soul cannot perish comes only later."
+  idea-of-soul:
+    at: "p. 152"
+    says: "The comparison with fire and with three requires an idea of soul, between the idea of life and the particular soul. Archer-Hind admits it as a flaw that has to be borne here."
+  inducement:
+    at: "p. 7"
+    says: "Immortality plays no part in the true ethics of Plato. Immortality is an inducement for people who are unable to know the good."
+  one-in-the-end:
+    at: "pp. 16–17"
+    says: "Three arguments end in one proof. None of them is thrown away, and each is corrected and developed by the next."
+  life-as-such:
+    at: "p. 21"
+    says: "The arguments reach the permanence of life or soul as such, and not the permanence of individuals."
+  plato-believed:
+    at: "p. 26"
+    says: "Plato probably believed in personal survival when he wrote the Phaedo, and knew that he could not prove it."
+  cock:
+    at: "p. 180"
+    says: "A cock is owed to Asclepius because death cures the sickness of life in the body."
+
+bossi2015:
+  gods-know-better:
+    at: "p. 159"
+    says: "The gods who order us to stay alive are wholly good masters, and in the terms of Socrates nobody is wholly good without being wise. So they presumably know better than we do what suits us."
+  life-handed-on:
+    at: "p. 165"
+    says: "Everything need not end in death without a return, because living beings hand on the principle of life to a new individual before they die."
+  species:
+    at: "pp. 164–165"
+    says: "What we see in nature is only that the species comes back. Nothing shows that the very same individuals die and are born, out of a fixed number of souls."
+  fire-put-out:
+    at: "p. 171"
+    says: "A quality may belong to a thing by its very nature, and the thing may still go out of existence, as fire is always hot and can be put out. The argument does not prove that the soul is eternal."
+  sedley-rowe:
+    at: "p. 179"
+    says: "For Sedley the hypothesis of the forms is a mere hypothesis only for Simmias and Cebes, because Socrates has already proved and confirmed it. Rowe is not persuaded: Socrates knows the limits of the mind and can claim at most a high probability."
+  noble-risk:
+    at: "p. 174"
+    says: "The belief in immortality orders the present life and gives courage before death, whatever may happen later. To run the risk of believing is therefore noble in an ethical sense."
+
+burnet1911:
+  prison:
+    at: "p. 23"
+    says: "The word phroura was understood in antiquity both as a watch and as a prison. The second sense is strongly supported by the Axiochus, a dialogue from Plato’s school of the third century BC, and by the Orphics, who certainly spoke of the body as a prison of the soul."
+  no-ordinary-hope:
+    at: "p. 26"
+    says: "The hope that the good fare better after death was not part of the ordinary religion of the Greeks."
+  geometry:
+    at: "p. 33"
+    says: "The theory of forms seems to have grown out of geometry, where true statements hold of no triangle that the senses perceive."
+  purification:
+    at: "p. 38"
+    says: "Purification is the central idea of the Orphics. The Pythagoreans seem to have added to it purification by science."
+  only-coin:
+    at: "p. 42"
+    says: "Pleasures are not traded for virtue. Wisdom is the only coin by which goodness can be valued."
+  rebirth-orphic:
+    at: "p. 48"
+    says: "Rebirth is an old teaching of the Orphics, and Herodotus was mistaken when he called it Egyptian."
+  to-one-person:
+    at: "p. 56"
+    says: "Burnet prints the reading by which equal things look equal to one person and unequal to another. The other reading, “at one time and at another”, gives a good sense too."
+  needs-standard:
+    at: "p. 57"
+    says: "To judge that things fall short, one needs a standard that has not been got from the things."
+  jointly:
+    at: "p. 47"
+    says: "The argument from opposites and the argument from recollection prove the point only together, and even so not completely."
+  tuning:
+    at: "p. 81"
+    says: "The Greek word harmonia means tuning, and does not mean harmony in the modern sense."
+  medical-theory:
+    at: "p. 82"
+    says: "The view is not a popular belief. The view has all the marks of a theory of medicine, and Philolaus, to whose pupils Simmias belonged, wrote on medicine. The body is thought of as an instrument tuned between hot and cold, wet and dry."
+  opposite-theory:
+    at: "p. 86"
+    says: "Cebes takes the soul to be what weaves and organises the body, which is very nearly the opposite of the theory of Simmias."
+  must-give-up:
+    at: "pp. 93–94"
+    says: "An attunement cannot be there before that of which it is the attunement. Simmias cannot give up recollection as long as he accepts the forms, so he has to give up the attunement."
+  in-tune-or-not:
+    at: "p. 95"
+    says: "An attunement does not admit of degrees, because a string is either in tune or not."
+  pythagorean-inconsistency:
+    at: "p. 93"
+    says: "The argument brings out an inconsistency in the teaching of the later Pythagoreans."
+  mid-fifth-century:
+    at: "p. 99"
+    says: "The questions are those of the middle of the fifth century BC. The story is that of Socrates himself and not of Plato."
+  propositions:
+    at: "p. 109"
+    says: "The word logoi means propositions, judgements or definitions here, and not concepts in contrast with forms."
+  consequences-first:
+    at: "p. 113"
+    says: "The consequences of a hypothesis are examined first. A contradiction destroys the hypothesis, and agreement confirms it only relatively, as with axioms."
+  irony:
+    at: "p. 108"
+    says: "Socrates does not believe for a moment that the method he is about to describe is a makeshift. The phrase is ironical."
+  need-not-be-form:
+    at: "p. 123"
+    says: "The proof does not need the soul to be a form."
+  ipso-facto:
+    at: "p. 123"
+    says: "What does not admit death is called deathless, and what is deathless is by that very fact imperishable."
+  place-of-myth:
+    at: "p. 131"
+    says: "A myth is in place only where the strict method of science cannot be applied."
+  piety:
+    at: "p. xii"
+    says: "To make Socrates the mouthpiece of teachings that were not his, on the last day of his life, would have been an offence against piety."
+  every-detail:
+    at: "p. xxix"
+    says: "Plato could learn every detail of the last day from people who were present."
+  forms-familiar:
+    at: "pp. xliv–xlv"
+    says: "Plato would not have presented a new theory as something familiar to well-known men of his time. Everybody in the dialogue takes the forms for granted."
+  court-speech:
+    at: "p. xlviii"
+    says: "The reserve of Socrates in the Apology is what a speech before an Athenian court required."
+  we-owe:
+    at: "p. 147"
+    says: "The sick slept in the sanctuary of Asclepius in the hope of waking up cured."
+  meeting-house:
+    at: "p. 1"
+    says: "The story is told in the meeting house of the Pythagoreans at Phlius, soon after the death of Socrates. Echecrates is the only Pythagorean who speaks, and others are implied."
+
+espinas1895:
+  enclosure:
+    at: "pp. 451–453"
+    says: "Plato pictures early human beings as a flock that gods tend, an image from the Pythagoreans. The word phroura names the enclosure where the flock is kept for its own good, neither a post nor a prison, and to escape from so good a master is a fault and very imprudent."
+
+pawowski2021:
+  sure-of-gods:
+    at: "p. 600"
+    says: "Socrates only hopes to join good people after death, and is sure that he goes to gods who are good masters."
+
+sobrinho2015:
+  definition-presupposes:
+    at: "p. 278"
+    says: "To define death as a separation already takes for granted that the soul is real, that it is released, and that it goes on existing."
+  soul-in-nature:
+    at: "p. 284"
+    says: "Plato turns the account of the mysteries into a general rule about opposites. Since the soul belongs to nature, it is reasonable to conclude that its two changes, dying and coming to life, also go both ways."
+
+huang2026:
+  gerson-definition:
+    at: "p. 31"
+    says: "Gerson objects that whoever defines death as a separation assumes a soul that exists on its own, which is what has to be proved."
+  no-euphemism:
+    at: "p. 30"
+    says: "Tarrant and Dilman take the definition for a softened word that covertly introduces comfort. Against them speaks that Socrates presents the definition as a commonly accepted one, and that fear outlives it."
+  old-young:
+    at: "p. 31"
+    says: "Not all opposites turn back into each other, as old and young or ripe and unripe show."
+  hypothetical:
+    at: "pp. 31–32"
+    says: "Read as a conditional argument, the proof says what follows if the soul is in essence what gives life. So read, it does not assume its conclusion."
+  incomplete:
+    at: "p. 31"
+    says: "As a proof the argument is incomplete. Barnes holds that it was never meant as a full proof."
+  likeness-not-identity:
+    at: "p. 36"
+    says: "Apolloni objects that likeness is not identity: twins may look alike and have different talents. The likeness of the soul to the forms need not make it indestructible."
+  different-worries:
+    at: "pp. 28, 30, 35"
+    says: "To read the arguments as one cumulative proof misses that each answers the worry of a different listener. Cebes thinks of the soul as what keeps a body alive, and Simmias of its rational side."
+
+casnati2021:
+  third-sense:
+    at: "p. 86"
+    says: "For most people, not to taste the pleasures of the body is to be nearly dead, which is one more sense of the word death."
+  two-senses:
+    at: "p. 85"
+    says: "Death is spoken of literally, as the life of the soul on its own, and figuratively, as the distance that the soul keeps from the body while the person is alive. The two meanings overlap."
+  true-self:
+    at: "pp. 92–93"
+    says: "Socrates corrects Crito: Socrates is not the corpse. The soul is treated as the intellect and as the true self."
+
+marino2003:
+  small-child:
+    at: "pp. 112–113"
+    says: "If Socrates had been wholly indifferent to the pleasure of love, he would not have a small child at seventy. The action of the dialogue goes against what is said in it."
+  contemplate-invisible:
+    at: "p. 113"
+    says: "Socrates plays on the likeness between Hades and the Greek word for invisible. To philosophise is to give oneself to thinking, thinking looks at the forms, which are invisible, and so practising death means contemplating what is invisible."
+  chants:
+    at: "p. 112"
+    says: "The arguments are like chants that calm the child in us, so that it loses its fear of death."
+  hair:
+    at: "p. 112"
+    says: "The hair is to be cut in mourning for the failure of the arguments, and not for Socrates. If the arguments do not fail, Socrates has not died."
+  failed-theseus:
+    at: "p. 112"
+    says: "The arguments are not sufficient, so Socrates does not lead the fourteen out of the labyrinth. A philosopher cannot make his friends into philosophers."
+
+marques2015:
+  prologue:
+    at: "p. 228"
+    says: "The remark on pleasure and pain asks for a true explanation in place of a fable, and leads into the account of philosophy as a preparation for death."
+  priorities:
+    at: "pp. 228–229"
+    says: "What Socrates asks for is an order of importance, in which thinking stands above food, drink, love and ornament. The basic demands of the body cannot be suppressed."
+  brave-through-fear:
+    at: "p. 236"
+    says: "If people hold death to be an evil and face it because of fear, fear and cowardice make them brave, and that makes no sense."
+  self-indulgence:
+    at: "p. 238"
+    says: "People who are temperate in the ordinary way master some pleasures only because other pleasures master them, so that their self-control is self-indulgence."
+  coin-limits:
+    at: "p. 239"
+    says: "The image of the coin has limits. Wisdom replaces nothing and is exchanged for nothing, but gives what one feels a new shape, so that what has been understood guides the action."
+
+motta2016:
+  unchained:
+    at: "p. 111"
+    says: "When Socrates is freed from his chain (60a–b), he does not turn away the pleasure that follows."
+  necessary-pleasures:
+    at: "pp. 108–112"
+    says: "Anyone who has a body must feel the necessary pleasures, and they are goods even for the philosopher. What the pure soul avoids is to pursue unnecessary pleasures or to overrate the necessary ones."
+  only-philosopher:
+    at: "pp. 98–104"
+    says: "Wherever the Phaedo calls death preferable, it speaks only of the philosopher, who has been turned towards the highest objects and whom death frees to enjoy them."
+  only-unnecessary:
+    at: "pp. 111–112"
+    says: "Socrates does not refuse the pleasure of being unchained. The words about the pure soul, which had no willing dealings with the body, can only mean that it did not pursue unnecessary pleasures and did not overrate the necessary ones."
+
+milione2024:
+  epistemic-evil:
+    at: "p. 14"
+    says: "The body is an evil with regard to knowledge and not a moral one. The body distracts the soul and makes what the senses show look like the whole of reality."
+  nearly-mortal:
+    at: "p. 21"
+    says: "Bostock is troubled by a soul that is “almost” indissoluble, which is as good as saying that it is mortal. For the same reason Apolloni calls the argument the weakest of all from the point of view of logic."
+  myth-completes:
+    at: "p. 22"
+    says: "Plato knew that the survival of the soul could not be made fully convincing by logical proof alone, and that the myth had to complete it."
+  unity-won:
+    at: "p. 15"
+    says: "The unity of the soul is not a quality that the soul simply has. The soul wins it by a philosophical life and by dealing often with the ideas."
+
+araujo2012:
+  body-redeemed:
+    at: "p. 173"
+    says: "The argument from recollection gives the body back a part in knowledge, after the distrust of the senses at the start of the work."
+  before-birth:
+    at: "p. 178"
+    says: "The knowledge of the equal is needed before the senses are used, and we use the senses from birth. So we had the knowledge before birth, and the same goes for the beautiful, the just and the rest."
+
+chambers2024:
+  hostile-to-life:
+    at: "pp. 6–7"
+    says: "To flee the body is hostile to life and to creation, and the truth is not better reached by leaving the body."
+  life-by-will:
+    at: "p. 8"
+    says: "In the Dialogue with Trypho of Justin Martyr an old man argues that the soul lives because God wills it to live. Life does not belong to the soul as it belongs to God, and God can take the spirit of life from it."
+
+silverman2014:
+  first-passage:
+    at: "section 2"
+    says: "The lines at 65d–66a are widely agreed to be the first in Plato’s dialogues that introduce forms."
+
+gutierrez2021:
+  as-far-as-possible:
+    at: "p. 177"
+    says: "During life the body cannot be left altogether, but only as far as is possible."
+  point-in-ethics:
+    at: "p. 177"
+    says: "The survival of the soul matters for how one lives. If everything ended with the union of body and soul, it would make no difference how a person has lived."
+
+protopopova2021:
+  two-separations:
+    at: "p. 345"
+    says: "Socrates describes a technique by which the soul gathers itself during life, unlike the abstinence and the hopes of the “genuine philosophers”, perhaps a hint at Pythagoreans. The listeners do not tell this state in life from the separation at death, and treat the two as equal."
+  analogy:
+    at: "pp. 346–347"
+    says: "One of the two opposites need not pass into the other in the case of death at all. The listeners are persuaded by the likeness between life and death and waking and sleep, so the argument works by analogy."
+  incantation:
+    at: "p. 347"
+    says: "The argument is no proof at all. What it says is declared and illustrated and is given no philosophical grounds."
+
+jucksch2000:
+  criterion:
+    at: "pp. 21–22"
+    says: "At 66e it stays open whether wisdom comes after death or not at all. What Socrates assumes throughout, a just order of things, excludes both that there is no wisdom and that death frees everybody from everything."
+  justice-presupposed:
+    at: "p. 22"
+    says: "Socrates rejects the thought that death frees from everything because it would be an undeserved advantage for the wicked. A justice that repays everybody is presupposed."
+  no-risk:
+    at: "p. 19"
+    says: "Socrates nowhere says that he himself runs an ethical danger or a danger of error. The choices of Socrates are not risky, because they are not without grounds that he can know."
+
+lucena2015:
+  pure-thought:
+    at: "p. 170"
+    says: "Plato carries the purity of the rites over into philosophy, where it is pure thinking that purifies."
+
+andrade1998:
+  symbol:
+    at: "pp. 130–139"
+    says: "The philosophers who speak at 66b–c take the separation of soul and body for a fact, and the lovers of learning at 82d–83c make it a symbol of the search for truth. Plato uses the Orphic belief as an analogy and does not adopt it."
+
+rahmati2006:
+  hidden-condition:
+    at: "p. 84"
+    says: "All that Socrates says about not fearing death depends on death not being the end of life."
+  logical-principle:
+    at: "p. 95"
+    says: "Behind the rule stands a truth of logic: what comes to have a quality did not have the quality before."
+  contraries:
+    at: "pp. 96–97"
+    says: "“Opposite” can mean two things. Where one state is the plain absence of the other, the rule holds, but life cannot come out of a mere absence. Where both can be absent, the rule need not be true."
+  person-is-soul:
+    at: "pp. 94–95"
+    says: "Plato takes for granted, without saying so, that a human being is the soul, because the body cannot have existed before and cannot exist after."
+  not-the-body:
+    at: "p. 97"
+    says: "The part of us that perceived such things at an earlier time existed before, and it cannot be the body."
+  innate-rival:
+    at: "pp. 101–102"
+    says: "Recollection is not the only way to explain learning. Knowledge may be innate, as with Descartes and Leibniz, and Plato has not refuted the rival explanations. So the proof fails even for an existence before birth."
+  indivisible-perishable:
+    at: "p. 104"
+    says: "If somebody shows that being indivisible is not the same as being indestructible, Plato’s argument proves only that the soul cannot be divided and is distinct from the body, and not that it cannot perish."
+  only-as-strong:
+    at: "pp. 107–108"
+    says: "The attunement is ruled out only if recollection holds, so the reply is as strong as the argument from recollection and no stronger."
+  other-audience:
+    at: "p. 93"
+    says: "The Apology leaves the question of an afterlife open and the Phaedo is confident. As Rowe holds too, the difference need not show a change of view, because the audience is another one."
+
+brisson2002:
+  circular:
+    at: "p. 27"
+    says: "The reasoning is circular. The philosopher makes the search for truth his only occupation, sets it up as the highest goal, and then infers with the means of philosophy that his choice was the best. What remains is a hope that one has to believe in."
+  from-dead:
+    at: "p. 29"
+    says: "What comes to be in a state comes from the opposite state, and living has an opposite, being dead. So the living come from having been dead."
+  added-words:
+    at: "p. 30"
+    says: "The closing words say that good souls fare better and bad souls worse, of which the reasoning said nothing. Some delete the words as an addition."
+  memory:
+    at: "p. 18"
+    says: "Socrates wants to show that the soul survives with thought, and so with memory and individuality, which makes reward and punishment possible."
+
+gimenez2019:
+  bare-possibility:
+    at: "p. 9"
+    says: "The opening speech does not set out to show that immortality is likely, only that a confident attitude is. The hope is reasonable because the soul may possibly be immortal and because a life of the soul by itself would be a great good for a philosopher."
+  not-necessary:
+    at: "p. 9"
+    says: "The proofs of immortality strengthen the hope of Socrates and are in no way a condition for it."
+  habituated:
+    at: "p. 12"
+    says: "Strong pleasures and pains force the soul to take what causes them for most real. Beliefs about death are therefore in part the work of habit and desire, and in some cases teaching cannot simply change them. The arguments work only on somebody who is not too accustomed to the pleasures of the body."
+  pain-of-disappointment:
+    at: "p. 14"
+    says: "The error of throwing sound and unsound arguments together leads to hatred when a wish for relief joins it. Whoever has been disappointed puts his own responsibility on the arguments to be free of the pain."
+
+bravo2016:
+  akrasia:
+    at: "pp. 177–178"
+    says: "People with false temperance are overcome by some pleasures just when they master others. The Phaedo thus seems to explain false virtue by the popular idea that Socrates rejects in the Protagoras, that one is overcome by pleasure. Bravo answers that the reason of such people is not subdued by pleasure: they go wrong in choosing principles, objects and methods."
+  purifies:
+    at: "p. 180"
+    says: "Wisdom throws out pleasures that have no place in the good life, such as those of the body and of adornment (114e), and chooses those worth having in themselves, such as learning. In the Protagoras the same role falls to an art of measuring."
+
+bernabe2015:
+  not-the-meaning:
+    at: "pp. 129–131"
+    says: "Plato quotes the Orphic verse with the words moved about, and the meaning that Socrates gives it is, as history, not what the verse meant."
+
+camino2023:
+  oral-stories:
+    at: "pp. 41–42"
+    says: "Socrates marks much as hearsay or as an ancient saying and does not name those who say it. Plato also draws on stories told by word of mouth about journeys between the world of men and the world of the gods."
+
+filipowicz2010:
+  population:
+    at: "p. 201"
+    says: "Tertullian objects that the number of human beings would have stayed what it was at the beginning if the living came only from the dead. In truth the population keeps growing."
+  one-way:
+    at: "p. 200"
+    says: "Tertullian objects that opposites do not always change back and forth. The seeing become blind and the young become old, and the reverse does not happen."
+  cannot-forget:
+    at: "p. 198"
+    says: "Tertullian objects that a soul with the divine qualities that Plato gives it could not forget, since whatever forgets is imperfect."
+  animal-souls:
+    at: "pp. 205, 209"
+    says: "Tertullian objects that a human soul would have to change its substance to fit the bodies of animals, and that a soul so changed is no longer the same. So no human soul wanders into animals."
+
+romero2024:
+  straight-line:
+    at: "p. 145"
+    says: "The sleep of Endymion and the saying of Anaxagoras serve the same purpose: they show that it is absurd for things to come to be in a straight line and not in a circle."
+
+ritchie1886:
+  necessity-of-thought:
+    at: "p. 363"
+    says: "For Plato the principle that opposites come from opposites is a necessity of thinking and not a law found in nature, as talk of the conservation of energy suggests."
+  atomist:
+    at: "p. 363"
+    says: "The principle does not by itself prove immortality in the usual sense. An atomist would accept it, and the lasting of the species, which Aristotle taught, would satisfy it."
+  eternity-of-thought:
+    at: "pp. 354, 364"
+    says: "Learning is the soul becoming aware of what it already has as a possibility. The argument therefore shows that knowledge presupposes something outside time, which is the eternity of thought and not the survival of the individual."
+  not-simple-substance:
+    at: "pp. 364–365"
+    says: "The proof is not the later one from the soul as a simple substance, which Kant attacks. Plato does not have the notion of the soul as a substance. The lasting of the soul depends on its kinship with the ideas and with the divine."
+  first-reply:
+    at: "p. 368"
+    says: "The first of the three replies is the main one, and the others depend upon it."
+  steps-of-one:
+    at: "pp. 362, 364"
+    says: "The proofs may be counted as three, and yet they are all steps in one great argument. The first is supplemented by the next, and all lead up to the argument from the theory of ideas."
+
+atasever2026:
+  life-in-general:
+    at: "p. 41"
+    says: "The cycle can show no more than that life as such returns. The cycle does not show that one and the same soul goes on existing."
+  bostock-cycle:
+    at: "p. 40"
+    says: "Bostock points out that the words “has to be born again” need a cycle that repeats itself without end, because nothing else ensures that the soul returns after a second death."
+  dorter-parts:
+    at: "p. 42"
+    says: "Dorter remarks that resisting thirst, hunger and anger fits the lower parts of the soul in the Republic. The passage would then show reason against other parts of the soul, and not a soul that is independent of the body."
+  bostock-causes:
+    at: "p. 43"
+    says: "Bostock holds that for Socrates opposite causes cannot produce one effect and one cause cannot produce opposite effects."
+  dorter-victims:
+    at: "p. 45"
+    says: "Dorter notes that a wrongdoer would suffer longer if the victim is vindictive, that a victim in Tartarus can never pardon anybody, and that two people who wronged each other could never be released. So the myth cannot be meant wholly literally."
+  gallop-most:
+    at: "p. 47"
+    says: "The commonest modern view takes life for a disease and the poison for its cure. Gallop objects that the thought belongs to Cebes and not to Socrates. Most objects that Asclepius restores people to life and does not give them death."
+
+santos2016:
+  how-unequal:
+    at: "p. 124"
+    says: "The text does not ask how equal things can look unequal, and does not say whether to different people or at different times."
+  never-unequal:
+    at: "p. 123"
+    says: "The equal is never found to be unequal, while equal things do at times look unequal."
+  falls-short:
+    at: "p. 125"
+    says: "What is seen strives to be like the equal and falls short of it."
+  anyone:
+    at: "p. 133"
+    says: "Anybody, and not just a philosopher, sees equal things and relates them to the equal itself."
+  first-moment:
+    at: "pp. 132–133"
+    says: "Ackrill and Scott object that perception cannot be what starts recollection if recollecting the form is a condition of perceiving things as equal, or else there is no beginning. The answer is that perception is itself the first moment of recollection."
+
+altman2021:
+  intermediates:
+    at: "pp. 12, 15"
+    says: "Scholars disagree about whether “the equals themselves” are mathematical objects between forms and sensible things. Burnet, Cornford, Hackforth and Bluck say yes, Rist and Bostock say no."
+  purification:
+    at: "pp. 13, 18"
+    says: "The dialogue wants to persuade its readers to overcome the desire that leads to rebirth, and only the third argument says how to do so: by rising to the ideas. The Phaedo may have more to do with making our souls pure than with proving them immortal."
+  monad:
+    at: "p. 14"
+    says: "The proof takes the “monad” for the cause of oddness and treats one as odd. One is not a number and so cannot be odd."
+  deliberate:
+    at: "p. 11"
+    says: "Plato himself points to the inadequacy of the last argument, so that his students find it."
+
+carrasco2011:
+  copy-and-original:
+    at: "p. 122"
+    says: "The picture of copy and original does not suit the equal. To see what a copy lacks, one has to know the original apart from the copy, and here the original is said to be known only through perceiving equal things."
+  dorter-observation:
+    at: "p. 121"
+    says: "Dorter holds that equal things are equal at least in some respect, so that the idea of the equal could be drawn from observation. Carrasco doubts that such a generalisation is as easy as it looks."
+  only-philosophers:
+    at: "p. 113"
+    says: "Scott holds that our notions arise from experience and that only philosophers come to know the forms."
+  clouded-at-birth:
+    at: "p. 127"
+    says: "The suggestion of Simmias is not out of place. Simmias could have answered that the knowledge which the soul had before birth is clouded when the soul enters a body, so that we get it as if already forgotten."
+
+trabattoni2019:
+  everybody:
+    at: "p. 9"
+    says: "If only philosophers could recollect, only the souls of philosophers would be shown to have existed before the body. The proof is meant for all human beings, so the recollection it relies on is found in acts of knowing that everybody performs."
+  against-scott:
+    at: "p. 4"
+    says: "Scott reserves recollection for philosophers. The mistake is to take recollection for a method of gaining knowledge."
+  slave-meno:
+    at: "p. 13"
+    says: "Plato offers no special technique of remembering, neither in the Phaedo nor in the conversation with the slave in the Meno."
+
+oliveira2021:
+  condition:
+    at: "p. 303"
+    says: "Without prior knowledge of the equal, nothing could be perceived as equal. To compare things and draw a general idea from them is possible only because the form is already at work."
+
+casertano2016:
+  only-an-effect:
+    at: "p. 27"
+    says: "What Cebes says about good questions is, strictly speaking, no proof that learning is recollecting. Cebes only names one of the effects of recollecting."
+  again-and-again:
+    at: "pp. 53–54"
+    says: "Forgetting and regaining describes, apart from the myth, how human knowing works within a single life. A god would know always, and a human being has to win knowledge back again and again."
+  regress:
+    at: "p. 26, with note 7"
+    says: "If learning is recollecting, and we recollect only what we have learned earlier, the earlier learning would again be a recollecting, and so on in a circle or without end. Note 7 adds that the circle appears only when the mythical side of the doctrine is stressed, and that Plato may still be serious about it."
+  myth-removes:
+    at: "p. 59"
+    says: "The myth of rebirth takes the danger away, but it is a myth."
+
+novak1998:
+  lucretius-memory:
+    at: "p. 74"
+    says: "Lucretius argues that an immortal soul that entered the body would have to remember its earlier time. So complete a loss of memory is not far from death."
+  epicurus:
+    at: "p. 79"
+    says: "For Epicurus the soul breaks up into its atoms at death, no longer moves and no longer feels."
+  experience-and-myth:
+    at: "p. 75"
+    says: "Lucretius relies on the experience that we do not remember, and Plato on the myth that to know is to remember."
+
+shorey1903:
+  more-akin:
+    at: "p. 42"
+    says: "The passage does not say that the soul is wholly simple. The passage says that the soul is more akin to what is simple."
+  own-terms:
+    at: "p. 46"
+    says: "The argument from ruling the body is the one by which the Republic separates reason from appetite. Here the appetites are treated as states of the body, so that the hypothesis is refuted on its own terms."
+  two-meanings:
+    at: "p. 42"
+    says: "“Deathless” is used in two meanings. At first the word means not admitting death while life is there, and then not admitting death at all."
+  not-the-individual:
+    at: "pp. 41–42"
+    says: "The arguments prove at most the immortality of soul, and not the immortality of the individual."
+  death-bed:
+    at: "p. 42"
+    says: "Plato presumably knew that only the immortality of soul is proved, and we cannot expect him to say so by the deathbed of Socrates."
+
+lorenz2024:
+  works-undisturbed:
+    at: "section 3.1"
+    says: "Attention to things perceived by the senses harms the soul in what it does, and attention to intelligible things does not. The kinship of the soul with intelligible being rests on this difference, at least in part, and not merely on the state of the soul changing with its objects."
+  popular-view:
+    at: "section 3.1"
+    says: "If the argument can establish that the soul is less open to destruction than the body, it refutes the popular belief that the soul is made of fine stuff and is scattered more easily. The argument does not show that the soul is wholly free from destruction, as Cebes points out."
+
+cornelli2015:
+  always-changing:
+    at: "p. 213"
+    says: "The forms are unchanging by definition, and the soul on the contrary is constantly subject to change, as the passage about its confusion shows."
+  not-claimed:
+    at: "p. 213"
+    says: "Many scholars complain that the soul is not shown to be as indestructible as the ideas. The argument of Socrates does not really mean to say that it is."
+
+casertano2016b:
+  only-likely:
+    at: "p. 145"
+    says: "Socrates calls it very likely, and no more, that what always stays in the same state has no parts."
+  stays-open:
+    at: "p. 154"
+    says: "The hypothesis that there is nothing after death remains open through the whole dialogue."
+
+hiscock2019:
+  charm:
+    at: "pp. 100–101"
+    says: "The philosophy of the dialogue as a whole, and not only its myth, can be understood as a charm against the fear of death."
+
+rishsefid2024:
+  visible-soul:
+    at: "p. 130"
+    says: "In the Phaedo the soul can by its own actions turn from something immaterial into something visible, which conflicts with the usual picture of the soul."
+
+miranda2013:
+  own-chains:
+    at: "p. 119"
+    says: "The prison is the work of desire without measure, and the prisoner tightens the chains. The person is responsible for being far from the truth, and the body is acquitted."
+
+gomes2026:
+  medical-mediation:
+    at: "pp. 4, 16"
+    says: "Nothing shows that Philolaus connected attunement with hot and cold, wet and dry. Simmias prefers the language of medical writers. Plato surely knew the originals too, and gave Simmias the theory in its medical form on purpose."
+
+marren2024:
+  myth-antidote:
+    at: "p. 3"
+    says: "Hatred of arguments arises when a trusted argument betrays its hearer. A myth can be false without betraying anybody’s trust, so a myth guards against such disappointment."
+
+casertano2014:
+  aporetic:
+    at: "p. 9"
+    says: "A soul may be good or bad without being more or less a soul. The same should then hold for an attunement: it may be more or less attuned without being more or less an attunement. The comparison of the two leads to a dead end."
+  ethical-ground:
+    at: "p. 10"
+    says: "The theory is dropped because its consequences are ethically unacceptable and do not fit the facts, and not through pure logic."
+
+qomi2018:
+  opposite-causes:
+    at: "p. 221"
+    says: "The natural explanations give adding and dividing, which are opposites, as causes of the same thing. Adding and dividing are not real explanations, and cannot be one explanation."
+  own-link:
+    at: "p. 224"
+    says: "Socrates passes without proof from “mind causes everything” to “the good explains everything”. The link is his own and is hardly found in the fragments of Anaxagoras. The link rests on the belief that reason works only by choosing the good."
+
+cornelli2017:
+  common-ideas:
+    at: "pp. 32–35"
+    says: "The passage and the medical work On Flesh share the hot and cold in decay, the brain as the seat of perception, and growth through food. The dates are uncertain, and probably both take up ideas that were widespread in the fifth century."
+  true-or-fiction:
+    at: "p. 29"
+    says: "Some scholars have asked whether the account of Socrates’ youth is true, a fiction of Plato’s or the story of Plato’s own thinking. Such discussions have lost force in the last decades."
+
+wiitala2022:
+  best-way:
+    at: "p. 44"
+    says: "If intelligence is the cause of all things, everything is arranged in the best way, and to know the cause of a thing is to find out how it is best for the thing to be."
+  norm:
+    at: "pp. 42–43"
+    says: "The judgement that sitting in prison seems better works as a norm. The norm can never cause a contrary action, since a contrary action does not meet the norm."
+  form-as-norm:
+    at: "p. 45"
+    says: "A form, as a cause, is a kind of norm: a thing is of a certain kind because it meets the norm. Forms are then causes in the same sense as the genuine causes of the first voyage."
+
+marrades1993:
+  judgements:
+    at: "p. 272"
+    says: "The logoi are propositions that are judged to be solid. To investigate things in them is to investigate things through what we judge about them, and not through their sensible features."
+  agreement:
+    at: "pp. 273–274"
+    says: "If agreeing means following from the hypothesis, everything that does not follow would count as false, which is absurd. If it means merely not contradicting, truth is not passed on. No one logical relation does both jobs."
+
+silva2025b:
+  second-best:
+    at: "pp. 42–44"
+    says: "Menander, an ancient commentary and the historian Polybius use the expression for what is done when the first way fails: rowing when there is no wind, or taking reasonable care when there is no full certainty. In the Phaedo it is a way without full guarantees, and the only one available."
+  raft:
+    at: "pp. 45–46"
+    says: "The second voyage takes up the raft of Simmias, a fragile craft for crossing life. Whoever cannot learn or find the truth takes the human account that is hardest to refute."
+
+vazquez2020:
+  atlas:
+    at: "p. 93"
+    says: "What Socrates says he would gladly learn of is the “Atlas”, a cause stronger than the good, which nobody has shown to him. The search of Socrates for what is best remains untouched."
+  usual-reading:
+    at: "p. 85"
+    says: "On the reading that Shorey and Vlastos represent, Socrates fails to find the cause that aims at the good and settles for another kind of cause."
+  aristotle:
+    at: "p. 97"
+    says: "Aristotle is right that forms alone cannot account for coming to be. The forms explain why all beautiful things are beautiful, and not why this one became so at a certain time and place."
+  one-account:
+    at: "pp. 97–99"
+    says: "The forms are meant to fit into a larger account that also holds the mind and what it aims at. Only the account as a whole explains why a particular thing comes to be."
+
+larivee2024:
+  protects:
+    at: "p. 136"
+    says: "To treat the forms as a hypothesis protects against contradictory arguments and against the hatred of arguments that they may cause."
+
+castaneda1971:
+  relations:
+    at: "pp. 6–7"
+    says: "Plato explains that Simmias is taller than Socrates by the greatness that Simmias has towards the smallness of Socrates. A relation involves several forms at once and is not reduced to separate qualities."
+
+stone2018:
+  unit-left-over:
+    at: "p. 64"
+    says: "When a group is divided into two equal parts, the unit that is left over necessarily makes the group odd. In the same way the soul necessarily brings life."
+  everlasting:
+    at: "p. 66"
+    says: "Whatever never loses its essential quality lasts for ever. Snow can lose its cold and a body its life, but the soul never loses life. So the soul is immortal and lasts for ever, and the living body does not."
+  bostock-circular:
+    at: "p. 65"
+    says: "Many commentators find fault with the last step. Bostock thinks that its premises already presume what they are meant to prove."
+
+brodsky2023:
+  shares-in-life:
+    at: "p. 64"
+    says: "The old man of Justin says that the soul is not life and only shares in life. God alone is life, so the soul can be immortal only by the will of God."
+
+baumgartner1987:
+  life-and-knowing:
+    at: "p. 40"
+    says: "One proof treats the soul as the principle of life, and elsewhere the soul is what knows. A proof for the principle of life hardly shows that the being that knows is immortal."
+  belief:
+    at: "pp. 41–42"
+    says: "The arguments come to a limit at which there is neither a proof of immortality nor a reasonable denial of it. The arguments give grounds for belief and not for knowledge."
+  gadamer:
+    at: "p. 43"
+    says: "Gadamer holds that the proofs are meant to refute doubts raised by the science of the time, which the young Pythagoreans Simmias and Cebes represent, and not to found the belief in immortality."
+  identity:
+    at: "p. 40"
+    says: "Rebirth contradicts personal identity, since the soul does not experience itself as the same in all its lives. Much speaks for the view that only the soul of the philosopher, freed from rebirth, gains immortality as a person."
+
+couprie2006:
+  no-reason-to-move:
+    at: "p. 195"
+    says: "An earth in the middle of the universe has no reason to go anywhere. The thought is directed against explanations by air or by a vortex."
+  sphere:
+    at: "p. 193"
+    says: "“Round” means spherical: it is opposed to flat, the earth looks like a ball of twelve pieces from above, and the argument from balance requires a sphere."
+  already-known:
+    at: "p. 192"
+    says: "The dialogue mentions the spherical shape in passing, as something given. A wholly new theory would have needed a proof."
+  aristotle-hair:
+    at: "p. 196"
+    says: "Aristotle ridicules the argument with the example of a hair that is pulled equally from all sides and would then not break."
+  twelve-faces:
+    at: "pp. 197–198"
+    says: "The solid with twelve faces comes closest to a sphere and is a sphere with hollows. The hollows of the earth may be its twelve faces."
+  myth-and-science:
+    at: "p. 203"
+    says: "The real earth above the air belongs to the myth. The hollows and the shape with twelve faces describe the earth that we know."
+
+freire2017:
+  anaximander:
+    at: "pp. 147, 150"
+    says: "Anaximander held that what is in the middle, equally far from the extremes, cannot move in opposite directions at once. The passage in the Phaedo appears to correspond closely to it."
+
+rachid2022:
+  charm:
+    at: "p. 341"
+    says: "Socrates does not ask that the myth be held for certain. The myth is a fine risk, which works as a charm for a philosophical character."
+
+petraki2021:
+  burial:
+    at: "pp. 4–5"
+    says: "Socrates jokes about his burial and carries out the washing and the libation while he is alive. The usual burial is set aside as unimportant."
+
+poddis2010:
+  homeric-funerals:
+    at: "p. 73"
+    says: "The indifference of Socrates to how he is buried is the opposite of the funeral honours in Homer, such as the games for Patroclus."
+  poetic-creation:
+    at: "pp. 77–78"
+    says: "A more realistic description of the poison speaks of dizziness, confusion, rolling eyes, a closed throat and numb limbs. Plato offers a new way of telling a death, and still cannot escape poetic creation."
+
+florez2016:
+  theseus:
+    at: "pp. 67–68"
+    says: "Theseus saved the young people and himself by making justice prevail. Socrates sits in prison because he is committed to what is just, and so he saves his companions and himself."
+
+xavier2016:
+  likely-conviction:
+    at: "pp. 165–166"
+    says: "On such matters certainty is admitted to be impossible or very hard, so one takes the argument that is hardest to refute. The proofs should give a likely conviction and not a compelling demonstration."
+  same-subject:
+    at: "p. 164"
+    says: "If the soul keeps no memory of its earlier life, the subject as such disappears, and punishments and expectations would make no sense. Xavier leaves open how Plato would answer."
+
+guimaraes2024:
+  left-open:
+    at: "p. 246"
+    says: "The Socrates of the Phaedo is sure that there is something after death. The Socrates of the Apology leaves open a dreamless sleep or a life with reward and punishment."
+
+costa2024:
+  cured-friends:
+    at: "pp. 137–138"
+    says: "When Simmias and Cebes have no more objections, the thanks are for being free, for the time being, of the fear of death and of the hatred of arguments."

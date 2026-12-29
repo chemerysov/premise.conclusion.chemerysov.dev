@@ -1,0 +1,7 @@
+---
+// A survey of what scholars say for and against writing works out as premises and conclusions.
+import Article from "../layouts/Article.astro";
+import { surveys } from "../lib/content";
+---
+
+<Article topic={surveys.find((survey) => survey.slug === "limitations")!} />

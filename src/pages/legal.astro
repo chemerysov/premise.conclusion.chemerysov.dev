@@ -1,0 +1,96 @@
+---
+// The legal notice: who runs the site, on what legal basis the AI reads and
+// the site restates the works, how a work is removed, hosting and privacy. It
+// holds only what is true of the site as it stands. The labels under the works
+// and the references lead to the ids below.
+import Base from "../layouts/Base.astro";
+
+const personal = "andrii@chemerysov.dev";
+const rights = "rights@chemerysov.dev";
+---
+
+<Base
+	title="Legal notice"
+	description="Who runs the site, on what legal basis the AI reads the works and the site restates them, how a work is removed, where the site is hosted and what it records"
+>
+	<h1>Legal notice</h1>
+
+	<h2>Responsible</h2>
+	<p>
+		The site is a non-commercial project run by Andrii Chemerysov, an individual in Lancashire, United Kingdom: <a href={`mailto:${personal}`}>{personal}</a>.
+		The site carries no advertising, sells nothing and takes no payments or donations. The <a href="https://github.com/chemerysov/premise.conclusion.chemerysov.dev">source code of the site</a> is public on GitHub.
+	</p>
+
+	<h2>Content</h2>
+	<p>
+		An AI condenses the arguments from the works cited and words the texts. No expert has reviewed the texts, and the texts may contain errors. Nothing
+		on the site is legal or other professional advice.
+	</p>
+
+	<h2 id="removal">Corrections and removal</h2>
+	<p>
+		Authors and publishers who want the use of a work corrected or discontinued can write to <a href={`mailto:${rights}`}>{rights}</a> and name the work. No reason
+		is needed. Where the author or publisher of a work asks for removal, the site stops using the work. Corrections to the arguments are welcome at <a href={`mailto:${personal}`}>{personal}</a>.
+	</p>
+
+	<h2>Hosting</h2>
+	<p>The site is served from a server rented from Hetzner in Finland.</p>
+
+	<h2>Privacy</h2>
+	<p>
+		The site sets no cookies, runs no analytics and loads nothing from other servers, and the server keeps no record of visitors’ addresses.
+	</p>
+
+	<h2 id="copyright">Copyright and the use of AI</h2>
+	<p>
+		The copyright in each work that is still in copyright is held by its author or publisher. No author or publisher named on the site endorses the site.
+	</p>
+
+	<h3 id="reading">Works that the AI reads</h3>
+	<p>
+		To condense an argument, the AI is given the text of the work, and giving a text to an AI makes a copy of the text. Copyright restricts copying, so every
+		copy needs a legal basis. The AI reads a work on one of three legal bases only, and the legal basis is stated beside every work that was read:
+	</p>
+	<ol>
+		<li id="copyright-term">
+			<strong>The work is out of copyright.</strong> Every author and translator of the work died more than 70 years ago, and the work was printed more
+			than 95 years ago. The two periods are the longest copyright terms among the six countries the site is written for: the United Kingdom, Ireland,
+			the United States, Canada, Australia and New Zealand.
+		</li>
+		<li id="licences">
+			<strong>The work is under a Creative Commons licence.</strong> Such a licence gives every person the right to copy the work “in all media and formats
+			whether now known or hereafter created” (<a href="https://creativecommons.org/licenses/by/4.0/legalcode.en">CC BY 4.0, section 2(a)(4)</a>; the
+			versions up to 3.0 say “devised”). The project interprets the right to copy, with the words quoted, as including the copy that is made when a work is
+			given to an AI to read, provided that the other conditions of the licence are kept. The interpretation is the project’s own: the authors and
+			publishers have not said that the licences permit giving a work to an AI.
+		</li>
+		<li id="research">
+			<strong>The work states no open licence, is freely accessible, and may be copied for research.</strong> The project does not treat a missing licence as permission. The
+			project relies on the exceptions to copyright for research, under which a work may be copied without the permission of the copyright owner, where
+			the copying is fair. The project is run from the United Kingdom, where the law says: “Fair dealing with a … work for the purposes of research for a
+			non-commercial purpose does not infringe any copyright in the work provided that it is accompanied by a sufficient acknowledgement” (<a
+				href="https://www.legislation.gov.uk/ukpga/1988/48/section/29">Copyright, Designs and Patents Act 1988, section 29(1)</a
+			>). The project considers the reading fair to the owners of the works: the works are free to read, the copy is deleted after reading, no passage is published, and
+			every reference names the author and links to the original. No court is known to the project to have decided whether the exceptions for research
+			allow a person to give a work to an AI that reads the work in order to write about the work.
+		</li>
+	</ol>
+	<p>
+		A work is not given to the AI where its publisher or its site forbids use by AI or automated programs, even if the work is under a Creative Commons licence, or where the text stands behind a login or a payment.
+	</p>
+
+	<h3 id="restating">What the site publishes about a work</h3>
+	<p>
+		Copyright restricts the copying of an author’s wording and does not restrict the use of the author’s ideas: “Copyright protection shall extend to
+		expressions and not to ideas, procedures, methods of operation or mathematical concepts as such” (<a
+			href="https://www.wto.org/english/docs_e/legal_e/27-trips_04_e.htm">Agreement on Trade-Related Aspects of Intellectual Property Rights, article 9(2)</a
+		>). The site states the ideas of scholars in new words and reproduces no passage of their studies. Whole sentences are quoted only from Plato, in a
+		translation that is out of copyright. From other works the site quotes single terms and short phrases, where the choice of words is itself the subject.
+	</p>
+
+	<h3 id="not-read">Works that were not read</h3>
+	<p>
+		A work without any of the three legal bases is not given to the AI. The site cites such a work only as a work that was read reports it, and marks it as not
+		read.
+	</p>
+</Base>

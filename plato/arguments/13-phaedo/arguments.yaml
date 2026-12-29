@@ -1,0 +1,3069 @@
+# The arguments of Plato's Phaedo. How an argument is written is explained at
+# the top of ../02-crito/arguments.yaml.
+
+- id: no-suicide
+  title: "Nobody may take his own life before the gods give a sign"
+  passage: "61c–62c"
+  speaker: "Socrates"
+  aim: "A philosopher is willing to die, and still may not kill himself, because human beings belong to the gods."
+  steps:
+    - p: "Human beings are possessions of the gods."
+      kind: text
+      at: "62b"
+      refs: ["plato:possession", "runia2018:two-premises"]
+    - p: "A possession that kills itself before its owner gives a sign makes its owner justly angry."
+      kind: text
+      at: "62c"
+      refs: ["plato:ox-or-ass"]
+      notes:
+        - label: "The example of the ox"
+          text: >-
+            Socrates asks Cebes to think of an animal of his own that took its own life without
+            a sign from Cebes that he wished it dead. Cebes admits that he would be angry
+            [^plato:ox-or-ass].
+        - label: "Whether the gods really are angry"
+          text: >-
+            Milione holds that the anger and the punishment of the gods are not to be taken literally:
+            what counts is that a human being has a task to do for the gods
+            [^milione2020:anger-not-literal].
+    - p: "Nobody may do what makes the gods justly angry."
+      kind: unstated
+    - so: "No human being may kill himself before the gods give a sign."
+      from: [1, 2, 3]
+      at: "62c"
+      refs: ["plato:god-summons"]
+  notes:
+    - label: "The sign that Socrates has received"
+      text: >-
+        Socrates says that the god is now calling him [^plato:god-summons]. Milione takes the sentence
+        of the court as the sign that ends the service of Socrates, and concludes that Socrates does not
+        forbid every death that a person brings on himself [^milione2020:sentence-as-sign].
+    - label: "How firmly Socrates holds the argument"
+      text: >-
+        Socrates calls the teaching a secret and a mystery that he does not quite understand
+        [^plato:possession]. Taylor holds that Socrates does not commit himself to the picture
+        [^taylor1926:not-committed]. For Archer-Hind the argument is superficial, is marked as
+        hearsay, and stands outside the main argument of the work [^archerhind1883:hearsay].
+    - label: "A better death that is still forbidden"
+      text: >-
+        Socrates grants that death is better than life for some people at some times, and finds it
+        natural to wonder why such people may not help themselves and must wait for somebody else
+        [^plato:own-benefactor].
+    - label: "The gods may know better"
+      text: >-
+        Bossi adds a reason. The gods are wholly good masters, and whoever is wholly good is wise, so
+        the gods presumably know better than human beings what is good for human beings
+        [^bossi2015:gods-know-better].
+    - label: "A later writer who agrees"
+      text: >-
+        Philo of Alexandria, a Jewish philosopher of the first century, would agree with the premises, as Runia shows: the gods, for Philo one God, care for human beings and own them [^runia2018:two-premises].
+  questions:
+    - q: "In what kind of place are human beings kept?"
+      answers:
+        - label: "In a prison"
+          by: "Burnet"
+          refs: ["burnet1911:prison"]
+          steps:
+            - p: "The Greek word that Plato uses for the place can mean a guard and can mean a prison."
+            - p: "On the same subject, Plato’s school later uses such a word in the meaning of a prison."
+            - p: "A word with two meanings probably has the meaning in which the writer’s school later uses such a word on the same subject."
+              kind: unstated
+            - so: "The Greek word that Plato uses for the place probably means a prison."
+              from: [1, 2, 3]
+        - label: "At a guard post"
+          by: "Milione"
+          refs: ["milione2020:guard-post", "milione2020:owes-nothing"]
+          steps:
+            - p: "The place in which human beings are kept is either a prison or a guard post."
+              kind: unstated
+            - p: "In the place in which human beings are kept, human beings serve the gods."
+              refs: ["milione2020:guard-post"]
+            - p: "Nobody serves the gods in a prison, because a prisoner owes nothing to the one who guards him."
+              refs: ["milione2020:owes-nothing"]
+            - so: "The place in which human beings are kept is a guard post."
+              from: [1, 2, 3]
+          notes:
+            - label: "Socrates as a soldier"
+              text: >-
+                On the reading of Milione, whoever kills himself deserts his post and robs the gods of a
+                soldier [^milione2020:deserts-post]. In the Apology Socrates compares philosophy to
+                [[a:apology/soldier-post|a post that he may not leave]].
+        - label: "In an enclosure, like a flock"
+          by: "Espinas"
+          refs: ["espinas1895:enclosure"]
+          steps:
+            - p: "The gods tend human beings in the place in which human beings are kept as a herdsman tends a flock."
+            - p: "A place in which somebody is tended as a herdsman tends a flock is an enclosure, and neither a prison nor a guard post."
+            - so: "The place in which human beings are kept is an enclosure, and neither a prison nor a guard post."
+              from: [1, 2]
+
+- id: wise-should-grieve
+  title: "Cebes: a wise man should be sorry to die"
+  passage: "62c–63a"
+  speaker: "Cebes, a young man from Thebes"
+  aim: "Cebes turns the care of the gods for human beings against the willingness of Socrates to die."
+  steps:
+    - p: "Dying takes a person out of the service of the gods."
+      kind: text
+      at: "62d"
+      refs: ["plato:best-rulers"]
+    - p: "The gods are the best masters that there are."
+      kind: text
+      at: "62d"
+      refs: ["plato:best-rulers"]
+    - p: "Whoever is wise is sorry to do what takes a person out of the service of the best masters that there are."
+      kind: text
+      at: "62d–e"
+      refs: ["plato:wise-sorrow"]
+    - so: "Whoever is wise is sorry to die."
+      from: [1, 2, 3]
+      at: "62e"
+      refs: ["plato:wise-sorrow"]
+  notes:
+    - label: "Simmias agrees with Cebes"
+      text: >-
+        Simmias, the other young man from Thebes, thinks that the question is aimed at Socrates himself,
+        who seems too ready to leave both his friends and the gods [^plato:too-ready].
+  objections:
+    - label: "Good gods are to be found after death as well"
+      by: "Socrates, in Plato’s text."
+      against: 3
+      arg: good-masters-there
+
+- id: good-masters-there
+  title: "Socrates expects good masters after death too"
+  passage: "63b–c"
+  speaker: "Socrates"
+  aim: "Socrates tells Cebes why he, for his part, does not grieve."
+  steps:
+    - p: "Socrates is persuaded that he goes, by dying, to other gods who are wise and good."
+      kind: text
+      at: "63b"
+      refs: ["plato:other-gods", "pawowski2021:sure-of-gods"]
+      notes:
+        - label: "Good men are less certain"
+          text: >-
+            Socrates also hopes to meet the dead who were better than the people he leaves behind, and
+            says that he is less sure of meeting them than of the gods
+            [^plato:other-gods][^pawowski2021:sure-of-gods]. In the Apology the hope of meeting the
+            great dead is a reason for calling [[a:apology/death-as-journey|death a good]].
+    - p: "Whoever is persuaded that he goes, by dying, to other gods who are wise and good has no reason to grieve at dying."
+      kind: text
+      at: "63b–c"
+      refs: ["plato:grieved-if-not"]
+    - so: "Socrates has no reason to grieve at dying."
+      from: [1, 2]
+      at: "63c"
+      refs: ["plato:good-hope"]
+  notes:
+    - label: "An unusual hope"
+      text: >-
+        Burnet notes that so good a hope for the dead was no part of ordinary Greek religion
+        [^burnet1911:no-ordinary-hope].
+    - label: "A second defence"
+      text: >-
+        Socrates treats the doubts of Simmias and Cebes as a charge, and says that he must defend
+        himself better before his friends than he did before the judges [^plato:defence].
+
+- id: death-separation
+  title: "What death is: the soul and the body part"
+  passage: "64c"
+  speaker: "Socrates"
+  aim: "Socrates says what he means by death before he asks what a philosopher should think of death."
+  steps:
+    - p: "Death is the separation of the soul from the body."
+      kind: text
+      at: "64c"
+      refs: ["plato:death-is-separation"]
+    - p: "Whatever is separated from something was joined to it before, and is apart from it afterwards if it still exists."
+      kind: unstated
+    - so: "Before death the soul is joined to the body, and after death the soul, if it still exists, is apart from the body."
+      from: [1, 2]
+      at: "64c"
+      refs: ["plato:death-is-separation"]
+  objections:
+    - label: "The definition assumes what has to be proved"
+      by: "Sobrinho and Gerson, the latter as Huang reports him"
+      refs: ["sobrinho2015:definition-presupposes", "huang2026:gerson-definition"]
+      against: 1
+      steps:
+        - p: "Socrates calls death the separation of the soul from the body."
+          at: "64c"
+        - p: "Whoever calls an event the separation of one thing from another assumes that both things exist after the event."
+          kind: unstated
+        - so: "Socrates assumes that the soul exists after death."
+          from: [1, 2]
+      notes:
+        - label: "Not a trick to comfort anybody"
+          text: >-
+            Tarrant and Dilman, as Huang reports them, suspect that the definition is a gentle word for
+            death that introduces comfort covertly. Huang disagrees: Socrates offers the definition as the usual one, and people who accept it are still afraid [^huang2026:no-euphemism].
+
+- id: soul-over-body
+  title: "A philosopher turns from the body to the soul"
+  passage: "64d–65a"
+  speaker: "Socrates"
+  aim: "What a philosopher cares about, and what he cares about as little as he can."
+  steps:
+    - p: "All his life, a true philosopher cares for the soul, and gives the body only what nature needs."
+      kind: text
+      at: "64d–e"
+      refs: ["plato:despise-pleasures", "plato:concerned-with-soul"]
+    - p: "Whoever cares for the soul, and gives the body only what nature needs, separates the soul from the body as far as he can."
+      kind: text
+      at: "64e–65a"
+      refs: ["plato:dissever"]
+    - so: "All his life, a true philosopher separates the soul from the body as far as he can."
+      from: [1, 2]
+      at: "64e–65a"
+      refs: ["plato:dissever"]
+  notes:
+    - label: "As good as dead"
+      text: >-
+        Most people, Socrates adds, think that somebody who takes no pleasure in the body is as good as
+        dead [^plato:good-as-dead]. Casnati counts the opinion of most people as one more sense of the
+        word “death” in the conversation [^casnati2021:third-sense].
+    - label: "The small child of an old man"
+      text: >-
+        Marino López points to the opening scene, where the wife of Socrates holds his child
+        [^plato:child]. A man of seventy with a small child was not wholly indifferent to the pleasures
+        of the body, so what Socrates does and what Socrates says do not match
+        [^marino2003:small-child].
+    - label: "Pleasure and pain with one head"
+      text: >-
+        When the chain is taken off his leg, Socrates remarks that pleasure and pain never come together
+        and that each brings the other after it, as if the two shared a head [^plato:single-head].
+        Marques reads the remark as a prologue to the discussion of philosophy as a preparation for death
+        [^marques2015:prologue].
+  questions:
+    - q: "Does a philosopher have to give up every pleasure of the body?"
+      answers:
+        - label: "No: Socrates does not refuse a pleasure himself"
+          by: "Motta"
+          refs: ["motta2016:unchained"]
+          steps:
+            - p: "Socrates does not refuse the pleasure that he feels when the chain is taken off his leg."
+              at: "60b–c"
+            - p: "The pleasure that Socrates feels when the chain is taken off his leg is a pleasure of the body."
+              kind: unstated
+            - p: "Socrates is a true philosopher."
+              kind: unstated
+            - so: "A person can be a true philosopher and not refuse every pleasure of the body."
+              from: [1, 2, 3]
+          notes:
+            - label: "Necessary pleasures"
+              text: >-
+                For Motta the pleasures that nobody with a body can avoid are goods, even for a
+                philosopher. What a philosopher gives up is the pursuit of unnecessary pleasures
+                [^motta2016:necessary-pleasures].
+        - label: "No: what changes is what takes precedence"
+          by: "Marques"
+          refs: ["marques2015:priorities"]
+          steps:
+            - p: "Nobody who is alive can dispense with the basic needs of the body."
+            - p: "Socrates does not ask a philosopher to do what nobody who is alive can do."
+              kind: unstated
+            - p: "Socrates asks a philosopher either to dispense with the basic needs of the body or to put thinking before the body."
+              kind: unstated
+            - so: "Socrates asks a philosopher to put thinking before the body."
+              from: [1, 2, 3]
+
+- id: practises-dying
+  title: "A philosopher practises dying all his life"
+  passage: "67c–e"
+  speaker: "Socrates"
+  aim: "The best-known saying of the work: philosophy is a practice for death."
+  steps:
+    - p: "Death is the separation of the soul from the body."
+      kind: text
+      at: "67d"
+      refs: ["plato:release-is-death"]
+      also: [death-separation]
+    - p: "All his life, a true philosopher separates the soul from the body as far as he can."
+      kind: text
+      at: "67c–d"
+      refs: ["plato:purification"]
+      why: soul-over-body
+    - p: "Whoever separates the soul from the body as far as he can practises the separation of the soul from the body."
+      kind: unstated
+    - so: "All his life, a true philosopher practises death."
+      from: [1, 2, 3]
+      at: "67e"
+      refs: ["plato:practice-of-dying"]
+  notes:
+    - label: "Purity without rites"
+      text: >-
+        Socrates calls the separation of the soul from the body a purification [^plato:purification].
+        Purity was the central aim of the [[t:orphics|Orphics]], and the Pythagoreans, as Burnet
+        reconstructs their teaching, seem to have hoped to reach purity through science
+        [^burnet1911:purification]. In the Phaedo, as Lucena reads the work, pure thinking purifies
+        [^lucena2015:pure-thought].
+    - label: "The saying after Plato"
+      text: >-
+        The Jewish philosopher Philo of Alexandria uses the words “practice for dying” four times
+        [^runia2018:four-times].
+  objections:
+    - label: "Two kinds of separation are confused"
+      by: "Protopopova"
+      refs: ["protopopova2021:two-separations"]
+      against: 3
+      steps:
+        - p: "The separation that a philosopher practises is a state of the soul in life: the soul gathers itself in order to think."
+          at: "67c–d"
+        - p: "The separation that is death is no state of the soul in life."
+        - so: "The separation that a philosopher practises is not the separation that is death."
+          from: [1, 2]
+  questions:
+    - q: "Is the separation of the soul from the body in life meant literally?"
+      answers:
+        - label: "No: the separation stands for the search for truth"
+          by: "Andrade"
+          refs: ["andrade1998:symbol"]
+          steps:
+            - p: "The lovers of learning, who speak later in the work, make the separation a symbol of the search for truth."
+              at: "82d–83c"
+            - p: "The lovers of learning, who speak later in the work, speak for Plato."
+              kind: unstated
+            - so: "For Plato the separation is a symbol of the search for truth."
+              from: [1, 2]
+        - label: "Both: death has two meanings that lie side by side"
+          by: "Casnati"
+          refs: ["casnati2021:two-senses"]
+          steps:
+            - p: "The Phaedo calls death the state in which the soul lives apart from the body."
+            - p: "The Phaedo also calls death the distance that the soul of a living philosopher keeps from the body."
+            - p: "To live apart from the body is a literal separation, and to keep a distance from it is a separation that is not literal."
+              kind: unstated
+            - so: "The Phaedo calls death both a literal separation and a separation that is not literal."
+              from: [1, 2, 3]
+        - label: "The dead are those who look at what cannot be seen"
+          by: "Marino López"
+          refs: ["marino2003:contemplate-invisible"]
+          steps:
+            - p: "To practise death is to turn to what cannot be seen."
+            - p: "What cannot be seen, and what a philosopher turns to, are the forms."
+            - p: "To turn to the forms is to think."
+            - so: "For a philosopher, to practise death is to think."
+              from: [1, 2, 3]
+          notes:
+            - label: "Hades, the unseen"
+              text: >-
+                Marino López hears a play on words: the name of Hades, the world of the dead, sounds
+                like the Greek word for “unseen” [^marino2003:contemplate-invisible].
+
+- id: absurd-to-fear
+  title: "A philosopher who fears death is absurd"
+  passage: "67d–68b"
+  speaker: "Socrates"
+  aim: "The defence that Socrates offers his friends for being cheerful on the day of his death."
+  steps:
+    - p: "All his life, a true philosopher practises death."
+      kind: text
+      at: "67e"
+      refs: ["plato:practice-of-dying"]
+      why: practises-dying
+    - p: "Whoever fears, when it comes, what he has practised all his life is absurd."
+      kind: text
+      at: "67d–e"
+      refs: ["plato:ridiculous"]
+    - so: "A true philosopher who fears death when it comes is absurd."
+      from: [1, 2]
+      at: "68b"
+      refs: ["plato:very-absurd"]
+  notes:
+    - label: "People who die hoping to see somebody again"
+      text: >-
+        Socrates makes a comparison. Many people have gone gladly to the world below in the hope of
+        seeing somebody they loved, so a lover of wisdom should go gladly too
+        [^plato:earthly-love].
+  objections:
+    - label: "Everything depends on death not being the end"
+      by: "Archer-Hind and Rahmati"
+      refs: ["archerhind1883:missing-premise", "rahmati2006:hidden-condition"]
+      against: 2
+      steps:
+        - p: "The defence of Socrates has the condition that the soul still exists after death."
+        - p: "Socrates has not shown yet that the soul still exists after death."
+          refs: ["archerhind1883:missing-premise"]
+        - p: "Whoever has not shown a condition of a defence has not shown that the defence holds."
+          kind: unstated
+        - so: "Socrates has not shown yet that the defence of Socrates holds."
+          from: [1, 2, 3]
+          refs: ["archerhind1883:missing-premise"]
+      notes:
+        - label: "Cebes says the same"
+          text: >-
+            Cebes raises the point as soon as Socrates has finished: people fear that the soul is
+            scattered at death like smoke [^plato:like-smoke]. For Archer-Hind immortality is a
+            secondary subject of the work, brought in because the defence needs it
+            [^archerhind1883:secondary].
+    - label: "A philosopher praises his own choice"
+      by: "Brisson"
+      refs: ["brisson2002:circular"]
+      against: 1
+      steps:
+        - p: "Only philosophy itself shows that a life of philosophy is the best preparation for death."
+        - p: "What only philosophy itself shows about philosophy is shown in a circle."
+          kind: unstated
+        - so: "The claim that a life of philosophy is the best preparation for death is shown in a circle."
+          from: [1, 2]
+  questions:
+    - q: "Is the hope of Socrates reasonable before anything has been proved?"
+      answers:
+        - label: "Yes: a possible great good is enough for hope"
+          by: "Giménez"
+          refs: ["gimenez2019:bare-possibility"]
+          steps:
+            - p: "A life of the soul by itself after death is possible."
+            - p: "For a philosopher, a life of the soul by itself after death would be a great good."
+            - p: "Whoever hopes for something possible that would be a great good for him hopes reasonably."
+              kind: unstated
+            - so: "A philosopher who hopes for a life of the soul by itself after death hopes reasonably."
+              from: [1, 2, 3]
+          notes:
+            - label: "What the later proofs are for"
+              text: >-
+                On the reading of Giménez, the proofs that follow make the hope of Socrates stronger, and
+                the hope does not need the proofs [^gimenez2019:not-necessary].
+    - q: "What does grief at the approach of death show about a person?"
+      answers:
+        - label: "A love of the body and not of wisdom"
+          by: "Socrates, in Plato’s text."
+          refs: ["plato:lover-of-body"]
+          steps:
+            - p: "A lover of wisdom does not grieve at the approach of death."
+              at: "68b"
+            - p: "Whoever is not a lover of wisdom is a lover of the body."
+              at: "68b–c"
+            - so: "Whoever grieves at the approach of death is a lover of the body and not a lover of wisdom."
+              from: [1, 2]
+
+- id: body-hinders
+  title: "The body hinders the soul in the search for truth"
+  passage: "65a–c, 66b–d"
+  speaker: "Socrates"
+  aim: "What the senses and the feelings of the body do to somebody who is trying to think."
+  steps:
+    - p: "The senses of the body deceive the soul in the search for truth."
+      kind: text
+      at: "65a–b"
+      refs: ["plato:inaccurate-witnesses", "taylor1926:senses-crude"]
+    - p: "The needs, pains and pleasures of the body disturb the soul in the search for truth."
+      kind: text
+      at: "65c, 66b–d"
+      refs: ["plato:turmoil", "plato:none-trouble"]
+      notes:
+        - label: "Wars, money and food"
+          text: >-
+            Socrates counts what the body costs: food, illness, loves, lusts and fears, and even wars,
+            because wars are fought for money, and money is needed for the body [^plato:whence-wars].
+    - p: "Whatever deceives or disturbs the soul in the search for truth hinders the soul in the search for truth."
+      kind: unstated
+    - so: "The senses, needs, pains and pleasures of the body hinder the soul in the search for truth."
+      from: [1, 2, 3]
+      at: "65a–66d"
+      refs: ["plato:hinderer"]
+  notes:
+    - label: "A hindrance and not a sin"
+      text: >-
+        Milione holds that Socrates calls the body an evil for knowledge and not a moral evil: the body
+        makes the things that can be seen and touched look like everything there is
+        [^milione2024:epistemic-evil].
+    - label: "The senses are needed too"
+      text: >-
+        Araújo notes that the body gets its share in knowledge back later in the conversation, where
+        [[a:known-before-senses|seeing two equal things]] sets the soul on the way to what is equal in
+        itself [^araujo2012:body-redeemed].
+  objections:
+    - label: "Leaving the body does not bring anybody nearer to the truth"
+      by: "Chambers"
+      refs: ["chambers2024:hostile-to-life"]
+      against: 3
+      steps:
+        - p: "Truth is not better reached by leaving the body."
+        - p: "If the body as a whole hindered the soul in the search for truth, truth would be better reached by leaving the body."
+          kind: unstated
+        - so: "The body as a whole does not hinder the soul in the search for truth."
+          from: [1, 2]
+      notes:
+        - label: "Why Chambers objects"
+          text: >-
+            Chambers compares Plato with the Bible, and finds the flight from the body hostile to life
+            and to the created world. Chambers gives little argument for the claim about truth itself
+            [^chambers2024:hostile-to-life].
+
+- id: forms-by-thought
+  title: "Justice itself and beauty itself are known only by thought"
+  passage: "65d–66a"
+  speaker: "Socrates"
+  aim: "The things that a philosopher most wants to know cannot be seen or touched."
+  steps:
+    - p: "There are such things as justice itself, beauty itself and the good itself."
+      kind: text
+      at: "65d"
+      refs: ["plato:absolute-justice", "silverman2014:first-passage"]
+      notes:
+        - label: "What “itself” means"
+          text: >-
+            Beauty itself is not a beautiful face or horse. Beauty itself is what all beautiful things
+            have in common. Later readers call such things [[t:forms|forms]] or ideas. Silverman reports
+            wide agreement that no earlier passage in the works of Plato brings the forms in
+            [^silverman2014:first-passage]. Whether Plato’s Euthyphro already means the forms, where Socrates asks for
+            [[a:euthyphro/one-form|the one form that makes all pious acts pious]], is
+            [[a:euthyphro/forms-here|disputed]].
+        - label: "Triangles that nobody has seen"
+          text: >-
+            Burnet thinks that the theory of forms grew out of geometry, whose truths are not about any
+            triangle that can be seen [^burnet1911:geometry].
+    - p: "Nobody has reached justice itself, beauty itself or the good itself with any sense of the body."
+      kind: text
+      at: "65d"
+      refs: ["plato:never-with-eyes"]
+    - p: "Whatever exists and cannot be reached with any sense of the body is known by thought alone, if at all."
+      kind: text
+      at: "65c, 65e–66a"
+      refs: ["plato:mind-alone", "plato:revealed-in-thought"]
+    - p: "What nobody has reached with any sense of the body cannot be reached with any sense of the body."
+      kind: unstated
+    - so: "Justice itself, beauty itself and the good itself are known by thought alone, if at all."
+      from: [1, 2, 3, 4]
+      at: "65e–66a"
+      refs: ["plato:mind-alone"]
+
+- id: no-pure-knowledge
+  title: "Nobody has pure knowledge as long as he lives"
+  passage: "66b–67a"
+  speaker: "Socrates, for all true philosophers"
+  aim: "As long as the soul is tied to the body, a philosopher does not get what he wants most."
+  steps:
+    - p: "The senses, needs, pains and pleasures of the body hinder the soul in the search for truth."
+      kind: text
+      at: "65a–66d"
+      refs: ["plato:hinderer"]
+      why: body-hinders
+    - p: "As long as the soul is joined to the body, the soul cannot wholly escape the senses, needs, pains and pleasures of the body."
+      kind: text
+      at: "66b–d"
+      refs: ["plato:always-breaking-in", "gutierrez2021:as-far-as-possible"]
+    - p: "Whoever cannot wholly escape what hinders the soul in the search for truth can have no pure knowledge."
+      kind: text
+      at: "66d–e"
+      refs: ["plato:quit-of-body"]
+      also: [forms-by-thought]
+    - so: "As long as the soul is joined to the body, the soul can have no pure knowledge."
+      from: [1, 2, 3]
+      at: "66e"
+      refs: ["plato:either-or"]
+  notes:
+    - label: "Said by “real philosophers”"
+      text: >-
+        Socrates gives the reasoning as what real philosophers would say to one another
+        [^plato:real-philosophers]. Protopopova suspects that Socrates keeps his distance from the
+        speakers, and hears a hint at the Pythagoreans [^protopopova2021:two-separations].
+
+- id: wisdom-after-death
+  title: "Only after death can a philosopher hope for what he seeks"
+  passage: "66e–68b"
+  speaker: "Socrates"
+  aim: "Why death is the only opportunity of a philosopher to gain the pure knowledge that he has wanted all his life."
+  steps:
+    - p: "As long as the soul is joined to the body, the soul can have no pure knowledge."
+      kind: text
+      at: "66b–e"
+      refs: ["plato:either-or"]
+      why: no-pure-knowledge
+    - p: "Before death the soul is joined to the body, and after death the soul, if it still exists, is apart from the body."
+      kind: text
+      at: "64c, 66e–67a"
+      refs: ["plato:parted-then"]
+      why: death-separation
+    - p: "The soul of a true philosopher may hope for pure knowledge when the soul is apart from the body."
+      kind: text
+      at: "67a–c"
+      refs: ["plato:clear-light", "plato:great-reason-to-hope"]
+      notes:
+        - label: "Why only a philosopher may hope"
+          text: >-
+            Socrates adds that the impure may not come near what is pure [^plato:clear-light]. Motta
+            stresses that death is called better in the Phaedo only for a philosopher, who has learned to
+            want what death can give [^motta2016:only-philosopher].
+    - so: "The soul of a true philosopher can have no pure knowledge before death, and may hope for it afterwards if the soul still exists."
+      from: [1, 2, 3]
+      at: "66e–67c"
+      refs: ["plato:either-or", "plato:great-reason-to-hope"]
+  notes:
+    - label: "Two possibilities left open"
+      text: >-
+        Strictly, Socrates says that pure knowledge comes either after death or not at all
+        [^plato:either-or]. Jucksch asks why Socrates does not fear the second possibility, and answers
+        that Socrates everywhere takes for granted that the world is ordered well and justly
+        [^jucksch2000:criterion].
+
+- id: ordinary-virtue
+  title: "Courage and temperance without wisdom contradict themselves"
+  passage: "68c–69a"
+  speaker: "Socrates"
+  aim: "Why the courage and the temperance that most people admire are not what they seem."
+  steps:
+    - p: "The courage of people without wisdom comes only from fear of something worse."
+      kind: text
+      at: "68d"
+      refs: ["plato:greater-evils", "marques2015:brave-through-fear"]
+    - p: "The temperance of people without wisdom comes only from being ruled by pleasures."
+      kind: text
+      at: "68e–69a"
+      refs: ["plato:conquered-by-pleasure", "marques2015:self-indulgence"]
+    - p: "Courage that comes only from fear of something worse, and temperance that comes only from being ruled by pleasures, contradict themselves."
+      kind: text
+      at: "68d–69a"
+      refs: ["plato:strange-thing", "plato:through-intemperance"]
+    - so: "The courage and the temperance of people without wisdom contradict themselves."
+      from: [1, 2, 3]
+      at: "68d–69a"
+      refs: ["plato:contradiction"]
+  notes:
+    - label: "A puzzle about Plato’s Protagoras"
+      text: >-
+        In the Protagoras, another work by Plato, Socrates rejects the common idea that people do
+        wrong because pleasure overcomes them. Bravo finds that the Phaedo seems to describe false temperance with the same idea, and answers that false temperance is a mistake in choosing and not a defeat of reason [^bravo2016:akrasia].
+    - label: "Like painted scenery"
+      text: >-
+        Taylor: courage and temperance without wisdom are not merely imperfect. The two are an
+        illusion, as painted scenery is [^taylor1926:illusory].
+
+- id: true-virtue
+  title: "Wisdom is the only true coin"
+  passage: "69a–d"
+  speaker: "Socrates"
+  aim: "Socrates compares the trade of one pleasure for another with a trade in money, and asks what the real money is."
+  steps:
+    - p: "The courage and the temperance of people without wisdom contradict themselves."
+      kind: text
+      at: "68d–69a"
+      refs: ["plato:contradiction"]
+      why: ordinary-virtue
+    - p: "Courage or temperance that contradicts itself is only a shadow of virtue."
+      kind: text
+      at: "69b"
+      refs: ["plato:shadow-of-virtue"]
+    - so: "The courage and the temperance of people without wisdom are only a shadow of virtue."
+      from: [1, 2]
+      at: "69b"
+      refs: ["plato:true-coin", "burnet1911:only-coin"]
+  notes:
+    - label: "What the coin is"
+      text: >-
+        Socrates describes people who trade a greater fear for a smaller one, or one pleasure for
+        another, like coins. The one true coin is wisdom [^plato:true-coin]. Marques warns against
+        pressing the picture: wisdom is not exchanged for anything, and changes how fear and pleasure are
+        understood [^marques2015:coin-limits].
+    - label: "Many carry the wand, few are inspired"
+      text: >-
+        Socrates ends with a verse from the mysteries, secret rites that promised a good lot after
+        death: many carry the wand of the god Dionysus, and few are truly his. The few, for Socrates,
+        are the true philosophers [^plato:thyrsus-bearers]. Bernabé shows that the verse meant
+        something else to the followers of the rites [^bernabe2015:not-the-meaning].
+    - label: "Two kinds of virtue without philosophy"
+      text: >-
+        Later Socrates is more lenient towards people who are just and temperate by habit, and gives them a good
+        lot in the next life [^plato:social-virtues]. Archer-Hind, starting from Plato’s Republic, separates the virtue that
+        most people make for themselves from the virtue that philosophers teach them
+        [^archerhind1883:two-popular].
+  questions:
+    - q: "What does wisdom do to pleasure and fear?"
+      answers:
+        - label: "Wisdom selects and purifies pleasures instead of adding them up"
+          by: "Bravo"
+          refs: ["bravo2016:purifies"]
+          steps:
+            - p: "Wisdom rejects the pleasures that do not belong to a good life, such as adornments, and keeps pleasures such as learning."
+              at: "114e"
+            - p: "Whatever rejects some pleasures and keeps others because of what the pleasures are does more than measure amounts of pleasure."
+              kind: unstated
+            - p: "Wisdom rejects or keeps a pleasure because of what the pleasure is."
+              kind: unstated
+            - so: "Wisdom does more than measure amounts of pleasure."
+              from: [1, 2, 3]
+
+- id: opposites-from-opposites
+  title: "Opposites come from their opposites"
+  passage: "70d–71b"
+  speaker: "Socrates"
+  aim: "Socrates looks at how anything comes to be larger, stronger or better before he turns to life and death."
+  steps:
+    - p: "Whatever comes to be in one of two opposite states was not in that state before."
+      kind: scholars
+      refs: ["rahmati2006:logical-principle"]
+      notes:
+        - label: "The examples of Socrates"
+          text: >-
+            Whatever becomes larger was smaller before, and whatever becomes smaller was larger. In the
+            same way the weaker comes from the stronger, the faster from the slower, the worse from the
+            better and the more just from the more unjust [^plato:greater-from-less].
+    - p: "Whatever is not in one of two opposite states is in the other."
+      kind: unstated
+      notes:
+        - label: "The gap that step 2 fills"
+          text: >-
+            Socrates passes directly from a few examples to all opposites
+            [^plato:all-opposites]. What becomes warm was not warm before, and yet need not have been
+            cold. Only if nothing lies outside the two states does the rule hold for all opposites.
+    - so: "Whatever comes to be in one of two opposite states was in the other before."
+      from: [1, 2]
+      at: "71a–b"
+      refs: ["plato:all-opposites", "archerhind1883:first-law"]
+  notes:
+    - label: "A wide inquiry"
+      text: >-
+        Socrates wants to look at animals, plants and everything that comes to be, and not only at human
+        beings, because the proof will be easier so [^plato:animals-and-plants]. For Sobrinho the step
+        is reasonable because the soul too is part of nature [^sobrinho2015:soul-in-nature].
+  objections:
+    - label: "Something may be in neither of two opposite states"
+      by: "Rahmati"
+      refs: ["rahmati2006:contraries"]
+      against: 2
+      steps:
+        - p: "Some opposites may both be absent from a thing at the same time."
+        - p: "If two opposites are both absent from a thing, the thing is in neither of two opposite states."
+          kind: unstated
+        - so: "Some things may be in neither of two opposite states."
+          from: [1, 2]
+      notes:
+        - label: "The other kind of opposites"
+          text: >-
+            Rahmati adds that the rule does hold where one state is simply the absence of the other. Death
+            would then be the mere absence of life, and it is hard to see how life could come out of an
+            absence [^rahmati2006:contraries].
+    - label: "“Out of” has two meanings"
+      by: "Taylor, following Aristotle"
+      refs: ["taylor1926:out-of"]
+      steps:
+        - p: "A thing that becomes cold is not made of heat."
+        - p: "If the cold came out of the hot as out of a material, a thing that becomes cold would be made of heat."
+        - so: "The cold does not come out of the hot as out of a material."
+          from: [1, 2]
+      notes:
+        - label: "What the objection leaves standing"
+          text: >-
+            Taylor thinks that the rule needs to hold only for the people in the room, who grant it
+            [^taylor1926:audience-grants].
+
+- id: living-from-dead
+  title: "The living come from the dead"
+  passage: "71c–72a"
+  speaker: "Socrates"
+  aim: "The rule about opposites is applied to being alive and being dead."
+  steps:
+    - p: "Whatever comes to be in one of two opposite states was in the other before."
+      kind: text
+      at: "71a–b"
+      refs: ["plato:all-opposites"]
+      why: opposites-from-opposites
+    - p: "Being alive and being dead are two opposite states."
+      kind: text
+      at: "71c–d"
+      refs: ["plato:life-opposite"]
+    - p: "Whoever is alive came to be alive at some time."
+      kind: unstated
+    - so: "Whoever is alive was dead before he came to be alive."
+      from: [1, 2, 3]
+      at: "71d–72a"
+      refs: ["plato:living-from-dead", "brisson2002:from-dead"]
+  notes:
+    - label: "Sleeping and waking"
+      text: >-
+        Socrates makes the point with sleep first. Being asleep is the opposite of being awake, each
+        comes from the other, and there are two changes between them, falling asleep and waking up
+        [^plato:sleep-waking].
+    - label: "An old teaching"
+      text: >-
+        Socrates starts from an old teaching that souls go from here to the world of the dead, return,
+        and are born again [^plato:ancient-doctrine]. Burnet calls the teaching Orphic
+        [^burnet1911:rebirth-orphic]. Camino notes that Socrates names nobody, and that much of what he
+        repeats may come from stories told by word of mouth [^camino2023:oral-stories].
+  objections:
+    - label: "The number of the living grows"
+      by: "the ancient writer Tertullian, whom Filipowicz reports."
+      refs: ["filipowicz2010:population"]
+      steps:
+        - p: "If the living came only from the dead, the number of human beings would stay the same."
+        - p: "The number of human beings grows."
+        - so: "The living do not come only from the dead."
+          from: [1, 2]
+    - label: "The likeness of death and sleep proves nothing"
+      by: "Protopopova"
+      refs: ["protopopova2021:analogy"]
+      against: 1
+      steps:
+        - p: "Whoever sleeps wakes up again, and nobody has shown that whoever is dead comes to life again."
+        - p: "If nobody has shown that whoever is dead comes to life again, the likeness of death and sleep proves nothing about the dead."
+          kind: unstated
+        - so: "The likeness of death and sleep proves nothing about the dead."
+          from: [1, 2]
+
+- id: without-circle
+  title: "If nobody returned from death, everything would be dead"
+  passage: "72a–d"
+  speaker: "Socrates"
+  aim: "Socrates supports the return of the dead by asking what would happen without it."
+  steps:
+    - p: "Everything that lives dies."
+      kind: text
+      at: "72c"
+      refs: ["plato:swallowed-up"]
+    - p: "If everything that lives dies, and nothing that is dead comes to life again, everything is dead in the end."
+      kind: text
+      at: "72b–d"
+      refs: ["plato:straight-line", "plato:swallowed-up"]
+    - p: "Not everything is dead in the end."
+      kind: unstated
+    - so: "Something that is dead comes to life again."
+      from: [1, 2, 3]
+      at: "72d"
+      refs: ["plato:living-again"]
+  notes:
+    - label: "Endymion and Anaxagoras"
+      text: >-
+        Socrates compares two endings of the same kind. If everybody fell asleep and nobody woke,
+        nobody would notice Endymion, a man who sleeps for ever in a Greek story. If things were only
+        mixed and never separated, everything would be one mass, as Anaxagoras said of the beginning
+        [^plato:endymion]. García Romero sees in both a preparation for the absurd result about death
+        [^romero2024:straight-line].
+    - label: "A law about the sum of things"
+      text: >-
+        Archer-Hind finds a second law behind the argument: the sum of all that exists stays the same,
+        and nothing comes from nothing [^archerhind1883:second-law]. Ritchie answers that Plato has a
+        necessity of thought in mind and not a law of nature
+        [^ritchie1886:necessity-of-thought].
+  versions:
+    - label: "Nature does not walk on one leg"
+      by: "Socrates, in Plato’s text."
+      refs: ["plato:one-leg"]
+      steps:
+        - p: "Dying is a change in nature from being alive to being dead, which is the opposite."
+          at: "71e"
+        - p: "Every change in nature from one opposite to the other has a change back in nature."
+          at: "71b, 71e"
+        - so: "In nature there is a change from being dead to being alive."
+          from: [1, 2]
+  objections:
+    - label: "The living hand life on before they die"
+      by: "Bossi"
+      refs: ["bossi2015:life-handed-on"]
+      against: 2
+      steps:
+        - p: "Living beings pass life on to new living beings before they die."
+        - p: "If living beings pass life on before they die, not everything is dead in the end, even if nothing dead comes to life again."
+          kind: unstated
+        - so: "Not everything is dead in the end, even if nothing dead comes to life again."
+          from: [1, 2]
+    - label: "Some changes never go back"
+      by: "the ancient writer Tertullian, whom Filipowicz reports."
+      refs: ["filipowicz2010:one-way"]
+      steps:
+        - p: "Sight turns into blindness, and blindness does not turn back into sight."
+        - p: "Sight and blindness are opposites."
+          kind: unstated
+        - so: "Not every change from one opposite to the other has a change back."
+          from: [1, 2]
+      notes:
+        - label: "Youth and age"
+          text: >-
+            Tertullian names youth and old age as well [^filipowicz2010:one-way]. Huang, who gives the
+            same example, counts changes that go only one way among the known weaknesses of the proof
+            [^huang2026:old-young].
+
+- id: souls-in-hades
+  title: "The souls of the dead exist until they are born again"
+  passage: "70c–72e"
+  speaker: "Socrates"
+  aim: "The first proof: if the living come from the dead, there must be something that comes back."
+  steps:
+    - p: "Whoever is alive was dead before he came to be alive."
+      kind: text
+      at: "71d–72a"
+      refs: ["plato:living-from-dead"]
+      why: living-from-dead
+      also: [without-circle]
+    - p: "Whoever is dead first and alive later has a soul that exists while he is dead."
+      kind: text
+      at: "70c–d, 72a"
+      refs: ["plato:how-born-again", "plato:exist-in-some-place"]
+      notes:
+        - label: "Why the soul and not the body"
+          text: >-
+            Rahmati states what is taken for granted: the person is the soul, since the body does not
+            exist before birth and does not last after death
+            [^rahmati2006:person-is-soul].
+    - so: "Whoever is alive had a soul that existed while he was dead."
+      from: [1, 2]
+      at: "72a, 72d"
+      refs: ["plato:exist-in-some-place", "plato:living-again"]
+  notes:
+    - label: "What Cebes had asked for"
+      text: >-
+        Cebes wants to know two things: that the soul of a dead person exists, and that the soul has
+        strength and understanding [^plato:force-or-intelligence]. Archer-Hind points out that the first
+        proof shows only the first, which is why a second proof has to follow
+        [^archerhind1883:only-existence].
+    - label: "The good and the bad after death"
+      text: >-
+        Socrates ends with the words that good souls have a better lot than bad ones
+        [^plato:living-again]. Nothing in the proof has shown so much. Brisson reports that some editors
+        take the words for a later addition to the text
+        [^brisson2002:added-words].
+  objections:
+    - label: "Only life in general comes back"
+      by: "Atasever and Bossi"
+      refs: ["atasever2026:life-in-general", "bossi2015:species"]
+      against: 1
+      steps:
+        - p: "The circle in nature shows only that the kind of living being comes back."
+        - p: "If the circle shows only that the kind comes back, it does not show that anybody who is alive was dead before."
+          kind: unstated
+        - so: "The circle in nature does not show that anybody who is alive was dead before."
+          from: [1, 2]
+      notes:
+        - label: "An atomist could agree"
+          text: >-
+            Ritchie makes a similar point. Somebody who believes that there is nothing but atoms could
+            accept that everything goes in a circle, and so could Aristotle, for whom only the species
+            lasts for ever. Neither would have to accept the immortality of a person
+            [^ritchie1886:atomist].
+        - label: "Less than a person"
+          text: >-
+            Taylor: even if everything is granted, the soul is only “something” between two lives, which
+            a crude materialist could allow [^taylor1926:something].
+  questions:
+    - q: "Can the first proof be saved?"
+      answers:
+        - label: "Yes, as a statement of what follows if the soul gives life"
+          by: "Huang"
+          refs: ["huang2026:hypothetical"]
+          steps:
+            - p: "The first proof says only what follows if the soul is above all what makes a body alive."
+            - p: "Whatever says only what follows from an assumption does not take its own result for granted."
+              kind: unstated
+            - so: "The first proof does not take its own result for granted."
+              from: [1, 2]
+          notes:
+            - label: "Not a complete proof"
+              text: >-
+                Huang still calls the proof incomplete, and reports that Barnes never took it for a full
+                proof [^huang2026:incomplete].
+
+- id: equal-itself-other
+  title: "The equal itself is not any pair of equal things"
+  passage: "74a–c"
+  speaker: "Socrates"
+  aim: "Socrates separates equal pieces of wood from equality."
+  steps:
+    - p: "Any equal pieces of wood or stone can appear unequal."
+      kind: text
+      at: "74b"
+      refs: ["plato:at-another-time-unequal", "burnet1911:to-one-person"]
+      notes:
+        - label: "Unequal to whom, or when?"
+          text: >-
+            Jowett translates that the same pieces look equal at one time and unequal at another
+            [^plato:at-another-time-unequal]. Burnet prefers “to one person and to another”, and finds good sense in both readings [^burnet1911:to-one-person]. Santos notes that the text neither asks nor says how
+            equal things come to look unequal [^santos2016:how-unequal].
+    - p: "The equal itself can never appear unequal."
+      kind: text
+      at: "74c"
+      refs: ["plato:real-equals", "santos2016:never-unequal"]
+    - so: "No equal pieces of wood or stone are the same as the equal itself."
+      from: [1, 2]
+      at: "74c"
+      refs: ["plato:not-the-same"]
+  notes:
+    - label: "A third kind of thing?"
+      text: >-
+        In the Greek of 74c Socrates speaks once of “the equals themselves”, in the plural. Altman
+        reports that some scholars, such as Burnet and Cornford, understand mathematical objects that
+        stand between forms and visible things, and that others, such as Rist and Bostock, do not
+        [^altman2021:intermediates].
+
+- id: known-before-senses
+  title: "Whoever sees equal things already knew the equal itself"
+  passage: "74d–75b"
+  speaker: "Socrates"
+  aim: "To see that two sticks are not perfectly equal, a person must know what perfectly equal is."
+  steps:
+    - p: "Whoever notices, on perceiving things, that the things fall short of something else knew the something else before he perceived the things."
+      kind: text
+      at: "74d–e"
+      refs: ["plato:previous-knowledge", "burnet1911:needs-standard"]
+    - p: "Everybody notices, on perceiving equal things, that the equal things fall short of the equal itself."
+      kind: text
+      at: "74d–75b"
+      refs: ["plato:strive-to-attain", "santos2016:falls-short"]
+      also: [equal-itself-other]
+    - so: "Everybody knew the equal itself before he perceived equal things."
+      from: [1, 2]
+      at: "74e–75a"
+      refs: ["plato:known-previously"]
+  notes:
+    - label: "What recollecting is"
+      text: >-
+        Socrates has explained recollecting with a lover who sees the lyre of a boy and thinks of the
+        boy. Whoever perceives one thing and comes to think of another, which he knows in a different
+        way, recollects the other [^plato:lyre]. The two things may be alike, as a picture of Simmias is
+        like Simmias, or unlike [^plato:like-or-unlike].
+    - label: "The part of the senses"
+      text: >-
+        Socrates also says that the equal itself comes to mind only through seeing, touching or another
+        sense [^plato:through-senses]. The senses wake the knowledge, and do not give it.
+  objections:
+    - label: "The equal itself is no original that a copy could miss"
+      by: "Carrasco"
+      refs: ["carrasco2011:copy-and-original"]
+      against: 1
+      steps:
+        - p: "Whoever notices what a thing lacks as a copy of an original knows the original independently of the thing."
+        - p: "Nobody knows the equal itself independently of the equal things that he perceives."
+          at: "75a"
+        - so: "Nobody notices what the equal things that he perceives lack as copies of the equal itself."
+          from: [1, 2]
+    - label: "The equal itself could be drawn from equal things"
+      by: "Dorter, whom Carrasco reports."
+      refs: [dorter1972, "carrasco2011:dorter-observation"]
+      against: 2
+      steps:
+        - p: "Equal things are really equal in at least some respect."
+          refs: ["carrasco2011:dorter-observation", dorter1972]
+        - p: "If equal things are really equal in some respect, people could learn from equal things what equality is."
+          refs: ["carrasco2011:dorter-observation", dorter1972]
+        - so: "People could learn from equal things what equality is."
+          from: [1, 2]
+    - label: "Nobody could compare things without knowing equality"
+      by: "Oliveira, in defence of Socrates"
+      refs: ["oliveira2021:condition"]
+      steps:
+        - p: "Whoever draws the idea of equality from many equal things must first perceive the many things as equal."
+        - p: "Nobody perceives things as equal without already knowing the equal itself."
+        - so: "Whoever draws the idea of equality from many equal things already knows the equal itself."
+          from: [1, 2]
+  questions:
+    - q: "Is recollecting something that everybody does, or only philosophers?"
+      answers:
+        - label: "Everybody"
+          by: "Trabattoni and Santos, against Scott"
+          refs: ["trabattoni2019:everybody", "santos2016:anyone", scott1995]
+          steps:
+            - p: "On the view that only philosophers recollect, the proof would not show that the souls of all human beings existed before birth."
+              refs: ["trabattoni2019:everybody"]
+            - p: "The proof is meant to show that the souls of all human beings existed before birth."
+              refs: ["trabattoni2019:everybody"]
+            - p: "No proof is meant to rest on a view on which it would not show what it is meant to show."
+              kind: unstated
+            - so: "The proof is not meant to rest on the view that only philosophers recollect."
+              from: [1, 2, 3]
+              refs: ["trabattoni2019:everybody", "santos2016:anyone", scott1995]
+          notes:
+            - label: "The other view"
+              text: >-
+                Scott holds that ordinary ideas come from experience, and that recollecting belongs only
+                to philosophers who reach the forms, as Carrasco and Trabattoni report him
+                [^carrasco2011:only-philosophers][^trabattoni2019:against-scott][^scott1995].
+
+- id: known-before-birth
+  title: "Everybody knew the equal itself before birth"
+  passage: "75b–d"
+  speaker: "Socrates"
+  aim: "There is no time in life at which the knowledge could have been acquired."
+  steps:
+    - p: "Everybody knew the equal itself before he perceived equal things."
+      kind: text
+      at: "74e–75b"
+      refs: ["plato:known-previously"]
+      why: known-before-senses
+    - p: "At the moment of birth everybody already perceives things with his senses."
+      kind: text
+      at: "75b"
+      refs: ["plato:as-soon-as-born"]
+    - p: "Whoever perceives things with his senses perceives equal things among them."
+      kind: unstated
+    - p: "What holds for the equal itself holds for beauty itself, the good itself and justice itself."
+      kind: text
+      at: "75c–d"
+      refs: ["plato:not-only-equality"]
+    - so: "Everybody knew the equal itself, beauty itself, the good itself and justice itself before birth."
+      from: [1, 2, 3, 4]
+      at: "75c–d"
+      refs: ["plato:acquired-before-birth", "araujo2012:before-birth"]
+  objections:
+    - label: "Knowledge might be given and lost at birth"
+      by: "Simmias, in Plato’s text"
+      refs: ["plato:moment-of-birth"]
+      steps:
+        - p: "The knowledge might have been received at the moment of birth."
+          at: "76c"
+        - p: "If the knowledge might have been received at the moment of birth, Socrates has not yet shown that it was received before birth."
+          kind: unstated
+        - so: "Socrates has not yet shown that the knowledge was received before birth."
+          from: [1, 2]
+      notes:
+        - label: "What Socrates answers"
+          text: >-
+            Socrates asks when the knowledge would be lost, if people are born without it: surely not at
+            the very moment of receiving it. Simmias yields at once and says that his suggestion made no sense [^plato:when-lost]. Carrasco finds the suggestion not out of place: Simmias could have answered that a soul is clouded when it enters a body, so that its knowledge arrives as if already forgotten
+            [^carrasco2011:clouded-at-birth].
+
+- id: learning-is-recollecting
+  title: "Learning is recollecting"
+  passage: "75d–76c"
+  speaker: "Socrates"
+  aim: "What Plato’s best-known saying about learning means, and why Socrates thinks it true."
+  steps:
+    - p: "Everybody knew the equal itself, beauty itself, the good itself and justice itself before birth."
+      kind: text
+      at: "75c–d"
+      refs: ["plato:acquired-before-birth"]
+      why: known-before-birth
+    - p: "To learn in this life what one knew before birth is to recollect it."
+      kind: text
+      at: "75e"
+      refs: ["plato:rightly-recollection"]
+    - so: "To learn in this life the equal itself, beauty itself, the good itself or justice itself is to recollect it."
+      from: [1, 2]
+      at: "76a"
+      refs: ["plato:simply-recollection"]
+  notes:
+    - label: "Nobody is born with the knowledge ready"
+      text: >-
+        Socrates also considers that people keep the knowledge from birth. But whoever knows something can explain it, and few people can explain what justice itself is [^plato:render-account].
+    - label: "Knowing again and again"
+      text: >-
+        For Casertano a god would know for ever, and a human being has to win the same knowledge again and again
+        [^casertano2016:again-and-again].
+  objections:
+    - label: "Learning would have to go back for ever"
+      by: "Casertano"
+      refs: ["casertano2016:regress"]
+      steps:
+        - p: "If all learning is recollecting, every learning repeats an earlier learning."
+        - p: "If every learning repeats an earlier learning, learning goes back for ever."
+          kind: unstated
+        - so: "If all learning is recollecting, learning goes back for ever."
+          from: [1, 2]
+      notes:
+        - label: "How the story of rebirth helps"
+          text: >-
+            Casertano notes that the story of souls born again and again removes the danger, and that it
+            is a story [^casertano2016:myth-removes]. The circle does not mean for Casertano that Plato was not serious about recollection: it appears only when the doctrine is taken as a myth [^casertano2016:regress].
+        - label: "Perceiving as the start"
+          text: >-
+            Ackrill and Scott, as Santos reports them, find a circle: if the form must be recollected
+            before anybody can see things as equal, seeing cannot be what starts the recollecting. Santos
+            answers that perceiving is already the first moment of recollecting
+            [^santos2016:first-moment][^ackrill1973].
+    - label: "A soul like Plato’s could not forget anything"
+      by: "the ancient writer Tertullian, whom Filipowicz reports."
+      refs: ["filipowicz2010:cannot-forget"]
+      against: 2
+      steps:
+        - p: "The soul, as Plato describes it, is divine and perfect."
+        - p: "Nothing that is perfect forgets."
+        - p: "Whatever never forgets never learns again what it knew."
+          kind: unstated
+        - so: "The soul, as Plato describes it, never learns again what it knew."
+          from: [1, 2, 3]
+
+- id: soul-before-birth
+  title: "The soul existed before birth"
+  passage: "76c–77a"
+  speaker: "Socrates"
+  aim: "The second proof: somebody must have had the knowledge that nobody could acquire in life."
+  steps:
+    - p: "Everybody knew the equal itself, beauty itself, the good itself and justice itself before birth."
+      kind: text
+      at: "75c–d"
+      refs: ["plato:acquired-before-birth"]
+      why: known-before-birth
+      also: [learning-is-recollecting]
+    - p: "What somebody knew before birth was known by his soul without a body."
+      kind: text-scholars
+      at: "76c"
+      refs: ["plato:without-bodies", "rahmati2006:not-the-body"]
+    - p: "Whatever knows something exists and has understanding."
+      kind: unstated
+    - so: "The soul of every human being existed without a body before birth and had understanding."
+      from: [1, 2, 3]
+      at: "76c"
+      refs: ["plato:without-bodies", "taylor1926:intelligent-before-birth"]
+  notes:
+    - label: "The proof stands and falls with the forms"
+      text: >-
+        Socrates ties the proof to beauty itself, the good itself and the like: if they exist, our souls
+        existed before birth, and if they do not, the proof is worth nothing
+        [^plato:no-force]. Simmias says that nothing is clearer to him than that such things exist
+        [^plato:nothing-so-patent].
+    - label: "What the second proof adds to the first"
+      text: >-
+        The first proof spoke only of existing. The second proof gives the soul understanding as well,
+        which Cebes had asked for [^taylor1926:further-than-first].
+  versions:
+    - label: "Learning is recollecting, so the soul was there before"
+      by: "Cebes, in Plato’s text."
+      refs: ["plato:favorite-doctrine", "plato:impossible-unless"]
+      steps:
+        - p: "To learn is to recollect what one has learned at an earlier time, before one was a human being."
+          refs: ["plato:favorite-doctrine"]
+        - p: "Nobody can have learned something at a time when his soul did not exist."
+          refs: ["plato:impossible-unless"]
+        - so: "The soul of whoever learns existed before he was a human being."
+          from: [1, 2]
+      notes:
+        - label: "The proof by asking questions"
+          text: >-
+            Cebes recalls the evidence for the teaching: people who are asked well about a geometrical
+            drawing give the right answers by themselves [^plato:questions]. Plato’s Meno shows such a
+            conversation with a slave [^trabattoni2019:slave-meno]. Casertano objects that right answers
+            are an effect of recollecting and do not prove that learning is recollecting
+            [^casertano2016:only-an-effect].
+  objections:
+    - label: "Knowledge might be born in us without an earlier life"
+      by: "Rahmati, with Descartes and Leibniz in mind"
+      refs: ["rahmati2006:innate-rival"]
+      against: 1
+      steps:
+        - p: "Another possible explanation than Plato’s is that the knowledge is innate, as Descartes and Leibniz hold."
+        - p: "Plato has not excluded that the knowledge is innate."
+        - p: "Plato’s explanation is that the soul had the knowledge before birth."
+          at: "75c–76c"
+          refs: ["plato:acquired-before-birth"]
+        - p: "Whoever has not excluded another possible explanation has not proved his own explanation."
+          kind: unstated
+        - so: "Plato has not proved that the soul had the knowledge before birth."
+          from: [1, 2, 3, 4]
+    - label: "Whoever had an earlier life would remember it"
+      by: "the poet Lucretius, whom Novak reports."
+      refs: ["novak1998:lucretius-memory"]
+      steps:
+        - p: "If the soul had lived before birth, people would remember something of the time before birth."
+        - p: "Nobody remembers anything of the time before birth."
+        - so: "The soul has not lived before birth."
+          from: [1, 2]
+      notes:
+        - label: "Who Lucretius was"
+          text: >-
+            Lucretius, a Roman poet of the first century BC, set out the teaching of the Greek
+            philosopher Epicurus, for whom the soul is made of atoms that scatter at death
+            [^novak1998:epicurus]. Novak says that Lucretius relies on experience and Plato on myth
+            [^novak1998:experience-and-myth].
+  questions:
+    - q: "How much does the second proof show?"
+      answers:
+        - label: "Thought is shown to be eternal, and a person is not"
+          by: "Ritchie"
+          refs: ["ritchie1886:eternity-of-thought"]
+          steps:
+            - p: "To learn is to become aware of what the soul already has in it."
+            - p: "To become aware of what the soul already has in it shows only that knowledge rests on something outside time."
+            - so: "To learn shows only that knowledge rests on something outside time."
+              from: [1, 2]
+
+- id: before-and-after
+  title: "The first two proofs together: the soul exists after death"
+  passage: "77a–d"
+  speaker: "Socrates"
+  aim: "Simmias and Cebes find that only half has been proved, and Socrates joins the two halves."
+  steps:
+    - p: "The soul of every human being existed without a body before birth and had understanding."
+      kind: text
+      at: "76c–77a"
+      refs: ["plato:without-bodies"]
+      why: soul-before-birth
+    - p: "The soul of every human being has to be born again after death."
+      kind: text
+      at: "77d"
+      refs: ["plato:born-again"]
+      also: [souls-in-hades]
+    - p: "Whatever has to be born again after death exists after death."
+      kind: text
+      at: "77d"
+      refs: ["plato:born-again"]
+    - so: "The soul of every human being existed before birth and exists after death."
+      from: [1, 2, 3]
+      at: "77c–d"
+      refs: ["plato:two-together", "archerhind1883:one-proof"]
+  notes:
+    - label: "Half a proof"
+      text: >-
+        Simmias asks why a soul that existed before birth might not be destroyed when it leaves the
+        body, and Cebes says that only half of what was needed has been proved [^plato:half-proven].
+    - label: "One proof or two?"
+      text: >-
+        Archer-Hind counts the argument from opposites and the argument from recollecting as one proof:
+        the first gives existence and the second understanding [^archerhind1883:one-proof]. Burnet and
+        Taylor count in the same way, and Burnet calls the joint proof incomplete
+        [^burnet1911:jointly][^taylor1926:only-together].
+  objections:
+    - label: "Nothing says that every soul comes back again and again"
+      by: "Bostock, whom Atasever reports."
+      refs: ["atasever2026:bostock-cycle", bostock1986]
+      against: 2
+      steps:
+        - p: "The claim that every soul has to be born again after death has the condition that the circle goes on without end."
+        - p: "Socrates has not shown that the circle goes on without end."
+          kind: unstated
+        - p: "Whoever has not shown a condition of a claim has not shown the claim."
+          kind: unstated
+        - so: "Socrates has not shown that every soul has to be born again after death."
+          from: [1, 2, 3]
+      notes:
+        - label: "Souls that do not return"
+          text: >-
+            Socrates himself says later that some purified souls live on for ever without a body
+            [^plato:without-the-body]. Taylor concludes that Socrates gives up the circle for just souls
+            [^taylor1926:abandons-circle].
+
+- id: soul-like-unseen
+  title: "The soul cannot be seen, like the things that never change"
+  passage: "78d–79c"
+  speaker: "Socrates"
+  aim: "Socrates divides everything into two kinds and asks on which side the soul stands."
+  steps:
+    - p: "Whatever never changes cannot be seen."
+      kind: text
+      at: "78d–79a"
+      refs: ["plato:seen-and-unseen"]
+      also: [forms-by-thought]
+      notes:
+        - label: "Examples of the two kinds"
+          text: >-
+            Beauty itself and the equal itself are always the same [^plato:always-what-they-are].
+            Beautiful people, horses and clothes change all the time [^plato:many-beautiful].
+    - p: "The soul cannot be seen, and the body can be seen."
+      kind: text
+      at: "79b"
+      refs: ["plato:soul-not-seen"]
+    - p: "Of two things, only one of which can be seen, the other one is more like everything that cannot be seen."
+      kind: unstated
+    - so: "The soul is more like everything that never changes than the body is."
+      from: [1, 2, 3]
+      at: "79b–c"
+      refs: ["plato:more-like-unseen", "shorey1903:more-akin"]
+  objections:
+    - label: "Not everything that cannot be seen lasts for ever"
+      by: "Archer-Hind"
+      refs: ["archerhind1883:invisible-not-eternal"]
+      steps:
+        - p: "Socrates has shown only what follows from the fact that everything eternal is unseen."
+        - p: "From the fact that everything eternal is unseen, it does not follow that everything unseen is eternal."
+        - so: "Socrates has not shown that everything unseen is eternal."
+          from: [1, 2]
+
+- id: soul-steady
+  title: "The soul comes to rest only with what never changes"
+  passage: "79c–e"
+  speaker: "Socrates"
+  aim: "A second comparison starts from what happens to the soul when it perceives and when it thinks."
+  steps:
+    - p: "Among what changes, which it meets through the senses, the soul is confused like a drunken man."
+      kind: text
+      at: "79c"
+      refs: ["plato:like-a-drunkard"]
+      also: [soul-like-unseen, body-hinders]
+    - p: "Among what never changes, which it meets when it thinks by itself, the soul comes to rest."
+      kind: text
+      at: "79d"
+      refs: ["plato:returning-into-herself"]
+    - p: "Whatever is confused among things of one kind and comes to rest among things of another kind is akin to the second kind."
+      kind: unstated
+      notes:
+        - label: "Why step 3 is needed"
+          text: >-
+            Lorenz explains the thought: things that change disturb the soul in its work, and things that
+            never change do not, so the soul belongs with the second kind
+            [^lorenz2024:works-undisturbed].
+    - so: "The soul is akin to what never changes."
+      from: [1, 2, 3]
+      at: "79d–e"
+      refs: ["plato:infinitely-more-like", "taylor1926:nearer-immutable"]
+  notes:
+    - label: "What wisdom is"
+      text: >-
+        Socrates calls the state in which the soul rests with the unchanging “wisdom”
+        [^plato:returning-into-herself].
+  objections:
+    - label: "The soul changes as its company changes"
+      by: "Cornelli"
+      refs: ["cornelli2015:always-changing"]
+      steps:
+        - p: "The soul is confused at one time and at rest at another."
+        - p: "Whatever is confused at one time and at rest at another changes."
+          kind: unstated
+        - so: "The soul changes."
+          from: [1, 2]
+      notes:
+        - label: "A soul like a chameleon"
+          text: >-
+            Cornelli compares the soul with a chameleon. Cornelli does not think that Socrates makes a mistake: Socrates never meant to say that the soul is as unchanging as the forms
+            [^cornelli2015:not-claimed].
+
+- id: soul-rules-body
+  title: "The soul rules the body, as gods rule mortals"
+  passage: "79e–80a"
+  speaker: "Socrates"
+  aim: "A third comparison looks at which of the two commands the other."
+  steps:
+    - p: "By nature the soul rules the body, and the body serves."
+      kind: text
+      at: "80a"
+      refs: ["plato:nature-orders"]
+    - p: "To rule is by nature the work of the divine, and to serve is the work of the mortal."
+      kind: text
+      at: "80a"
+      refs: ["plato:divine-rules"]
+    - p: "Whatever by nature does the work of the divine is like the divine."
+      kind: unstated
+    - so: "The soul is like the divine."
+      from: [1, 2, 3]
+      at: "80a"
+      refs: ["plato:resembles-divine"]
+  objections:
+    - label: "Ruling is one divine quality, and being eternal is another"
+      by: "Archer-Hind"
+      refs: ["archerhind1883:divine-not-eternal"]
+      steps:
+        - p: "Something may have many divine qualities without being eternal."
+        - p: "If something may have many divine qualities without being eternal, being like the divine does not show that the soul is eternal."
+          kind: unstated
+        - so: "Being like the divine does not show that the soul is eternal."
+          from: [1, 2]
+
+- id: soul-nearly-indissoluble
+  title: "The soul cannot fall apart, or almost cannot"
+  passage: "78b–80c"
+  speaker: "Socrates"
+  aim: "The third proof answers the fear that the soul is scattered at death."
+  steps:
+    - p: "Whatever never changes has no parts."
+      kind: text
+      at: "78c"
+      refs: ["plato:unchanging-uncompounded"]
+      notes:
+        - label: "Only probable"
+          text: >-
+            Socrates calls the point probable and does not claim more, as Casertano remarks
+            [^casertano2016b:only-likely].
+    - p: "What has no parts cannot fall apart."
+      kind: text
+      at: "78c"
+      refs: ["plato:uncompounded-indissoluble"]
+    - so: "Whatever never changes cannot fall apart."
+      from: [1, 2]
+      at: "78c"
+      refs: ["taylor1926:unchanging-incomposite"]
+    - p: "The soul is akin to what never changes."
+      kind: text
+      at: "79d–e"
+      refs: ["plato:infinitely-more-like"]
+      why: soul-steady
+      also: [soul-rules-body]
+    - p: "Whatever is akin to things that cannot fall apart cannot fall apart itself, or almost cannot."
+      kind: unstated
+    - so: "The soul cannot fall apart, or almost cannot."
+      from: [3, 4, 5]
+      at: "80b"
+      refs: ["plato:almost-indissoluble"]
+  notes:
+    - label: "The child within us"
+      text: >-
+        The proof is meant for the child in each of us who is afraid of death as of a ghost. Socrates
+        recommends a charm, sung every day until the fear is gone [^plato:child-within]. For Marino the
+        arguments themselves are such charms, and for Hiscock all of the philosophy in the dialogue is
+        one [^marino2003:chants][^hiscock2019:charm].
+    - label: "What the crowd believes about the soul"
+      text: >-
+        The proof is aimed at the common belief that the soul is a fine stuff, like breath or smoke, and
+        falls apart more easily than the body. For Lorenz the belief is refuted if the proof shows that the soul is less open to destruction than the body, and the proof does not show that the soul lasts for ever
+        [^lorenz2024:popular-view].
+    - label: "Not the “simple substance” of later proofs"
+      text: >-
+        Later philosophers argued that the soul has no parts and so cannot fall apart. Kant answered that
+        such a soul could still fade away. Taylor holds that the answer does not touch Socrates, who wants to show that the soul is divine. For Ritchie the proof in the Phaedo is not the one that Kant attacks, and rests on the kinship of the soul with the divine
+        [^taylor1926:deiformity][^ritchie1886:not-simple-substance].
+  versions:
+    - label: "Even the body lasts a long time"
+      by: "Socrates, in Plato’s text."
+      refs: ["plato:embalmed", "plato:blown-away"]
+      steps:
+        - p: "When a person dies, the body does not fall apart at once, and some of its parts last almost for ever."
+          refs: ["plato:embalmed"]
+        - p: "The soul falls apart less easily than the body."
+          refs: ["plato:almost-indissoluble"]
+        - p: "What falls apart less easily than something that does not fall apart at once does not fall apart at once itself."
+          kind: unstated
+        - so: "When a person dies, the soul does not fall apart at once."
+          from: [1, 2, 3]
+          refs: ["plato:blown-away"]
+  objections:
+    - label: "“Almost” is not enough"
+      by: "Bostock and Apolloni, whom Milione reports."
+      refs: ["milione2024:nearly-mortal", bostock1986, apolloni1996]
+      steps:
+        - p: "To say that the soul almost cannot fall apart implies that the soul can fall apart."
+        - p: "Socrates leaves it open that the soul almost cannot fall apart."
+          at: "80b"
+          refs: ["plato:almost-indissoluble", "milione2024:nearly-mortal"]
+        - p: "Whoever leaves something open leaves open whatever it implies."
+          kind: unstated
+        - so: "Socrates leaves it open that the soul can fall apart."
+          from: [1, 2, 3]
+      notes:
+        - label: "What Socrates knows himself"
+          text: >-
+            Socrates says after the proof that many points are still open to attack
+            [^plato:open-to-attack]. Milione concludes that logic alone was not meant to persuade completely, and that the story about the dead has to complete the proof
+            [^milione2024:myth-completes].
+    - label: "Things that are alike can still differ"
+      by: "Apolloni, whom Huang reports."
+      refs: ["huang2026:likeness-not-identity", apolloni1996]
+      against: 5
+      steps:
+        - p: "Two things that are alike may differ in other respects, as twins differ in their talents."
+        - p: "If things that are alike may differ in other respects, something akin to things that cannot fall apart may itself fall apart."
+          kind: unstated
+        - so: "Something akin to things that cannot fall apart may itself fall apart."
+          from: [1, 2]
+    - label: "What has no parts may still perish"
+      by: "Rahmati"
+      refs: ["rahmati2006:indivisible-perishable"]
+      steps:
+        - p: "The proof shows of the soul only that the soul cannot be divided."
+        - p: "If things that cannot be divided may perish, showing only that a thing cannot be divided does not show that it cannot perish."
+        - so: "If things that cannot be divided may perish, the proof does not show that the soul cannot perish."
+          from: [1, 2]
+  questions:
+    - q: "What is the third proof for, if it proves so little?"
+      answers:
+        - label: "To show how the soul becomes free from the body"
+          by: "Altman and Milione"
+          refs: ["altman2021:purification", "milione2024:unity-won"]
+          steps:
+            - p: "The third proof says how a soul comes to be like what never changes: by living as a philosopher."
+            - p: "Whatever says how the soul comes to be like what never changes is probably meant to make souls purer."
+              kind: unstated
+            - so: "The third proof is probably meant to make souls purer."
+              from: [1, 2]
+        - label: "To persuade by pictures and not to prove"
+          by: "Protopopova"
+          refs: ["protopopova2021:incantation"]
+          steps:
+            - p: "The third proof states and illustrates that the soul is like the unseen, and gives no grounds."
+            - p: "What gives no grounds proves nothing."
+              kind: unstated
+            - so: "The third proof proves nothing."
+              from: [1, 2]
+        - label: "To show that what lives for the eternal is not merely mortal"
+          by: "Taylor"
+          refs: ["taylor1926:eternal-good"]
+          steps:
+            - p: "The soul lives well only when it lives for an eternal good."
+            - p: "Whatever lives well only when it lives for an eternal good is not merely a thing of time and change."
+            - so: "The soul is not merely a thing of time and change."
+              from: [1, 2]
+
+- id: impure-soul-returns
+  title: "A soul in love with the body returns to a body"
+  passage: "80e–82b"
+  speaker: "Socrates"
+  aim: "Socrates describes what may happen after death to different kinds of soul."
+  steps:
+    - p: "Whoever has lived for the desires and pleasures of the body has a soul that is full of the bodily when it leaves."
+      kind: text
+      at: "81b–c"
+      refs: ["plato:fascinated-by-body", "plato:held-fast"]
+    - p: "A soul that is full of the bodily longs for the bodily until it is bound to a body again."
+      kind: text
+      at: "81c–e"
+      refs: ["plato:imprisoned-again"]
+    - so: "Whoever has lived for the desires and pleasures of the body has a soul that is bound to a body again."
+      from: [1, 2]
+      at: "81e"
+      refs: ["plato:imprisoned-again"]
+  notes:
+    - label: "Donkeys, wolves and bees"
+      text: >-
+        Gluttons may become donkeys, and unjust and violent people wolves and hawks
+        [^plato:asses][^plato:wolves]. People who were just and moderate from habit may become bees or
+        ants, or human beings again [^plato:bees].
+    - label: "The soul of a philosopher"
+      text: >-
+        A soul that leaves pure, because it has practised dying all its life, goes to what is like it, the
+        unseen and divine, and lives with the gods [^plato:pure-soul].
+    - label: "Ghosts at the graves"
+      text: >-
+        Impure souls are said to be heavy and visible, and to wander about tombs
+        [^plato:ghosts]. Rish-Sefid and two co-authors see here a break with the usual picture, in which
+        the soul cannot be seen [^rishsefid2024:visible-soul].
+  objections:
+    - label: "A human soul in an animal would be another soul"
+      by: "the ancient writer Tertullian, whom Filipowicz reports."
+      refs: ["filipowicz2010:animal-souls"]
+      against: 2
+      steps:
+        - p: "A human soul would have to become another kind of thing to fit the body of an animal."
+        - p: "A soul that becomes another kind of thing is no longer the same soul."
+        - so: "A human soul that came to fit the body of an animal would no longer be the same soul."
+          from: [1, 2]
+
+- id: pleasure-nails-soul
+  title: "Every strong pleasure nails the soul to the body"
+  passage: "82c–83e"
+  speaker: "Socrates"
+  aim: "Philosophers are moderate and brave for a reason of their own."
+  steps:
+    - p: "Every strong pleasure or pain makes the soul believe that what causes it is most real."
+      kind: text
+      at: "83c"
+      refs: ["plato:plainest-and-truest"]
+    - p: "What causes strong pleasures and pains is not what is most real."
+      kind: text
+      at: "83c"
+      refs: ["plato:plainest-and-truest"]
+      also: [no-pure-knowledge]
+    - so: "Every strong pleasure or pain makes the soul believe something false about what is most real."
+      from: [1, 2]
+      at: "83c–d"
+      refs: ["plato:nail"]
+    - p: "To believe something false about what is most real is the greatest evil for the soul."
+      kind: text
+      at: "83c"
+      refs: ["plato:greatest-evil"]
+      also: [impure-soul-returns]
+    - p: "A philosopher keeps away as far as he can from whatever brings the greatest evil on his soul."
+      kind: text
+      at: "82d, 83b–c"
+      refs: ["plato:abstains"]
+    - so: "A philosopher keeps away as far as he can from every strong pleasure and pain."
+      from: [3, 4, 5]
+      at: "83b–c, 83e"
+      refs: ["plato:abstains", "plato:temperate-and-brave"]
+  notes:
+    - label: "The nail and the prison"
+      text: >-
+        Every pleasure and pain is a kind of nail that fixes the soul to the body
+        [^plato:nail]. The body is also called a prison, in which the prisoner helps to lock himself up
+        [^plato:accomplice]. Miranda concludes that a person’s own desires build the prison, and that the
+        body is not to blame [^miranda2013:own-chains].
+    - label: "Penelope’s web"
+      text: >-
+        In a poem of Homer, Penelope, the wife of Odysseus, puts off her suitors by unpicking at night what she has woven by day. A philosopher who
+        freed his soul from pleasures and then went back to them would do the same kind of endless work
+        [^plato:penelope].
+  objections:
+    - label: "Some pleasures of the body belong to every human life"
+      by: "Motta"
+      refs: ["motta2016:necessary-pleasures"]
+      against: 5
+      steps:
+        - p: "Whoever has a body must feel some pleasures of the body, such as those of eating."
+        - p: "A philosopher has a body."
+          kind: unstated
+        - so: "A philosopher must feel some pleasures of the body, such as those of eating."
+          from: [1, 2]
+      notes:
+        - label: "How Motta understands Socrates"
+          text: >-
+            Motta does not contradict Socrates. Motta concludes that Socrates warns only against pleasures
+            that nobody needs, and against thinking too highly of the others. At the start of the day
+            Socrates himself enjoyed being freed from his chains
+            [^motta2016:only-unnecessary][^plato:rubbed-leg].
+  questions:
+    - q: "Why do good arguments fail to take away the fear of death?"
+      answers:
+        - label: "Because habit has shaped what people believe"
+          by: "Giménez"
+          refs: ["gimenez2019:habituated"]
+          steps:
+            - p: "Whoever is too accustomed to the pleasures of the body takes only bodily things for real."
+            - p: "Whoever takes only bodily things for real is not convinced by arguments about a soul without a body."
+            - so: "Whoever is too accustomed to the pleasures of the body is not convinced by arguments about a soul without a body."
+              from: [1, 2]
+
+- id: simmias-lyre
+  title: "The soul may be like the attunement of a lyre"
+  passage: "85e–86d"
+  speaker: "Simmias"
+  aim: "Simmias doubts that being unseen and divine makes the soul lasting."
+  steps:
+    - p: "The soul is the attunement of the hot and cold, wet and dry in the body."
+      kind: text
+      at: "86b–c"
+      refs: ["plato:strung-body"]
+    - p: "Every attunement perishes as soon as the thing of which it is the attunement is badly out of order."
+      kind: text
+      at: "86c"
+      refs: ["plato:perishes-at-once"]
+    - so: "The soul perishes as soon as the hot and cold, wet and dry in the body are badly out of order."
+      from: [1, 2]
+      at: "86c–d"
+      refs: ["plato:perishes-at-once", "plato:first-to-perish"]
+  notes:
+    - label: "What an attunement is"
+      text: >-
+        A lyre is a small harp. The attunement of a lyre is the state in which its strings are tuned to each other.
+        Jowett writes “harmony” for the Greek word harmonia. Burnet explains that tuning is meant, and
+        not several notes sounding together [^burnet1911:tuning].
+    - label: "Where the idea came from"
+      text: >-
+        Simmias speaks of “our” idea of the soul [^plato:strung-body]. Burnet and Taylor think of the
+        medicine of Philolaus, a Pythagorean whom Simmias had heard
+        [^burnet1911:medical-theory][^taylor1926:philolaus]. Gomes finds nothing to show that Philolaus connected attunement with hot and cold, wet and dry, and thinks that Plato gave Simmias the idea in the form that medical writers had given it
+        [^gomes2026:medical-mediation].
+    - label: "The song of the swans"
+      text: >-
+        Simmias is afraid of hurting Socrates with a doubt on such a day. Socrates answers that he is no
+        sadder than the swans, who sing most beautifully before they die. People think that the swans
+        lament, because people fear death. In truth no bird sings in pain, and the swans rejoice because
+        they are going to Apollo, their god [^plato:swans]. Socrates believes that he serves the same god [^plato:swans-servant].
+  versions:
+    - label: "The third proof would make the attunement of a lyre immortal"
+      by: "Simmias, in Plato’s text."
+      refs: ["plato:lyre-divine", "plato:harmony-survives"]
+      steps:
+        - p: "The attunement of a lyre is unseen, bodiless and divine, and the lyre is bodily and has parts."
+          refs: ["plato:lyre-divine"]
+        - p: "The attunement of a lyre does not outlast the lyre."
+          refs: ["plato:harmony-survives"]
+        - so: "Something unseen, bodiless and divine does not always outlast the bodily thing to which it belongs."
+          from: [1, 2]
+          refs: ["plato:harmony-survives"]
+
+- id: cebes-cloak
+  title: "The soul may be like a weaver who wears out many cloaks"
+  passage: "86e–88a"
+  speaker: "Cebes"
+  aim: "Cebes grants that the soul is stronger than the body and still sees no proof."
+  steps:
+    - p: "A weaver who has worn out many cloaks may die before his last cloak is worn out."
+      kind: text
+      at: "87c–d"
+      refs: ["plato:weaver"]
+    - p: "The soul is to the bodies that it wears out as a weaver is to the cloaks that he wears out."
+      kind: text
+      at: "87d–e"
+      refs: ["plato:wears-out-bodies"]
+    - p: "If the soul is to its bodies as a weaver to his cloaks, what may happen to a weaver may happen to the soul."
+      kind: unstated
+    - so: "A soul that has worn out many bodies may perish before its last body."
+      from: [1, 2, 3]
+      at: "87e–88a"
+      refs: ["plato:last-garment", "archerhind1883:weaver"]
+  notes:
+    - label: "How the soul weaves"
+      text: >-
+        Cebes thinks of a single life as well: the body wears away all the time, and the soul keeps
+        weaving it anew [^plato:last-garment]. For Burnet the soul of Cebes, which organises the body, is
+        nearly the opposite of the soul of Simmias, which is only a state of the body
+        [^burnet1911:opposite-theory].
+    - label: "In the terms of modern science"
+      text: >-
+        Taylor compares the worry of Cebes with the thought that a mind that acts on a body spends energy
+        that it cannot get back [^taylor1926:energy].
+
+- id: cebes-demand
+  title: "Only an immortal soul gives good reason for confidence"
+  passage: "88a–b"
+  speaker: "Cebes"
+  aim: "Cebes says what would have to be shown, and the rest of the conversation tries to show it."
+  steps:
+    - p: "Nobody has shown so far that the soul is wholly immortal and imperishable."
+      kind: text
+      at: "87a, 88a–b"
+      refs: ["plato:foolish-confidence"]
+      also: [simmias-lyre, cebes-cloak]
+    - p: "As long as nobody has shown that the soul is wholly immortal and imperishable, whoever is confident about death is foolish."
+      kind: text
+      at: "88b"
+      refs: ["plato:foolish-confidence"]
+    - so: "Whoever is confident about death is foolish so far."
+      from: [1, 2]
+      at: "88b"
+      refs: ["plato:foolish-confidence"]
+  notes:
+    - label: "Everybody loses heart"
+      text: >-
+        Phaedo says that all who were there had believed the proofs, and now no longer knew whether they
+        could judge anything at all [^plato:confusion]. Echecrates, who hears the story later, feels the
+        same [^plato:echecrates].
+    - label: "What the doubt destroys"
+      text: >-
+        Archer-Hind finds that the objection overturns everything established so far. What still stands is that the soul existed before birth and is probably very lasting, and not that the soul can never perish
+        [^archerhind1883:destroys-case]. Taylor thinks the doubt far more serious than that of Simmias
+        [^taylor1926:more-serious].
+
+- id: no-hatred-of-arguments
+  title: "Nobody should come to hate arguments"
+  passage: "89c–91c"
+  speaker: "Socrates"
+  aim: "Before he answers the doubts, Socrates warns against giving up arguments altogether."
+  steps:
+    - p: "Whoever blames arguments instead of his own lack of skill comes to hate all arguments."
+      kind: text
+      at: "90d"
+      refs: ["plato:blames-arguments"]
+    - p: "Whoever hates all arguments loses the truth about what there is."
+      kind: text
+      at: "90d"
+      refs: ["plato:blames-arguments"]
+    - so: "Whoever blames arguments instead of his own lack of skill loses the truth about what there is."
+      from: [1, 2]
+      at: "90d"
+      refs: ["plato:blames-arguments"]
+    - p: "If whoever does a thing loses the truth about what there is, nobody should do the thing."
+      kind: unstated
+    - so: "Nobody should blame arguments instead of his own lack of skill."
+      from: [3, 4]
+      at: "90d–e"
+      refs: ["plato:not-yet-sound"]
+  notes:
+    - label: "Haters of people and haters of arguments"
+      text: >-
+        Some people trust others blindly, are deceived again and again, and in the end hate everybody.
+        Haters of arguments come about in the same way: without skill in arguing they believe one
+        argument after another, and find each of them false
+        [^plato:misologists][^plato:no-skill].
+    - label: "The hair of Phaedo"
+      text: >-
+        Socrates plays with the long hair of Phaedo, who will cut it off the next day in mourning. If the
+        argument dies, Socrates says, both of them should cut their hair today
+        [^plato:locks]. Marino understands that the friends should mourn for the argument and not for
+        Socrates [^marino2003:hair].
+    - label: "Nothing worse can happen"
+      text: >-
+        Socrates calls the hatred of arguments the worst thing that can happen to a person
+        [^plato:misologists].
+  questions:
+    - q: "Where does the hatred of arguments come from?"
+      answers:
+        - label: "From the wish to be rid of a pain"
+          by: "Giménez"
+          refs: ["gimenez2019:pain-of-disappointment"]
+          steps:
+            - p: "Whoever has often been wrong, and wants to be rid of the pain, blames the arguments."
+            - p: "Whoever blames the arguments comes to hate them."
+            - so: "Whoever has often been wrong, and wants to be rid of the pain, comes to hate the arguments."
+              from: [1, 2]
+        - label: "From blind trust, against which stories can help"
+          by: "Marren"
+          refs: ["marren2024:myth-antidote"]
+          steps:
+            - p: "What makes people hate arguments when it turns out untrue has betrayed their trust."
+            - p: "A story can turn out untrue without betraying anybody’s trust."
+            - so: "A story can turn out untrue without making people hate arguments."
+              from: [1, 2]
+    - q: "May Socrates argue for something that he wants to be true?"
+      answers:
+        - label: "Yes, since he loses nothing if he is wrong"
+          by: "Socrates, in Plato’s text."
+          refs: ["plato:gain-by-argument"]
+          steps:
+            - p: "If the soul lives on after death, Socrates does well to believe that it does."
+              at: "91b"
+            - p: "If the soul does not live on after death, the mistake of Socrates does no harm."
+              at: "91b"
+              notes:
+                - label: "Why the mistake would do no harm"
+                  text: >-
+                    Socrates would trouble his friends less with laments in the time that is left, and his
+                    mistake would end with him [^plato:gain-by-argument].
+            - so: "Socrates either does well to believe that the soul lives on, or makes a mistake that does no harm."
+              from: [1, 2]
+          notes:
+            - label: "A warning to the friends"
+              text: >-
+                Socrates admits that he wants above all to convince himself [^plato:partisan]. Socrates therefore asks his friends to care little for Socrates and much more for the truth
+                [^plato:not-of-socrates].
+            - label: "The possibility that nothing comes after death"
+              text: >-
+                Casertano points out that Socrates leaves the possibility open to the end
+                [^casertano2016b:stays-open].
+
+- id: attunement-against-recollection
+  title: "No attunement is older than its lyre"
+  passage: "91e–92e"
+  speaker: "Socrates"
+  aim: "Simmias holds two beliefs that do not go together."
+  steps:
+    - p: "The soul of every human being existed without a body before birth and had understanding."
+      kind: text
+      at: "91e–92a"
+      refs: ["plato:previously-existed"]
+      why: soul-before-birth
+    - p: "No attunement exists without the thing of which it is the attunement."
+      kind: text
+      at: "92b–c"
+      refs: ["plato:made-last"]
+    - so: "The soul is not the attunement of the body."
+      from: [1, 2]
+      at: "92c–e"
+      refs: ["plato:which-retain", "burnet1911:must-give-up"]
+  notes:
+    - label: "Why Simmias gives up the attunement"
+      text: >-
+        Simmias has to choose. The teaching about recollection has been proved to him, and the attunement only looked likely, so he gives up the attunement [^plato:which-retain].
+    - label: "How strong the answer is"
+      text: >-
+        Rahmati notes that the answer is only as strong as the proof from recollecting
+        [^rahmati2006:only-as-strong]. For Ritchie the answer is the most important of the three, and the
+        two others depend on it [^ritchie1886:first-reply].
+
+- id: attunement-no-vice
+  title: "If souls were attunements, no soul would be bad"
+  passage: "93a–94b"
+  speaker: "Socrates"
+  aim: "The next answer does not need recollecting."
+  steps:
+    - p: "No soul is more or less a soul than another."
+      kind: text
+      at: "93b, 93d"
+      refs: ["plato:no-degrees-of-soul"]
+    - p: "If the soul were the attunement of the body, no soul would be better than another without being more a soul."
+      kind: text
+      at: "93d–94a"
+      refs: ["plato:equally-good"]
+      notes:
+        - label: "How Socrates gets there"
+          text: >-
+            People who call the soul an attunement would call virtue being in tune and vice being out of
+            tune [^plato:another-harmony]. But if no soul is more or less an attunement than another, no
+            soul is more or less in tune than another [^plato:equal-harmony].
+    - p: "Some souls are better than others."
+      kind: text
+      at: "93b–c"
+      refs: ["plato:good-and-evil-souls"]
+    - so: "The soul is not the attunement of the body."
+      from: [1, 2, 3]
+      at: "94b"
+      refs: ["plato:cannot-be-true"]
+  notes:
+    - label: "Can strings be more or less in tune?"
+      text: >-
+        In Jowett’s translation Socrates says that an attunement has degrees
+        [^plato:admits-degrees]. Burnet understands the opposite: a string is either in tune or not
+        [^burnet1911:in-tune-or-not].
+  objections:
+    - label: "What holds for souls could hold for attunements"
+      by: "Casertano"
+      refs: ["casertano2014:aporetic"]
+      against: 2
+      steps:
+        - p: "A soul can be good without being more a soul."
+        - p: "If a soul can be good without being more a soul, an attunement can be better without being more an attunement."
+        - so: "An attunement can be better without being more an attunement."
+          from: [1, 2]
+      notes:
+        - label: "What decides the matter for Plato"
+          text: >-
+            Casertano concludes that the view of Simmias is rejected for what it implies about good and
+            bad people, and because it does not fit the facts, and not by logic alone
+            [^casertano2014:ethical-ground].
+
+- id: soul-opposes-body
+  title: "The soul can oppose the body"
+  passage: "94b–95a"
+  speaker: "Socrates"
+  aim: "The last answer rests on what everybody knows of himself."
+  steps:
+    - p: "An attunement never opposes the things of which it is the attunement."
+      kind: text
+      at: "93a, 94c"
+      refs: ["plato:only-follow"]
+    - p: "The soul often opposes the body."
+      kind: text
+      at: "94b–d"
+      refs: ["plato:thirsty-body", "plato:opposing-coercing"]
+    - so: "The soul is not the attunement of the body."
+      from: [1, 2]
+      at: "94e–95a"
+      refs: ["plato:never-right"]
+  notes:
+    - label: "Odysseus speaks to his heart"
+      text: >-
+        Socrates quotes the Odyssey, the poem of Homer about the return of Odysseus: Odysseus strikes his
+        chest and tells his heart to endure [^plato:odysseus].
+    - label: "What Taylor thinks of the answer"
+      text: >-
+        Taylor calls the answer decisive for whoever takes the moral life seriously. The answer takes for granted that the difference between good and bad is real [^taylor1926:moral-struggle].
+  objections:
+    - label: "Thirst and anger may belong to the soul itself"
+      by: "Dorter, whom Atasever reports."
+      refs: ["atasever2026:dorter-parts", dorter1982]
+      against: 2
+      steps:
+        - p: "Thirst, hunger and anger belong to lower parts of the soul, as Plato’s Republic says."
+        - p: "Whoever resists what belongs to a part of the soul shows only that one part of the soul opposes another."
+          kind: unstated
+        - so: "Whoever resists thirst, hunger or anger shows only that one part of the soul opposes another."
+          from: [1, 2]
+      notes:
+        - label: "Why Socrates may speak so here"
+          text: >-
+            Shorey points out that the Republic uses the same facts to separate reason from desire. Here
+            the desires count as states of the body, so that the view of Simmias is refuted in its own
+            terms [^shorey1903:own-terms].
+
+- id: soul-no-attunement
+  title: "Simmias has no reason left to fear that the soul dies first"
+  passage: "95a"
+  speaker: "Socrates"
+  aim: "The three answers together remove the first doubt."
+  steps:
+    - p: "The soul is not the attunement of the body."
+      kind: text
+      at: "94e–95a"
+      refs: ["plato:never-right"]
+      why: attunement-against-recollection
+      also: [attunement-no-vice, soul-opposes-body]
+    - p: "Simmias has only one reason to fear that the soul perishes before the body: that the soul is the attunement of the body."
+      kind: text
+      at: "86b–d, 91d"
+      refs: ["plato:fears-of-simmias"]
+    - p: "Whoever has only one reason to fear something, and that reason is false, has no good reason left to fear it."
+      kind: unstated
+    - so: "Simmias has no good reason left to fear that the soul perishes before the body."
+      from: [1, 2, 3]
+      at: "95a"
+      refs: ["plato:harmonia-appeased"]
+  notes:
+    - label: "What the answers do not show"
+      text: >-
+        Archer-Hind stresses that none of the three answers helps to prove immortality. A soul that is not one particular mortal thing may still be another
+        [^archerhind1883:possibly-mortal].
+    - label: "A tension among the Pythagoreans"
+      text: >-
+        Burnet sees more than the mistake of one man. Pythagoreans of the time believed both in rebirth
+        and in the soul as an attunement, and Socrates shows that the two beliefs do not agree
+        [^burnet1911:pythagorean-inconsistency].
+
+- id: natural-causes-fail
+  title: "Adding and dividing do not explain why there are two"
+  passage: "95e–97b"
+  speaker: "Socrates"
+  aim: "As a young man Socrates wanted to know why things come to be, and the investigators of nature confused him."
+  steps:
+    - p: "Adding explains why there are two things just as well as dividing does."
+      kind: text
+      at: "96e–97b"
+      refs: ["plato:one-and-one"]
+    - p: "Adding and dividing are opposites."
+      kind: unstated
+    - p: "The real cause of a thing never has an opposite that explains the same thing equally well."
+      kind: text-scholars
+      at: "97a"
+      refs: ["plato:different-cause", "atasever2026:bostock-causes"]
+    - so: "Neither adding nor dividing is the real cause of there being two things."
+      from: [1, 2, 3]
+      at: "97a–b"
+      refs: ["plato:no-longer-satisfied", "qomi2018:opposite-causes"]
+  notes:
+    - label: "What Socrates asked as a young man"
+      text: >-
+        Do we think with the blood, with air, with fire or with the brain? Does the mixing of hot and cold
+        make animals grow? Such questions made Socrates so unsure that he forgot what he had known before
+        [^plato:investigation-of-nature][^plato:eyes-blind].
+    - label: "Whose questions they were"
+      text: >-
+        Matsui and Cornelli show how close the questions are to a medical work, On Flesh, and think it probable that both take up ideas that were common at the time [^cornelli2017:common-ideas]. Burnet sees in the
+        questions the state of science when Socrates was young, and so a report about the real Socrates
+        [^burnet1911:mid-fifth-century].
+    - label: "Why Socrates needs to go so far back"
+      text: >-
+        Cebes has shown that a soul may last long and still perish. An answer has to say why things come
+        to be and perish at all [^plato:tremendous-question].
+
+- id: mind-orders-for-best
+  title: "If mind orders everything, everything is ordered for the best"
+  passage: "97b–98b"
+  speaker: "Socrates"
+  aim: "A sentence from a book of the philosopher Anaxagoras gave Socrates great hope."
+  steps:
+    - p: "Mind orders everything."
+      kind: text
+      at: "97b–c"
+      refs: ["plato:mind-disposer"]
+    - p: "Whatever mind orders, mind orders for the best."
+      kind: text
+      at: "97c"
+      refs: ["plato:all-for-the-best"]
+    - so: "Everything is ordered for the best."
+      from: [1, 2]
+      at: "97c"
+      refs: ["plato:all-for-the-best", "wiitala2022:best-way"]
+    - p: "If everything is ordered for the best, whoever wants to know the cause of a thing must find out how the thing is best."
+      kind: text
+      at: "97c–d"
+      refs: ["plato:what-is-best"]
+    - so: "Whoever wants to know the cause of a thing must find out how the thing is best."
+      from: [3, 4]
+      at: "97c–d"
+      refs: ["plato:what-is-best"]
+  notes:
+    - label: "The step that Socrates adds himself"
+      text: >-
+        Qomi points out that step 2 is hardly found in what is left of Anaxagoras. Socrates adds it because
+        he believes that reason always chooses the good [^qomi2018:own-link].
+    - label: "Hearing and reading"
+      text: >-
+        Socrates first hears somebody read from the book and is delighted. Then he reads the book himself
+        and is disappointed [^plato:grievously-disappointed].
+
+- id: bones-not-cause
+  title: "Socrates does not sit in prison because of his bones"
+  passage: "98b–99b"
+  speaker: "Socrates"
+  aim: "Anaxagoras explains things by air and water, and Socrates shows with his own case what is missing."
+  steps:
+    - p: "If Socrates had fled to another city, his bones and sinews would have been the same."
+      kind: text
+      at: "99a"
+      refs: ["plato:megara-or-boeotia"]
+    - p: "What would have been the same if Socrates had fled to another city is not the cause of his staying in prison."
+      kind: unstated
+    - so: "The bones and sinews of Socrates are not the cause of his staying in prison."
+      from: [1, 2]
+      at: "99a–b"
+      refs: ["plato:careless-speaking"]
+    - p: "Socrates stays in prison because he judges it better and more just to stay."
+      kind: text
+      at: "98e–99a"
+      refs: ["plato:true-cause"]
+      also: [crito/escape-unjust]
+    - so: "Socrates stays in prison because of his judgement, and not because of his bones and sinews."
+      from: [3, 4]
+      at: "99a–b"
+      refs: ["plato:careless-speaking"]
+  notes:
+    - label: "Cause and condition"
+      text: >-
+        Without bones and sinews Socrates could not do what he judges best. Bones and sinews are a condition of the cause and not the cause [^plato:cause-and-condition].
+    - label: "What makes a judgement a cause"
+      text: >-
+        Wiitala calls the causes that Socrates accepts norms: they say what an action has to be like. If
+        staying seems better, only staying fits the norm, and running away does not
+        [^wiitala2022:norm].
+
+- id: look-in-what-is-said
+  title: "Socrates looks for causes in what is said about things"
+  passage: "99c–100a"
+  speaker: "Socrates"
+  aim: "Left without a teacher, Socrates sets out on what he calls a second voyage."
+  steps:
+    - p: "Socrates has no teacher of causes, neither among the investigators of nature nor in Anaxagoras."
+      kind: text
+      at: "97b, 98b–c, 99c"
+      refs: ["plato:failed-to-learn"]
+      also: [natural-causes-fail, mind-orders-for-best, bones-not-cause]
+    - p: "Whoever uses the senses in the search for causes may blind his soul."
+      kind: text
+      at: "99d–e"
+      refs: ["plato:eclipse"]
+    - p: "Whoever has no teacher, and may blind his soul if he uses the senses, had better look for causes in what is said."
+      kind: text
+      at: "99e"
+      refs: ["plato:world-of-mind"]
+      notes:
+        - label: "What is said about things"
+          text: >-
+            The Greek word is logoi, which Jowett translates as “the world of mind”. Burnet and Marrades
+            understand statements or judgements about things
+            [^burnet1911:propositions][^marrades1993:judgements].
+    - so: "Socrates had better look for causes in what is said."
+      from: [1, 2, 3]
+      at: "99e–100a"
+      refs: ["plato:world-of-mind"]
+  notes:
+    - label: "How the method works"
+      text: >-
+        Socrates assumes the statement that he finds strongest, and holds for true whatever agrees with it
+        [^plato:strongest-principle]. If somebody doubts the statement itself, he first looks at whether
+        its consequences agree with each other, and then rests it on a higher statement
+        [^plato:higher-principle].
+    - label: "What can and cannot be shown so"
+      text: >-
+        A statement with false consequences is refuted, and one without them is not yet proved, as Taylor
+        and Burnet explain [^taylor1926:consistency][^burnet1911:consequences-first]. Marrades finds
+        a difficulty in the word “agrees”: no single logical relation does everything that Socrates asks
+        of it [^marrades1993:agreement].
+    - label: "A fear for the eye of the soul"
+      text: >-
+        People who watch an eclipse look at the image of the sun in water, so as not to damage their eyes
+        [^plato:eclipse].
+  questions:
+    - q: "Does Socrates think his second voyage only second best?"
+      answers:
+        - label: "Yes, as the words mean elsewhere in Greek"
+          by: "Silva"
+          refs: ["silva2025b:second-best"]
+          steps:
+            - p: "Other Greek writers mean by “second voyage” what one does when the best way fails, such as rowing without wind."
+            - p: "Socrates uses the expression “second voyage”."
+              at: "99c"
+              refs: ["plato:failed-to-learn"]
+            - p: "Whoever uses an expression that other Greek writers use probably means by it what they mean."
+              kind: unstated
+            - so: "Socrates probably means by “second voyage” what one does when the best way fails."
+              from: [1, 2, 3]
+          notes:
+            - label: "The raft of Simmias"
+              text: >-
+                Silva connects the second voyage with the raft of which Simmias spoke: the best human
+                account, on which one crosses life at one’s own risk
+                [^silva2025b:raft][^plato:raft].
+            - label: "The other view"
+              text: >-
+                Burnet hears irony: Socrates does not believe for a moment that his method is a makeshift
+                [^burnet1911:irony]. Taylor thinks of a way that is slower and harder, and no worse in
+                what it reaches [^taylor1926:slower-way].
+    - q: "Does Socrates give up looking for the good in nature?"
+      answers:
+        - label: "No, he gives up a power stronger than the good"
+          by: "Vázquez"
+          refs: ["vazquez2020:atlas"]
+          steps:
+            - p: "What Socrates could not find is a power that holds the world together more strongly than the good."
+            - p: "Whoever could not find a power that holds the world together more strongly than the good has not thereby given up the good."
+              kind: unstated
+            - so: "Socrates has not thereby given up the good."
+              from: [1, 2]
+          notes:
+            - label: "The usual reading"
+              text: >-
+                Most readers understand that Socrates did not find how the good holds the world together,
+                and turned to another kind of cause. Vázquez names Shorey and Vlastos among them
+                [^vazquez2020:usual-reading]. Socrates compares the rival power with Atlas, the giant who
+                carries the sky [^plato:atlas].
+
+- id: beautiful-by-beauty
+  title: "Beautiful things are beautiful through beauty itself"
+  passage: "100b–101c"
+  speaker: "Socrates"
+  aim: "The forms return, this time as the causes that Socrates was looking for."
+  steps:
+    - p: "What makes beautiful things beautiful is the same in all of them."
+      kind: scholars
+      refs: ["taylor1926:one-reason"]
+    - p: "No colour, no shape and nothing else that can be seen is the same in all beautiful things."
+      kind: scholars
+      refs: ["taylor1926:one-reason"]
+      also: [look-in-what-is-said]
+    - so: "What makes beautiful things beautiful is nothing that can be seen."
+      from: [1, 2]
+      at: "100c–d"
+      refs: ["plato:bloom-of-colour"]
+    - p: "Either something that can be seen makes beautiful things beautiful, or a share in beauty itself does."
+      kind: unstated
+    - so: "A share in beauty itself makes beautiful things beautiful."
+      from: [3, 4]
+      at: "100c–e"
+      refs: ["plato:partakes-of-beauty", "plato:by-beauty"]
+  notes:
+    - label: "The assumption behind the last proof"
+      text: >-
+        Socrates assumes that beauty itself, the good itself and greatness itself exist, and asks Cebes to
+        grant it. If Cebes does, Socrates hopes to prove that the soul is immortal
+        [^plato:absolute-beauty]. What holds for beauty is meant to hold for everything of the kind
+        [^plato:same-of-everything].
+    - label: "Taller by a head"
+      text: >-
+        One man is said to be taller than another by a head. But the shorter would then be shorter by the
+        same head, and a head is itself something small. Socrates prefers to say that the tall are tall
+        through greatness [^plato:taller-by-a-head].
+    - label: "A “safe” answer"
+      text: >-
+        Socrates calls his answer safe and perhaps foolish [^plato:safest-answer]. Larivée thinks that the
+        safety is the point: whoever holds the forms as an assumption need not be unsettled by every objection and will not come to hate arguments [^larivee2024:protects].
+    - label: "How things have a share in a form"
+      text: >-
+        Socrates says that he does not know how beauty comes to be in things
+        [^plato:presence-or-participation]. Taylor adds that Socrates nowhere explains what the relation is [^taylor1926:never-explained].
+  objections:
+    - label: "A form does not explain why something happens now"
+      by: "the philosopher Aristotle, as Vázquez explains the objection"
+      refs: ["vazquez2020:aristotle"]
+      steps:
+        - p: "The cause of a thing’s becoming beautiful explains why it becomes beautiful at one time and not at another."
+        - p: "Beauty itself does not explain why a thing becomes beautiful at one time and not at another."
+        - so: "Beauty itself is not the cause of a thing’s becoming beautiful."
+          from: [1, 2]
+      notes:
+        - label: "What Vázquez answers"
+          text: >-
+            Vázquez grants the point for forms alone. Vázquez thinks that Socrates still counts on a mind that
+            acts for the best, and that the forms are only one part of the explanation
+            [^vazquez2020:one-account].
+  questions:
+    - q: "In what way can a form be a cause?"
+      answers:
+        - label: "As a norm that things have to meet"
+          by: "Wiitala"
+          refs: ["wiitala2022:form-as-norm"]
+          steps:
+            - p: "Beauty itself lays down what a thing must be like to be beautiful."
+            - p: "Whatever lays down what a thing must be like to be so is a norm."
+            - so: "Beauty itself is a norm."
+              from: [1, 2]
+          notes:
+            - label: "The same kind of cause as before"
+              text: >-
+                For Wiitala the forms are causes in the same sense as the judgement of Socrates that it is
+                better to stay in prison [^wiitala2022:form-as-norm].
+
+- id: opposite-not-its-opposite
+  title: "No opposite becomes its own opposite"
+  passage: "102b–103c"
+  speaker: "Socrates"
+  aim: "Simmias is taller than Socrates and shorter than Phaedo, so he is both tall and short."
+  steps:
+    - p: "The greatness in a person never becomes smallness: it gives way or perishes when smallness comes."
+      kind: text
+      at: "102d–e"
+      refs: ["plato:greatness-in-us"]
+    - p: "What holds of greatness and smallness holds of all opposites."
+      kind: text
+      at: "102e–103a"
+      refs: ["plato:any-other-opposite"]
+    - so: "No opposite in a thing ever becomes its own opposite: it gives way or perishes when its opposite comes."
+      from: [1, 2]
+      at: "102e–103a"
+      refs: ["plato:any-other-opposite", "taylor1926:retreats"]
+  notes:
+    - label: "Tall and short at the same time"
+      text: >-
+        Simmias is not taller than Socrates because he is Simmias. Simmias is taller through the greatness that he has in comparison with the smallness of Socrates [^plato:simmias-between]. Castañeda sees here
+        that Plato understood what a relation between two things is
+        [^castaneda1971:relations].
+  objections:
+    - label: "Before, opposites came from their opposites"
+      by: "one of the listeners, in Plato’s text."
+      refs: ["plato:direct-contrary"]
+      steps:
+        - p: "Socrates said in the first proof that the greater comes from the smaller."
+        - p: "If the greater comes from the smaller, an opposite comes from its opposite."
+          kind: unstated
+        - so: "By what Socrates said in the first proof, an opposite comes from its opposite."
+          from: [1, 2]
+    - label: "A thing changes, and its qualities do not"
+      by: "Socrates, in Plato’s text; in his answer to the listener"
+      refs: ["plato:difference-in-cases"]
+      steps:
+        - p: "The first proof says that things change from one quality to the opposite, and the last proof says that no quality becomes its opposite."
+        - p: "Both can be true together: things change from one quality to the opposite, and no quality becomes its opposite."
+          kind: unstated
+        - so: "The first proof and the last proof say two things that can be true together."
+          from: [1, 2]
+
+- id: bearers-exclude-too
+  title: "What always brings an opposite never takes on the other"
+  passage: "103c–105b"
+  speaker: "Socrates"
+  aim: "Fire is not the same as heat, and yet fire never becomes cold."
+  steps:
+    - p: "Fire always brings heat, snow always brings cold, and the number three always brings the odd."
+      kind: text
+      at: "103c–104c"
+      refs: ["plato:never-without-oddness", "plato:fire-and-snow"]
+    - p: "Fire never takes on cold, snow never takes on heat, and the number three never takes on the even."
+      kind: text
+      at: "103d, 104b–c"
+      refs: ["plato:fire-and-snow", "plato:three-never-even"]
+      also: [opposite-not-its-opposite]
+    - p: "If fire, snow and three always bring one opposite and never take on the other, whatever always brings one never takes on the other."
+      kind: text
+      at: "105a"
+      refs: ["plato:general-conclusion"]
+    - so: "Whatever always brings one of two opposites never takes on the other."
+      from: [1, 2, 3]
+      at: "105a"
+      refs: ["plato:general-conclusion", "archerhind1883:contained-opposites"]
+  notes:
+    - label: "Give way or perish"
+      text: >-
+        Snow does not become warm snow. When heat comes, the snow gives way or perishes
+        [^plato:fire-and-snow]. Which of the two happens will matter at the end of the proof.
+    - label: "A better answer than the safe one"
+      text: >-
+        According to the safe answer, a body is hot through heat. Socrates can now also say that a body is hot
+        through fire, and ill through fever, because fire always brings heat and fever always brings
+        illness [^plato:superior-answer].
+  objections:
+    - label: "The example of the number one is wrong"
+      by: "Altman"
+      refs: ["altman2021:monad"]
+      steps:
+        - p: "Socrates says that the number one makes numbers odd, and so takes the number one to be odd."
+        - p: "For the Greeks the number one is not a number at all, and what is not a number is not odd."
+        - so: "Socrates takes to be odd what for the Greeks is not odd."
+          from: [1, 2]
+      notes:
+        - label: "A mistake on purpose"
+          text: >-
+            Altman believes that Plato put the mistake there for his pupils to find
+            [^altman2021:deliberate]. Stone finds nothing wrong: in an odd number of things one is left
+            over when they are divided into two equal groups, and the one left over makes the number odd
+            [^stone2018:unit-left-over].
+
+- id: soul-deathless
+  title: "The soul never takes on death"
+  passage: "105b–e"
+  speaker: "Socrates"
+  aim: "Socrates puts the soul in the place of fire, and life in the place of heat."
+  steps:
+    - p: "Whatever always brings one of two opposites never takes on the other."
+      kind: text
+      at: "105a"
+      refs: ["plato:general-conclusion"]
+      why: bearers-exclude-too
+    - p: "The soul always brings life, and life and death are two opposites."
+      kind: text
+      at: "105c–d"
+      refs: ["plato:bearing-life"]
+    - so: "The soul never takes on death."
+      from: [1, 2]
+      at: "105d–e"
+      refs: ["plato:never-receive"]
+    - p: "What never takes on death is immortal."
+      kind: text
+      at: "105e"
+      refs: ["plato:the-immortal"]
+    - so: "The soul is immortal."
+      from: [3, 4]
+      at: "105e"
+      refs: ["plato:soul-is-immortal"]
+  notes:
+    - label: "Is the soul a form?"
+      text: >-
+        Burnet holds that the soul need not be a form for the proof to work
+        [^burnet1911:need-not-be-form]. Archer-Hind thinks that the proof needs a form of soul between life
+        and the single soul, and calls it a weakness [^archerhind1883:idea-of-soul].
+    - label: "What “immortal” means so far"
+      text: >-
+        In Greek the word is athanatos, “deathless”. Archer-Hind explains that it says no more at first than
+        that the soul does not take on death: there is no dead soul, as there is no cold fire
+        [^archerhind1883:deathless].
+  objections:
+    - label: "The soul has life only as a gift"
+      by: "the ancient writer Justin, whom Chambers and Brodsky report."
+      refs: ["chambers2024:life-by-will", "brodsky2023:shares-in-life"]
+      against: 2
+      steps:
+        - p: "The soul has life only as long as God wills that it lives."
+        - p: "What has life only as long as somebody wills it does not always bring life."
+          kind: unstated
+        - so: "The soul does not always bring life."
+          from: [1, 2]
+      notes:
+        - label: "Who Justin was"
+          text: >-
+            Justin was a Christian writer of the second century AD. In his Dialogue with Trypho an old man
+            persuades him to give up the teaching of the Platonists about the soul
+            [^chambers2024:life-by-will].
+
+- id: soul-imperishable
+  title: "The soul is immortal and imperishable"
+  passage: "105e–107a"
+  speaker: "Socrates"
+  aim: "Snow never takes on heat, and yet it melts. Socrates has to show that the soul does not perish in such a way."
+  steps:
+    - p: "The soul is immortal."
+      kind: text
+      at: "105e"
+      refs: ["plato:soul-is-immortal"]
+      why: soul-deathless
+    - p: "Whatever is immortal is imperishable."
+      kind: text
+      at: "106c–e"
+      refs: ["plato:immortal-never-perishes", "burnet1911:ipso-facto"]
+      notes:
+        - label: "Who says so"
+          text: >-
+            Cebes says it, and Socrates agrees: if even the immortal could perish, nothing would be
+            imperishable, and nobody believes that a god or life itself will ever perish
+            [^plato:immortal-never-perishes].
+    - so: "The soul is immortal and imperishable."
+      from: [1, 2]
+      at: "106e–107a"
+      refs: ["plato:beyond-question"]
+  notes:
+    - label: "What happens at death"
+      text: >-
+        When death comes to a person, the mortal part dies, and the immortal part gives way and departs unharmed [^plato:retires].
+  objections:
+    - label: "Fire is always hot and can still be put out"
+      by: "Bossi"
+      refs: ["bossi2015:fire-put-out"]
+      against: 2
+      steps:
+        - p: "Fire never takes on cold, and yet fire can be put out."
+        - p: "If fire never takes on cold and can yet be put out, the soul may never take on death and yet perish."
+        - so: "The soul may never take on death and yet perish."
+          from: [1, 2]
+      notes:
+        - label: "What is granted without proof"
+          text: >-
+            Taylor makes the same point: that there is no dead soul does not show that the soul lives on
+            when the body dies, and the friends simply accept that the immortal is imperishable. For Taylor
+            it remains a matter of faith [^taylor1926:accepted]. Stone reports that Bostock finds the step
+            circular [^stone2018:bostock-circular].
+    - label: "“Deathless” is used in two meanings"
+      by: "Shorey"
+      refs: ["shorey1903:two-meanings"]
+      against: 2
+      steps:
+        - p: "The proof shows the soul to be “deathless” in one meaning only: not dead as long as there is life in it."
+        - p: "A proof that shows a thing to be “deathless” in this meaning only does not show that the thing cannot perish."
+        - so: "The proof does not show that the soul cannot perish."
+          from: [1, 2]
+    - label: "What never loses its nature lasts for ever"
+      by: "Stone, in defence of Socrates"
+      refs: ["stone2018:everlasting"]
+      steps:
+        - p: "Whatever never loses its essential quality lasts for ever."
+        - p: "The essential quality of the soul is life, and the soul never loses it."
+        - so: "The soul lasts for ever."
+          from: [1, 2]
+      notes:
+        - label: "Snow and living bodies"
+          text: >-
+            Snow can lose its cold and is then no longer snow. A living body can lose its life. The soul,
+            Stone says, is of another kind, since it is never without life
+            [^stone2018:everlasting].
+  questions:
+    - q: "Does the last proof show that a person is immortal?"
+      answers:
+        - label: "No, because it speaks only of what gives life"
+          by: "Baumgartner and Shorey"
+          refs: ["baumgartner1987:life-and-knowing", "shorey1903:not-the-individual"]
+          steps:
+            - p: "The last proof is about the soul as what gives life to a body."
+            - p: "What gives life to a body need not be the person."
+              kind: unstated
+            - p: "A proof about something that need not be the person does not show that the person is immortal."
+              kind: unstated
+            - so: "The last proof does not show that the person is immortal."
+              from: [1, 2, 3]
+    - q: "Is the matter settled for Socrates?"
+      answers:
+        - label: "No, the assumptions still have to be examined"
+          by: "Socrates and Simmias, in Plato’s text."
+          refs: ["plato:first-principles", "plato:absolute-beauty"]
+          steps:
+            - p: "The last proof rests on the assumption that the forms exist."
+              refs: ["plato:absolute-beauty"]
+            - p: "The assumptions of a proof have to be examined carefully, even if they seem certain."
+              refs: ["plato:first-principles"]
+            - so: "The assumption that the forms exist has to be examined carefully."
+              from: [1, 2]
+              refs: ["plato:first-principles"]
+          notes:
+            - label: "What Simmias still feels"
+              text: >-
+                Simmias has nothing to say against the proof, and still feels uncertain, because the matter
+                is so great and human beings are so weak [^plato:still-uncertain].
+            - label: "How certain is the outcome?"
+              text: >-
+                Baumgartner concludes that the proofs support a belief and give no knowledge
+                [^baumgartner1987:belief]. Bossi reports a dispute. For Sedley only Simmias and Cebes still have to examine the assumption, which Socrates has already confirmed. For Rowe Socrates himself claims no more than a high probability
+                [^bossi2015:sedley-rowe].
+
+- id: philosopher-cheerful
+  title: "A philosopher has good reason to face death cheerfully"
+  passage: "63e–64a, 67d–68b, 95b–e, 107a, 114d–115a"
+  speaker: "Socrates"
+  aim: "The defence that Socrates began in the morning lacked one thing: that the soul still exists after death."
+  steps:
+    - p: "The soul of a true philosopher can have no pure knowledge before death, and may hope for it afterwards if the soul still exists."
+      kind: text
+      at: "66e–67b"
+      refs: ["plato:real-cheer"]
+      why: wisdom-after-death
+    - p: "The soul is immortal and imperishable."
+      kind: text
+      at: "106e–107a"
+      refs: ["plato:beyond-question"]
+      why: soul-imperishable
+    - p: "What is immortal and imperishable still exists after death."
+      kind: unstated
+    - p: "A person whose soul may hope after death for what it cannot have before death has good reason to face death cheerfully."
+      kind: text
+      at: "67e–68b"
+      refs: ["plato:depart-with-joy"]
+      also: [absurd-to-fear, pleasure-nails-soul]
+    - so: "A true philosopher has good reason to face death cheerfully."
+      from: [1, 2, 3, 4]
+      at: "63e–64a, 114d–e"
+      refs: ["plato:real-cheer", "plato:good-cheer-about-soul"]
+  notes:
+    - label: "Cebes had called such confidence foolish"
+      text: >-
+        Cebes said that only a proof that the soul is wholly immortal and imperishable could make confidence
+        in death reasonable. The last proof is meant to give what he asked for
+        [^plato:foolish-confidence][^plato:cebes-convinced].
+    - label: "How Socrates dies"
+      text: >-
+        Socrates drinks the poison calmly and without changing colour, and tells his weeping friends to be
+        quiet [^plato:drinks-poison][^plato:be-quiet].
+  objections:
+    - label: "The hope is no stronger than the proof"
+      by: "Taylor"
+      refs: ["taylor1926:accepted"]
+      against: 2
+      steps:
+        - p: "The friends only accept that the soul is imperishable, and nobody has proved it."
+        - p: "What people only accept, and nobody has proved, is a matter of faith."
+          kind: unstated
+        - so: "The belief that the soul is imperishable is a matter of faith."
+          from: [1, 2]
+
+- id: care-for-soul
+  title: "Whoever has an immortal soul must take care of it"
+  passage: "107c–d"
+  speaker: "Socrates"
+  aim: "Immortality is no comfort for bad people."
+  steps:
+    - p: "The soul is immortal and imperishable."
+      kind: text
+      at: "107c"
+      refs: ["plato:manifestly-immortal"]
+      why: soul-imperishable
+    - p: "If the soul is immortal and imperishable, nobody is freed from the evil in his soul by dying."
+      kind: text
+      at: "107c"
+      refs: ["plato:good-bargain", "gutierrez2021:point-in-ethics"]
+    - so: "Nobody is freed from the evil in his soul by dying."
+      from: [1, 2]
+      at: "107c"
+      refs: ["plato:manifestly-immortal"]
+    - p: "Whoever is not freed from the evil in his soul by dying must become good and wise to be freed from it."
+      kind: text
+      at: "107c–d"
+      refs: ["plato:manifestly-immortal"]
+      also: [true-virtue]
+    - so: "Everybody must become good and wise to be freed from the evil in his soul."
+      from: [3, 4]
+      at: "107c–d"
+      refs: ["plato:manifestly-immortal", "plato:what-care"]
+  notes:
+    - label: "What the soul takes along"
+      text: >-
+        The soul takes nothing to the world of the dead but what it has learned and how it was brought up
+        [^plato:nurture-and-education]. A guide leads it there, where it is judged and stays until it is
+        led back [^plato:guide-of-souls].
+    - label: "An advantage for the wicked"
+      text: >-
+        If death were the end of everything, bad people would gain by dying, because they would lose their
+        wickedness together with their souls [^plato:good-bargain]. Jucksch notes that Socrates takes for
+        granted here that everybody gets what he deserves
+        [^jucksch2000:justice-presupposed].
+    - label: "Is goodness only a means?"
+      text: >-
+        Archer-Hind thinks that immortality has no place in what Plato really teaches about living well.
+        Socrates would speak of it here for people who cannot know the good itself
+        [^archerhind1883:inducement].
+
+- id: earth-needs-no-support
+  title: "The earth rests in the middle without a support"
+  passage: "108c–109a"
+  speaker: "Socrates"
+  aim: "Socrates describes the places to which souls go, and begins with the earth as a whole."
+  steps:
+    - p: "The earth is in the middle of the heaven, and the heaven is alike on all sides."
+      kind: text
+      at: "108e–109a"
+      refs: ["plato:round-body"]
+    - p: "What is in the middle of something that is alike on all sides has no reason to move in one direction rather than another."
+      kind: text
+      at: "109a"
+      refs: ["plato:equably-diffused"]
+    - p: "What has no reason to move in one direction rather than another stays where it is without a support."
+      kind: text
+      at: "109a"
+      refs: ["plato:equably-diffused"]
+    - so: "The earth stays where it is without a support."
+      from: [1, 2, 3]
+      at: "109a"
+      refs: ["plato:round-body", "couprie2006:no-reason-to-move"]
+  notes:
+    - label: "A round earth"
+      text: >-
+        Socrates calls the earth round. Couprie shows that a ball is meant and not a disc, and that the
+        thought was not new when Plato wrote [^couprie2006:sphere][^couprie2006:already-known].
+    - label: "An older thinker"
+      text: >-
+        Freire sees behind the argument the philosopher Anaximander, for whom the earth stays in place
+        because it is equally far from everything [^freire2017:anaximander].
+  objections:
+    - label: "A hair pulled from all sides"
+      by: "the philosopher Aristotle, whom Couprie reports."
+      refs: ["couprie2006:aristotle-hair"]
+      against: 3
+      steps:
+        - p: "If the reasoning about the earth were right, a hair that is pulled equally hard from all sides would never break."
+        - p: "Some hairs that are pulled equally hard from all sides break."
+          kind: unstated
+        - so: "The reasoning about the earth is not right."
+          from: [1, 2]
+
+- id: we-live-in-hollows
+  title: "People live in a hollow and think that they live on top"
+  passage: "109b–110a"
+  speaker: "Socrates"
+  aim: "The earth that people know is only a small and spoiled part of the true earth."
+  steps:
+    - p: "Life under water makes people take water for sky."
+      kind: text
+      at: "109c–d"
+      refs: ["plato:bottom-of-the-sea"]
+    - p: "People live under air, in hollows of the earth."
+      kind: text
+      at: "109b–e"
+      refs: ["plato:hollows", "plato:feebleness"]
+    - p: "If life under water makes people take water for sky, life under air makes people take air for sky."
+      kind: unstated
+    - so: "People take air for sky."
+      from: [1, 2, 3]
+      at: "109d"
+      refs: ["plato:feebleness"]
+  notes:
+    - label: "The true earth"
+      text: >-
+        Whoever could fly to the upper edge of the air, like a fish that puts its head out of the water,
+        would see the true sky [^plato:head-out-of-water]. On the true earth everything is purer and
+        brighter, and our precious stones are splinters of the stones there [^plato:precious-stones].
+    - label: "A ball of twelve pieces"
+      text: >-
+        Seen from above, the earth looks like a ball sewn from twelve pieces of coloured leather
+        [^plato:twelve-pieces]. Couprie supposes that the twelve pieces are the hollows
+        [^couprie2006:twelve-faces].
+    - label: "Science or story?"
+      text: >-
+        Couprie counts the hollows as a description of the earth we know, and the true earth as part of the
+        story [^couprie2006:myth-and-science]. For Burnet a story has its place only where strict method
+        cannot reach [^burnet1911:place-of-myth].
+
+- id: noble-risk
+  title: "Something like the story may be believed"
+  passage: "110b–114d"
+  speaker: "Socrates"
+  aim: "Socrates tells a long story about what happens to the dead, and then says how far one may trust it."
+  steps:
+    - p: "The soul has been shown to be immortal."
+      kind: text
+      at: "114d"
+      refs: ["plato:glorious-venture"]
+      also: [care-for-soul]
+    - p: "If the soul has been shown to be immortal, a sensible person may risk believing that something like the story is true."
+      kind: text
+      at: "114d"
+      refs: ["plato:glorious-venture"]
+      also: [earth-needs-no-support, we-live-in-hollows]
+    - so: "A sensible person may risk believing that something like the story is true."
+      from: [1, 2]
+      at: "114d"
+      refs: ["plato:glorious-venture"]
+  notes:
+    - label: "Nobody should insist on the details"
+      text: >-
+        Socrates says that no sensible person would claim that everything is exactly as he has told it
+        [^plato:not-exactly-true].
+    - label: "What the story says about the dead"
+      text: >-
+        The dead are judged. People who lived neither well nor badly are cleansed at a lake. People who cannot be healed are thrown into Tartarus, a chasm under the earth, for ever. Others are released only when their victims forgive them. The good go to the true earth, and philosophers to places still
+        more beautiful [^plato:neither-well-nor-ill][^plato:tartarus][^plato:victims][^plato:mansions].
+    - label: "Hard to take literally"
+      text: >-
+        Dorter asks, as Atasever reports, what becomes of a wrongdoer whose victim never forgives, or is in
+        Tartarus himself [^atasever2026:dorter-victims].
+    - label: "A charm once more"
+      text: >-
+        One should sing the story to oneself like a charm, Socrates adds [^plato:comfort-himself]. Rachid
+        concludes that the story is meant to form a philosopher’s character and not to be held for
+        certain [^rachid2022:charm].
+  questions:
+    - q: "Why is the risk a noble one?"
+      answers:
+        - label: "Because the belief makes life better whatever comes"
+          by: "Bossi"
+          refs: ["bossi2015:noble-risk"]
+          steps:
+            - p: "The belief in immortality gives order to a life and courage before death, whatever comes afterwards."
+            - p: "Whoever takes a risk for what gives order to a life and courage before death acts nobly."
+            - so: "Whoever takes a risk for the belief in immortality acts nobly."
+              from: [1, 2]
+        - label: "Because it is hardly a risk at all"
+          by: "Jucksch"
+          refs: ["jucksch2000:no-risk"]
+          steps:
+            - p: "The choices of Socrates rest on grounds that he can know."
+            - p: "Whoever chooses on grounds that he can know takes no blind risk."
+              kind: unstated
+            - so: "Socrates takes no blind risk."
+              from: [1, 2]
+
+- id: body-not-socrates
+  title: "The body that is buried is not Socrates"
+  passage: "115c–116a"
+  speaker: "Socrates"
+  aim: "Crito asks how Socrates wants to be buried, as if nothing had been said all day."
+  steps:
+    - p: "Socrates is the one who is talking and arguing with his friends."
+      kind: text
+      at: "115c"
+      refs: ["plato:same-socrates"]
+    - p: "The dead body will not be the one who is talking and arguing with his friends."
+      kind: text
+      at: "115c–d"
+      refs: ["plato:same-socrates"]
+    - so: "The dead body will not be Socrates."
+      from: [1, 2]
+      at: "115c–e"
+      refs: ["plato:same-socrates", "casnati2021:true-self"]
+    - p: "Crito will bury nothing but the dead body."
+      kind: text
+      at: "115e"
+      refs: ["plato:burying-body-only"]
+    - so: "Crito will not bury Socrates."
+      from: [3, 4]
+      at: "115e"
+      refs: ["plato:burying-body-only"]
+  notes:
+    - label: "“You must get hold of me first”"
+      text: >-
+        Crito may bury him as he likes, Socrates says, if he can catch him
+        [^plato:get-hold-of-me]. Petraki sees in the joke, and in the bath that Socrates takes himself, that
+        burial does not matter to him [^petraki2021:burial]. Poddis compares the great funerals in Homer’s
+        poems [^poddis2010:homeric-funerals].
+    - label: "A pledge for the soul"
+      text: >-
+        At the trial Crito had stood surety that Socrates would stay. The friends are now to stand surety
+        to Crito that Socrates will not stay but go away [^plato:surety].
+    - label: "The last request"
+      text: >-
+        The friends ask what they can do for Socrates. Socrates asks only what he has always asked: that they take care of themselves [^plato:take-care].
+
+- id: no-gain-in-delay
+  title: "Socrates gains nothing by waiting for sunset"
+  passage: "116e–117a"
+  speaker: "Socrates"
+  aim: "Crito begs Socrates to wait, because others have put off the poison until late in the evening."
+  steps:
+    - p: "Socrates believes that he would gain nothing by putting off death."
+      kind: text
+      at: "117a"
+      refs: ["plato:nothing-to-gain"]
+      also: [crito/death-not-feared]
+    - p: "Whoever believes that he would gain nothing by putting off death and still puts it off makes himself ridiculous."
+      kind: text
+      at: "117a"
+      refs: ["plato:nothing-to-gain"]
+    - so: "If Socrates put off death, he would make himself ridiculous."
+      from: [1, 2]
+      at: "117a"
+      refs: ["plato:nothing-to-gain"]
+  notes:
+    - label: "Socrates and Theseus"
+      text: >-
+        Several scholars compare the two. Florez sees Socrates saving his companions as Theseus did
+        [^florez2016:theseus]. Marino thinks that he fails, because the arguments do not convince the
+        friends [^marino2003:failed-theseus].
+    - label: "The last hour"
+      text: >-
+        Socrates thanks the jailer, who weeps, and prays for a good journey
+        [^plato:jailer][^plato:prosper-my-journey]. Then Socrates drinks the poison calmly, and tells his weeping friends to be quiet [^plato:drinks-poison][^plato:be-quiet].
+
+- id: proofs-together
+  title: "How do the proofs belong together?"
+  passage: "69e–107b"
+  speaker: "The works read"
+  aim: "Socrates gives several proofs one after another. Scholars disagree about why one was not enough."
+  versions:
+    - label: "The proofs are steps of one proof"
+      by: "Archer-Hind and Ritchie"
+      refs: ["archerhind1883:one-in-the-end", "ritchie1886:steps-of-one"]
+      steps:
+        - p: "Every proof after the first completes the one before it and carries it further."
+        - p: "Proofs of which each completes the one before it and carries it further are steps of one proof."
+          kind: unstated
+        - so: "The proofs are steps of one proof."
+          from: [1, 2]
+    - label: "Each answers a different fear"
+      by: "Huang"
+      refs: ["huang2026:different-worries"]
+      steps:
+        - p: "Cebes thinks of the soul as what keeps a body alive, and Simmias as what thinks."
+        - p: "Whoever answers people with different ideas of the soul has to give them different proofs."
+          kind: unstated
+        - so: "Whoever answers Cebes and Simmias has to give them different proofs."
+          from: [1, 2]
+    - label: "The proofs are meant to make a hope reasonable"
+      by: "Baumgartner and Xavier"
+      refs: ["baumgartner1987:belief", "xavier2016:likely-conviction"]
+      steps:
+        - p: "Socrates and Simmias agree that nobody can be certain in this life about what comes after death."
+        - p: "Whoever thinks that nobody can be certain in this life about a matter offers no proofs to make people certain about it."
+          kind: unstated
+        - so: "Socrates offers no proofs to make people certain about what comes after death."
+          from: [1, 2]
+      notes:
+        - label: "Where Simmias says it"
+          text: >-
+            Certainty about such questions is very hard or impossible in this life, Simmias says, so one must
+            take the best human account as a raft [^plato:hard-or-impossible][^plato:raft].
+        - label: "Doubts of an enlightened age"
+          text: >-
+            Baumgartner follows Gadamer: the proofs are meant to remove doubts that came from the science of
+            the time, and not to create a belief [^baumgartner1987:gadamer].
+
+- id: who-survives
+  title: "Is it the person who lives on, or only soul in general?"
+  passage: "70b, 105c–107a"
+  speaker: "The works read"
+  aim: "Cebes wanted to know whether the soul of a dead person exists and can think."
+  versions:
+    - label: "Only soul in general is shown to be immortal"
+      by: "Archer-Hind and Shorey"
+      refs: ["archerhind1883:life-as-such", "shorey1903:not-the-individual"]
+      steps:
+        - p: "The proofs show only what follows from the endlessness of soul as such."
+        - p: "From the endlessness of soul as such, it does not follow that the soul of a single person never ends."
+        - so: "The proofs do not show that the soul of a single person never ends."
+          from: [1, 2]
+      notes:
+        - label: "What Plato believed himself"
+          text: >-
+            Archer-Hind thinks that Plato probably believed in the survival of persons, and knew that he
+            could not prove it [^archerhind1883:plato-believed]. Shorey guesses that Plato would not say so
+            at a deathbed [^shorey1903:death-bed].
+    - label: "The story of the dead needs persons"
+      by: "Xavier and Brisson"
+      refs: ["xavier2016:same-subject", "brisson2002:memory"]
+      steps:
+        - p: "Reward and punishment after death make sense only if the dead are the same persons and remember their lives."
+        - p: "Socrates speaks of reward and punishment after death."
+          kind: unstated
+        - p: "Whoever speaks of what makes sense only on a condition means that the condition holds."
+          kind: unstated
+        - so: "Socrates means that the dead are the same persons and remember their lives."
+          from: [1, 2, 3]
+          refs: ["brisson2002:memory"]
+    - label: "Only a philosopher could live on as the same person"
+      by: "Baumgartner"
+      refs: ["baumgartner1987:identity"]
+      steps:
+        - p: "Whoever is born again and again without knowing it does not live on as the same person."
+        - p: "Everybody but the philosopher is born again and again without knowing it."
+        - so: "Everybody but the philosopher does not live on as the same person."
+          from: [1, 2]
+
+- id: socrates-or-plato
+  title: "Did Socrates believe all this, or Plato?"
+  passage: "57a–118a"
+  speaker: "The works read"
+  aim: "Plato wrote the dialogue years later, and lets Phaedo say that Plato himself was ill on the last day."
+  versions:
+    - label: "Socrates: Plato would not have invented his last words"
+      by: "Burnet and Taylor"
+      refs: ["burnet1911:piety", "burnet1911:every-detail", "taylor1926:historical"]
+      steps:
+        - p: "Several friends who had been in the prison were alive to read the dialogue."
+          refs: ["taylor1926:historical"]
+        - p: "If friends who had been in the prison were alive to read the dialogue, a false report would have been found out and resented."
+          refs: ["taylor1926:historical"]
+        - p: "If a false report would have been found out and resented, Plato probably did not write one."
+          kind: unstated
+        - so: "Plato probably did not write a false report of the last conversation."
+          from: [1, 2, 3]
+      notes:
+        - label: "What Burnet concludes"
+          text: >-
+            For Burnet even the forms belong to Socrates and to Pythagoreans around him, because everybody
+            in the dialogue already knows them [^burnet1911:forms-familiar].
+    - label: "Plato: he tells the death as a poet would"
+      by: "Poddis"
+      refs: ["poddis2010:poetic-creation"]
+      steps:
+        - p: "Death by this poison is violent: the dying person is dizzy, confused and unable to breathe."
+        - p: "The death of Socrates is a death by this poison, and Plato makes it calm in the story of it."
+        - p: "Whoever makes a violent death calm in the story of it shapes the story as a poet does."
+          kind: unstated
+        - so: "Plato shapes the story of the death as a poet does."
+          from: [1, 2, 3]
+      notes:
+        - label: "Plato was not there"
+          text: >-
+            Phaedo says that Plato was ill on the last day [^plato:plato-was-ill]. Plato can have known the
+            conversation only from others.
+        - label: "The story of the young Socrates"
+          text: >-
+            Some scholars have taken even the story of [[a:natural-causes-fail|the young Socrates and the
+            science of his time]] for an invention or for Plato’s own story. Matsui and Cornelli add that the
+            dispute has become quieter [^cornelli2017:true-or-fiction].
+
+- id: apology-or-phaedo
+  title: "Does the Phaedo contradict the Apology about death?"
+  passage: "63b–c, 107a"
+  speaker: "The works read"
+  aim: "Before the court Socrates left open whether death is a dreamless sleep or a journey to another place."
+  versions:
+    - label: "Yes, Socrates is now certain of what he left open"
+      by: "Guimarães"
+      refs: ["guimaraes2024:left-open"]
+      steps:
+        - p: "In the Apology Socrates leaves open whether there is anything after death."
+          also: [apology/death-is-good]
+        - p: "In the Phaedo Socrates is sure that there is something after death."
+        - p: "Whoever leaves open in one work what he is sure of in another does not say the same in both works."
+          kind: unstated
+        - so: "Socrates does not say the same about death in both works."
+          from: [1, 2, 3]
+    - label: "No, he only speaks to other people"
+      by: "Rahmati and Burnet"
+      refs: ["rahmati2006:other-audience", "burnet1911:court-speech", rowe1997]
+      steps:
+        - p: "About death Socrates speaks differently to a court, in the Apology, and to friends, in the Phaedo."
+        - p: "Whoever speaks differently to a court and to friends need not have changed his mind."
+        - so: "Socrates need not have changed his mind between the two works."
+          from: [1, 2]
+
+- id: cock-for-asclepius
+  title: "Why does Socrates owe a cock to Asclepius?"
+  passage: "118a"
+  speaker: "The works read"
+  aim: "Asclepius is the god of healing, and people who were cured gave him a cock. Socrates asks Crito to pay the debt."
+  versions:
+    - label: "Death cures the soul of life in a body"
+      by: "Archer-Hind"
+      refs: ["archerhind1883:cock"]
+      steps:
+        - p: "Socrates owes the cock for a cure that he receives by dying."
+          kind: unstated
+        - p: "The only cure that Socrates receives by dying is the cure from life in a body."
+        - so: "Socrates owes the cock for the cure from life in a body."
+          from: [1, 2]
+      notes:
+        - label: "What speaks against it"
+          text: >-
+            Atasever calls it the commonest reading today and reports two doubts. Gallop points out that
+            Cebes, and not Socrates, compared life in a body with an illness. Most points out that
+            Asclepius gives life back and does not give death
+            [^atasever2026:gallop-most][^plato:sort-of-disease].
+    - label: "The friends are cured of the fear of death and the hatred of arguments"
+      by: "Costa and Cornelli"
+      refs: ["costa2024:cured-friends"]
+      steps:
+        - p: "On the last day Socrates fights two evils of the soul: the fear of death and the hatred of arguments."
+        - p: "At the end of the day Socrates and his friends have been freed of both evils for the time being."
+        - p: "Whoever has been freed of an evil of the soul has reason to thank the god of healing."
+          kind: unstated
+        - so: "Socrates and his friends have reason to thank the god of healing."
+          from: [1, 2, 3]
+      notes:
+        - label: "Why “we” owe the cock"
+          text: >-
+            Socrates says “I” in Jowett’s translation and “we” in the Greek. The debt is thus one that Socrates shares with his friends [^plato:owe-a-cock].

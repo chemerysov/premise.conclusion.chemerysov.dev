@@ -1,0 +1,34 @@
+---
+// The bottom of every page of arguments: the works, then each reference in
+// detail and, on the pages about a whole work, what is missing.
+import Details from "./Details.astro";
+import Gaps from "./Gaps.astro";
+import Works from "./Works.astro";
+import type { Numbers, Topic } from "../lib/content";
+
+interface Props {
+	topic: Topic;
+	numbers: Numbers;
+	gaps?: boolean;
+}
+const { topic, numbers, gaps = false } = Astro.props;
+---
+
+<section class="refs">
+	<h2 id="sources">Sources</h2>
+	{
+		gaps && (
+			<>
+				<h3 id="gaps">Gaps in the sources</h3>
+				<Gaps topic={topic} />
+			</>
+		)
+	}
+	<h3 id="works">Works used</h3>
+	<p class="small">
+		This list is an overview. The <a href="#details">references in detail</a> give the exact place in each work, what the work says there, and the legal basis for using it.
+	</p>
+	<Works topic={topic} numbers={numbers} />
+	<h3 id="details">References in detail</h3>
+	<Details topic={topic} numbers={numbers} />
+</section>

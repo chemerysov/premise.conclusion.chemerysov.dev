@@ -1,0 +1,822 @@
+---
+// The frame of every page: the bar, the text, and the footer. The headings of the page become its table of
+// contents, which stays within reach in the bar at the top; a heading without
+// an id gets one here, and the headings of what is being read stay in view
+// in one line under the bar. A page with the chart of a work puts it in the slot
+// "chart": the chart stands before the text in the page, the text keeps to
+// the left so that the chart has room beside it, and the bar gets a tab that
+// opens the chart on a narrow screen.
+import { topics } from "../lib/content";
+import type { Download } from "../lib/file";
+import Dots from "../components/Dots.astro";
+import Notice from "../components/Notice.astro";
+import "../styles/fonts.css";
+import "../styles/site.css";
+
+interface Props {
+	title: string;
+	description: string;
+	// For a page that presents scholarship: no expert has reviewed it.
+	notice?: boolean;
+	// The lowest level of heading that the contents name.
+	depth?: 3 | 4;
+	// The landing page, which lays itself out and is not held to one column of text.
+	open?: boolean;
+	// Kept out of search results: the 404, which has no address of its own.
+	noindex?: boolean;
+	// The files that the page can be downloaded as.
+	files?: Download[];
+}
+const { title, description, notice = false, depth = 3, open = false, noindex = false, files = [] } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const name = "Premise, Conclusion";
+const here = Astro.url.pathname;
+const current = (path: string) => (here === path ? ("page" as const) : undefined);
+
+const entries: { level: number; id: string; text: string }[] = [];
+const taken = new Set<string>();
+// The headings of a piece of the page, each with an id, noted for the contents.
+const outline = (piece: string) =>
+	piece.replace(depth === 4 ? /<h([234])((?:\s[^>]*)?)>([\s\S]*?)<\/h\1>/g : /<h([23])((?:\s[^>]*)?)>([\s\S]*?)<\/h\1>/g, (_, level, attributes, inner) => {
+		const text = inner.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
+		let id = attributes.match(/\sid="([^"]+)"/)?.[1];
+		if (!id) {
+			const base = text.replace(/&[a-z]+;/g, " ").normalize("NFD").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+			id = base;
+			for (let n = 2; taken.has(id!); n++) id = `${base}-${n}`;
+			attributes += ` id="${id}"`;
+		}
+		taken.add(id!);
+		entries.push({ level: Number(level), id: id!, text });
+		return `<h${level}${attributes}>${inner}</h${level}>`;
+	});
+const chart = Astro.slots.has("chart") ? outline(await Astro.slots.render("chart")) : "";
+// The notice stands under the title, and under the line that belongs to the title of a work.
+const html = outline(await Astro.slots.render("default"));
+const end = html.includes("</hgroup>") ? "</hgroup>" : "</h1>";
+const cut = html.includes(end) ? html.indexOf(end) + end.length : 0;
+const [top, rest] = [html.slice(0, cut), html.slice(cut)];
+---
+
+<!doctype html>
+<html lang="en" class:list={{ headed: entries.length > 0 }}>
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<script is:inline>
+			// Runs before anything is drawn. It marks the page as one with scripts, so that what a script lays out is held
+			// back until the script has done so and never shows in another form first. A page opened at a place (an address
+			// with #) is held back until the place has come in from the network, and is then drawn with the place at the
+			// top: the head of the page never shows first. A move back or forward and a reload keep the position that the
+			// browser restores. Where the browser changes pages with a transition, the thing that was pressed and the place
+			// it leads to are named as one, so that the thing travels to its place while the page changes around it.
+			(function () {
+				var root = document.documentElement;
+				root.classList.add("js");
+				root.classList.add("grown");
+				// Marks a place once the reader has arrived there: one hairline in ink is drawn across its head and fades.
+				// No colour and no shadow; after a change of page the line waits until the page has come in.
+				window.settle = function (place, late) {
+					if (!place || place.closest(".sources, dfn")) return;
+					if (place.classList.contains("card-title") && place.closest(".card")) place = place.closest(".card");
+					var before = document.querySelector(".arrival");
+					if (before) {
+						before.parentNode.classList.remove("marked");
+						before.remove();
+					}
+					// The line belongs to the place, so that it stays with the place while the page above is still coming in.
+					var line = document.createElement("span");
+					line.className = "arrival";
+					line.setAttribute("aria-hidden", "true");
+					if (late) line.style.animationDelay = "0.5s";
+					place.classList.add("marked");
+					place.appendChild(line);
+					setTimeout(function () {
+						if (line.parentNode) line.parentNode.classList.remove("marked");
+						line.remove();
+					}, 2600);
+				};
+				// The whole of a thing: an argument stands for its card.
+				function whole(thing) {
+					return thing && thing.classList.contains("card-title") && thing.closest(".card") ? thing.closest(".card") : thing;
+				}
+				// With a pointer only: on a phone the page changes as a whole (see the styles).
+				var fine = window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+				function name(thing, transition) {
+					if (!thing || !fine) return;
+					thing.style.viewTransitionName = "place";
+					var clear = function () {
+						thing.style.viewTransitionName = "";
+					};
+					transition.finished.then(clear, clear);
+				}
+				var pressed = null;
+				document.addEventListener(
+					"click",
+					function (event) {
+						pressed = event.target && event.target.closest ? event.target.closest("a[href]") : null;
+					},
+					true,
+				);
+				window.addEventListener("pageswap", function (event) {
+					if (!event.viewTransition) return;
+					var from = pressed && (pressed.closest(".side") || pressed.closest("h2, h3, h4, h5, h6, .asks"));
+					name(from ? whole(from) : document.querySelector(".peek.shown > div"), event.viewTransition);
+				});
+
+				var id = "";
+				try {
+					id = decodeURIComponent(location.hash.slice(1));
+				} catch (error) {}
+				var entry = window.performance && performance.getEntriesByType ? performance.getEntriesByType("navigation")[0] : null;
+				// Safari names a move back or forward only through the older interface.
+				var older = window.performance && performance.navigation ? performance.navigation.type : 0;
+				var fresh = Boolean(id) && id !== "top" && id !== "chart" && older === 0 && (!entry || entry.type === "navigate");
+				window.addEventListener("pagereveal", function (event) {
+					if (event.viewTransition && fresh) name(whole(document.getElementById(id)), event.viewTransition);
+				});
+				// A move back or forward returns to where the page was left. Browsers see to that themselves, but Safari goes to
+				// the place named in the address when a long page comes in slowly, and any browser may draw the head of the
+				// page first. The position is noted when the page is left; on the way back the text is held until the page
+				// is long enough, and is then drawn there.
+				// The address is read when the page is left: a link to a place on the same page changes it meanwhile.
+				var note = function () {
+					return "left:" + location.pathname + location.search + location.hash;
+				};
+				window.addEventListener("pagehide", function () {
+					try {
+						sessionStorage.setItem(note(), String(Math.round(window.pageYOffset)));
+					} catch (error) {}
+				});
+				var again = older === 2 || (entry && entry.type === "back_forward");
+				var left = 0;
+				try {
+					left = again ? Number(sessionStorage.getItem(note())) || 0 : 0;
+				} catch (error) {}
+				if (left > 0) {
+					var moved = false;
+					var touch = function () {
+						moved = true;
+					};
+					window.addEventListener("wheel", touch, { passive: true });
+					window.addEventListener("touchstart", touch, { passive: true });
+					window.addEventListener("keydown", touch);
+					root.classList.add("arriving");
+					var seen = null;
+					var back = function (anyway) {
+						if (!root.classList.contains("arriving")) return;
+						if (anyway !== true && document.readyState === "loading" && root.scrollHeight < left + window.innerHeight) return;
+						if (!moved) window.scrollTo(0, left);
+						if (window.running) window.running();
+						root.classList.remove("arriving");
+						if (seen) seen.disconnect();
+					};
+					if (window.MutationObserver) {
+						seen = new MutationObserver(back);
+						seen.observe(root, { childList: true, subtree: true });
+					}
+					document.addEventListener("DOMContentLoaded", function () {
+						back(true);
+					});
+					// Once more when everything has loaded, where a browser has gone to the place in the address meanwhile.
+					window.addEventListener("load", function () {
+						setTimeout(function () {
+							if (!moved && Math.abs(window.pageYOffset - left) > 2) window.scrollTo(0, left);
+						}, 0);
+					});
+					setTimeout(function () {
+						back(true);
+					}, 4000);
+				}
+				if (!fresh) return;
+				// Where the browser knows the request, it draws nothing at all until the place is there.
+				var hold = document.createElement("link");
+				hold.rel = "expect";
+				hold.href = location.hash;
+				hold.setAttribute("blocking", "render");
+				document.head.appendChild(hold);
+				root.classList.add("arriving");
+				var watcher = null;
+				var timer = 0;
+				var landed = false;
+				function land(anyway) {
+					if (landed) return;
+					var place = document.getElementById(id);
+					if (!place && anyway !== true && document.readyState === "loading") return;
+					landed = true;
+					if (place) {
+						// The page below the place may still be on its way: room is kept for it, so that the place can stand at the top.
+						if (document.readyState === "loading") document.body.style.minHeight = Math.ceil(window.pageYOffset + place.getBoundingClientRect().bottom + window.innerHeight) + "px";
+						place.scrollIntoView();
+					}
+					var shown = false;
+					var show = function () {
+						if (shown) return;
+						shown = true;
+						if (place) {
+							// Once more: with their own letters the lines above the place have their final height.
+							place.scrollIntoView();
+							window.settle(place, true);
+						}
+						// The line under the bar names where the place is before the page shows.
+						if (window.running) window.running();
+						root.classList.remove("arriving");
+					};
+					// The page shows once its letters have come. Shown before, its text is drawn without letters for a moment, and
+					// the place moves when the letters come and the lines above take another height. Where the letters are there
+					// already, the page shows at once, in the same picture.
+					var fonts = document.fonts;
+					var faces = ['1em "Newsreader"', 'italic 1em "Newsreader"', '1em "Inter"'];
+					var ready = true;
+					try {
+						for (var f = 0; fonts && fonts.check && f < faces.length; f++) if (!fonts.check(faces[f])) ready = false;
+						if (fonts && fonts.status === "loading") ready = false;
+					} catch (error) {}
+					if (!ready && fonts.load && window.Promise) {
+						var loads = [];
+						for (var g = 0; g < faces.length; g++) loads.push(fonts.load(faces[g]));
+						Promise.all(loads).then(show, show);
+						setTimeout(show, 1500);
+					} else show();
+					// Until the page has loaded, the place is held where it stands: whatever changes the height of the page above
+					// it meanwhile would move it, and the browser would set it right only when the page is complete (Safari on a
+					// phone showed the place too far up for most of a second). The hold ends when the reader moves the page.
+					if (place) {
+						var pin = null;
+						var free = function () {
+							if (pin) pin.disconnect();
+							pin = null;
+							place = null;
+							window.removeEventListener("wheel", free);
+							window.removeEventListener("touchstart", free);
+							window.removeEventListener("keydown", free);
+						};
+						var keep = function () {
+							if (!place || !shown) return;
+							var want = parseFloat(getComputedStyle(place).scrollMarginTop) || 0;
+							if (Math.abs(place.getBoundingClientRect().top - want) < 1.5) return;
+							place.scrollIntoView();
+							if (window.running) window.running();
+						};
+						window.addEventListener("wheel", free, { passive: true });
+						window.addEventListener("touchstart", free, { passive: true });
+						window.addEventListener("keydown", free);
+						if (window.ResizeObserver) {
+							pin = new ResizeObserver(keep);
+							// The text itself is watched: while the page is still coming in, the body keeps the height that was set
+							// for it above, whatever happens to the lines inside it.
+							pin.observe(place.closest("main") || document.body);
+							pin.observe(document.body);
+						}
+						if (fonts && fonts.ready && fonts.ready.then) fonts.ready.then(keep, keep);
+						window.addEventListener("load", function () {
+							keep();
+							setTimeout(function () {
+								keep();
+								free();
+							}, 800);
+						});
+					}
+					if (watcher) watcher.disconnect();
+					clearTimeout(timer);
+				}
+				if (window.MutationObserver) {
+					watcher = new MutationObserver(land);
+					watcher.observe(root, { childList: true, subtree: true });
+				}
+				document.addEventListener("DOMContentLoaded", function () {
+					land(true);
+					document.body.style.minHeight = "";
+				});
+				// Whatever happens, the page shows after four seconds. Where the place has not come in by then, the page still
+				// goes to it when it does, unless the reader has moved the page meanwhile.
+				timer = setTimeout(function () {
+					if (landed) return;
+					root.classList.remove("arriving");
+					var touched = false;
+					var mark = function () {
+						touched = true;
+					};
+					window.addEventListener("wheel", mark, { passive: true });
+					window.addEventListener("touchstart", mark, { passive: true });
+					window.addEventListener("keydown", mark);
+					var late = function () {
+						if (landed) return;
+						var place = document.getElementById(id);
+						if (!place && document.readyState === "loading") return;
+						landed = true;
+						if (watcher) watcher.disconnect();
+						if (place && !touched) {
+							place.scrollIntoView();
+							window.settle(place, false);
+						}
+					};
+					if (watcher) watcher.disconnect();
+					if (window.MutationObserver) {
+						watcher = new MutationObserver(late);
+						watcher.observe(root, { childList: true, subtree: true });
+					}
+					document.addEventListener("DOMContentLoaded", late);
+				}, 4000);
+			})();
+		</script>
+		<title>{title === name ? name : `${title} · ${name}`}</title>
+		<meta name="description" content={description} />
+		{noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
+		<meta property="og:type" content="article" />
+		<meta property="og:title" content={title} />
+		<meta property="og:description" content={description} />
+		{!noindex && <meta property="og:url" content={canonical} />}
+		<meta property="og:image" content={new URL("/preview.png", Astro.site)} />
+		<meta property="og:image:width" content="1200" />
+		<meta property="og:image:height" content="630" />
+		<meta property="og:image:alt" content="The chart of the central argument of Plato’s Crito, in black boxes joined by lines." />
+		<meta name="twitter:card" content="summary_large_image" />
+		<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+		{/* The typefaces of the first screen come with the page, so that no text is drawn twice. */}
+		<link rel="preload" href="/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin />
+		<link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
+		<link rel="preload" href="/fonts/newsreader-italic.woff2" as="font" type="font/woff2" crossorigin />
+	</head>
+	<body>
+		<header class="top" id="top">
+			<div class="top-in">
+				<a class="mark" href="/" aria-label={name}>Premise <Dots /> Conclusion</a>
+				<nav class="site" aria-label="Site">
+					<div class="menu">
+						<a class="tab tab-works" href="/works/" aria-current={current("/works/") ?? (topics.some((topic) => here.startsWith(topic.base)) ? "true" : undefined)}>Works</a>
+						<div class="panel">
+							{
+								topics.map((topic) => (
+									<a href={topic.base} aria-current={current(topic.base)}>
+										{topic.title}
+										<br />
+										<span class="when">{topic.when}</span>
+									</a>
+								))
+							}
+						</div>
+					</div>
+					<a class="tab tab-limits" href="/limitations/" aria-current={current("/limitations/")}>Limitations</a>
+				</nav>
+				<div class="tools">
+					{
+						files.length > 0 && (
+							<details class="get">
+								<summary class="tab tool">Download</summary>
+								<div class="panel">
+									{files.map((entry) => (
+										<>
+											<p id={`get-${entry.format.toLowerCase()}`}>{entry.format}</p>
+											<ul aria-labelledby={`get-${entry.format.toLowerCase()}`}>
+												{entry.files.map((file) => (
+													<li>
+														<a href={file.href} download={file.name}>
+															{file.words}
+														</a>
+													</li>
+												))}
+											</ul>
+										</>
+									))}
+								</div>
+							</details>
+						)
+					}
+					{
+						chart && (
+							<a class="tab tool tab-chart" href="#chart" aria-expanded="false">
+								Chart
+							</a>
+						)
+					}
+					{
+							entries.length > 0 && (
+								<details class="toc">
+									<summary class="tab tool">Contents</summary>
+									<nav class="panel" aria-label="Contents of the page">
+										<ol>
+											<li class="l2">
+												<a href="#top">Top of the page</a>
+											</li>
+											{entries.map((entry) => (
+												<li class={`l${entry.level}`}>
+													<a href={`#${entry.id}`} set:html={entry.text} />
+												</li>
+											))}
+										</ol>
+									</nav>
+								</details>
+							)
+						}
+					</div>
+				</div>
+			</header>
+		{
+			entries.length > 0 && (
+				<Fragment>
+					{/* The headings of what is being read, kept in view at the head of the text while the page scrolls. */}
+					<div class:list={["run", { "run-split": chart }]}>
+						<div class="run-line">
+							<nav class="run-in" aria-label="The section being read" />
+						</div>
+					</div>
+					<script is:inline>
+						// The line under the bar: the part, the section and the argument that the reader is in, each a link to
+						// its head. A heading joins the line as it passes under the bar, so the heading seems to stay. The script
+						// stands right after the bar and reads the headings from the contents, so that the line is right in the
+						// first picture of a page opened at a place. The pages work without it.
+						(function () {
+							var run = document.querySelector(".run");
+							var line = run && run.querySelector(".run-in");
+							var bar = document.getElementById("top");
+							var links = document.querySelectorAll(".toc .panel a");
+							if (!line || !bar || !links.length) return;
+							var items = [];
+							for (var i = 0; i < links.length; i++) {
+								var id = "";
+								try {
+									id = decodeURIComponent(links[i].getAttribute("href").slice(1));
+								} catch (error) {}
+								if (!id || id === "top") continue;
+								items.push({ id: id, level: Number(links[i].parentNode.className.slice(1)), words: links[i].innerHTML, place: null, out: false });
+							}
+							// A page with three levels of headings leaves the first out on a narrow screen (see the styles).
+							for (var d = 0; d < items.length; d++) if (items[d].level === 4) run.classList.add("deep");
+							var crumbs = {};
+							for (var level = 2; level <= 4; level++) {
+								var crumb = document.createElement("a");
+								crumb.className = "run-" + level;
+								crumb.hidden = true;
+								line.appendChild(crumb);
+								crumbs[level] = crumb;
+							}
+							// The head of an item, once the page has brought it in. The titles of the screens of the landing page
+							// stand beside the chart, each on a screen of its own, and are not sections of the text.
+							function head(item) {
+								if (!item.place) {
+									item.place = document.getElementById(item.id);
+									if (item.place && item.place.closest(".story, .scene")) item.out = true;
+								}
+								return item.out ? null : item.place;
+							}
+							// Nothing moves until the reader does: a page opened at a place, or restored to one, shows the line as it is.
+							var lively = false;
+							run.classList.add("at-once");
+							var wake = function () {
+								lively = true;
+								run.classList.remove("at-once");
+								window.removeEventListener("wheel", wake);
+								window.removeEventListener("touchstart", wake);
+								window.removeEventListener("keydown", wake);
+								window.removeEventListener("pointerdown", wake);
+							};
+							window.addEventListener("wheel", wake, { passive: true });
+							window.addEventListener("touchstart", wake, { passive: true });
+							window.addEventListener("keydown", wake);
+							window.addEventListener("pointerdown", wake);
+							var calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+							var at = -1;
+							var shown = { 2: "", 3: "", 4: "" };
+							var last = window.pageYOffset;
+							function update() {
+								// One height for the line, whatever it holds (--run in the styles), so that a title on two lines changes nothing.
+								var edge = bar.getBoundingClientRect().bottom + (parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--run")) || 2) * parseFloat(getComputedStyle(document.documentElement).fontSize);
+								var down = window.pageYOffset >= last;
+								last = window.pageYOffset;
+								// The last heading that has gone out of sight under the line, so that no title shows twice; the search
+								// starts from the one before.
+								var next;
+								while (at + 1 < items.length) {
+									next = head(items[at + 1]);
+									if (!next && !items[at + 1].out) break;
+									if (next && next.getBoundingClientRect().bottom > edge) break;
+									at++;
+								}
+								while (at >= 0) {
+									next = head(items[at]);
+									if (next && next.getBoundingClientRect().bottom <= edge) break;
+									if (!next && items[at].out && at > 0) {
+										// A title of a screen: the heading before it decides.
+										var before = at - 1;
+										while (before >= 0 && items[before].out) before--;
+										if (before >= 0 && head(items[before]).getBoundingClientRect().bottom <= edge) break;
+									}
+									at--;
+								}
+								var now = {};
+								var floor = 5;
+								for (var k = at; k >= 0 && floor > 2; k--) {
+									if (items[k].out || items[k].level >= floor) continue;
+									now[items[k].level] = items[k];
+									floor = items[k].level;
+								}
+								// The title of an argument stays only while the argument is being read.
+								var whole = now[4] && now[4].place.closest(".full-arg");
+								if (whole && whole.getBoundingClientRect().bottom < edge) now[4] = null;
+								// A section that has ended is no longer named: once the next heading stands right under the line, as it
+								// does after a link to it, the titles of its level and below leave the line, and the line names what the
+								// heading stands under.
+								var ahead = null;
+								for (var n = at + 1; n < items.length && !ahead; n++) {
+									if (items[n].out) continue;
+									if (!head(items[n])) break;
+									ahead = items[n];
+								}
+								if (ahead && ahead.place.getBoundingClientRect().top <= edge + parseFloat(getComputedStyle(document.documentElement).fontSize) * 1.7) for (var gone = ahead.level; gone <= 4; gone++) now[gone] = null;
+								var any = false;
+								var deepest = 0;
+								for (var l = 2; l <= 4; l++) if (now[l]) deepest = l;
+								for (var m = 2; m <= 4; m++) {
+									var crumb = crumbs[m];
+									var id = now[m] ? now[m].id : "";
+									if (id) any = true;
+									crumb.classList.toggle("led", Boolean(id) && m < deepest);
+									if (id === shown[m]) continue;
+									shown[m] = id;
+									crumb.hidden = !id;
+									if (!id) continue;
+									crumb.href = "#" + encodeURIComponent(id).replace(/%7E/g, "~");
+									crumb.innerHTML = now[m].words;
+									// The new title comes in from the side that the page comes from. Nothing shows twice.
+									if (lively && !calm && crumb.animate && run.classList.contains("shown"))
+										crumb.animate(
+											[
+												{ opacity: 0, transform: "translateY(" + (down ? "0.55em" : "-0.55em") + ")" },
+												{ opacity: 1, transform: "none" },
+											],
+											{ duration: 300, easing: "cubic-bezier(0.3, 0.7, 0.2, 1)" },
+										);
+								}
+								run.classList.toggle("shown", any);
+								// What is laid over the text from the bar down begins under the line while the line shows.
+								document.documentElement.classList.toggle("running", any);
+							}
+							var waiting = 0;
+							var soon = function () {
+								if (waiting) return;
+								waiting = requestAnimationFrame(function () {
+									waiting = 0;
+									update();
+								});
+							};
+							window.addEventListener("scroll", soon, { passive: true });
+							window.addEventListener("resize", soon);
+							window.addEventListener("load", soon);
+							document.addEventListener("DOMContentLoaded", soon);
+							// For a move that sets the page at a place in one step: the line is right in the same picture.
+							window.running = update;
+						})();
+						// Turning a phone gives the text another height, and Chrome keeps only the distance from the top of the page, so
+						// that another part of the text comes into view. What was being read is noted whenever the page rests, and
+						// brought back where it stood when a new width has carried it off the screen.
+						(function () {
+							var read = null;
+							var top = 0;
+							var width = window.innerWidth;
+							var rests = 0;
+							var note = function () {
+								var main = document.querySelector("main");
+								read = null;
+								for (var y = 160; main && !read && y < window.innerHeight; y += 30) {
+									var at = document.elementFromPoint(window.innerWidth / 2, y);
+									if (at && main.contains(at)) read = at.closest("p, li, h1, h2, h3, h4");
+								}
+								if (read) top = read.getBoundingClientRect().top;
+							};
+							var later = function () {
+								clearTimeout(rests);
+								rests = setTimeout(note, 200);
+							};
+							window.addEventListener("scroll", later, { passive: true });
+							window.addEventListener("load", later);
+							window.addEventListener("resize", function () {
+								if (window.innerWidth === width) return;
+								width = window.innerWidth;
+								if (read) {
+									var now = read.getBoundingClientRect();
+									if (now.bottom < 0 || now.top > window.innerHeight) window.scrollBy({ top: now.top - Math.min(top, window.innerHeight / 2), behavior: "instant" });
+								}
+								later();
+							});
+						})();
+					</script>
+				</Fragment>
+			)
+		}
+		{
+			chart ? (
+				<main>
+					<Fragment set:html={chart} />
+					<div class="split">
+						<div class="column">
+							<Fragment set:html={top} />
+							{notice && <Notice />}
+							<Fragment set:html={rest} />
+						</div>
+					</div>
+				</main>
+			) : (
+				<main class:list={{ column: !open }}>
+					<Fragment set:html={top} />
+					{notice && <Notice />}
+					<Fragment set:html={rest} />
+				</main>
+			)
+		}
+		<footer class:list={["foot", { "foot-split": chart }]}>
+			{/* One line: what the site is and who made it on the left, the legal notice at its end. */}
+			<p class="foot-line">
+				<span>
+					Site created by <a href="https://chemerysov.dev">Andrii Chemerysov</a>. Arguments condensed by AI from the works cited.
+				</span>
+				<a href="/legal/" aria-current={current("/legal/")}>Legal notice</a>
+			</p>
+		</footer>
+		{/* What a page needs only once something is pressed comes last, after everything that is read. */}
+		{Astro.slots.has("late") && <Fragment set:html={await Astro.slots.render("late")} />}
+		<script is:inline>
+			// Small helpers; the pages work without them. A note opens on a tap as
+			// well as on hover. What opens from the bar closes after use. After a jump to a
+			// reference, a work or a word, a button there leads back to the place the
+			// reader came from. From a reference a reader can jump on to a work, so
+			// the places are kept in order. The chart of a work has a script of its own.
+			(function () {
+				var trail = [];
+				var panels = document.querySelectorAll(".tools details");
+				function shut(note) {
+					note.classList.remove("open");
+					note.firstElementChild.setAttribute("aria-expanded", "false");
+				}
+				function show() {
+					var shown = document.querySelectorAll(".back:not([hidden])");
+					for (var i = 0; i < shown.length; i++) shown[i].hidden = true;
+					for (var j = 0; j < trail.length; j++) trail[j].button.hidden = false;
+				}
+				// After a tap a phone goes on treating the label as hovered or focused. A note closed on its own label
+				// stays closed until neither holds, and then opens on hover again.
+				function free() {
+					setTimeout(function () {
+						var closed = document.querySelectorAll(".note.closed");
+						for (var i = 0; i < closed.length; i++) if (!closed[i].matches(":hover") && !closed[i].matches(":focus-within")) closed[i].classList.remove("closed");
+					}, 0);
+				}
+				document.addEventListener("mouseout", free);
+				document.addEventListener("focusout", free);
+				document.addEventListener("click", function (event) {
+					var target = event.target;
+					if (!target || !target.closest) return;
+					for (var i = 0; i < panels.length; i++) if (panels[i].open && (!panels[i].contains(target) || target.closest(".panel a"))) panels[i].open = false;
+					var open = document.querySelector(".note.open");
+					var label = target.closest(".note-label");
+					if (label) {
+						var note = label.parentNode;
+						var was = note.classList.contains("open");
+						if (open) shut(open);
+						note.classList.toggle("closed", was);
+						if (!was) {
+							note.classList.add("open");
+							label.setAttribute("aria-expanded", "true");
+						} else if (event.detail) label.blur();
+						return;
+					}
+					if (open && !target.closest(".note")) shut(open);
+					var back = target.closest(".back");
+					if (back) {
+						while (trail.length && trail[trail.length - 1].button !== back) trail.pop();
+						var step = trail.pop();
+						show();
+						if (!step) return;
+						var place = step.link;
+						history.back();
+						// The browser returns to the place and sets the page where it was; only then is the place looked for. A
+						// fixed wait came too early in Firefox, where the page was then set by the focus alone, at its lower edge.
+						var done = false;
+						var late = 0;
+						var settled = function () {
+							if (done) return;
+							done = true;
+							window.removeEventListener("popstate", settled);
+							clearTimeout(late);
+							// In view means below the bar and the line that names the section, and above the foot of the window.
+							var look = function () {
+								var box = place.getBoundingClientRect();
+								var line = document.querySelector(".run.shown .run-line");
+								var edge = (line || document.getElementById("top")).getBoundingClientRect().bottom + 8;
+								if (box.top < edge || box.bottom > window.innerHeight - 8) place.scrollIntoView({ block: "center" });
+							};
+							requestAnimationFrame(function () {
+								requestAnimationFrame(function () {
+									// The page stands where it stood when the reader left; browsers differ in where they set it themselves.
+									window.scrollTo(0, step.y);
+									if (window.running) window.running();
+									look();
+									place.focus({ preventScroll: true });
+									// Firefox sets the page itself a moment later.
+									setTimeout(look, 300);
+								});
+							});
+						};
+						window.addEventListener("popstate", settled);
+						late = setTimeout(settled, 500);
+						return;
+					}
+					var link = target.closest('a[href^="#ref-"], a[href^="#src-"], a[href^="#term-"]');
+					if (link) {
+						var item = document.getElementById(link.getAttribute("href").slice(1));
+						// A word is explained in running text; the way back stands at the end of its paragraph.
+						if (item && item.matches("dfn")) item = item.closest("p");
+						var button = item && item.querySelector(".back");
+						var last = trail[trail.length - 1];
+						// A link outside the last explanation starts afresh, also after the browser's own way back.
+						if (last && !last.item.contains(link)) trail = [];
+						if (button && !(trail.length && last.button === button)) trail.push({ link: link, item: item, button: button, y: window.pageYOffset });
+						show();
+					}
+				});
+				// A link to a place on the same page does not jump. A place nearby is reached by a scroll that eases in and out;
+				// a place far away, which a scroll would only blur past, is reached by a change of the view in place. The
+				// address, the history and the mark of the place stay the browser's own, and the place lights up on arrival.
+				var root = document.documentElement;
+				var moving = 0;
+				function arrive(place, hash, to) {
+					if (location.hash !== hash) location.hash = hash;
+					window.scrollTo(0, to);
+					if (window.running) window.running();
+					if (hash !== "#top" && window.settle) window.settle(place);
+				}
+				function move(place, hash) {
+					var top = hash === "#top";
+					var margin = parseFloat(getComputedStyle(place).scrollMarginTop) || 0;
+					var limit = root.scrollHeight - window.innerHeight;
+					var from = window.pageYOffset;
+					var to = top ? 0 : Math.max(0, Math.min(limit, Math.round(from + place.getBoundingClientRect().top - margin)));
+					var by = to - from;
+					cancelAnimationFrame(moving);
+					if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || Math.abs(by) < 2) return arrive(place, hash, to);
+					if (Math.abs(by) > window.innerHeight * 2.5) {
+						// With a pointer only: on a phone the page goes to the place at once (see the styles).
+						if (!document.startViewTransition || !window.matchMedia("(hover: hover) and (pointer: fine)").matches) return arrive(place, hash, to);
+						root.classList.add(by > 0 ? "onward" : "backward");
+						var done = function () {
+							root.classList.remove("onward", "backward");
+						};
+						document
+							.startViewTransition(function () {
+								arrive(place, hash, to);
+							})
+							.finished.then(done, done);
+						return;
+					}
+					var began = Date.now();
+					var time = Math.max(380, Math.min(760, 380 + Math.abs(by) * 0.04));
+					// A scroll by hand takes over at once.
+					var stop = function () {
+						cancelAnimationFrame(moving);
+						window.removeEventListener("wheel", stop);
+						window.removeEventListener("touchstart", stop);
+					};
+					window.addEventListener("wheel", stop, { passive: true });
+					window.addEventListener("touchstart", stop, { passive: true });
+					var step = function () {
+						var part = Math.min(1, (Date.now() - began) / time);
+						var eased = part < 0.5 ? 4 * part * part * part : 1 - Math.pow(-2 * part + 2, 3) / 2;
+						window.scrollTo(0, from + by * eased);
+						if (part < 1) {
+							moving = requestAnimationFrame(step);
+							return;
+						}
+						stop();
+						arrive(place, hash, to);
+					};
+					moving = requestAnimationFrame(step);
+				}
+				document.addEventListener("click", function (event) {
+					if (event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+					var link = event.target && event.target.closest ? event.target.closest('a[href^="#"]') : null;
+					if (!link || link.closest(".scene") || link.classList.contains("tab-chart")) return;
+					var hash = link.getAttribute("href");
+					var place = null;
+					try {
+						place = document.getElementById(decodeURIComponent(hash.slice(1)));
+					} catch (error) {}
+					if (!place) return;
+					event.preventDefault();
+					move(place, hash);
+				});
+				document.addEventListener("keydown", function (event) {
+					if (event.key !== "Escape") return;
+					var open = document.querySelector(".note.open");
+					if (open) shut(open);
+					for (var i = 0; i < panels.length; i++) {
+						if (!panels[i].open) continue;
+						panels[i].open = false;
+						panels[i].firstElementChild.focus();
+					}
+					var active = document.activeElement;
+					if (active && active.closest && active.closest(".note, .menu")) active.blur();
+				});
+			})();
+		</script>
+	</body>
+</html>

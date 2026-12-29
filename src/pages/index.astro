@@ -1,0 +1,136 @@
+---
+// The landing page. It opens as four full screens, each with a few words
+// and the chart of the one work written so far, which grows from screen to
+// screen. The words give the idea behind what the chart shows and leave how
+// the chart works to the chart; no link leads away before the examples end. Below, an argument and a question from that work stand as
+// examples, and the same chart stands beside the text and marks the argument
+// that the example belongs to. Then the two statements about sources and
+// limits. The examples keep the numbers of the page of the work, where the
+// references stand.
+import ArgBody from "../components/ArgBody.astro";
+import Notice from "../components/Notice.astro";
+import Question from "../components/Question.astro";
+import Chart from "../components/Chart.astro";
+import Peeks from "../components/Peeks.astro";
+import Base from "../layouts/Base.astro";
+import { argument, numbersOf, topics } from "../lib/content";
+
+const topic = topics.find((t) => t.slug === "crito")!;
+const numbers = numbersOf(topic, topic.base);
+// An argument for a premise of the argument for the first premise of the central argument, and a question about its own first premise.
+const sample = argument(topic, "no-wrong-worth-it");
+const asked = argument(topic, "injustice-harms-doer");
+const titles = { left: "Crito’s case for escaping, and the answer to Crito", middle: "The argument of Socrates for staying", right: "Questions about the Crito as a whole" };
+---
+
+<Base title="Premise, Conclusion" description="Philosophers’ arguments as short premises and a conclusion, with the scholars they rest on">
+	<div class="story" slot="chart">
+		<Chart topic={topic} mode="away" titles={titles} />
+		<section class="screen">
+			<div class="words">
+				<h1>Works of philosophy, set out as premises and the conclusions that follow from them.</h1>
+				<p class="lead">
+					The chart shows the central argument of Plato’s Crito: Socrates ought not to escape from prison. Socrates gives reasons for that conclusion, and
+					further reasons for each of the reasons. Written out one after another, the reasons form a single chain of premises and conclusions, from the
+					premises for which no further reason is given to the conclusion that Socrates ought not to escape. The site sets out a whole work as such a
+					chain.
+				</p>
+			</div>
+		</section>
+		<section class="screen">
+			<div class="words">
+				<h2>The other arguments of the work</h2>
+				<p class="lead">
+					A work holds more than its central argument. Crito, the old friend of Socrates after whom the work is named, argues that Socrates ought to
+					escape, and Socrates lets the laws of Athens answer that an escape would not achieve what Crito hopes for. An argument that a work rejects
+					belongs to the work as much as the argument that the work defends, so the argument of Crito and the answer of the laws are each set out as a
+					chain of their own.
+				</p>
+			</div>
+		</section>
+		<section class="screen">
+			<div class="words">
+				<h2>Where scholars disagree</h2>
+				<p class="lead">
+					A work seldom states every step of an argument, so each argument has to be reconstructed, and scholars reconstruct the same argument
+					differently, object to its steps and ask what the argument leaves open. Presenting one reconstruction as the argument of the work would
+					hide the disagreement. Each other version, each objection and each answer is therefore set out as an argument too.
+				</p>
+			</div>
+		</section>
+		<section class="screen">
+			<div class="words">
+				<h2>Questions about the work</h2>
+				<p class="lead">
+					Some questions concern the Crito as a whole, such as whether the arguments that Socrates gives to the laws of Athens are his own. Each answer
+					that the works read give is set out as an argument. With every version, objection and answer the chart holds the whole discussion of the
+					work, which is more than a reader can take in at once. Beside the text the chart therefore keeps to the arguments of the work itself and serves as the
+					navigation of the work: the chart marks where the argument being read stands in the chain.
+				</p>
+			</div>
+		</section>
+	</div>
+
+	<Fragment>
+		<h2>An argument for every premise</h2>
+		<p>
+			A conclusion is only as well supported as its premises, so a reader who doubts a premise needs the argument for the premise. Wherever the
+			philosopher or a scholar argues for a premise, the argument is set out as well, and so are the arguments for the premises of that argument, until
+			the works read give no further reason. Every step names its source: a passage of the work, a scholar, or neither, where a premise had to be
+			added for the conclusion to follow.
+		</p>
+		<p>
+			In the central argument of Plato’s Crito, the first premise is that Socrates ought to escape from prison if escaping is not wrong, and ought not to escape if escaping is wrong, whatever
+			else is at stake. One of the reasons for the first premise is that no wrong act is worth doing, not even to stay alive. The argument for that reason follows as
+			an example, and each of the two premises of the example has an argument of its own.
+		</p>
+		<div class="example" data-reads={sample.id}>
+			<p class="kicker">Example</p>
+			<ArgBody topic={topic} arg={sample} mode="away" numbers={numbers}>
+				<h3 class="card-title" id={sample.id}>
+					<a href={`${topic.base}#${sample.id}`}>{sample.title}</a>
+				</h3>
+			</ArgBody>
+		</div>
+
+		<h2>Other versions, objections and questions</h2>
+		<p>
+			Scholars disagree about how an argument of a work is to be understood, and about whether the argument is sound. Set out as premises and a
+			conclusion, a disagreement shows exactly where two readings part: at a premise that one scholar accepts and another rejects, or at a step that
+			only one of the two scholars supplies. Each other version of an argument and each objection to the argument is therefore set out in the same
+			form.
+		</p>
+		<p>
+			The questions that scholars raise about a work are treated in the same way: each answer is an argument, and answers that conflict can be compared
+			premise by premise. For example, <a href={`${topic.base}#${asked.id}`}>the argument that doing wrong ruins a part of the person</a> leaves a question
+			open:
+		</p>
+		<div class="example" data-reads={asked.id}>
+			<p class="kicker">Example</p>
+			<Question topic={topic} question={asked.questions![0]} mode="away" numbers={numbers} owner={asked.id} index={0} />
+		</div>
+		<p>The whole of the Crito is set out as premises and conclusions on the page of the work.</p>
+		<p class="work-link">
+			<a href={topic.base}>{topic.title}</a>
+		</p>
+
+		<h2>What is gained and what is lost</h2>
+		<p>
+			Scholars disagree about the worth of writing arguments out as premises and conclusions. The form can show what an argument silently assumes and
+			where the argument is weak, and in one experiment, students who drew maps of arguments for twelve weeks improved their reasoning more than other
+			students. On the other side, a list of premises is an interpretation, since writers seldom state every premise, and the story, the speakers and
+			the style of a work are largely left out. The arguments of both sides are set out under <a href="/limitations/">Limitations</a>. The pages of
+			the works are a starting point for reading the works themselves and the scholarship cited.
+		</p>
+
+		<h2>AI Disclosure</h2>
+		<p>
+			The texts on this site are produced by AI. The arguments are those of the philosopher and of the scholars cited: the AI reads the philosopher’s
+			text and the scholarly works that the AI may read, condenses what the text and the scholars argue into premises and conclusions in new words,
+			and marks every premise that the AI had to add. The <a href="/legal/#reading">legal notice</a> states which works the AI may read and on what
+			legal basis.
+		</p>
+		<Notice told />
+	</Fragment>
+	<Peeks slot="late" topic={topic} />
+</Base>

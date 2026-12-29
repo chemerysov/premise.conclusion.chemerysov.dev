@@ -1,0 +1,18 @@
+---
+// A small remark that is not part of the argument. Only its label shows; the
+// text opens when the label is hovered, focused or tapped.
+import { inline, type Mode, type Note, type Numbers, type Topic } from "../lib/content";
+
+interface Props {
+	topic: Topic;
+	note: Note;
+	mode: Mode;
+	numbers: Numbers;
+}
+const { topic, note, mode, numbers } = Astro.props;
+---
+
+<span class="note"
+	><button type="button" class="note-label" aria-expanded="false">{note.label}</button
+	><span class="note-body" role="note" set:html={inline(topic, note.text, mode, numbers)} /></span
+>

@@ -1,0 +1,691 @@
+# The running text that leads into every argument and out of it, in the order of
+# the page of the work. There the "after" of one argument and the "before" of
+# the next stand together, as one paragraph when both are short; at the
+# start and the end of a section one of them stands alone, so each is written
+# to be read on its own as well. A blank line begins a new paragraph.
+# The text gives context and eases the reader in. It says nothing that neither
+# the arguments nor the works read say, names its sources as [^work:reference],
+# and explains each term where it first comes up, as [[d:term|words]].
+
+arguments:
+  # Crito's case for escaping, and the answer to Crito
+  waits-for-ship:
+    before: >-
+      Crito comes to the prison before dawn, finds Socrates asleep and sits beside him without waking him. When Socrates wakes, his first questions
+      are why Crito has come so early and how the guard let him in [^plato:opening]. Little time is left, and how much depends on a ship.
+
+
+      Athens sent a ship to [[d:delos|Delos]], an island in the Aegean Sea, on a religious mission every year, and put nobody to death until the ship
+      had returned [^motta2018:delos]. Socrates was sentenced while the ship was away [^plato:ship-delos], so that he has been waiting in prison for
+      its return.
+    after: >-
+      The date of the execution is therefore tied to the return of the ship. As long as the ship is at sea Socrates is safe, and every report of the
+      ship is a report about how long he has to live.
+  execution-soon:
+    before: >-
+      Crito brings such a report. Travellers from Sunium, a cape near Athens, say that they left the ship there [^plato:sunium], so that the voyage is
+      almost over.
+    after: Whatever is to be done for Socrates has to be done within days.
+  only-escape-left:
+    before: >-
+      A short deadline would matter less if the sentence could still be changed by lawful means. The trial is over, however. Plato tells of it in
+      [[d:apology|the Apology]], his account of the speech with which Socrates defended himself in court; “apology” here means a defence and not an
+      excuse. The jurors found Socrates guilty and sentenced him to death, and nothing in the Crito speaks of another hearing. Two reasons show that
+      no lawful means are left.
+    after: The only choice left is between the escape and the execution.
+  staying-means-death:
+    before: >-
+      The sentence, the date and the lack of any lawful remedy show what happens if Socrates does nothing. For Crito, to do nothing is therefore a
+      decision too, and a decision with a certain result.
+    after: >-
+      The other half of the choice is the escape. Before an escape can be recommended to anybody, it has to be possible.
+  can-get-out:
+    before: >-
+      A prison has guards, a flight costs money, and whoever helps a condemned man to flee can be reported for it. Crito has thought of all three
+      difficulties and has made the arrangements already, so that he can answer each of the practical questions before Socrates asks it.
+    after: Getting out of Athens is only the first half of a successful escape.
+  escape-is-safe:
+    before: >-
+      Socrates would also need a place where he could live afterwards. At seventy he has hardly ever left his city, and at the trial he said that he
+      would not know what to do with himself anywhere else [^plato:other-places]. Crito answers with the friends whom he has in the north.
+    after: Socrates thus faces two futures, death within days in Athens or safety abroad.
+  escape-prevents-death:
+    before: Set side by side, the two futures show what an escape would do for Socrates.
+    after: >-
+      Socrates himself seems untroubled by the prospect of death. Crito has been amazed to see how peacefully he sleeps [^plato:slumbers], and Socrates
+      answers that a man of his age should not resent having to die [^plato:calm]. An appeal to the love of life would hardly move him, so Crito has
+      to say why the death of Socrates would be bad for anybody else.
+  many-can-harm:
+    before: >-
+      One of Crito’s reasons is a fear of what other people will think. Whoever does not know the two friends well, Crito says, will believe that he
+      could have saved Socrates and did not want to spend the money [^plato:disgrace]. Socrates takes up the phrase and speaks of
+      [[d:the-many|the many]], which means most people, as against the few who know [^liebersohn2015a:do-not-know-us]. In democratic Athens the many
+      are three things at once, as the scholar Liebersohn points out: the assembly that makes the laws, the juries that judge, and public opinion
+      [^liebersohn2023:many-three].
+
+
+      Good men, Socrates replies, will see the matter as it was, and only their opinion counts [^plato:good-men]. Crito is not satisfied with the reply, and points to the evidence in front of them, a man in prison because most people had come to dislike him.
+    after: The fate of Socrates shows Crito how much depends on the good opinion of other people.
+  many-must-be-heeded:
+    before: >-
+      From the power of most people Crito goes on to the value of a good name. The thought is still familiar today: a person who has lost his good name can lose his work, his friends and his safety with it. Socrates will [[a:whose-opinion|reject]] the conclusion all the
+      same.
+    after: If a bad name is a serious harm, the friends of Socrates have something to lose as well.
+  death-harms-friends:
+    before: >-
+      Crito counts what the death of Socrates would cost, and speaks for himself and the other friends. Crito names two losses. One is a friend who can
+      never be replaced [^plato:lose-friend]. The other is his own good name, and with it the good name of everybody who was close to Socrates.
+    after: The friends are not the only people whom the death of Socrates would affect.
+  sons-orphaned:
+    before: >-
+      Socrates has sons who are not yet brought up. Crito finds it hard to understand how a father can leave
+      his children to chance when he could stay with them. Whoever does not want to bring children up to the end, he says, should not have any [^plato:nurture-duty].
+    after: The friends and the sons would both suffer from the death of Socrates.
+  cost-of-death:
+    before: >-
+      The accusers of Socrates, by contrast, would be pleased. By staying where he is, Crito tells him, Socrates does the work of his enemies for them
+      [^plato:enemies]. With the enemies added, Crito can name the whole cost.
+    after: A high cost is a reason to escape only if an escape would avoid the cost.
+  escape-protects:
+    before: Crito therefore sets what an escape would prevent beside what the death of Socrates would cost.
+    after: >-
+      Crito has shown what an escape would achieve, and not yet that a good man would escape. Many things that would protect a man’s friends and sons,
+      such as theft or a false oath, are things that a good man does not do.
+  crito-typical:
+    before: >-
+      Crito never states his view of a good man as a rule. The complaints that he makes against Socrates show where the view comes from. Most Greeks of
+      the time thought it just to help one’s friends and to harm one’s enemies [^liebersohn2023:friends-enemies]. In Plato’s Republic a
+      speaker named Polemarchus defends the rule [^gabor2018:common-justice][^kuninski2011:breaks-with-greeks].
+
+
+      Part of the rule is [[d:retaliation|paying back]]: somebody who has been wronged is entitled, and even expected, to wrong the other in return. A
+      man who let an injury pass without an answer risked being thought weak.
+    after: >-
+      What most Greeks of the time thought about justice can therefore help to explain what Crito expects of Socrates.
+  help-friends:
+    before: >-
+      The common rule of helping friends and harming enemies becomes Crito’s own standard, with one limit. Crito is a decent man and would not
+      harm somebody who has done nothing to him.
+    after: >-
+      A good man, as Crito sees him, wrongs nobody while he protects his own, so Crito has to assume that the escape wrongs nobody.
+  escape-wrongs-nobody:
+    before: >-
+      Whether an escape would wrong anyone is the question on which Socrates will [[a:only-justice|decide the matter]]. Crito passes over the question. The plan includes bribes, helpers and a refuge abroad, all against the law, and Crito never defends the breach of the law. The scholar Liebersohn has asked how so
+      decent a man can fail to notice that there is something to defend.
+    after: With the assumption that an escape wrongs nobody, Crito has every premise that he needs.
+  crito-case:
+    before: >-
+      What an escape would achieve, what a good man does and whether anybody is wronged come together in one argument. Crito puts it as a reproach.
+      Socrates, who has always claimed to care for virtue in everything he does, seems to him to be choosing what is easy and not what is brave
+      [^plato:manlier].
+    after: >-
+      The reasons that Crito gives are answered one by one later in the work, first by Socrates and then by the laws of Athens, whom Socrates imagines
+      speaking as persons.
+  one-who-understands:
+    before: >-
+      Socrates thanks Crito for his zeal and adds that zeal is worth much only if it is for the right thing [^plato:zeal]. Socrates wants to go through the reasons calmly, and begins with the opinion of other people.
+
+
+      Socrates approaches public opinion through a simple example, a man in training. Everybody has an opinion on what such a man should eat and how he
+      should exercise, and only the trainer or the doctor knows. The man has to choose whose praise and blame he will take to heart.
+    after: What follows for public opinion depends on whether most people understand right and wrong.
+  many-do-not-understand:
+    before: >-
+      Crito pointed to the harm that most people can do. Socrates had answered at once, with a wish that sounds strange at first: if only most people
+      could do the greatest harm, for then they could also do the greatest good. In truth they can do neither [^plato:neither-wise]. The reason
+      lies in how little thought most people put into what they do.
+    after: Power and understanding are thus two different things, and only understanding makes a judgment worth heeding.
+  whose-opinion:
+    before: Socrates can now answer Crito’s fear of a bad name.
+    after: >-
+      Socrates thus sets one of the reasons of Crito aside, and the others remain. Friends, sons and safety do not depend on what anybody thinks of Socrates.
+  no-life-abroad:
+    before: >-
+      Crito’s other hopes are answered at the end of the work, in the speech of the laws of Athens. The laws take each hope as Crito stated it, and ask what would really happen.
+
+
+      The first hope is safety abroad. Two kinds of place are open to a man who has fled. [[d:thebes-megara|Thebes and Megara]], two cities near Athens,
+      are well governed, the laws say [^plato:well-governed]. Thessaly, where Crito’s friends live, is a place without order [^plato:disorder]. The
+      laws ask what kind of life Socrates would have in either.
+    after: A poor life abroad might still be worth accepting for the sake of the sons.
+  sons-gain-nothing:
+    before: >-
+      Crito charged Socrates with abandoning his sons. The laws of Athens ask what an escape would change for the sons, who would either have to go with
+      their father or stay behind.
+    after: >-
+      Neither Socrates nor his sons would gain anything in life, and the laws of Athens look beyond life as well.
+  after-death:
+    before: >-
+      Crito spoke only of what an escape would gain in the present life. Greeks also told of a world of the dead, with rulers and laws of its own, and
+      an old man who saves a few years of life will soon arrive there. The laws of Athens ask as what kind of man Socrates wants to come before the
+      judges of the dead.
+    after: >-
+      With the judgment after death, the laws of Athens have gone through everything that Socrates himself could hope to gain.
+  no-benefit:
+    before: >-
+      The friends are left. Whoever helps a condemned man to escape risks exile, or the loss of his citizenship or property [^plato:friends-exiled]. The laws of
+      Athens add the risk to the rest, and answer all the hopes of Crito together.
+    after: >-
+      The answer of the laws of Athens shows at most that an escape would bring no advantage. Socrates himself does not want to decide the matter by
+      advantage at all.
+
+  # What decides the matter: is escaping wrong?
+  injustice-harms-doer:
+    before: >-
+      Socrates begins with a question that comes before Crito’s reasons, namely what [[d:wrong|doing wrong]] does to the person who does wrong. The
+      Greek verb means literally “to do injustice”. The word is wider than “to commit a crime”, as the scholar Kuniński warns, since Socrates means every
+      unjust act and not only what the law punishes [^kuninski2011:wider-than-crime].
+
+
+      People usually ask what a wrong does to its victim. Socrates looks at the other side, and returns to the example of the body. A man who
+      follows bad advice about food and exercise ruins his health. Socrates asks whether something in a person is ruined in the same way by injustice.
+    after: How much the damage matters depends on the worth of the part that is damaged.
+  worse-than-ruined-body:
+    before: >-
+      Crito agrees at once that nobody would want to live with a body that is ruined [^plato:corrupted-body]. Socrates uses the answer for a
+      comparison between the ruin of the body and the ruin that doing wrong brings.
+    after: >-
+      If life is not worth living after the ruin that doing wrong brings, the comparison has a consequence for anyone who could save his life by doing
+      wrong.
+  no-wrong-worth-it:
+    before: >-
+      The consequence is easy to accept in general and hard to accept in the face of death. Socrates draws it for the person who is about to die as well
+      as for everybody else: what counts most is not to live, but to live well [^plato:good-life].
+    after: The approaching death of Socrates, on which the urgency of Crito rests, is then no reason for doing wrong.
+  death-not-feared:
+    before: >-
+      A reader may still feel that death is a special case, worse than anything else that can happen to a person. The Crito says little against the
+      feeling. Other works of Plato give further reasons why the prospect of death should not decide the matter.
+    after: In the Crito itself Socrates relies less on new reasons than on principles that he and Crito have accepted before.
+  agreed-before:
+    before: >-
+      Socrates and Crito are old men who have talked about right and wrong for most of their lives. Now one of them is about to be executed, and might
+      be expected to think again. Socrates asks whether everything that they used to say was mere talk [^plato:talk], and explains why he does not give up the
+      old principles.
+    after: The principle that no wrong act is worth doing therefore stands, even on the eve of the execution.
+  only-justice:
+    before: >-
+      Socrates puts a single question in the place of all the reasons of Crito. Money, reputation and the upbringing of children, he says, are the
+      considerations of people who would kill a man without thinking and bring him back to life just as thoughtlessly, if they could
+      [^plato:doctrines-of-multitude]. Socrates and Crito have only one thing to consider, whether an escape is right.
+    after: >-
+      The rest of the conversation looks for the answer to the single question that is left, whether escaping is wrong.
+
+  # Why escaping would be wrong
+  city-needs-verdicts:
+    before: >-
+      The laws bring two charges against an escape, and the first starts from what a city needs in order to survive. Every court has a loser, and
+      nearly every loser thinks that the verdict is mistaken. If a verdict held only for people who agree with it, no quarrel would ever be settled.
+    after: Whether a single escape from prison endangers the city is a further question.
+  escape-destroys:
+    before: >-
+      Athens would still be standing on the morning after an escape, and nobody in the Crito denies it. The laws all the same accuse Socrates of setting out
+      to destroy them, “as far as in you lies” (Jowett’s translation) [^plato:overturn]. To show what they mean, they ask what would happen if everybody acted
+      as Crito wants Socrates to act.
+    after: Harm to the city is a reason against an escape for Socrates only if harming is wronging.
+  harming-is-wronging:
+    before: >-
+      Socrates and Crito agreed on the link between harm and wrong before the laws of Athens began to speak. [[d:harm|Doing harm]] is in Greek literally
+      “treating badly”, and Socrates says that to treat people badly is nothing else than to do them wrong [^plato:evil-is-injury]. Readers disagree
+      whether “harm” here means damage of any kind [^kuninski2011:harm-non-moral] or only treatment that is morally wrong. Suppose that a surgeon cuts off a foot to save a life. The surgeon damages the body. Whether the surgeon also harms the patient depends on which of the two meanings “harm” has.
+    after: With the link between harm and wrong, the laws of Athens have all that the first charge requires.
+  harm-to-city:
+    before: >-
+      The laws of Athens can state the first charge in full. One step is still unusual. Before the laws speak, Socrates and Crito always talk of
+      wronging persons [^liebersohn2024:only-persons], and Crito may never have thought of a city as something that can be wronged.
+    after: >-
+      The second charge of the laws of Athens does not depend on harm. The charge rests on an [[d:agreement|agreement]], which means what a person has said yes to,
+      in words or, as the laws claim of Socrates, by conduct [^plato:implied-contract]. Later the laws speak of “contracts and agreements”
+      [^plato:compacts], and Liebersohn takes the added word to make the tie stricter [^liebersohn2023:contract].
+  stayed-by-choice:
+    before: >-
+      The laws of Athens remind Socrates of nothing that he signed or swore, and point to his life. Again and again he could
+      have left the city, and [[d:sparta-crete|Sparta and Crete]], two Greek states, are places that he himself often praised for their good government
+      [^plato:sparta-crete]. Socrates went abroad less than the lame and the blind, the laws say with some humour.
+    after: Living in a city by choice is not yet the same as promising the city anything.
+  by-staying:
+    before: >-
+      The laws of Athens therefore explain how a life in the city can count as an agreement. Suppose that a guest sits down in an inn, orders a meal and eats it.
+      The guest has never said that he will pay, and everybody would agree that he owes the price. The laws claim something similar of a citizen who knows how the
+      city is run, may leave whenever he likes, and stays.
+    after: If Socrates agreed to obey, it matters what exactly he agreed to.
+  persuade-or-obey:
+    before: >-
+      The laws of Athens do not demand silent obedience, because a citizen who objects may first try to [[d:persuade|persuade]] the city. In Greek the two
+      halves of the choice are closer to each other than in English. One verb means “to persuade” in the active, and in the passive both “to
+      be persuaded” and “to obey” [^liebersohn2024:peithein]. Liebersohn counts fifteen uses of the verb in the Crito, and holds that Plato plays on the
+      two meanings [^liebersohn2015b:peithein-count].
+    after: >-
+      A citizen of Athens thus has two ways open, persuading and obeying, and an escape is neither.
+  breaks-agreement:
+    before: >-
+      The agreement to obey and the rule of persuading or obeying can both be held against the escape that Crito has arranged. Socrates had his chance to
+      persuade the city on the day of the trial, before some hundreds of his fellow citizens, and did not succeed.
+    after: Somebody could still object that an unfair agreement need not be kept.
+  agreement-is-just:
+    before: >-
+      A promise given at the point of a knife binds nobody, and neither does a promise obtained by a lie. The laws of Athens rule the objection out by
+      recalling how Socrates came to make the agreement.
+    after: Socrates thus cannot excuse a breach by calling the agreement unfair.
+  agreement:
+    before: >-
+      The second charge of the laws of Athens is then complete. Shortly before the laws began to speak, Crito had agreed that a person ought to do what he
+      has agreed to do, if it is just, and ought not to deceive the other side.
+    after: The laws of Athens have accused the escape of harming the city and of breaking an agreement.
+  escape-wrongs-city:
+    before: >-
+      Both charges of the laws of Athens lead to the same conclusion. Either would be enough if it held, and together they answer the question that Crito
+      could not answer when Socrates put it to him, whether an escape would wrong anybody [^plato:cannot-tell].
+    after: >-
+      Somebody could still reply that the city wronged Socrates first. Socrates makes the reply himself, on behalf of Crito, and Crito agrees with
+      feeling [^plato:state-injured-us]. The reply has force only if a wrong may be answered with a wrong.
+  never-do-wrong:
+    before: >-
+      Socrates had considered such an answer before the laws of Athens began to speak. Socrates started from a simpler rule, and asked Crito whether one may
+      do wrong in some circumstances and not in others [^plato:intentionally].
+    after: The most tempting exception to the rule is a wrong done in return for a wrong.
+  no-retaliation:
+    before: >-
+      Most Greeks of the time thought it just to harm an enemy. Socrates allows no exception for enemies. One of the verbs that he uses, “to do harm in
+      return”, is not found before Plato and seems to have been made up for the passage [^liebersohn2023:coined-verb]. Socrates knows how strange the rule
+      will sound, and warns Crito that few people have ever held it or ever will [^plato:never-held].
+    after: >-
+      The rule against paying back protects everybody. The laws of Athens add that Socrates in particular could not pay them back even if equals might.
+  what-laws-gave:
+    before: >-
+      Two men of equal standing who quarrel can at least argue about who began. The laws of Athens deny that Socrates is in such a position towards
+      them. The claim of the laws on him goes back to the time before his birth.
+    after: >-
+      A debt for birth, upbringing and education decides, according to the laws of Athens, how Socrates and the laws stand to each other.
+  child-of-laws:
+    before: >-
+      The laws of Athens describe the relation by a comparison with a family and a household. A Greek household included children and slaves, and
+      neither had the rights of its head. A modern reader will find the comparison harsh, and scholars have asked how seriously it is meant.
+    after: The comparison with a child and a slave matters for what Socrates may do after an unjust verdict.
+  parents:
+    before: >-
+      From what Socrates received, the laws of Athens pass to what Socrates has suffered. A son who has been struck by his father, they say, has no right to strike
+      his father in return [^plato:strike-father].
+    after: >-
+      To the reply that the city did wrong first, the conversation thus gives two answers, the rule against paying back and the comparison with parents.
+  escape-unjust:
+    before: >-
+      Everything that the conversation has established can now be put together. Three results are needed, namely the single question that decides the
+      matter, the wrong that an escape would do, and the rule against wronging in return.
+    after: >-
+      Crito, asked whether he has anything to add, has nothing to say [^plato:nothing-to-say], and Socrates stays in prison.
+  # Questions about the work as a whole
+  laws-voice:
+    before: >-
+      The two charges against an escape are brought by the laws of Athens, and Socrates does not repeat the charges in his own name. When the speech is over, he says that its words sound in his ears as pipes sound to the [[d:corybants|Corybants]], worshippers of the goddess Cybele who in
+      their frenzy seem to hear music [^liebersohn2015b:corybants], and that he can hear nothing else [^plato:humming].
+
+
+      How much of the case against escaping belongs to Socrates depends on how the speech of the laws is understood. A writer who lets a character speak does not
+      always share the opinion of the character, and here a character of Plato invents a speaker of his own.
+    after: Whoever denies that the laws of Athens speak for Socrates has to explain in another way why he stayed.
+  own-reason:
+    before: >-
+      The facts are not in doubt. Socrates had the chance to leave the prison, the money was ready, friends were waiting for him, and he did not go.
+    after: The search for what Socrates believed leads beyond the Crito, to Plato’s account of the trial.
+  apology-clash:
+    before: >-
+      One statement of Socrates at the trial is hard to reconcile with the demand of the laws of Athens for obedience. If the court let him go on condition
+      that he gave up philosophy, he told the jurors, he would not obey.
+
+
+      Socrates also told the jurors [[a:apology/politics-deadly|what opposing injustice in public costs]]. The unlawful trial of the generals and the order
+      to arrest Leon of Salamis are his two examples, and both times he had put his own judgment of right and wrong above what was asked of him.
+    after: >-
+      Whichever solution is preferred, Socrates did refuse to obey on some occasions, and the refusals can be compared with later ones.
+  civil-disobedience:
+    before: >-
+      People who refuse to obey a law for reasons of conscience are often said to practise civil disobedience. The scholar Kuniński asks whether the name fits
+      Socrates. Kuniński uses a distinction made by Rawls, a philosopher of the twentieth century [^rawls]. Civil disobedience is public, and wants
+      to change a law or a policy [^kuninski2011:civil-disobedience]. A [[d:conscientious-refusal|refusal of conscience]] wants no change: a person is given an
+      order, judges the order wrong and does not carry it out [^kuninski2011:refusal-of-conscience].
+    after: >-
+      Readers of the Crito also differ about something other than obedience, namely what a speech can achieve.
+  speech-settles-nothing:
+    before: >-
+      The Crito contains two long speeches, the plea of Crito and the answer of the laws of Athens. Both are eloquent, and they draw opposite conclusions
+      from the same facts. Between the two speeches Socrates and Crito talk in another way, with short questions and short answers. Liebersohn asks what Crito is
+      meant to learn from the difference.
+    after: >-
+      On the reading of Liebersohn, the Crito thus points away from speeches and back to question and answer.
+
+# Inside an argument: what leads into its versions, its objections and each of
+# its questions. In every list the first entry stands before the heading of
+# the group, and the others stand before the entries of the group, in order.
+# "~" stands where the lead of the argument already opens the group. The site
+# shows no other line with the name of the scholar or the step under attack,
+# so the transition names both.
+inside:
+  execution-soon:
+    questions:
+      - - Socrates has a sign of his own for the date, and Greeks took dreams seriously as messages. In a dream a woman has told him, in the words of Homer, that he will arrive in Phthia.
+        - De Paoli reports how most commentators have understood the line of Homer.
+        - De Paoli also reports the interpretation of Kramer, who connects the line of Homer with the plan of Crito.
+        - De Paoli’s own proposal rests on the sound of the name Phthia.
+  can-get-out:
+    objections:
+      - ~
+      - Later in the conversation the laws of Athens answer step 3 and name what the friends would risk.
+  escape-is-safe:
+    objections:
+      - Safety abroad is not the same as a good life abroad.
+      - The laws of Athens attack step 2, the welcome that Crito promises in Thessaly.
+  many-must-be-heeded:
+    objections:
+      - The argument of Crito is short, and has been attacked in several places.
+      - Socrates denies step 1, the power of most people to do so great a harm. The first premise of his denial follows the interpretation of Hohenstaufen.
+      - Socrates also has an argument against heeding most people at all.
+      - Solans Blasco turns from the power of most people to what Crito counts as harm.
+  death-harms-friends:
+    objections:
+      - Of the two harms that Crito names for himself, Socrates answers the second, the lost good name, at once.
+      - Socrates objects to step 2 by asking whose belief about the friends is worth caring about.
+    questions:
+      - - Crito names two harms to himself, the lost friend and the lost good name. Scholars disagree about which of the two harms weighs more with him.
+        - Liebersohn judges Crito by what he defends in the conversation and what he abandons.
+        - Weiss, as Liebersohn reports, judges Crito by what he does before the conversation begins.
+  sons-orphaned:
+    objections:
+      - The charge that Socrates fails his sons receives two different answers.
+      - The laws of Athens ask whether an escape would help the sons at all.
+      - García Máynez asks instead what a father can leave to his sons besides property.
+  escape-protects:
+    objections:
+      - The conclusion holds only if everything goes as Crito expects.
+      - The laws of Athens go through the expectations of Crito and dispute them one by one.
+  help-friends:
+    objections:
+      - The common rule of helping friends and harming enemies can be criticised for what the rule permits and for what the rule fails to do.
+      - Socrates criticises what the rule permits, the harming of enemies.
+      - Gabor criticises what the rule fails to do.
+  escape-wrongs-nobody:
+    versions:
+      - Liebersohn finds a second reason beside the first.
+      - The second reason that Liebersohn finds concerns who did wrong first.
+  crito-case:
+    objections:
+      - The first three premises of Crito’s case are all attacked in the rest of the Crito.
+      - Socrates begins with step 1, and asks whether gains and losses matter to the decision.
+      - The laws of Athens attack step 1 in another way, and ask whether the protection would come about.
+      - Step 2, the standard of a good man, includes defeating one’s enemies, and Socrates sets a limit to what may be done to an enemy.
+      - Step 3, that an escape wrongs nobody, is what the laws of Athens dispute at length.
+      - Crito also tells Socrates that staying is unjust to Socrates himself, since Socrates throws away a life that he could save. García Máynez answers the complaint, on which step 1 rests in part.
+    questions:
+      - - Behind the objections stands a more general doubt, whether Socrates can accept reasons of Crito’s kind at all.
+        - Domaradzki denies that Socrates can, because of what all the reasons of Crito have in common.
+        - Wasmuth looks at what exactly Socrates blames in the conduct of most people, and comes to a milder conclusion.
+      - - How well Crito reasons matters too, because Socrates wants to reach the decision together with him.
+        - Solans Blasco, who cites Stokes, compares what Crito agrees to with what Crito says he does not know.
+  no-benefit:
+    objections:
+      - The laws of Athens answer Crito with the same kind of reasons that Crito gave, and the choice of reasons has been criticised.
+      - Domaradzki compares the reasons of the laws with what Socrates said earlier about the opinion of most people.
+    questions:
+      - - The answer of the laws of Athens follows the speech of Crito closely, and the close match calls for an explanation.
+        - Liebersohn explains the match by the purpose of the two speeches. [^liebersohn2015b:opposite-speech][^liebersohn2023:turned-round]
+  injustice-harms-doer:
+    questions:
+      - - The argument speaks of a part of the person that becomes better by justice and is ruined by injustice, and never gives the part a name. Several scholars take the part to be the [[d:soul|soul]]. The word “soul”, however, does not occur in the Crito [^liebersohn2015b:soul-or-laws].
+        - Solans Blasco, with Burnet and Kahn, identifies the part by the two descriptions that Socrates gives. Solans Blasco supposes that Plato left the word out to avoid questions about the soul that the argument does not need [^solans2020:soul-meant].
+        - Liebersohn thinks that the missing name is no accident.
+      - - If the wording points at the laws as well as the soul, Crito may or may not have noticed the second meaning.
+        - Liebersohn looks at the two short answers that Crito gives at 48a.
+  death-not-feared:
+    versions:
+      - Two other scholars support the remark of Socrates in other ways.
+      - Gabor starts from what other people can and cannot take from a good man.
+      - Rivadeneyra starts from courage, one of the qualities of a just soul.
+  agreed-before:
+    questions:
+      - - Crito had long accepted the old principles and still pleaded for the escape, so assent alone does not seem to be enough.
+        - Solans Blasco explains what Crito lacks and Socrates has.
+      - - A man who holds on to old principles on the eve of his death may look obstinate.
+        - Warren defends Socrates by separating an opinion from the method by which the opinion was reached.
+      - - Socrates could decide alone, and still asks at every step whether Crito agrees.
+        - Warren explains what the assent of Crito is needed for.
+  one-who-understands:
+    versions:
+      - Before the example of the man in training, Socrates puts the same point to Crito in general terms.
+      - Socrates asks two short questions about good and bad opinions, and Crito agrees to both.
+    objections:
+      - The example of the man in training carries much of the argument, so the example itself has been questioned.
+      - Domaradzki, following Greenberg, points to a difference between the advice of a trainer and the principles of Socrates.
+  whose-opinion:
+    objections:
+      - The low value that Socrates sets on the judgment of most people meets three objections.
+      - Socrates raises the first objection himself and Crito takes the objection up, and the objection speaks of power instead of understanding.
+      - Hohenstaufen turns the low opinion of the majority against the laws of Athens.
+      - Domaradzki doubts that Socrates keeps to his own rule, and points to the later speech of the laws of Athens.
+    questions:
+      - - If only the judgment of one who understands counts, a reader wants to know who understands.
+        - Domaradzki takes the words of Socrates literally and leaves the place of the expert open.
+        - Álvarez gives the place to the laws of Athens, as Bostock and Erler do according to Domaradzki.
+        - Solans Blasco doubts that Socrates is looking for anybody in particular.
+        - Woodruff thinks that nobody with the understanding is at hand, and asks what follows for Socrates.
+        - Tilleczek considers whether Socrates himself could take the place of the expert.
+  only-justice:
+    questions:
+      - - Crito could reply that he, too, has spoken of justice, because he called staying “not just”.
+        - Solans Blasco looks at the reason that Crito gives for calling staying unjust.
+        - Liebersohn looks at the Greek word that Crito uses.
+      - - A single question seems to leave no room for the life and the good name of Socrates.
+        - Wasmuth finds some room, with the help of a decision that Socrates made earlier in his life.
+  city-needs-verdicts:
+    versions:
+      - What is lost when private persons set verdicts aside can also be described in another way.
+      - Magoja speaks of the authority of law, and not of the survival of the city.
+    objections:
+      - The argument makes the city depend on the willing obedience of its citizens.
+      - Magoja, following Smith, objects to step 1 and names other reasons why people keep the law.
+  escape-destroys:
+    versions:
+      - Scholars have understood the harm of an escape in several ways.
+      - Komorowska compares the escape with a soldier who leaves his post.
+      - Woozley and Vlastos, as Kuniński reports them, give up the claim that one escape ruins the city, and speak of fairness.
+      - Wasmuth starts from how Socrates reasons, and asks what a reason of Socrates would allow to everybody else.
+      - Colen starts from what a Greek city expected of its citizens.
+    objections:
+      - The charge that one escape harms the whole city has met many objections. Most of them ask how the act of one man can be judged by what would happen if everybody did the same.
+      - Domaradzki objects to step 3 because of what the step would forbid.
+      - Woozley, as Kuniński reports him, objects that one escape is far from general disobedience.
+      - Kuniński answers Woozley by separating a practice from the single acts that belong to the practice.
+      - Marcou accepts the charge for some breaches of the law, and denies that the charge covers all of them.
+      - Magoja follows the appeal to results further, and finds that results can also speak for breaking a law.
+      - Magoja, again following Smith, objects to step 3 and to the question what would happen if everybody disobeyed.
+      - Bezus, following Shklar, asks how many people could copy Socrates.
+  harming-is-wronging:
+    objections:
+      - Harm and wrong do not seem to go together in every situation.
+      - Kuniński gives war as an example.
+    questions:
+      - - Much depends on how widely the word “harm” is understood.
+        - Kuniński rules out the narrow meaning and argues for the wide one.
+        - Wasmuth asks what decides whether an act of damage counts as ill-treatment.
+  stayed-by-choice:
+    objections:
+      - A person can stay in a city for more than one reason.
+      - Tilleczek gives reasons for the stay of Socrates that have nothing to do with approval of the laws.
+    questions:
+      - - The laws of Athens were the laws of a democracy, so the choice to stay has been taken as a political statement.
+        - Vlastos, as Jedan reports him, argues from the cities that Socrates praised and did not move to.
+        - Jedan answers that the laws of Athens draw a different line between cities.
+  by-staying:
+    objections:
+      - The step from staying to agreeing has been attacked in several ways. The same doubt has followed later theories that rest the duties of citizens on a silent consent, since hardly anybody has ever been asked.
+      - Kuniński, following Simmons, objects to step 2 and asks when silence counts as consent.
+      - Kuniński also objects to step 1, because leaving Athens had a high price.
+      - Hohenstaufen objects to step 1 as well, because of what other cities had to offer.
+      - Bezus returns to step 2, and asks what exactly a person agrees to without words.
+    questions:
+      - - The laws of Athens describe the agreement, so the words of Socrates himself have to be looked at separately.
+        - Warren goes through the places where Socrates could have confirmed the agreement.
+  persuade-or-obey:
+    versions:
+      - The rule “persuade or obey” is short, and scholars understand it in very different ways. Much depends on when a citizen has done enough persuading, and on what he may do if the city listens and is not convinced.
+      - Kraut, as Domaradzki and Liebersohn report him, reads the rule generously.
+      - Brickhouse and Smith, as Domaradzki reports them, compare the laws with an umpire in a game.
+      - Komorowska reads the rule against the background of the courts of Athens. There a citizen could bring a [[d:unlawful-decree|suit against an unlawful decree]] and challenge a decree as contrary to the laws [^komorowska2011:lawful-ways]. The challenger and the proposer each gave one speech, and the court decided. Steadman, as Solans Blasco reports him, thinks that the exchange between Socrates and the laws is modelled on the suit [^solans2020:decree-suit][^steadman2006]. Brickhouse and Smith had used the suit earlier to explain “persuade or obey” [^brickhouse1994].
+      - Marcou asks why the chance to persuade should oblige anybody to obey.
+      - Magoja, building on Steadman, finds the chance to persuade inside the conversation of the Crito.
+      - Wasmuth moves the persuading into the thoughts of Socrates.
+    objections:
+      - The chance to persuade makes the rule look mild, and several scholars doubt the value of the chance.
+      - Domaradzki objects to step 1 that Socrates could not win over the city by means of which he approves.
+      - Liebersohn objects to step 1 that a successful speech proves nothing about justice.
+      - Warren objects to step 1 that the laws never say what counts as a good argument.
+      - Magoja, following Colson, turns against the generous interpretation of Kraut.
+    questions:
+      - - The rule leads to the question whether an unjust law has to be obeyed at all. The laws of Athens speak of orders and verdicts, and do not say what follows when the law itself is unjust.
+        - Lévystone answers from what Socrates does not claim to know.
+        - García Máynez answers from the invitation to persuade the city.
+  breaks-agreement:
+    objections:
+      - An agreement has two sides, and the city may have been the first to fail.
+      - Bezus objects to step 1 that the unjust verdict released Socrates from the agreement.
+      - Wasmuth gives a reason why a mistaken verdict does not release Socrates.
+  agreement-is-just:
+    versions:
+      - An agreement can be judged by how it was made and also by what was agreed.
+      - Wasmuth examines the agreement of Socrates in both respects.
+    questions:
+      - - The facts that make the agreement just are facts about Socrates.
+        - Wasmuth asks whether the argument reaches anybody else.
+  agreement:
+    versions:
+      - Two scholars describe in other terms what Socrates would break by escaping.
+      - Komorowska thinks of the [[d:ephebic-oath|oath of young citizens]]. On coming of age the men of Athens swore, with gods as witnesses, not to desert the man beside them in the line of battle, to obey the officials and the laws in force, and to honour the religion of their fathers [^komorowska2011:oath]. The oath is known from the fourth century BC, and whether the oath was sworn in the youth of Socrates is not known [^komorowska2011:oath-doubt].
+      - Muñoz Ballesta thinks of the life that Socrates has led.
+    questions:
+      - - The laws of Athens do not always use the same word for what binds Socrates to them.
+        - Liebersohn, crediting Miller with the observation, draws a conclusion from the change of words.
+      - - A modern reader may think of the theories that rest the state on a contract among its citizens. The theories of Hobbes, Locke and Rousseau, written some two thousand years later, are the best known.
+        - Kuniński finds a likeness between the Crito and the modern theories in one point, and a difference in the others.
+        - García Máynez compares what makes a law valid for Plato and in the modern theories.
+  escape-wrongs-city:
+    questions:
+      - - A single charge would seem to be enough, so the second charge calls for an explanation.
+        - Liebersohn explains the two charges by the two ways in which Crito might still want to pay back.
+        - Kraut, as Liebersohn reports him, treats the second charge as a case of the first.
+        - Wasmuth, following Allen, joins the two charges in the opposite direction.
+        - Bezus looks at what the several arguments do for one another.
+      - - Just before the speech of the laws, at 50a, Socrates asks about keeping to what was agreed.
+        - Warren, following Lane, asks who had agreed on anything before 50a.
+  no-retaliation:
+    objections:
+      - The rule against paying back has an uncomfortable consequence for Socrates.
+      - Domaradzki draws the consequence from what Socrates says about people who reject the rule.
+    questions:
+      - - Most Greeks of the time would have rejected the rule, so the rule may have been new.
+        - Vlastos, as Kuniński and Gabor report him, sees a break with common morality.
+        - Gabor finds a forerunner in the theatre, in the Antigone of Sophocles.
+        - Liebersohn thinks that the passage serves a different purpose.
+      - - Socrates asks Crito to agree to the rule before the conversation goes on.
+        - Liebersohn weighs the exact words with which Crito answers.
+      - - A rule against paying back could forbid very much or rather little.
+        - Harte, as Wasmuth reports her, argues for a complete prohibition.
+        - Wasmuth, following Bostock, argues for a narrower prohibition.
+  what-laws-gave:
+    objections:
+      - Whether the benefits create a debt is open to doubt.
+      - Hohenstaufen compares the benefits with what every state does for its citizens.
+  parents:
+    versions:
+      - The comparison with parents has been developed into two general arguments for keeping the law.
+      - Walker, as Kuniński reports him, takes gratitude as the main idea.
+      - Kuniński, following Dagger and Simmons, takes belonging as the main idea.
+    objections:
+      - Gratitude has limits as a reason for obedience.
+      - Bezus asks how much a grateful citizen has to do.
+      - Bezus, following Locke, turns to step 2 and asks how far the authority of parents itself reaches.
+      - Tilleczek looks at the conclusion that the laws draw from the comparison at 51b, that a punishment by the city is to be endured in silence [^plato:endure-silence]. In Plato’s Apology Socrates tells of two occasions on which he did not stay silent. The generals of Athens were once condemned together in a single trial, and Socrates, then one of the officials in charge, alone opposed the trial as illegal [^kuninski2011:not-full-obedience][^domaradzki2011:leon-generals]. Later the Thirty, a group that governed Athens for a time, ordered him and others to arrest a man named [[d:leon|Leon of Salamis]]. Socrates judged the order unjust and went home [^kuninski2011:moral-above-legal][^munoz2026:leon].
+    questions:
+      - - The laws of Athens stress that Socrates is not their equal, while the rule against paying back holds between equals too.
+        - Liebersohn thinks that the argument and the rule do not fit together, and explains why the laws use the argument all the same.
+      - - Free citizens of Athens were proud of not being slaves. An argument that calls a free man a slave may therefore be meant more or less seriously.
+        - Kuniński compares the word “slave” with the behaviour of Socrates on other occasions.
+      - - The word “slave” can also be explained by its purpose in the speech of the laws.
+        - Liebersohn connects the word with the way in which Crito treats the laws.
+        - Wasmuth gives the word a weaker meaning.
+      - - The laws of Athens also say that Socrates made an agreement with them, as a child or a slave does not.
+        - Warren sets the two ways of being bound side by side.
+  escape-unjust:
+    questions:
+      - - Step 2 comes from the speech of the laws of Athens, and not from Socrates in his own name.
+        - The works read for the site disagree about step 2, and each answer has an argument behind it.
+      - - If Socrates did not hold step 2 himself, something else must have kept him in prison.
+        - Tilleczek, Toledo and Wasmuth give three different answers.
+  laws-voice:
+    versions:
+      - ~
+      - Solans Blasco begins with what Socrates and Crito agree on before the speech.
+      - Weiss, as Domaradzki reports her, compares whom or what Socrates obeys in the two halves of the Crito.
+      - Liebersohn compares the speech of the laws with what Crito believes.
+      - Toledo compares the two halves of the Crito by the kind of demand that each half makes.
+      - Wasmuth asks what would be missing if the speech were left out.
+      - Warren looks at the place of the speech in the conversation and at the way Socrates introduces the speech.
+    questions:
+      - - Single remarks of Socrates have been taken as hints about the speech. One of them, at 50b, is about orators.
+        - Weiss, as Liebersohn reports her, takes the mention of an orator as a hint.
+      - - Another remark follows the speech, the comparison with the Corybants. Whoever hears music in a frenzy is not listening calmly to an argument, and Socrates may be saying something about himself.
+        - Harte, as Liebersohn reports her, takes the comparison as a sign of distance.
+        - Stokes, as Liebersohn reports him, warns against drawing anything from the comparison.
+        - Komorowska thinks of another voice that Socrates says he hears, the divine sign.
+      - - Socrates could have stated the arguments without letting the laws of Athens speak.
+        - Álvarez finds several purposes in the device.
+        - Liebersohn explains the device by what Crito believes about persons.
+      - - The city is what an escape would damage, so the city itself, or a god, could have accused Socrates.
+        - Liebersohn compares what the laws do for the city with what Crito does for Socrates.
+      - - The word “laws” can mean the laws that a city has passed, or laws that stand above every city.
+        - Magoja argues from the offer of the laws to be persuaded.
+        - McNeal, as Magoja reports, argues from the demand for obedience and from the relatives that the laws claim to have.
+  own-reason:
+    versions:
+      - ~
+      - Tilleczek looks for the reason in what an escape would do to Socrates.
+      - Toledo looks for the reason in the harmony between the principles and the acts of Socrates.
+      - Popper, as Colen reports him, looks for the reason in what staying proves to the city.
+      - Wasmuth denies that the first half of the Crito contains a reason for staying.
+  apology-clash:
+    versions:
+      - The works read for the site offer many ways of dealing with the clash. Most of them try to remove it, by showing that the two statements are about different things, are addressed to different people or are made by different speakers.
+      - Kuniński, following Vlastos, looks for a single test behind both works.
+      - Domaradzki looks at what Socrates had already tried at the trial.
+      - Komorowska looks at what both refusals have to do with the gods.
+      - Kraut, as Komorowska and Domaradzki report him, doubts that the court could have given the order at all.
+      - Weiss, as Domaradzki reports her, points to who is speaking in the Crito.
+      - Colen, following Strauss, points to who is listening in each of the two works.
+      - Muñoz Ballesta brings in the order to arrest Leon of Salamis, and separates refusing a crime from leaving the law.
+      - Bostock, as Domaradzki reports him, and Hohenstaufen do not try to remove the clash.
+      - Lévystone finds a solution in the terms of the agreement with the city.
+      - Marcou finds a solution in what being a citizen consists of.
+      - Tilleczek looks for what Socrates protects in both works.
+  civil-disobedience:
+    questions:
+      - - Later history offers famous refusals with which the refusals of Socrates can be compared.
+        - Kuniński answers a comparison made by Vlastos.
+      - - If Socrates obeys except where obeying would mean doing wrong, the reasons for obeying need a closer look. Philosophers ask under the name of [[d:political-obligation|political obligation]] what moral reasons a person has to keep the law of his state, as distinct from reasons of prudence such as avoiding punishment [^kuninski2011:two-questions]. Kuniński traces the name to T. H. Green, a British philosopher of the nineteenth century, whose lectures on the subject were printed after his death [^kuninski2011:term-green].
+        - Kuniński finds forerunners of later theories in the speech of the laws of Athens.
+        - Dagger and Lefkowitz sort the reasons in the speech by kind.
+      - - The Crito is one work of Plato among many, and other works also speak about law.
+        - Kuniński compares the Crito with three other works of Plato.
+      - - One refusal of Socrates, the refusal to arrest Leon of Salamis, looks like a plain breach of the law.
+        - Lévystone asks whether the order to arrest Leon was a law.
+        - Marcou looks at the reason that Socrates himself gives in the Apology.
+      - - The rule “persuade or obey” belongs to ancient Athens, and a modern state is very different.
+        - Marcou asks what the rule would mean under modern conditions.
+  speech-settles-nothing:
+    objections:
+      - Liebersohn also reports three scholars whose views stand against the interpretation of Liebersohn.
+      - Allen, as Liebersohn reports him, rejects step 2, because a speech can be of a better kind.
+      - Stokes, as Liebersohn reports him, explains the ending of the Crito by the lack of time.
+      - Garver, as Liebersohn reports him, finds the speech of the laws itself out of place.
+    questions:
+      - - If speeches settle nothing, another way of deciding is needed.
+        - Liebersohn finds the other way in how Socrates talks with Crito.
+      - - Speeches also decide matters in a city that is ruled by votes.
+        - Liebersohn asks what follows for democracy if a speech proves nothing.

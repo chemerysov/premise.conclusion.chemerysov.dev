@@ -1,0 +1,1750 @@
+# The references behind the arguments, by work. Each has the exact place in
+# the work ("at") and says in new words what the work says there ("says").
+# For Plato the place is a passage and "quote" gives the words of Jowett's
+# translation, which is out of copyright; the build checks nothing in them,
+# so compare a new quotation with the text at the source.
+#
+# In arguments.yaml and terms.yaml, "refs" names a reference as work:reference.
+# A work named without a reference is a short reference that leads to the work
+# as a whole: used for works that were not read.
+
+plato:
+  opening:
+    at: "43a–b"
+    quote: "I wonder that the keeper of the prison would let you in. … He knows me because I often come, Socrates; moreover, I have done him a kindness."
+  calm:
+    at: "43b"
+    quote: "Why, Crito, when a man has reached my age he ought not to be repining at the approach of death."
+  slumbers:
+    at: "43b"
+    quote: "I have been watching with amazement your peaceful slumbers; … never did I see anything like the easy, tranquil manner in which you bear this calamity."
+  ship-delos:
+    at: "43c–d"
+    quote: "Has the ship come from Delos, on the arrival of which I am to die? … No, the ship has not actually arrived, but she will probably be here to-day"
+  day-after:
+    at: "43d–44a"
+    quote: "I am to die on the day after the arrival of the ship? … Yes; that is what the authorities say."
+  sunium:
+    at: "43d"
+    quote: "persons who have come from Sunium tell me that they have left her there; and therefore to-morrow, Socrates, will be the last day of your life."
+  delay:
+    at: "44a"
+    quote: "But I do not think that the ship will be here until to-morrow; this I infer from a vision which I had last night"
+  dream:
+    at: "44a–b"
+    quote: "There appeared to me the likeness of a woman, fair and comely, clothed in bright raiment, who called to me and said: O Socrates, ‘The third day hence to fertile Phthia shalt thou go.’"
+  lose-friend:
+    at: "44b"
+    quote: "For if you die I shall not only lose a friend who can never be replaced, but there is another evil"
+  disgrace:
+    at: "44b–c"
+    quote: "people who do not know you and me will believe that I might have saved you if I had been willing to give money, but that I did not care."
+  not-persuaded:
+    at: "44c"
+    quote: "For the many will not be persuaded that I wanted you to escape, and that you refused."
+  good-men:
+    at: "44c"
+    quote: "But why, my dear Crito, should we care about the opinion of the many? Good men, and they are the only persons who are worth considering, will think of these things truly as they occurred."
+  greatest-evil:
+    at: "44d"
+    quote: "the opinion of the many must be regarded, for what is now happening shows that they can do the greatest evil to any one who has lost their good opinion."
+  neither-wise:
+    at: "44d"
+    quote: "But in reality they can do neither; for they cannot make a man either wise or foolish; and whatever they do is the result of chance."
+  greater-risk:
+    at: "44e–45a"
+    quote: "be at ease; for in order to save you, we ought surely to run this, or even a greater risk"
+  no-great-cost:
+    at: "45a"
+    quote: "there are persons who are willing to get you out of prison at no great cost; and as for the informers they are far from being exorbitant in their demands—a little money will satisfy them."
+  money:
+    at: "45a–b"
+    quote: "one of them, Simmias the Theban, has brought a large sum of money for this very purpose; and Cebes and many others are prepared to spend their money in helping you to escape."
+  other-places:
+    at: "45b–c"
+    quote: "do not say, as you did in the court …, that you will have a difficulty in knowing what to do with yourself anywhere else. For men will love you in other places to which you may go, and not in Athens only"
+  thessaly-friends:
+    at: "45c"
+    quote: "there are friends of mine in Thessaly, if you like to go to them, who will value and protect you, and no Thessalian will give you any trouble."
+  enemies:
+    at: "45c"
+    quote: "in acting thus you are playing into the hands of your enemies, who are hurrying on your destruction."
+  deserting-children:
+    at: "45c–d"
+    quote: "you are deserting your own children; for you might bring them up and educate them; instead of which you go away and leave them, and they will have to take their chance"
+  nurture-duty:
+    at: "45d"
+    quote: "No man should bring children into the world who is unwilling to persevere to the end in their nurture and education."
+  manlier:
+    at: "45d"
+    quote: "you appear to be choosing the easier part, not the better and manlier, which would have been more becoming in one who professes to care for virtue in all his actions, like yourself."
+  cowardice:
+    at: "45d–46a"
+    quote: "I am ashamed not only of you, but of us who are your friends, when I reflect that the whole business will be attributed entirely to our want of courage."
+  trial-need-not:
+    at: "45e"
+    quote: "The trial need never have come on, or might have been managed differently; and this last act, or crowning folly, will seem to have occurred through our negligence and cowardice"
+  this-night:
+    at: "46a"
+    quote: "there is only one thing to be done, which must be done this very night, and if we delay at all will be no longer practicable or possible"
+  zeal:
+    at: "46b"
+    quote: "Dear Crito, your zeal is invaluable, if a right one; but if wrong, the greater the zeal the greater the danger; and therefore we ought to consider whether I shall or shall not do as you say."
+  guided-by-reason:
+    at: "46b"
+    quote: "I am and always have been one of those natures who must be guided by reason, whatever the reason may be which upon reflection appears to me to be the best; and now that this chance has befallen me, I cannot repudiate my own words"
+  talk:
+    at: "46d"
+    quote: "And has the argument which was once good now proved to be talk for the sake of talking—mere childish nonsense?"
+  not-to-die:
+    at: "46e–47a"
+    quote: "Now you, Crito, are not going to die to-morrow … and therefore you are disinterested and not liable to be deceived by the circumstances in which you are placed."
+  wise-opinions:
+    at: "47a"
+    quote: "The good are to be regarded, and not the bad? … Yes. … And the opinions of the wise are good, and the opinions of the unwise are evil? … Certainly."
+  one-master:
+    at: "47b"
+    quote: "he ought to act and train, and eat and drink in the way which seems good to his single master who has understanding, rather than according to the opinion of all other men put together"
+  body-destroyed:
+    at: "47c"
+    quote: "Clearly, affecting the body; that is what is destroyed by the evil."
+  just-unjust-expert:
+    at: "47c–d"
+    quote: "In questions of just and unjust, fair and foul, good and evil, … ought we to follow the opinion of the many and to fear them; or the opinion of the one man who has understanding?"
+  no-understanding:
+    at: "47c"
+    quote: "if he disobeys and disregards the opinion and approval of the one, and regards the opinion of the many who have no understanding, will he not suffer evil?"
+  principle-in-us:
+    at: "47d"
+    quote: "shall we not destroy and injure that principle in us which may be assumed to be improved by justice and deteriorated by injustice"
+  health:
+    at: "47d–e"
+    quote: "if, acting under the advice of those who have no understanding, we destroy that which is improved by health and is deteriorated by disease, would life be worth having?"
+  corrupted-body:
+    at: "47e"
+    quote: "Could we live, having an evil and corrupted body? … Certainly not."
+  higher-part:
+    at: "47e–48a"
+    quote: "And will life be worth having, if that higher part of man be destroyed, which is improved by justice and depraved by injustice?"
+  far-more:
+    at: "48a"
+    quote: "More honourable than the body? … Far more."
+  one-man-truth:
+    at: "48a"
+    quote: "we must not regard what the many say of us: but what he, the one man who has understanding of just and unjust, will say, and what the truth will say."
+  many-can-kill:
+    at: "48a"
+    quote: "‘Well,’ some one will say, ‘but the many can kill us.’"
+  good-life:
+    at: "48b"
+    quote: "not life, but a good life, is to be chiefly valued … And a good life is equivalent to a just and honorable one"
+  unshaken:
+    at: "48b"
+    quote: "Yes, that also remains unshaken."
+  make-attempt:
+    at: "48b–c"
+    quote: "if I am clearly right in escaping, then I will make the attempt; but if not, I will abstain."
+  doctrines-of-multitude:
+    at: "48c"
+    quote: "the doctrines of the multitude, who would be as ready to restore people to life, if they were able, as they are to put them to death—and with as little reason."
+  only-question:
+    at: "48c–d"
+    quote: "the only question which remains to be considered is, whether we shall do rightly either in escaping … or whether in reality we shall not do rightly; and if the latter, then death or any other calamity which may ensue on my remaining here must not be allowed to enter into the calculation."
+  intentionally:
+    at: "49a"
+    quote: "Are we to say that we are never intentionally to do wrong, or that in one way we ought and in another way we ought not to do wrong"
+  always-evil:
+    at: "49b"
+    quote: "injustice is always an evil and dishonour to him who acts unjustly"
+  no-wrong:
+    at: "49b"
+    quote: "Then we must do no wrong? … Certainly not."
+  not-in-return:
+    at: "49b–c"
+    quote: "Nor when injured injure in return, as the many imagine; for we must injure no one at all?"
+  evil-is-injury:
+    at: "49c"
+    quote: "For doing evil to another is the same as injuring him? … Very true."
+  no-retaliation:
+    at: "49c"
+    quote: "Then we ought not to retaliate or render evil for evil to any one, whatever evil we may have suffered from him."
+  never-held:
+    at: "49d"
+    quote: "this opinion has never been held, and never will be held, by any considerable number of persons; and those who are agreed and those who are not agreed upon this point have no common ground, and can only despise one another"
+  first-principle:
+    at: "49d"
+    quote: "Tell me, then, whether you agree with and assent to my first principle, that neither injury nor retaliation nor warding off evil by evil is ever right."
+  not-changed:
+    at: "49e"
+    quote: "You may proceed, for I have not changed my mind."
+  admits-right:
+    at: "49e"
+    quote: "Ought a man to do what he admits to be right, or ought he to betray the right? … He ought to do what he thinks right."
+  wrong-any:
+    at: "49e–50a"
+    quote: "In leaving the prison against the will of the Athenians, do I wrong any? or rather do I not wrong those whom I ought least to wrong? Do I not desert the principles which were acknowledged by us to be just"
+  cannot-tell:
+    at: "50a"
+    quote: "I cannot tell, Socrates, for I do not know."
+  overturn:
+    at: "50a–b"
+    quote: "are you not going by an act of yours to overturn us—the laws, and the whole state, as far as in you lies?"
+  state-subsist:
+    at: "50b"
+    quote: "Do you imagine that a state can subsist and not be overthrown, in which the decisions of law have no power, but are set aside and trampled upon by individuals?"
+  sentence-law:
+    at: "50b–c"
+    quote: "Any one, and especially a rhetorician, will have a good deal to say on behalf of the law which requires a sentence to be carried out."
+  state-injured-us:
+    at: "50c"
+    quote: "shall we reply, ‘Yes; but the state has injured us and given an unjust sentence.’ Suppose I say that? … Very good, Socrates."
+  abide-by-sentence:
+    at: "50c"
+    quote: "‘And was that our agreement with you?’ the law would answer; ‘or were you to abide by the sentence of the state?’"
+  marriage:
+    at: "50d"
+    quote: "Your father married your mother by our aid and begat you. Say whether you have any objection to urge against those of us who regulate marriage?’ None, I should reply."
+  education:
+    at: "50d–e"
+    quote: "Were not the laws, which have the charge of education, right in commanding your father to train you in music and gymnastic?’ Right, I should reply."
+  child-and-slave:
+    at: "50e"
+    quote: "since you were brought into the world and nurtured and educated by us, can you deny in the first place that you are our child and slave, as your fathers were before you?"
+  strike-father:
+    at: "50e–51a"
+    quote: "Would you have any right to strike or revile or do any other evil to your father or your master, if you had one, because you have been struck or reviled by him …? —you would not say this?"
+  country-holier:
+    at: "51a–b"
+    quote: "our country is more to be valued and higher and holier far than mother or father or any ancestor, and more to be regarded in the eyes of the gods and of men of understanding"
+  no-violence:
+    at: "51c"
+    quote: "if he may do no violence to his father or mother, much less may he do violence to his country."
+  endure-silence:
+    at: "51b"
+    quote: "And when we are punished by her, whether with imprisonment or stripes, the punishment is to be endured in silence"
+  must-do-order:
+    at: "51b–c"
+    quote: "whether in battle or in a court of law, or in any other place, he must do what his city and his country order him; or he must change their view of what is just"
+  every-good:
+    at: "51c–d"
+    quote: "having brought you into the world, and nurtured and educated you, and given you and every other citizen a share in every good which we had to give"
+  free-to-leave:
+    at: "51d"
+    quote: "if he does not like us when he has become of age and has seen the ways of the city, and made our acquaintance, he may go where he pleases and take his goods with him."
+  implied-contract:
+    at: "51e"
+    quote: "he who has experience of the manner in which we order justice and administer the state, and still remains, has entered into an implied contract that he will do as we command him."
+  thrice-wrong:
+    at: "51e"
+    quote: "he who disobeys us is, as we maintain, thrice wrong: first, because in disobeying us he is disobeying his parents; secondly, because we are the authors of his education; thirdly, because he has made an agreement with us that he will duly obey our commands"
+  alternative:
+    at: "52a"
+    quote: "we do not rudely impose them, but give him the alternative of obeying or convincing us;—that is what we offer, and he does neither."
+  most-constant:
+    at: "52b"
+    quote: "you never went out of the city either to see the games, except once when you went to the Isthmus, or to any other place unless when you were on military service"
+  begat-children:
+    at: "52c"
+    quote: "here in this city you begat your children, which is a proof of your satisfaction."
+  banishment:
+    at: "52c"
+    quote: "you might in the course of the trial, if you had liked, have fixed the penalty at banishment; … But you pretended that you preferred death to exile"
+  in-deed:
+    at: "52d"
+    quote: "Are we right in saying that you agreed to be governed according to us in deed, and not in word only? Is that true or not? … We cannot help it, Socrates."
+  compacts:
+    at: "52d"
+    quote: "and are doing what only a miserable slave would do, running away and turning your back upon the compacts and agreements which you made as a citizen."
+  seventy-years:
+    at: "52e"
+    quote: "not in any haste or under any compulsion or deception, but after you have had seventy years to think of them"
+  no-laws:
+    at: "53a"
+    quote: "who would care about a state which has no laws?"
+  disorder:
+    at: "53d"
+    quote: "Crito’s friends in Thessaly, where there is great disorder and licence"
+  sparta-crete:
+    at: "52e–53a"
+    quote: "You had your choice, and might have gone either to Lacedaemon or Crete, both which states are often praised by you for their good government"
+  friends-exiled:
+    at: "53b"
+    quote: "your friends will be driven into exile and deprived of citizenship, or will lose their property, is tolerably certain"
+  well-governed:
+    at: "53b"
+    quote: "Thebes or Megara, both of which are well governed, will come to them as an enemy, Socrates, and their government will be against you"
+  confirm-judges:
+    at: "53b–c"
+    quote: "you will confirm in the minds of the judges the justice of their own condemnation of you. For he who is a corrupter of the laws is more than likely to be a corrupter of the young"
+  worth-having:
+    at: "53c"
+    quote: "Will you then flee from well-ordered cities and virtuous men? and is existence worth having on these terms?"
+  what-say:
+    at: "53c–d"
+    quote: "And what will you say to them? What you say here about virtue and justice and institutions and laws being the best things among men? Would that be decent of you? Surely not."
+  little-more-life:
+    at: "53d–e"
+    quote: "will there be no one to remind you that in your old age you were not ashamed to violate the most sacred laws from a miserable desire of a little more life?"
+  flatterer:
+    at: "53e"
+    quote: "you will live, but how?—as the flatterer of all men, and the servant of all men"
+  fine-sentiments:
+    at: "54a"
+    quote: "And where will be your fine sentiments about justice and virtue?"
+  deprive-citizenship:
+    at: "54a"
+    quote: "will you take them into Thessaly and deprive them of Athenian citizenship? Is this the benefit which you will confer upon them?"
+  friends-care:
+    at: "54a–b"
+    quote: "Do you fancy that if you are an inhabitant of Thessaly they will take care of them, and if you are an inhabitant of the other world that they will not take care of them?"
+  good-for-anything:
+    at: "54b"
+    quote: "if they who call themselves friends are good for anything, they will—to be sure they will."
+  princes-below:
+    at: "54b"
+    quote: "Think not of life and children first, and of justice afterwards, but of justice first, that you may be justified before the princes of the world below."
+  neither-happier:
+    at: "54b"
+    quote: "For neither will you nor any that belong to you be happier or holier or juster in this life, or happier in another, if you do as Crito bids."
+  victim-of-men:
+    at: "54b–c"
+    quote: "Now you depart in innocence, a sufferer and not a doer of evil; a victim, not of the laws, but of men."
+  evil-for-evil:
+    at: "54c"
+    quote: "if you go forth, returning evil for evil, and injury for injury, breaking the covenants and agreements which you have made with us, and wronging those whom you ought least of all to wrong, that is to say, yourself, your friends, your country, and us"
+  brethren-below:
+    at: "54c"
+    quote: "we shall be angry with you while you live, and our brethren, the laws in the world below, will receive you as an enemy; for they will know that you have done your best to destroy us."
+  humming:
+    at: "54d"
+    quote: "the voice which I seem to hear murmuring in my ears, like the sound of the flute in the ears of the mystic; that voice, I say, is humming in my ears, and prevents me from hearing any other."
+  nothing-to-say:
+    at: "54d"
+    quote: "Yet speak, if you have anything to say. … I have nothing to say, Socrates."
+  will-of-god:
+    at: "54e"
+    quote: "Leave me then, Crito, to fulfil the will of God, and to follow whither he leads."
+
+liebersohn2023:
+  two-arguments:
+    at: "pages 37–39"
+    says: "Liebersohn asks why the speech of the laws needs two lines of argument, the rule against paying back and the rule on keeping agreements, when either rule alone would refute the escape. Both rules are the assumptions on which the speech is built (49e–50a)."
+  speech-for-crito:
+    at: "pages 40–41"
+    says: "Liebersohn holds that the speech of the laws answers a problem of Crito’s, and is not a statement of what Socrates himself believes. Liebersohn lists eight scholars who agree that the speech is directed at Crito."
+  circles:
+    at: "pages 40–45, 49–51 and 60–61"
+    says: "Liebersohn finds three circles in the social life of Crito. The inner circle holds the people who know Crito well, friends and enemies; here Crito helps friends and harms enemies. The outer circle holds fellow citizens “who do not know me and you well” (44b–c), whom Crito will not harm unless harmed. The third is the city with its laws, which Crito does not count as people. Crito would give up everything for the first, some things for the second and nothing for the third."
+  two-justices:
+    at: "page 42, note 11, and page 45"
+    says: "Weiss, Woozley and Allen set a rational Socrates, who asks only whether escaping is just, against a Crito who cares for his good name. Liebersohn holds that both men use justice as the test and apply two different standards of justice. Crito has a strict standard for the inner circle and a looser one for fellow citizens, resting on an unwritten agreement about decent conduct, whose chief point is to avoid harm."
+  friends-enemies:
+    at: "pages 41–43"
+    says: "Crito judges by the common Greek rule of helping friends and harming enemies. For Crito, helping Socrates to escape is simply justice, and makes Crito a good man. The rule stayed alive in Athens under the democracy, for which Liebersohn cites Dover and Blundell."
+  means:
+    at: "page 43, with notes 16 and 20"
+    says: "To help his friend Crito uses money, his connections with the authorities, his relations with other cities, speeches and in the end a breach of the law. Since nothing can happen unless Socrates consents to escape, speech is the chief tool. Any trouble for the guard would be a side effect and no part of the escape itself."
+  harms-nobody:
+    at: "page 43, with note 20"
+    says: "Crito will not harm a person who is not an enemy, not even to help a friend. Liebersohn adds that nothing in the plan of escape injures any human being."
+  words-only:
+    at: "pages 45–48"
+    says: "Liebersohn compares the answers of Crito: “certainly not” to doing wrong, and only “it seems we mustn’t” to wronging in return. Socrates then changes his verbs, asks no direct question again, and twice urges Crito on. Liebersohn concludes that Crito agrees to the rule against paying back only in words."
+  coined-verb:
+    at: "page 46, note 26"
+    says: "The Greek verb for “doing harm in return” at 49c does not appear in any surviving text before Plato, and Plato may have coined the verb for the Crito."
+  inequality-proves:
+    at: "page 48"
+    says: "Had Crito accepted the rule against paying back, the laws could have said that even a wronged man may not wrong in return. The laws argue from inequality instead, which shows that Crito still thinks an equal may be paid back."
+  pleasing:
+    at: "pages 50–51, with notes 37 and 38"
+    says: "The tie of Crito to the city rests on the city being pleasant and useful to live in, so that Crito feels attached to the city without feeling bound, and breaks the law when the city does not act as Crito sees fit. The Greek word for being pleased runs through what the laws say about Socrates and Athens (51d–53a). Gergel, as Liebersohn reports her, calls the passage the argument from being pleased."
+  step-by-step:
+    at: "page 52, note 41, and page 66, with notes 75 and 76"
+    says: "Liebersohn divides the second half into a preparation (48a–50a), an introduction (50a–c) and the speech itself (from 50c). At 50a Socrates says “harm” and keeps “wrong” for 50c. In between, the city is named only together with the laws or as the whole community, and with the verb “destroy”, so that Crito can at last hear “the city wronged us”. With the oath at 50c Crito for the first time knowingly applies justice and injustice to the city."
+  persons-only:
+    at: "pages 51–53"
+    says: "For Crito, only human beings can be wronged and only human beings can be parties to an agreement. Before the laws speak as persons, the city is no human being for Crito. So Crito knows that the escape breaks the law and does not see the escape as a wrong."
+  payback-no-wrong:
+    at: "page 54"
+    says: "For Crito, a man who has been harmed may pay the harm back, and paying back is not harming. So a citizen who breaks the law to pay the city back can still think himself decent and law-abiding."
+  measure-for-measure:
+    at: "pages 54–56"
+    says: "Liebersohn gives the name “measure for measure” to the excuse that the city wronged Socrates first. Crito leaves the excuse out of his own long speech and accepts the excuse with an oath when Socrates offers it at 50c. Liebersohn concludes that the excuse moves Crito without Crito noticing."
+  democracy-subject:
+    at: "page 56, with notes 50 and 51, and pages 77–78"
+    says: "Democracy is never named in the Crito, and Liebersohn takes democracy to be its main subject: the Crito is one of Plato’s deepest criticisms of democracy, by a witness of the fall of Athens, written for citizens of a democracy. Adam and others, by contrast, read the Crito as treating the citizen and the state in general, under any regime. Whether Crito comes to see himself as unjust is left open."
+  democracy:
+    at: "pages 56–58"
+    says: "In a democracy laws are passed by a majority of people without special knowledge, after speeches. The opinion of the minority is outvoted and never refuted, so a loser can always feel wronged by the city and feel free to pay the city back."
+  many-three:
+    at: "page 57, note 53"
+    says: "The many in the Crito are three things at once: the assembly that makes the laws, the juries of the courts, and public opinion."
+  everyman:
+    at: "page 58, with note 57"
+    says: "Crito is an average citizen of democratic Athens, who keeps the law in general and has an excuse ready when he needs to break the law. Liebersohn agrees here with Miller and Weinrib."
+  point-by-point:
+    at: "page 58, note 56"
+    says: "Crito and the laws use the same facts, such as the children of Socrates, for opposite conclusions. Liebersohn quotes Miller (page 128) and Allen (page 562), who both say that the laws answer Crito point by point."
+  law-speaks:
+    at: "page 60, note 59"
+    says: "By making the laws speak Socrates does nothing new. The Greek of the fifth and fourth centuries BC is full of personal images of the laws and the city, and Athenians said that “the law speaks”, an idiom found in the orators Demosthenes and Aeschines."
+  change-of-plan:
+    at: "pages 62–65, and page 70"
+    says: "At 49e Crito says that he stands by the rule and tells Socrates to go on. Liebersohn takes Socrates to see here that Crito is not convinced. The words “or rather I ask” mark a change of plan and not only of form: Socrates adds the question about agreements, and the speech needs two arguments, one for each circle. Both arguments use the same facts, the birth and upbringing that the laws gave."
+  kraut-merges:
+    at: "page 64, note 69"
+    says: "For Kraut, as Liebersohn reports him, the agreement is there because breaking a just agreement is a case of doing injustice. Liebersohn replies that Kraut folds two separate arguments into one and overlooks that the agreement enters as an afterthought."
+  just-agreement-wording:
+    at: "page 64, note 71"
+    says: "The words at 49e can be translated so that the things agreed are just (Allen 1980) or so that the agreement is just (Kraut 1984). Liebersohn points to a discussion of both translations by Miller."
+  deceive:
+    at: "pages 64–65"
+    says: "Socrates asks at 49e whether one should do what one has agreed with somebody, if it is just, or mislead the other person. The question makes Crito answer that an agreement must be kept, and brands the person who breaks an agreement as a deceiver."
+  three-parts:
+    at: "pages 67 and 71–72"
+    says: "The speech of the laws has three parts, marked off by the two places where Crito is asked to agree (51c and 52d). The first two answer the excuse of Crito for breaking the law. The third answers the belief of Crito that he is helping a friend: the escape would harm Socrates and would benefit the enemies of Socrates."
+  father-master:
+    at: "page 68, note 82, and page 60, note 61"
+    says: "The laws name both a father and a master. Neither is the equal of those under him, but a father aims at the good of his sons and a master at his own. Liebersohn suggests that Crito in fact treats the laws as his slaves, while the laws treat Crito, or should treat him, as a son."
+  not-equal:
+    at: "page 68"
+    says: "The laws rest their first argument (50c–51c) on Socrates not being their equal: a child may not pay back a parent. Liebersohn concludes that the argument leaves paying back allowed between equals. Farrell and Weinrib had already seen that the argument from inequality differs from the general rule against paying back."
+  first-line:
+    at: "pages 68–69"
+    says: "The first argument of the laws answers Crito as a private man: the laws stand above Socrates as parents do, so Socrates may not pay them back."
+  least-harm:
+    at: "page 69, with note 84"
+    says: "At 50a “those whom we should least harm” are the laws as parents: by helping a friend, Crito would harm not an enemy but his own parents. The list at 54c, which adds Socrates himself, his friends and his country, belongs to the closing summary of the speech and gathers every verb and object used before."
+  second-line:
+    at: "pages 69–71"
+    says: "The second argument of the laws answers Crito as a citizen among equals: even an equal may not pay back by breaking an agreement. With one argument only, Crito would still have had an excuse."
+  contract:
+    at: "pages 70–71"
+    says: "Up to 52d the laws speak of an agreement, and from 52d of contracts and agreements, a change that Miller noticed first. Liebersohn takes an agreement to hold on a condition (“if it’s just”, 49e) and a contract to hold without any condition. An agreement is enough between fellow citizens; the laws make the tie to themselves much stronger by turning the agreement into a contract."
+  turned-round:
+    at: "pages 71–72"
+    says: "In the last part of their speech (53a–54d) the laws take the reasons of Crito for the escape, such as Thessaly and the sons, and turn each into a reason against the escape. The lesson for Crito is that the other side can always make a speech as well."
+  men-behind:
+    at: "pages 72–73"
+    says: "At 54b–c the laws say that Socrates was wronged not by the laws but by men. For Liebersohn the laws make plain here, only after their arguments, that people stand behind them: the people who make the laws and judge citizens by them. There is then no third circle beside the two human ones, and Crito, in breaking the law, is paying people back, which he may not do."
+  ending-for-crito:
+    at: "pages 73–75"
+    says: "The ending answers the introduction at 50a–c, where Crito was asked to advise Socrates. When Socrates says that the words of the laws leave him unable to hear any others, Crito should take the remark as meant for himself: the arguments of the laws have beaten his own. The last words of the laws, “do not let Crito persuade you rather than us” (54d), draw attention to the persuasive nature of both sets of arguments."
+  corybants:
+    at: "page 74, with note 92"
+    says: "Weiss and Harte take the Corybants as a sign that Socrates does not agree with the laws. Liebersohn quotes the reply of Stokes that no decisive evidence shows that readers would have seen any signal in the mention."
+  dialectic:
+    at: "pages 74–77"
+    says: "Any speech can be met by an equal and opposite speech, so speeches do not lead to right decisions. Socrates never tries to persuade Crito that Socrates should stay. At the end Socrates refuses another speech and invites Crito to go on by question and answer."
+
+liebersohn2024:
+  friends-of-city:
+    at: "pages 124–125, with note 35"
+    says: "Crito defends Socrates against the city, and the laws defend the city against Socrates. The help of the laws is pure, because the laws and the city are one and the same, while Crito also cares for his own reputation. In note 33 Liebersohn calls friendship true only when the act is wholly for the benefit of the friend, with no further motive. The speech should teach Crito what such friendship is."
+  speech-as-force:
+    at: "pages 121–122"
+    says: "Athenians saw persuasion by speech as the free alternative to violence, for which Liebersohn quotes Xenophon and Herodotus. Liebersohn argues that Plato attacks the common view: a persuasive speech is a form of compulsion, and the laws defeat Crito with his own weapon."
+  mirror:
+    at: "page 122"
+    says: "The laws hold a mirror up to Crito: they take every theme of his speech and turn the theme round, to persuade Socrates to stay."
+  only-persons:
+    at: "pages 123–124"
+    says: "Every use of the Greek verbs for doing justice and doing injustice before the speech of the laws has human beings as its object, never the city or the laws. And Crito cannot answer at 50a when asked whether the escape harms anyone. So for Crito the escape is against the law and still wrongs nobody."
+  why-persons:
+    at: "pages 123–124"
+    says: "A city is the sum of its citizens, and its laws reflect their will; Liebersohn quotes the historian Thucydides, for whom men make a city, not walls or ships. Socrates makes the laws speak as persons to remind Crito of what Crito forgets: whoever breaks the laws harms human beings, his fellow citizens. Liebersohn takes the device itself as a hint that Crito had not treated the laws as human beings before."
+  garver-persons:
+    at: "page 128, note 27"
+    says: "Liebersohn quotes Garver, who seems to him to approach the same idea: making the laws persons speaks to the way Crito thinks of persons, and has the advantage that it makes an injury to the laws conceivable."
+  self-focus:
+    at: "page 128, note 34"
+    says: "The concern of Crito for himself shows in his first speech (43b), where Crito wishes that he himself were not so sleepless and sorrowful. Crito is in a calamity of his own: he is about to lose something dear to him."
+  moore:
+    at: "page 127, note 8"
+    says: "Scholars take the speech of the laws as an answer to the speech of Crito. Moore argues that the whole speech is organised to answer Crito with opposite conclusions, in order to persuade Crito to examine and work on his inadequate view of justice."
+  harms-doer:
+    at: "page 124"
+    says: "Liebersohn reads 49b as saying that an act of injustice harms first of all the person who does the injustice."
+  scholars-divided:
+    at: "page 127, note 17"
+    says: "Liebersohn calls the view that the laws speak for Socrates the integration thesis and the opposite view the separation thesis, names he traces to Brickhouse and Smith. Liebersohn lists Young among the scholars who separate the laws from Socrates."
+  kraut-disobey:
+    at: "page 127, note 7"
+    says: "For Kraut (pages 71–73 of his book), as Liebersohn reports him, a citizen may disobey provided the citizen tries to persuade the authorities that he is right."
+  peithein:
+    at: "page 120"
+    says: "The Greek verb peithein means “to persuade” in the active and “to obey” in the passive. Liebersohn suspects a deliberate play on the two meanings, since force is a main theme of the conversation."
+
+liebersohn2015a:
+  reputation:
+    at: "pages 33–34"
+    says: "Crito names two motives at 44b–c, his friendship and his reputation. Socrates answers only the second, and Crito does not object. Liebersohn concludes that reputation is what moves Crito, and that for Crito even friendship serves reputation."
+  do-not-know-us:
+    at: "pages 33–34, with note 17"
+    says: "Crito worries about the opinion of many people who, as Crito himself says, do not know Socrates and Crito well. Crito says only “many”; Socrates is the one who turns them into “the many” (44c)."
+  opening-test:
+    at: "pages 34–36"
+    says: "Liebersohn reads the first questions of Socrates as tests. Crito proudly explains his access to the prison instead of saying why he has come, and does not notice that he broke the rules to get in or that a friend in a hurry would have woken Socrates."
+  weiss-care:
+    at: "page 40, note 39"
+    says: "Weiss (page 39 of her book), as Liebersohn reports her, takes the silence of Crito beside the sleeping Socrates as a sign of care."
+  stokes-setting:
+    at: "page 39, note 26"
+    says: "Stokes, as Liebersohn reports him, takes the opening questions for ordinary scene-setting."
+  sleep:
+    at: "pages 36–37"
+    says: "Crito cannot sleep, and Socrates sleeps soundly, as throughout his life. Liebersohn explains the difference by the standards the two men live by: justice makes a life consistent and calm, while the opinion of most people is a mix of clashing opinions that nobody can satisfy all the time, so that Crito lives in fear and disquiet."
+  woozley-muddle:
+    at: "page 39, note 18"
+    says: "Woozley asks why Plato has Crito raise the loss of a friend and Socrates ignore it, and answers that Plato wants to show the muddle in argument that Crito stands for. Liebersohn disagrees."
+  crito-calamity:
+    at: "page 38, note 15"
+    says: "Crito is in a calamity of his own, sleepless and sorrowful: his misfortune lies in his soul, while the misfortune of Socrates is only external. At 46e–47a Socrates suggests that Crito, who does not have to die the next day, can think clearly; Liebersohn holds that the opposite is the case."
+  guard:
+    at: "page 35"
+    says: "Crito gets into the prison before the official hour by an act against the law. Crito explains that he comes often and has done something for the guard."
+
+liebersohn2015b:
+  measure-for-measure:
+    at: "pages 151–152"
+    says: "The excuse that the city wronged Socrates first, and may be wronged in return, is missing from the speech of Crito. When Socrates offers the excuse at 50c, Crito accepts with an oath. Liebersohn takes the excuse for the hidden justification of Crito, resting on the rule of helping friends and harming enemies."
+  no-truth-test:
+    at: "page 152"
+    says: "Speeches are judged by what seems reasonable to the listeners and not by a test of truth. So an outvoted opinion is never shown to be false."
+  within-right:
+    at: "pages 153–154"
+    says: "The word that Crito uses at 45a and 45c for “just” means what lies within one’s right. For Crito, a man who has money and connections is justified in using them for his own ends."
+  orator:
+    at: "page 154, with note 35"
+    says: "At 50b Socrates says that an orator could say much for the law. Weiss reads the remark as a warning to the reader not to trust the laws. Liebersohn thinks the warning goes too far and takes the remark as serious: Socrates wants Crito to see what mere skill in speaking can do."
+  opposite-speech:
+    at: "pages 154–155"
+    says: "The laws turn the points of Crito round, among them the sons of Socrates (45c–d against 54a). Any speech can be met by an equal and opposite speech, so speeches are worthless for reaching a right decision."
+  allen-truth:
+    at: "page 154, note 37, and page 155, note 38"
+    says: "Allen (pages 560–562), as Liebersohn reports him, says that the speech of the laws answers Crito point by point, and calls the speech philosophical rhetoric that aims at persuasion based on truth. Liebersohn disagrees that the speech rests on truth."
+  speech-is-force:
+    at: "pages 155–157"
+    says: "Greek thought of the time set persuasion against force, for which Liebersohn quotes Xenophon and refers to Herodotus. Liebersohn argues that Socrates undermines the contrast in the Crito: persuading by a speech and forcing are one and the same."
+  mirror:
+    at: "pages 157–158"
+    says: "The laws treat Socrates as their slave because Crito treats the laws as his slaves. Liebersohn puts the message as: you try to force us by a speech, and so do we."
+  without-persuading:
+    at: "page 158, note 50"
+    says: "The Greek at 49e says that Socrates would leave without having persuaded the city. Liebersohn notes that translations such as “without the consent of the state” lose the point."
+  no-safeguard:
+    at: "pages 158–159"
+    says: "To Crito the offer “persuade or obey” sounds mild and democratic. But a verdict won or overturned by a speech is in neither case shown to be just, and the laws accept the execution of an innocent man. Liebersohn concludes that the offer is force after all."
+  peithein-count:
+    at: "pages 158–159"
+    says: "The Greek verb means “persuade” in the active and “be persuaded” or “obey” in the passive. Liebersohn counts fifteen uses in the Crito, most of them passive, and holds that Plato plays on the two meanings."
+  examine-together:
+    at: "pages 159–160"
+    says: "Crito ends his speech by telling Socrates to obey him. Socrates never asks for obedience: at 48d–e he asks Crito to look into the question together and to contradict him."
+  soul-or-laws:
+    at: "pages 161–162"
+    says: "The word “soul” never occurs in the Crito. Beside the body, the words about what the just improves suggest the soul; elsewhere in the Crito the same words mean keeping and breaking the law. Liebersohn calls the wording a deliberate ploy: both pairs of words stand together only here, which cannot be coincidence. Crito’s answer “much more” fits only the comparison with the body, so Crito has not connected breaking the law with harm to his soul."
+  preface-and-argument:
+    at: "page 163, with note 63"
+    says: "The preface (50a–c), that a city whose laws are not obeyed is doomed, differs from the main argument, that Socrates may not pay the laws back. The passage at 49c–d prepares the speech of the laws, and is no new height of ethics as Vlastos believed."
+  verdict-unjust:
+    at: "pages 157 and 159"
+    says: "The laws grant that Socrates was treated unjustly and still demand that the sentence be carried out."
+  usual-view:
+    at: "page 164"
+    says: "Scholars have usually taken Socrates to accept the arguments of the laws; Liebersohn names Kraut. Harte denies that Socrates accepts the arguments: whoever is affected by an argument like a Corybant would not, or should not, endorse the argument."
+  last-words:
+    at: "page 164"
+    says: "Socrates does not want a third speech and does want Crito to speak, by question and answer. The reply of Crito, that he has nothing to say, shows that Crito is still thinking of speeches."
+  ending-puzzle:
+    at: "page 148, note 1"
+    says: "Stokes (pages 187–193) sees in the ending a compromise between a decision that cannot wait and an examination that always stays open. Garver, in a remark that Liebersohn quotes with the year 2014 although his list of works has only the paper of 2012, says that an argument that silences all others is at odds with the readiness of Socrates to follow the strongest argument."
+  story:
+    at: "page 148, note 4"
+    says: "Scholars have never agreed on the subject of the Crito. Liebersohn adds that no testimony independent of Plato exists for the story told in the Crito, and that Plato perhaps invented the whole story."
+  no-definition:
+    at: "page 149"
+    says: "The word for justice and related words appear often in the Crito. The question “what is it?”, typical of Plato’s early dialogues, might be expected, but what justice is never comes into question."
+  rightness:
+    at: "page 155"
+    says: "Right after the long speech of Crito, Socrates says that the eagerness of Crito is worth much if the eagerness comes with rightness (46b). Liebersohn connects rightness with form and method as well as with content: Socrates does not wait for another speech and begins a conversation by question and answer."
+  slave-again:
+    at: "page 158, note 47"
+    says: "At 52c–d the laws compare Socrates to a slave a second time, because of his base attempt to run away and so to defy the law."
+  many-contradict:
+    at: "page 161, note 58, and page 164"
+    says: "Most people expect a good citizen such as Crito to break the laws that most people themselves made. The citizen is to obey the laws, and is also expected to break them when the laws clash with the common code of helping friends and harming enemies."
+  corybants:
+    at: "pages 147–148"
+    says: "Liebersohn quotes 54d, where Socrates compares himself to the worshippers of Cybele who seem to hear flutes, and asks why Socrates still tells Crito to speak."
+
+domaradzki2011:
+  scholars-on-rule:
+    at: "page 112, note 2"
+    says: "Domaradzki surveys the scholars. Kraut reads “persuade or obey” so that the rule allows disobedience joined with persuasion; Colson and Bostock criticise Kraut. Bostock believes that Plato meant one should always obey every law. Brickhouse and Smith compare the laws to a modest umpire. Weiss holds that the laws cannot stand for Socrates, who obeys only his own reasoning. Vlastos is reluctant to separate the two."
+  situation-reasons:
+    at: "pages 113–115"
+    says: "Every reason Crito gives depends on the present situation: reputation, usefulness, the appearance of cowardice. Socrates accepts only a reason that stays the same whatever the circumstances, and asks whether what was right before is right now."
+  laws-claims:
+    at: "page 115"
+    says: "Domaradzki finds two claims at 50b: no state is possible when its citizens disobey the laws, and even one act threatens the whole, because the escape as a general rule would undo all rules. Taken strictly, the two claims mean that no law could ever be questioned, a conclusion Domaradzki calls dubious."
+  duties-lapse:
+    at: "page 115"
+    says: "In Plato’s Republic (331c) Socrates says that weapons should not be returned to a friend who has gone mad. Domaradzki, who takes the point from Vlastos, concludes that Socrates knows that a duty can lapse."
+  leon-generals:
+    at: "pages 115–116, with note 16"
+    says: "In the Apology (32b–d) Socrates voted against the trial of the generals and refused the order to arrest Leon, caring only to do nothing unjust or impious. Colson reads the refusal to arrest Leon as civil disobedience, and Dyson denies that the Apology calls for civil disobedience."
+  obey-god:
+    at: "page 116"
+    says: "In the Apology (29d) Socrates tells the court that he will obey the god rather than the court."
+  what-people-say:
+    at: "pages 116–117"
+    says: "Socrates refuses at 44c to weigh the opinion of most people. At 53b–e the laws defend the decision to stay by what people abroad would think and say of Socrates."
+  flattery:
+    at: "page 117"
+    says: "The state is most people, so persuading the state means flattering a crowd and calculating chances. Socrates refuses both."
+  trainer:
+    at: "page 117"
+    says: "A trainer has to fit his advice to changing circumstances, so the example does not fit a Socrates who wants principles that never change. Domaradzki names Greenberg as the first to notice the difficulty."
+  no-expert:
+    at: "page 117, with note 23"
+    says: "The words “if there is one who knows” (47d) suggest that no expert in right and wrong may exist. Bostock and Erler take the laws themselves to be the experts."
+  no-common-ground:
+    at: "pages 117–118, with note 25"
+    says: "At 49d Socrates says that people who disagree about paying back share no common ground and despise each other’s views. Domaradzki concludes that persuading is not a real option."
+  on-purpose:
+    at: "pages 118–119"
+    says: "Plato leaves the contradictions between the Apology and the Crito in on purpose. The two works together test whether a middle way exists between encouraging disobedience and making right depend on circumstances."
+  must-obey:
+    at: "page 119"
+    says: "Socrates failed to persuade the city at his trial, so the first half of “persuade or obey” is no longer available. In the Crito only obeying is left."
+  three-complaints:
+    at: "pages 113–114"
+    says: "Crito complains that the case came to court when it need not have, about how the trial was handled, and about its ending (45e). Domaradzki concludes that Crito counts an action as reasonable only when the action succeeds."
+  no-divine-sign:
+    at: "page 113, note 6"
+    says: "Kahn, as Domaradzki reports him, notes that Socrates makes no reference to his divine sign in the Crito and insists on following reasoning alone. Kahn suggests that the Crito may be the first work in which Plato gives the moral life of Socrates a basis in reason and not in religious assurance. Erler makes the same point."
+  good-opinions:
+    at: "page 117"
+    says: "At 47a Socrates says that the good and useful opinions are to be honoured, and not the bad and useless ones."
+  other-world:
+    at: "page 118"
+    says: "Domaradzki lists further contradictions that he thinks Plato created on purpose. In the Apology (41c) Socrates praises the laws of the other world for not sentencing philosophers to death; in the Crito (54c) the laws of Athens call the laws of the other world their brothers."
+  sentence-unjust:
+    at: "page 118"
+    says: "Socrates does not think the sentence just: in the Apology (41b) he hopes to meet, in the world of the dead, Palamedes, Ajax and others who died through an unjust verdict."
+  two-faces:
+    at: "page 111"
+    says: "Domaradzki sets the defiant Socrates of the Apology (29c–d) against the submissive Socrates of the Crito (51b–c) and asks whether a citizen may ever break the laws of his state."
+
+kuninski2011:
+  civil-disobedience:
+    at: "page 142"
+    says: "Kuniński takes over the definition of Rawls: a public act without violence, against the law, done from conscience and usually meant to change a law or a policy. At first sight, as Kraut says, to speak of civil disobedience in ancient Greece is an anachronism. Vlastos compares the Socrates of the Apology with Thoreau and Gandhi."
+  thoreau:
+    at: "page 142, with note 2"
+    says: "The notion of civil disobedience comes from the American writer H. D. Thoreau, who in 1846 refused to pay a tax in protest against the war with Mexico and against slavery. Thoreau never used the phrase himself: the phrase is the title his essay received after his death."
+  not-full-obedience:
+    at: "page 143"
+    says: "Kuniński argues that Socrates teaches neither civil disobedience in the present sense nor full obedience to the law. The proof is the life of Socrates: he opposed the unlawful trial of the generals, and went home when ordered to arrest Leon."
+  steps:
+    at: "page 143"
+    says: "Kuniński sets out the reasoning at 49a–e after Vlastos: never do injustice; so never return injustice; never do harm; so never return harm; for harming people is nothing other than doing them injustice. All steps follow from the first."
+  wider-than-crime:
+    at: "page 143, note 4"
+    says: "The standard Polish translation renders the Greek verb as “committing a crime”. Kuniński objects that injustice is wider than crime, and that Socrates forbids all injustice."
+  breaks-with-greeks:
+    at: "page 144"
+    says: "For Vlastos, as Kuniński reports him, Socrates rejects the law of retaliation and so breaks with the common morality of the Greeks. Polemarchus states the common rule in the Republic (335a): do good to a friend and harm an enemy."
+  harm-non-moral:
+    at: "page 144, with note 6"
+    says: "The harm at 49c must be harm of any kind. If “harm” already meant wrongful treatment, as Kraut translates the word, the claim would be nearly empty and any Greek would have agreed."
+  test-of-justice:
+    at: "pages 144–145"
+    says: "Once an act turns out to be unjust, nothing else counts, whatever good may come of the act (48d). Nothing makes up for a moral wrong, and everything has to pass the test of justice."
+  soul-improves:
+    at: "page 145"
+    says: "For Socrates a human being is first of all the soul, which becomes better through justice and perishes through injustice (47d)."
+  punishment-war:
+    at: "page 145"
+    says: "Punishment harms the punished person, but Socrates compares punishment to medicine (Gorgias 480c–d). Killing in war is harder: Socrates fought in battles, and nothing in the text treats killing in war as a cure. Kuniński concludes that not every harm is an injustice for Socrates."
+  moral-above-legal:
+    at: "pages 145–146"
+    says: "Socrates never calls the order to arrest Leon illegal, only unjust. Kuniński concludes that for Socrates the moral judgment of an act stands above the question whether the act is lawful."
+  same-ground:
+    at: "page 146"
+    says: "Following Vlastos, Kuniński finds one ground in both works: the test of justice. Giving up philosophy would wrong the god, and escaping would wrong the city. Suffering an unjust sentence is better than doing injustice."
+  refusal-of-conscience:
+    at: "page 146"
+    says: "Socrates and Thoreau acted alone and did not aim at changing the law, so their acts were refusals of conscience and not civil disobedience. Had obeying the sentence meant doing injustice, Socrates would not have obeyed."
+  two-questions:
+    at: "page 147"
+    says: "Civil disobedience asks when breaking a law is morally justified. Political obligation asks for the moral reasons to keep the law, which are different from reasons of prudence such as avoiding punishment."
+  term-green:
+    at: "page 140"
+    says: "The name “political obligation” came into use through T. H. Green’s Lectures on the Principles of Political Obligation of 1895. The question itself is as old as political philosophy."
+  laws-not-his:
+    at: "page 140"
+    says: "In an earlier paper Kuniński argued that the arguments of the laws are not the arguments of Socrates himself and serve only to convince Crito."
+  four-forerunners:
+    at: "pages 147–148"
+    says: "Following Dagger, Kuniński finds four kinds of argument in the speech of the laws that come back in the present debate on political obligation: from usefulness, from fairness, from gratitude and from consent."
+  woozley:
+    at: "page 148"
+    says: "Woozley, as Kuniński reports him, lists six ways in which laws can be broken. Only everybody breaking every law would be disastrous, and so general a breach is most unlikely. The argument from results therefore does not reach the single case of Socrates."
+  woozley-fairness:
+    at: "page 148"
+    says: "Woozley, as Kuniński quotes him, says that where everybody needs a practice, making an exception of oneself is unfair to the others, even if the exception does not destroy the practice."
+  practice-act:
+    at: "page 149"
+    says: "Kuniński replies that Woozley confuses justifying a practice with justifying a single act under the practice. The objection hits only a view that weighs the results of each act by itself. Kuniński adds that Socrates did not think in terms of results."
+  klosko-results:
+    at: "page 149"
+    says: "Klosko, as Kuniński reports him, says that arguments from results cannot answer a person who thinks that one single breach does the state no harm."
+  fairness:
+    at: "pages 149–151"
+    says: "Hart and Rawls hold that whoever benefits from a common undertaking under rules owes a share in the burden. Vlastos reads 51c in the same way: obeying the law is the share of each citizen. For Socrates, Kuniński adds, fairness counts only as long as no injustice is required, as the case of Leon shows."
+  nozick:
+    at: "page 150"
+    says: "Nozick criticised the principle of fairness sharply: cooperation within a scheme needs consent, and merely receiving benefits does not amount to consent. Defenders of the principle, such as Klosko, answer that where the state is the only supplier of goods necessary for life, the fact outweighs the right of a person to choose whether to bear the costs."
+  belonging:
+    at: "pages 151–152"
+    says: "The laws made Socrates who he is. A view held by some philosophers today fits the passage: belonging to a community creates duties without any choice, as belonging to a family does."
+  simmons-belonging:
+    at: "page 152"
+    says: "Simmons, as Kuniński reports him, replies that identifying with a community is not enough to create a duty, and asks whether a member would stay bound to an immoral practice."
+  gratitude:
+    at: "pages 152–153"
+    says: "Kuniński sets out the argument of Walker: whoever receives benefits owes the giver not to act against the giver’s interests; every citizen has received benefits from the state; disobedience is against the interests of the state; so every citizen owes obedience."
+  klosko-gratitude:
+    at: "page 153"
+    says: "Klosko, as Kuniński reports him, answers Walker that a debt of gratitude is easily set aside, and that the disobedience of one person does not affect the interests of the state."
+  feeling:
+    at: "page 153"
+    says: "Kuniński thinks that belonging and gratitude mattered most to Socrates himself. But a slave owes more than a child, and Socrates did not act as a slave when he refused orders. The arguments may express intuitions more than a theory."
+  democracy-dispute:
+    at: "pages 153–154, with note 14"
+    says: "Whether Socrates favoured the democracy of Athens is disputed. Vlastos argues that Athens had for Socrates the best constitution of his time, with faults he saw; E. M. Wood and N. Wood argue against Vlastos. Kuniński recalls the remarks of Socrates on politicians in the Apology and his saying in the Gorgias (516c–d) that Pericles made the Athenians wilder."
+  greek-city:
+    at: "page 141"
+    says: "For the Greeks a human being could not live a human life outside the city. Kuniński quotes Aristotle, for whom a man without a city is either wretched or more than human."
+  silent-consent:
+    at: "page 154"
+    says: "The laws appeal to no spoken promise: whoever stays in Athens has agreed by his conduct (51e). Kuniński sees a forerunner of the silent consent that Locke developed later."
+  no-contract-theory:
+    at: "page 154"
+    says: "Kuniński calls it a mistake to count Socrates, Plato or Aristotle among the theorists of a social contract. For the three philosophers the tie to the city was closer than a contract that can be ended. The idea of a contract belonged to some of the sophists."
+  binding-conditions:
+    at: "page 154"
+    says: "The laws name the conditions under which the agreement binds: no force, no deception, and enough time to decide."
+  simmons-consent:
+    at: "pages 154–155"
+    says: "Simmons, as Kuniński reports him, lets silence count as consent only if the person knows that consent is asked for, has time and a known and easy way to refuse, and pays no extreme price for refusing."
+  simmons-fairness:
+    at: "page 155"
+    says: "Simmons, as Kuniński reports him, holds that taking benefits may create an obligation, through fairness and not through silent consent."
+  no-real-choice:
+    at: "page 155"
+    says: "The choice “obey or leave” was no choice for a citizen. Whoever left lived at best as a person of second rank in a city where he was no citizen, excluded from political life."
+  later-plato:
+    at: "page 156"
+    says: "The thought of Plato changed. The Republic, the Statesman and the Laws leave no room for disobeying the rulers or the laws."
+
+komorowska2011:
+  apology-defiance:
+    at: "page 169"
+    says: "In the Apology (29c–d) Socrates declares that he will give up philosophy under no circumstances. In the Crito he rejects the escape and so accepts the death sentence."
+  oath-doubt:
+    at: "pages 171–173"
+    says: "Kraut sets the oath of the young citizens aside because the oath is not recorded before the fourth century BC. Komorowska answers that the oath states an ideal of the citizen already known in the fifth century, and that the first readers of the Crito knew the oath."
+  oath:
+    at: "page 172"
+    says: "Komorowska prints the oath: the young men of Athens swear before the gods not to desert the man beside them, to obey the officials and the laws in force, and to honour the religion of their fathers."
+  changing-laws:
+    at: "page 171, note 7"
+    says: "Harte, as Komorowska reports her, notes that the laws who speak seem to shift between the actual laws of Athens and laws as they ought to be."
+  lawful-verdict:
+    at: "page 173"
+    says: "Socrates was sentenced in a formal court by a large majority of the jurors, so in the eyes of the law he deserves the punishment. Nothing can save Socrates except an escape, which his friends are arranging and which involves corrupting a public servant."
+  lawful-ways:
+    at: "page 174"
+    says: "Athens gave a citizen lawful ways to contest a law or a decree, among them a regular review of the laws. Whoever failed to persuade the assembly had to conform."
+  injustice-for-injustice:
+    at: "page 174"
+    says: "Crito looks only at whether the verdict was just, and so assumes that acting unjustly is justified in answer to an injustice."
+  penalty-stands:
+    at: "pages 174–175"
+    says: "The laws may well agree with Crito that the verdict was wrong. Because the verdict was lawful in form, the laws still ask that the penalty be suffered."
+  doubt-on-laws:
+    at: "page 175, note 20"
+    says: "Komorowska shares the doubt of Harte that the speech of the laws gives the views of Socrates himself."
+  harm-by-one:
+    at: "page 176, with note 28"
+    says: "The city suffers no damage unless many citizens disregard the legal order. But the escape would set an example, and Socrates would do as much harm as lies in his power."
+  no-conditional-acquittal:
+    at: "page 176, note 29"
+    says: "Kraut (pages 13–17), as Komorowska reports him, points out that an Athenian court could not acquit a man on condition of his behaviour in the future."
+  proof-of-guilt:
+    at: "page 177"
+    says: "The laws admit that the verdict was unjust in substance. Still, an escape would supply proof of the guilt of Socrates (53b–c)."
+  acceptance-undercuts:
+    at: "page 171"
+    says: "By accepting the verdict Socrates undercuts both charges: he shows reverence for the city and its gods, and he respects the institutions of Athens."
+  divine-sign:
+    at: "page 177, note 30"
+    says: "The divine sign only ever held Socrates back, and the laws hold Socrates back from the escape. Komorowska suggests that the laws may be heard as the voice of the divine sign (54d)."
+  desertion:
+    at: "page 178, with note 35"
+    says: "Leaving one’s post in the line of battle endangers everybody in the line. Komorowska reads the escape as such a desertion, and quotes the orator Lycurgus: a city lives on only if each citizen does his part, and to say that one man can do no harm is madness."
+  standing:
+    at: "page 179"
+    says: "For Komorowska, Socrates has such moral standing that even a small departure of his from the law would count as harm to the community."
+  perjury:
+    at: "page 179"
+    says: "Citizens were bound by an oath to the laws, with the gods as witnesses. Breaking the law was therefore breaking an oath, an offence against the gods that could be taken as proof of the charge against Socrates."
+  one-piety:
+    at: "page 180"
+    says: "Komorowska sees no contradiction between the Apology and the Crito. Refusing to give up philosophy obeys the god, and refusing to escape keeps an arrangement that the gods witnessed."
+  actual-laws:
+    at: "page 171, with note 7, and page 174"
+    says: "Komorowska takes the laws who speak to be the laws as they are, the code that every citizen of Athens had to obey and that was revised and published again between 410 and 399 BC. Kraut seems to reject the identification, a point that Komorowska credits to Ober."
+  exile-themes:
+    at: "page 175, note 24"
+    says: "The picture that the laws draw of exile uses themes known from the literature of the fifth century BC: exile as a kind of slavery (53e), and the loss of free speech as the worst part of exile, as in the Phoenician Women of Euripides."
+  tragic:
+    at: "pages 175–176, with note 26"
+    says: "Komorowska compares Socrates with the heroes of Sophocles, such as Antigone and Ajax, who hold to their own sense of right against a ruling. Unlike Antigone and Ajax, Socrates recognises the authority of a sentence he thinks unjust, and chooses to destroy himself and not the rule or the city."
+  opinion-mirror:
+    at: "page 177, note 31"
+    says: "The reference at 53b–c to what people will think mirrors the concern of Crito for his own good name (44c), and so answers the argument of Crito without saying so. Komorowska adds that the passage has more to it."
+  post:
+    at: "page 178"
+    says: "In the Apology (28e) Socrates uses the picture of a post in the line of battle for his task of philosophy, which the god assigned to him. In the Crito the picture is closer to the letter: Athens is the post that Socrates would leave."
+  reminder:
+    at: "page 180"
+    says: "Making the laws speak may be a device for reminding the listener of the duties of a citizen as Athenians recognised them: the laws guarantee the freedom and survival of the citizens, and every citizen swears to obey and uphold the laws."
+  young-only-case:
+    at: "page 180, note 45"
+    says: "Young, as Komorowska reports him, takes the ban on philosophy to be the only order of the city that Socrates would disobey. Komorowska replies that the refusal rests on a command of the god."
+
+gabor2018:
+  common-justice:
+    at: "page 36"
+    says: "Antigone and Crito both find it natural to harm an enemy who has harmed them. Gabor recognises the definition of justice that Polemarchus gives in the Republic (332d)."
+  weakness:
+    at: "page 36, note 1"
+    says: "Gabor cites Nussbaum, who discusses how answering violence without violence is often perceived as unmanly, and quotes Vlastos: where retaliation is the expected outcome of unjust aggression, failure to retaliate will be taken for weakness."
+  vlastos-first:
+    at: "pages 37–38"
+    says: "Vlastos, as Gabor quotes him, calls Socrates the first Greek to grasp fully that a wrong done to me gives me no moral ground for doing a wrong in return."
+  same-rule-enemies:
+    at: "pages 39–44"
+    says: "Creon and Antigone share one definition of justice, helping friends and harming enemies, and differ only on who is a friend. Two people who hold the same rule can therefore be enemies, and neither can argue the other out of the rule."
+  redefinition:
+    at: "pages 36–37"
+    says: "Gabor holds that Sophocles’ Antigone already questions the old justice, and that Plato’s Crito goes further and redefines justice: do good to all, however they treat you."
+  dream:
+    at: "pages 47–48, with note 27"
+    says: "The line from the Iliad belongs to Achilles, who goes home in anger after a wrong, while Socrates goes calmly. Gabor concludes that Plato points at anger as the source of the wish to pay back. Stokes, as Gabor reports him, takes Phthia for death as a return home of the soul, and notes that Phthia lies in Thessaly."
+  cannot-make-worse:
+    at: "page 49, with note 30"
+    says: "What others inflict makes Socrates neither better nor worse, neither wise nor foolish. Gabor quotes Vlastos: the many can take possessions, standing and life, and cannot make a man morally better or worse."
+  dichotomy:
+    at: "page 49"
+    says: "Crito pushes on Socrates a choice with two sides: if Socrates stays, he is a coward who does not fight for his life or care for his children; if he escapes, he disobeys the law. Whatever Socrates decides inside the choice would not be just. Gabor holds that Socrates does not live inside the choice: what is inflicted on him makes him neither better nor worse."
+  not-tragic:
+    at: "page 49, with note 29"
+    says: "The passivity of Socrates is not resignation. Socrates is not a tragic character defeated by destiny, and not an Antigone, for whom the audience is invited to mourn. Gabor cites Halliwell and Munteanu on the philosopher for whom nobody should feel pity."
+  crito-pays-back:
+    at: "page 50"
+    says: "For Crito, the laws have harmed Socrates and are now enemies, so harming them back would be right."
+  laws-not-socrates:
+    at: "page 51, with note 31"
+    says: "Socrates lets the laws give Crito reasons that Crito can accept. Gabor agrees with Weiss that the views of the laws are not the views of Socrates."
+  no-enemies:
+    at: "pages 51–52"
+    says: "The rule of helping friends and harming enemies makes sense only for a man who can be harmed. A good man cannot be harmed (Apology 41d), so a good man has no enemies, and all he can do is good to everyone. Gabor adds (page 52) that the old justice thereby becomes paradoxical: to be just in the old sense, a soul has to be open to harm, and so not good."
+  only-good-souls:
+    at: "page 52"
+    says: "Only a soul that is already good can do good to everyone, whatever others do. The justice of Socrates comes close to mercy but is not yet the mercy of Christianity, where harm is real."
+
+solans2020:
+  virtue-sovereign:
+    at: "page 9, with note 14"
+    says: "Whether an act is right is the last standard for judging the act. Vlastos, as Solans Blasco reports him, calls the principle the sovereignty of virtue."
+  death-unknown:
+    at: "pages 9–11"
+    says: "In the Apology (29a–b) nobody knows whether death is bad, while Socrates does know that injustice is bad. Only what is known can serve as a standard for action, so fear of death cannot decide."
+  tested-principle:
+    at: "pages 13–18"
+    says: "Socrates follows the principle that has stood the test of reflection. The Greek word at 46b, often translated “argument”, means here a rule of conduct that reasoning has established. Solans Blasco names Burnet as the first to say so."
+  heed-the-knower:
+    at: "page 16"
+    says: "The principle at 47a–48a is that in every field the opinions of those who understand count, and not the opinions of most people. The power of most people to kill changes nothing."
+  soul-meant:
+    at: "page 17, with note 34"
+    says: "The part of a person that justice helps and injustice harms is worth more than the body, and can only be the soul. The word is missing, probably because the soul raises questions that the argument does not need. Burnet explained the omission by the newness of the word as a name for the seat of moral character; Kahn leaves little doubt that the use existed before Socrates."
+  no-named-expert:
+    at: "page 18, note 40"
+    says: "The passage at 47a–48a does not send Crito to a particular expert. The aim of the passage is to make Crito examine the escape before acting, and the truth itself has the same guiding role as the person who knows."
+  only-justice:
+    at: "page 19"
+    says: "The first half of the conversation ends with one question: is the escape just? Death and other losses are not to be counted (48b–d)."
+  crito-just:
+    at: "page 19, with note 42"
+    says: "Crito had also called staying unjust (45c), but measured justice by whether the enemies of Socrates get their way. Lane, as Solans Blasco reports her, sees the traditional code of helping friends and harming enemies behind Crito’s reasons."
+  other-dialogues:
+    at: "page 20, note 43"
+    says: "Plato takes up the principle that justice outweighs every other good again in the Gorgias and the Republic, with several arguments for the principle."
+  two-principles:
+    at: "page 20"
+    says: "Socrates and Crito set two principles for the case: never do injustice or return injustice or harm (49d), and do the just things one has agreed with another (49e)."
+  no-argument-yet:
+    at: "page 20, note 44"
+    says: "Up to 49e no complete argument that the escape is unjust has been given. Solans Blasco refers to Kraut and Lane."
+  applied:
+    at: "pages 21–22"
+    says: "At 49e–50a Socrates restates the question under two principles, never to do injustice and to keep just agreements: does leaving without persuading the city harm those who should least be harmed, and does leaving break what was agreed?"
+  crito-understands:
+    at: "pages 22–23, with note 49"
+    says: "Crito grasps the principles against injustice and for just agreements, and does not yet see how the principles apply to the escape. Young and Weiss, among others, think Crito unable to follow such a conversation; Stokes and Pakaluk have answered them."
+  what-laws-means:
+    at: "page 23, note 51"
+    says: "The words that introduce the laws at 50a cover the city together with the legal order that makes the city. Solans Blasco refers to Burnet and others."
+  harm-to-order:
+    at: "page 24"
+    says: "The escape would break the principle against doing injustice for two reasons. The first reason: refusing the sentence helps, as far as one man can, to rob the legal order of its authority (50a–c)."
+  persuade-or-obey:
+    at: "pages 24–25"
+    says: "The escape would break the principle against doing injustice for two reasons. The second reason: the only just answer to a measure of the city is to persuade the city or else to obey (50c–51c)."
+  broken-agreement:
+    at: "page 25"
+    says: "The escape would break the principle that just agreements are kept: by staying in Athens when he could leave, Socrates silently agreed to obey the laws (51c–53a)."
+  laws-apply:
+    at: "pages 22–25, with note 49"
+    says: "The arguments of the laws depend on the principles that Socrates set out before, and show how the principles apply to the escape. The laws are therefore no voice foreign to Socrates."
+  decree-suit:
+    at: "page 24, note 53"
+    says: "Steadman, as Solans Blasco reports him, finds the exchange with the laws built like the Athenian suit against an unlawful decree, in which the two sides give one speech each and a court decides. Brickhouse and Smith had used the same procedure before Steadman to explain “persuade or obey”."
+  character:
+    at: "pages 25–28"
+    says: "Crito knows the principles he and Socrates have agreed on, but the nearness of the execution pulls him away from them. Acting rightly also takes the calm and firm character that Socrates shows."
+  greatest-evils:
+    at: "pages 25–26"
+    says: "Crito treats what most people can inflict, such as death and loss of property, as the greatest evils. Crito thereby shows the ignorance that Socrates blames in the Apology: taking for known what nobody knows."
+  not-a-craft:
+    at: "page 7, note 10, and pages 27–28"
+    says: "Against a common reading, Solans Blasco holds that already in the Crito Plato does not reduce moral deliberation to a technical kind of knowledge. To act rightly a person needs principles tested by reflection, the examination of the single act, and a character that lets the result of the examination decide."
+  self-betrayal:
+    at: "page 14, note 30"
+    says: "When Socrates describes himself at 46b as a man who always obeys the principle that seems best after reflection, he also answers the charge of Crito that he betrays himself by staying (45c). Socrates would betray himself only by acting against what he is."
+  impersonal:
+    at: "page 25"
+    says: "The voice that leads the last part of the deliberation is the party that the escape would harm and also the other party to the agreement that Socrates would break. The device helps to take the person out of the view from which the act is judged: the only thing that counts is whether the act keeps the principles held to be valid."
+  undialogical:
+    at: "page 27, with note 59"
+    says: "The restless insistence of Crito that Socrates obey him contrasts with the calm readiness of Socrates to examine the act. The stance of Crito leaves no room for a conversation, and the stance of Socrates is open to an examination in common. Solans Blasco quotes Noussan-Lettry, for whom the urgency of Crito joins deep feeling with a good part of force."
+  deliberation:
+    at: "page 6, note 9"
+    says: "Kahn, as Solans Blasco reports him, describes the reasoning of the Crito as deliberation about an act, whose premises Socrates himself accepts, and not as refutation."
+
+motta2018:
+  two-arguments:
+    at: "page 206"
+    says: "Motta and Cunha bring the reasons of Crito down to two. Socrates should heed the opinion of the majority, in whose eyes not escaping would be shameful. And Socrates was condemned unjustly, so that nothing obliges him to submit to the penalty."
+  rule-of-law:
+    at: "pages 203 and 210"
+    says: "The Crito shows the worth of the rule of law in the clearest form. The term was first used in the nineteenth century by the German jurist Robert von Mohl, and the Athens of Socrates did not have the features of a modern state under the rule of law; the claim holds of the institutions of Athens, whose citizens prized law as a guard against the arbitrary will of a ruler."
+  nomos:
+    at: "page 211, note 27"
+    says: "In the earlier period the usual word for a law meant a rule imposed by an authority. Under the democracy the prevailing word is nomos, which covers both law and custom: a norm of conduct accepted by the community through agreement on what is right and just."
+  democracy:
+    at: "page 211, note 28"
+    says: "In the works about the trial Socrates never stops criticising democracy as practised in Athens, and is far from being an enemy of democracy. Stone defended the opposite view, in a way that Motta and Cunha think misses the philosophical side of the figure of Socrates."
+  delos:
+    at: "page 206, note 16"
+    says: "The sentence was not carried out at once, because no blood could be shed in Athens until the yearly procession of ships had come back from Delos."
+  craft:
+    at: "pages 206–207"
+    says: "Socrates compares right and wrong with a craft, a kind of knowledge that rests on causes and effects. As a sick man goes to the doctor and not to the majority, so in matters of the soul one goes to the person who knows."
+  two-reasons:
+    at: "page 209"
+    says: "The laws give reasons of two kinds. Disobeying laws and verdicts destroys the state, and Socrates has freely bound himself to the laws of Athens."
+  free-of-fraud:
+    at: "page 209"
+    says: "The duty to keep the agreement with the laws rests on the binding force of a commitment that is free of fraud and of force."
+  state-destroyed:
+    at: "page 209"
+    says: "No state could survive if verdicts had no force and private persons could cancel them."
+  willing:
+    at: "page 212"
+    says: "The state has means of forcing the unwilling, but force alone is never enough. Without a general will to keep the law, the rule of law breaks down and only tyranny by force can last."
+  common-ideals:
+    at: "pages 212–213"
+    says: "Citizens keep laws willingly only if they see the law as an expression of the common good and not of the interest of the powerful. Socrates took the laws of Athens to express the shared ideals of the citizens."
+  tacit:
+    at: "page 213, note 31"
+    says: "The Crito raises the question of silent agreement to the laws under which a person lives in a democracy."
+
+rivadeneyra2026:
+  word:
+    at: "pages 60–62"
+    says: "The Greek word at 43b, usually translated “absurd”, first means “out of tune”. Rivadeneyra goes through the other places where Plato uses the word and finds the musical sense in all of them."
+  fear-of-death:
+    at: "pages 65–68 and 71–72"
+    says: "Fearing death is thinking one knows what one does not know (Apology 29a). Courage is knowing what is to be feared (Republic 429c), so whoever fears death lacks courage. Justice needs wisdom, courage and moderation together, so whoever fears death cannot be just and will do anything to stay alive."
+  three-parts:
+    at: "pages 70–71"
+    says: "Rivadeneyra explains the inner order of Socrates by the three parts of the soul in Plato’s Republic: reason, spirit and appetite, each doing its own work."
+  two-senses:
+    at: "pages 66–67"
+    says: "Out of tune can mean sharp or flat beside the others, or breaking one’s own melody. The first sense would make Socrates wrong for not matching the city, which Plato cannot mean, since Socrates disregards what most people say (48a). Rivadeneyra takes the second: a mismatch inside a person between what the person thinks and what the person does."
+  stays:
+    at: "pages 67–68 and 71–72"
+    says: "Socrates is drawn as the true musician, whose words and acts are in tune, and wants to die as he lived. An escape to Thessaly would show that the appetites rule over his reason and that his soul is corrupted. Socrates stays because he will not betray the principles he lived by."
+  age:
+    at: "page 68"
+    says: "García Novo takes the stress that Socrates lays on his age as one more irony. Rivadeneyra disagrees: an old person accepts death more easily, but not only the old can resist the fear of death."
+  common-ethos:
+    at: "page 69"
+    says: "The definition of Polemarchus simply states how Athenians of the fifth century BC thought and acted about justice. Rivadeneyra cites the poets Pindar and Aeschylus, the writers Xenophon and Isocrates, and Plato’s Meno (71e) for the rule."
+  harm-not-just:
+    at: "pages 68–70"
+    says: "Justice is an excellence (Republic 348c, 350c–d, 353e). Excellence never goes together with harm, and makes others better. Harming anybody, friend or enemy, is therefore not the act of a just man."
+  polemarchus:
+    at: "pages 69–70"
+    says: "Rivadeneyra gives the argument that no just man harms anybody as the answer of Socrates to Polemarchus, who had defined justice as doing good to friends and harm to enemies (Republic 332d)."
+
+alvarez2022:
+  authorised-voice:
+    at: "page 44"
+    says: "Socrates has just said that only qualified opinions count. On just and unjust nothing is better qualified than the laws of the city, so by letting the laws speak Socrates brings an authorised voice into a private conversation."
+  three-jobs:
+    at: "pages 44–48"
+    says: "Making the laws speak as persons does three things: the laws bring authority, the “we” of the laws stands for the whole community that would bear the damage, and the scene turns Socrates into a hero like Achilles, who prefers death to a long life without worth."
+  dream:
+    at: "page 46, note 6, and page 47"
+    says: "The line from Homer in the dream (44b) likens Socrates to Achilles, who chooses death over a longer life without worth."
+  unjust-sentence:
+    at: "page 44"
+    says: "Crito holds that disobeying an unjust sentence is just. Socrates judges an act by itself, whatever provoked the act."
+  ober-list:
+    at: "page 48, note 8"
+    says: "Ober, as Álvarez quotes him, says that birth, upbringing and education were the usual list of what a person owes his parents. The Crito moves the list to the laws, as if the laws were a higher kind of parent."
+  young-weiss:
+    at: "page 44"
+    says: "Álvarez reports two views without deciding between them. For Young the laws say what Socrates thinks. For Weiss the arguments of the laws are contrary to the thinking of Socrates and the only way of convincing Crito."
+
+  roles:
+    at: "pages 48–49"
+    says: "The exchange with the laws shows the life of Socrates once more, in content and in form. The laws take the part that Socrates used to play, and Socrates stands where the people he questioned stood, examined and refuted. Crito stops being a partner in the talk and looks on like a spectator in a theatre."
+  hades:
+    at: "pages 46–47"
+    says: "In the Apology (41a–c) Socrates hopes to find the true judges among the dead, and to compare his fate with that of Palamedes and Ajax, who died by an unjust verdict. If Socrates escaped, he would give up the judgment after death that would find him innocent."
+  thetis:
+    at: "page 47"
+    says: "In the scene the laws stand for Thetis at the moment when she set before Achilles the choice between a heroic death and a longer life without fame. Only a hero accepts that something stands above his own life."
+  thomason:
+    at: "pages 44–45, note 4"
+    says: "Álvarez quotes Thomason: Socrates takes over the voice of the community, since Crito cannot see beyond it, and identifies most people with the laws of Athens. In a democracy the laws, more than under other constitutions, are the opinion of most people, and the law becomes a kind of substitute for philosophy."
+  turn:
+    at: "page 44"
+    says: "The troubled mind of Crito and his difficulty in understanding lead Socrates to leave his usual method of question and refutation and to choose a device that is more rhetorical: he gives the laws a voice and puts new arguments before Crito."
+
+munoz2026:
+  consistency:
+    at: "page 2"
+    says: "Whoever has accepted life under an order cannot, without contradicting himself, reject the order when the order turns against him. The measure is the consistency of a person with his own life."
+  not-blind:
+    at: "page 2"
+    says: "Muñoz Ballesta does not read the Crito as a manual of blind obedience: Socrates does not say that every law is just because the law is law. An escape would show that all Socrates had said before was not meant seriously."
+  leon:
+    at: "page 2"
+    says: "In the case of Leon, Socrates refused to become the tool of a criminal act. In the Crito Socrates refuses to break the pact that he had kept all his life. Refusing an order that cancels right differs from leaving the legal order one has accepted."
+  open-question:
+    at: "page 3"
+    says: "Muñoz Ballesta leaves a question open: how to tell disobedience that points at an injustice and bears the cost from the desertion of a person who will not pay for his own principles."
+
+hohenstaufen2024:
+  second-title:
+    at: "page 1"
+    says: "The Crito has a second title, “On what is due”, which Hohenstaufen compares with the titles of works by Stoic philosophers. Hohenstaufen dates the Crito to about 396 BC."
+  for-crito:
+    at: "page 2"
+    says: "Hohenstaufen calls the reasoning of Crito very strange: Socrates should save himself because Crito will never find so good a friend, and because the Athenians will think that Crito grudged the money. In both cases Socrates is to act for the sake of Crito."
+  keeping-face:
+    at: "page 4"
+    says: "Socrates himself had insisted that death is better than exile, and to change his mind now would shame him. Not wishing to show weakness in old age, with little time left anyway, Socrates decides to die with pride and to show his followers how to face death."
+  thesleff:
+    at: "page 5"
+    says: "The Finnish scholar H. Thesleff first doubted the authenticity of the Crito, in Studies in Platonic Chronology (1982), and held that a pupil of Plato wrote it as a school exercise. Thesleff’s grounds: the Crito depends on other works, its composition is that of a school exercise, and it resembles other works wrongly ascribed to Plato."
+  cicero:
+    at: "page 6"
+    says: "Hohenstaufen quotes Cicero’s On the Commonwealth for an ancient understanding of the Crito: the fatherland bore and reared us in order to take, for its own use, the greatest powers of our mind and wisdom."
+  sophists:
+    at: "page 6"
+    says: "The Crito can be read as an attack on the sophists, with Socrates as the opposite of what a sophist would do. For the sophists laws were to be used for one’s own benefit, and Antiphon concluded that one should follow the laws only when in view of others."
+  wise-foolish:
+    at: "page 2"
+    says: "Hohenstaufen reads 44d as making wisdom the greatest good and folly the greatest evil."
+  majority-laws:
+    at: "page 3"
+    says: "The laws of Athens are made by the majority that Socrates has just called incompetent, so on his own showing the laws need not be wise. Socrates never raises the doubt, and holds that not even unjust laws may be broken."
+  no-named-expert:
+    at: "page 3"
+    says: "The expert in right and wrong is never named and remains an abstract figure."
+  ordinary-services:
+    at: "pages 3–5"
+    says: "Birth, upbringing and education, for which the laws ask gratitude, are what any state provides as its basic work. From such services no debt of life and freedom follows."
+  no-better-city:
+    at: "page 4"
+    says: "The offer to leave was weak, because the laws of other cities were just as harsh."
+  leon-generals:
+    at: "page 5"
+    says: "Socrates refused to arrest Leon and opposed the trial of the generals, and in the Crito does not even protest. Hohenstaufen calls the difference inconsistent."
+
+marcou2020:
+  impunity:
+    at: "page 340"
+    says: "Scholars often dismiss Crito as unwilling or unable to challenge Socrates. Marcou holds that the arguments of Crito stay relevant: by assuring an unobstructed escape, Crito removes every self-interested reason for obedience, since Socrates can break the law with impunity. Socrates answers with arguments of principle, for which impunity is irrelevant."
+  general-speech:
+    at: "page 341"
+    says: "In the imagined encounter Socrates stands as a proxy for every Athenian citizen. The speech of the Laws consists mostly of arguments in general terms, with only occasional references to the particular position of Socrates (52a–b). The Laws mean to explain why all citizens of a democracy who face an unjust outcome have a duty, open to being outweighed, to abide by it."
+  results-limited:
+    at: "page 343"
+    says: "Breaking the law spreads disrespect for law, and a legal order suffers from such disrespect. But a harmless breach does not undermine a legal order, so harm alone cannot carry a general duty to obey. Marcou keeps the argument from harm as a support for other arguments."
+  just-proviso:
+    at: "page 343"
+    says: "The words “if it is just” at 49e can mean that an agreement binds only if its content is just, or that the conditions under which it was reached must be just, without duress or compulsion. Marcou finds the second more plausible, given the later stress that Socrates agreed “without compulsion or deceit” (52d–e)."
+  fairness:
+    at: "pages 344 and 346"
+    says: "The benefits that the laws list presuppose a reciprocal agreement, and principles of fairness (Hart, Rawls) ground a duty on them: should Socrates disobey, he would act unfairly towards the fellow citizens who support the city by obeying. The argument is strongest for a democracy, where benefits and burdens are distributed by collective decision."
+  beyond-gratitude:
+    at: "page 344"
+    says: "The comparison with parents goes beyond gratitude. The Laws stress the unequal power of the city, which decides, and the citizens, who receive decisions; citizens faced with such authority resemble slaves under a master. Only with the first mention of persuasion (51b–c) is the dogmatic position softened."
+  exit-costs:
+    at: "pages 344–345"
+    says: "The Laws present life in Athens as a free choice, since any citizen may take his goods and leave. Marcou notes that it is disputed whether leaving one’s state is ever a tenable choice, given the cost of cutting family ties and friendships (he cites Hume, Simmons and others). The passage also shows how unwilling Socrates was to leave Athens."
+  not-savage:
+    at: "pages 346–347"
+    says: "The Laws say that Athens never issues savage commands (52a). For Marcou, laws produced by processes that the citizens control embody their common will, and the engagement of the citizens turns what would be a bare command into law. Athenian laws set up fair procedures, but the jurors may decide wrongly; hence the Laws direct the complaint of Socrates against men, not the laws (54c)."
+  persuasion-grounds:
+    at: "pages 345–346"
+    says: "Obedience is due in the Crito because citizens may persuade one another about what is just. While Athens gives its citizens the chance, the city is legitimate and may ask obedience even for a wrong decision. If the chance shrinks, the duty shrinks with the chance."
+  trial-democratic:
+    at: "page 347"
+    says: "A trial in Athens was also a place of persuasion, because the accused spoke to a body of fellow citizens. Socrates had his chance and is bound by the outcome. Escaping would put his own judgment in place of a decision taken in common."
+  plato-democracy:
+    at: "pages 347–348"
+    says: "The flattering picture of democratic Athens is surprising beside Plato’s Republic, where democracy is arbitrary, unstable and bound to decay into mob rule, and beside the remarks of Socrates on the haphazard ways of most people (Crito 44c–d). Marcou reports Heinze: the Republic rejects democracy by the standards of the ideal state, while the Crito judges Athens by its own criteria of legitimacy."
+  before-decision:
+    at: "page 348"
+    says: "The choice between persuading and obeying presupposes a sharp line between the time before and the time after a law is adopted. Persuasion belongs to the time before the decision (Brickhouse and Smith; Kraut). Once a decision is made, all citizens must obey; dissent stays allowed, and citizens can debate the law and try to change it."
+  no-room:
+    at: "page 349"
+    says: "The Crito itself leaves no room for civil disobedience. An escape could not have been an attempt to persuade, because an escape speaks to nobody."
+  today:
+    at: "pages 349–350"
+    says: "In states with millions of citizens few people can be heard through official channels. Marcou therefore widens the rule for the present day: breaking a law without violence, in order to say something to one’s fellow citizens, can count as persuading."
+  leon:
+    at: "pages 351–352"
+    says: "One may doubt that an order of the Thirty created any duty, since the regime was illegitimate. But Socrates does not justify his refusal so: he does not deride the tyranny as illegitimate, and says that his whole concern was to do nothing unjust or impious (Apology 32d). Marcou concludes that at least sometimes the imperative not to commit injustice outweighs the duty to obey even a legitimate order."
+  philosophy-citizenship:
+    at: "pages 352–353"
+    says: "Philosophy practised in public is how Socrates takes part in the life of Athens. A ban, even a ban passed by the proper procedure, would strip Socrates of his citizenship. Disobeying the ban would therefore be justified without any appeal to a god."
+
+  two-grounds:
+    at: "pages 353 and 355–356"
+    says: "Marcou finds two sets of circumstances in which disobedience is justified inside a broadly legitimate regime. A directive made by the proper procedure may command a grave injustice, as with Leon. Or such a directive may violate the conditions that make the regime legitimate, by reducing a citizen’s chance to take part in politics, as a ban on philosophy would. Liberal theories of civil disobedience cover the first set; democratic theories also cover the second."
+  death-sentence:
+    at: "page 354"
+    says: "If justice can justify breaking a law, why does Socrates obey? Socrates does not take death for a great harm. The injustice lies in the mistaken democratic decision to convict an innocent man, and a nominal fine would be as unjust. Suffering the conviction is preferable to committing the injustice of escaping a democratic decision, since committing injustice is worse than suffering it."
+
+levystone2019:
+  xenophon:
+    at: "page 403"
+    says: "In Xenophon’s Memorabilia Socrates speaks of an oath to the city, where Plato speaks of a contract, and says that what is lawful is just. When the Sophist Hippias objects that laws can be changed by the people who made them, Socrates answers that the point does not matter: one fights as a disciplined soldier although peace will follow the war. A convention is a mutual obligation, which is why the citizen has to respect it."
+  not-kantian:
+    at: "page 403, with note 6"
+    says: "Violating the law or escaping punishment is wrong for Socrates not only because of its possible results: with Barker, Lévystone holds that the philosopher takes such an act to be unjust in itself. Against de Romilly, Lévystone calls it inappropriate to say that Socrates thinks, in a Kantian way, of making his maxim universal."
+  legal-only:
+    at: "pages 404–408"
+    says: "Socrates obeys laws, and not every order of a ruler. The Thirty governed without law, so the order to arrest Leon was no law. Trying the generals together broke the law that each man be tried separately. In both cases Socrates stood on the side of the law."
+  conditions:
+    at: "pages 408–410 and 424"
+    says: "The principle of obedience is subject to conditions: the rule has to be an actual law, not a decree, an order or a decision of a court contrary to the law; the citizen must always be free to leave the city; and the citizen must have the right to discuss the laws. When the conditions are met, the citizen must obey all laws, and not only the laws that fit his own idea of the good. Lévystone calls the obedience absolute and “critical”."
+  against-kraut:
+    at: "page 408, note 20"
+    says: "For Kraut, as Lévystone reports him, a citizen may disobey and then try to persuade a court. Lévystone answers that the text does not support Kraut, whose reading fits a modern idea of civil disobedience."
+  just-or-not:
+    at: "pages 411 and 415"
+    says: "Socrates does not claim to know what is just. A man who refuses the laws he finds unjust puts himself above the law, which Socrates wants to avoid. So a law is obeyed because the law is law, and whether the law is just does not decide the matter."
+  sophists:
+    at: "pages 412–414"
+    says: "Socrates answers the Sophists, who attacked the sacred character of the laws in two ways. One view, begun by Protagoras, makes justice whatever a city enacts; the other, begun by Hippias, looks to nature for a justice above the laws. Socrates keeps obedience from the first view and the belief in a greater justice from the second. The right to discuss the law keeps him from the first danger, the stress on obedience from the second."
+  mytilene:
+    at: "pages 415–416, with note 39"
+    says: "Martin rightly read the Crito as teaching that the justice or injustice of a law is irrelevant to obedience. Vlastos imagined a lawful order to join in the killing that Athens decreed for Mytilene, and held that Socrates would not have obeyed. Lévystone calls such imagined cases meaningless and gives a real one: Socrates thought election and the lot unjust and still did his duty in the assembly when the laws required."
+  xenophon-serious:
+    at: "pages 416–417, with note 41"
+    says: "Some scholars (Young, Weiss, Harte, Colaiaco) take the speech of the laws for a rhetorical device fitted to a Crito who cannot follow Socrates. Lévystone objects that the reading makes Xenophon as slow to understand as the Crito of Plato, since Xenophon clearly took the principle of obedience defended by Socrates seriously."
+  procedure:
+    at: "pages 417–418, with note 44"
+    says: "One solution, from Brickhouse and Smith, is that the trial of Socrates was of a kind in which the jury chose between the penalty proposed by the accuser and the one proposed by the defendant, so that a ban on philosophy could not have been imposed. Lévystone finds the solution too broad, since it would justify disobeying any other penalty, and too narrow, since it fails if the accuser had asked for the ban."
+  content-not-origin:
+    at: "page 418, with notes 45 and 50"
+    says: "The Apology does not set two systems of values against each other but a possible order of the court against one order of the god, to practise philosophy. What matters is the content of the order and not its divine origin. Mulgan, who takes the divine order seriously, concludes that Socrates saw himself as a single case and that the argument of the Apology holds only for him."
+  philosophy-needed:
+    at: "pages 418–420"
+    says: "The laws let each citizen show the city what is right (51c), and for Socrates only philosophy can find out what is right. A city that forbids philosophy no longer respects the agreement described in the Crito. Disobeying the ban is then lawful for anybody, and not only for Socrates."
+
+  thirty-ban:
+    at: "page 420, note 49"
+    says: "Xenophon (Memorabilia 1.2.31–33) reports that the Thirty forbade teaching “the art of words”, and that Socrates was told not to talk with the young. Socrates answers that he is ready to obey and asks for explanations, so as not to break the law from ignorance; the questions make the order appear senseless and unworkable. Socrates never says that he will disobey."
+  hades-laws:
+    at: "pages 422–423, with note 55"
+    says: "The Crito only alludes to higher laws, as the laws of Hades, calls them brothers of the human laws and does not explain the tie. As in Xenophon, the higher laws come in only to convince the hearer that the decision of the court must be accepted: obedience is the principle common to both. Lévystone cites Bostock: the laws are not perfect, but since nobody has true political virtue, the laws are the best experts available."
+  no-conflict:
+    at: "pages 424–427"
+    says: "No text of Plato or Xenophon shows a conflict between a human and a divine law, and Lévystone takes the omission to be deliberate. Hegel read the fate of Socrates as tragic in the strict sense, a collision of two rights. Lévystone replies that the conflict lies in the thought of Socrates, who admits two orders that both require obedience, and that Socrates denies that two good things can be opposed."
+
+toledo2006:
+  historical:
+    at: "page 258"
+    says: "Toledo sees no doubt about the historical character of the Crito, at least in substance: Crito, of the same age and district as Socrates, was his closest friend and fought hardest to save him."
+  not-family:
+    at: "pages 259–261"
+    says: "Toledo quotes the historian Sérgio Buarque de Holanda: the state is not a widening of the family circle, and arises only by breaking with the order of the family; nobody showed the opposition more strongly than Sophocles in the Antigone. Toledo finds the same struggle between the individual and the impersonal city in the Apology, the Crito and the Phaedo."
+  critic:
+    at: "pages 268–269"
+    says: "In the Gorgias Socrates says that no good statesman has appeared in Athens (516c–517a) and that he is one of the few Athenians, if not the only one, who try to practise the true art of the statesman (521d). Toledo asks how the praise of the laws in the Crito can be taken at face value beside such criticism."
+  irony:
+    at: "pages 265 and 272–273"
+    says: "In the second half an “ironic citizen” praises the city that keeps him from living a life without breaks. Toledo asks whether the submission of Socrates to the law is submission at all or an assertion of his own principles on a higher plane, and leaves the question open."
+  two-demands:
+    at: "pages 266–267"
+    says: "Toledo finds two demands in the Crito. The first comes from within: what Socrates does has to agree with the principles he lives by. The second comes from the city: a citizen owes the laws gratitude. The first demand is absolute, and the second holds only within one city at one time."
+  not-gratitude:
+    at: "pages 270 and 272"
+    says: "Gratitude to the laws is not what makes Socrates refuse the escape. The last reason of Socrates lies in his answers to Crito, and in his refusal to separate his thought from his life."
+
+feldman2022:
+  not-a-type:
+    at: "abstract"
+    says: "Feldman holds that the passage on common ground (49c–e) challenges the usual analysis of Crito as the representative of a particular system of values or a particular type, and asks for a fuller view of the perspective of Crito and of the effect that the arguments of Socrates have on him. The paper names as a theme of the Crito the belief in a shared reasoning and the risks of testing the belief."
+  impasse:
+    at: "abstract"
+    says: "Against the usual view, Feldman argues that the speech of the laws does not win the agreement of Crito, and that the two friends stop understanding each other. The reading starts from 49c–e, where Socrates says that a conversation needs common ground."
+
+ogali2023:
+  protection:
+    at: "abstract"
+    says: "In a modern state, Ogali concludes, citizenship depends largely on the protection that the state gives to the citizen, and many citizens would refuse to die for the state if the protection failed. Ogali recommends duties that run in both directions."
+
+wasmuth2020:
+  no-definition:
+    at: "pages 1, 19 and 21–23 of the accepted version"
+    says: "The Crito shows how Socrates decides what to do without the knowledge of what justice is, which other works of Plato seem to require. Socrates acts on the argument that seems best after reflection, and does not claim to know that his act is just. The Crito gives no general theory of the duty to obey: other arguments might have overturned the decision."
+  lightly:
+    at: "pages 3–5 of the accepted version"
+    says: "When Socrates blames people who kill and revive “without sense” (48c), the fault is not that they care about children, money or a good name. The fault is relying on broad rules, such as “bring up your children”, without asking whether the rule holds in the case at hand."
+  considers:
+    at: "page 5 of the accepted version"
+    says: "Socrates tells Crito that he is considering the risk to his friends and many other things (45a). So Socrates does weigh what the escape would mean for his friends."
+  survival:
+    at: "page 3 of the accepted version"
+    says: "One may never put life or a good name above justice. Consequences for life can still help to settle what is just: in the Apology (31c–32a) the divine sign kept Socrates out of politics because politics would have cost him his life before he could be of use."
+  common-counsel:
+    at: "pages 6–7 of the accepted version"
+    says: "Wasmuth reads 49d so: a deliberation about what to do needs a test of what counts as the right act, such as justice, pleasure, order or profit. People who use different basic tests argue at cross purposes and cannot deliberate together; since each rejects the aims of the other, they must come to despise each other."
+  coined:
+    at: "page 7, note 19, of the accepted version"
+    says: "The Greek word for doing wrong in return seems to be a coinage of Plato. Wasmuth cites Lane: in the new word the sense of doing wrong is still alive, so the ban is on doing wrong back and does not rest on an earlier meaning of the word that would cover every act of retaliation."
+  ill-treatment:
+    at: "pages 8–9 of the accepted version"
+    says: "Allen takes ill-treating a person to be making the person less good. Wasmuth is not convinced that the Crito uses the narrower sense: Socrates says that life is not worth living with a ruined body either. Damage to body or property can sometimes be just, so the idea of justice is needed to say when damage is ill-treatment. The demand never to ill-treat is best read as the demand never to do anyone an injustice."
+  retaliation:
+    at: "pages 7–8 of the accepted version"
+    says: "Wasmuth reads the rule, as Bostock does, as a ban on paying back only where paying back wrongs the other person. A ban on every response makes no sense, because doing nothing is a response too."
+  harte-ban:
+    at: "pages 7–9 of the accepted version"
+    says: "Harte holds that the rule forbids every act of paying back, because only so strict a rule is one that most people would reject (49d). Wasmuth answers that most people also reject the weaker rule: many think that whoever has wronged them has lost the right to be treated justly."
+  gap:
+    at: "pages 9–10 of the accepted version"
+    says: "“Never do wrong” does not say which acts are wrong. Before the Laws speak, Socrates gives no reason why his agreement with the city is just or why breaking the agreement would wrong anyone. The Laws supply exactly the missing reason."
+  crito-capable:
+    at: "page 10, note 27, of the accepted version"
+    says: "Readings on which Crito cannot follow assume that the questions of Socrates at 49e–50a are easy to answer. Wasmuth denies it and points to the literature on the Crito. Hatzistavrou takes a middle position: Crito understands and once endorsed the values of Socrates, and has lost sight of them through fear of the death of Socrates."
+  with-socrates:
+    at: "page 11 of the accepted version"
+    says: "The Laws are presented neither as experts whom Socrates obeys blindly nor as authorities that force him. From their first words the Laws proceed by question and answer and refer to the habit of Socrates (50c). Socrates has every chance to challenge a premise, and his not doing so is evidence that he is committed to the premises. Wasmuth warns against asking for whom the Laws speak: the Laws speak with Socrates."
+  three-wrongs:
+    at: "page 11, note 32, of the accepted version"
+    says: "The three wrongs of 51e fall along the two lines named elsewhere in the speech: the first two concern wronging those one ought not to wrong, the third concerns breaking an agreement without persuading the other side."
+  orator:
+    at: "page 12, note 35, of the accepted version"
+    says: "Wasmuth grants that the remark about what an orator could say does not fit the reading of Wasmuth neatly. Wasmuth adds that orators too are sometimes right, and that the dependence of the rule of law on obedience was a ready subject for a speaker: Panagiotou cites a speech of Demosthenes (24.152) in which everybody is said to agree that annulling court decisions subverts government by the people."
+  bad-arguments:
+    at: "page 10 of the accepted version"
+    says: "If the Laws’ arguments were bad arguments chosen for Crito, Socrates would leave his closest friend with false beliefs about justice. Wasmuth finds such conduct unlike Socrates, whose practice is to free people from false beliefs."
+  one-argument:
+    at: "page 12 of the accepted version"
+    says: "With Allen, Wasmuth takes harm and agreement to be two parts of one argument. An escape undermines the authority of the laws only because Socrates agreed to live under the laws."
+  anyone:
+    at: "page 12, note 36, of the accepted version"
+    says: "One escape would not destroy the rule of law, but the point is beside the question. Socrates looks for the argument that is best on reflection, and such an argument is one that everybody in the same situation should follow."
+  correct-just:
+    at: "pages 13–14 of the accepted version"
+    says: "At 50c the complaint is that the case was not judged correctly; nobody says that the case was not judged justly. Wasmuth takes judging correctly to be getting guilt and sentence right, and judging justly to be following the lawful procedure. Had the trial been unlawful, as the trial of the generals after Arginusae was, the Laws would have had to argue differently; on the reading of Wasmuth the generals could have disregarded their verdict."
+  lawful-wrong:
+    at: "pages 13–14 of the accepted version"
+    says: "The Laws grant that the case may not have been judged correctly (50c), and nobody says that the trial was unlawful. A verdict can be lawful and still mistaken. If only correct verdicts were binding, any convict could flee on the plea of a mistake."
+  just-agreement:
+    at: "pages 14–18 of the accepted version"
+    says: "The Laws show the agreement to be just in every sense in question. To live under law is not wrong in itself, Socrates has no complaint against the laws of Athens, the Laws have kept their side, and Socrates was not forced, deceived or hurried."
+  pleased:
+    at: "page 15, note 45, of the accepted version"
+    says: "Bostock finds the appeal to how pleased Socrates was with the laws an argument against the man and beside the point. Wasmuth replies that the Laws do not argue that Socrates must be pleased now because he was pleased once: the Laws block him from arguing for an escape from a criticism of the laws, since Socrates still approves of the laws and could not do so without pleading a special case."
+  self-defence:
+    at: "page 16 of the accepted version"
+    says: "The comparison with parents shows that the relation between city and citizen is rightly unequal, which undermines the objection that the escape would be self-defence. Where either Socrates or the city will be destroyed, the life of Socrates counts for less, other things being equal. Many people accept as much when they allow soldiers to risk their lives in war."
+  which-men:
+    at: "page 17, note 51, of the accepted version"
+    says: "The agreement of Socrates is with the Laws and the community, not with the men who wronged him, as jurors or as private citizens. The words “wronged by men” need not refer to the mistaken verdict: the Laws could mean the slander that Socrates suffered for years before the trial, which the Apology blames for the conviction."
+  could-leave:
+    at: "pages 17–18 of the accepted version"
+    says: "One could ask, with Hume, how free Socrates really was to leave. Wasmuth answers that Socrates and Crito both accept the claim of the Laws that Socrates agreed by his acts (52d), and that the rest of the Crito, with the offer of Crito, shows that Socrates had the means and the friends for leaving and for living abroad."
+  inequality:
+    at: "page 16 of the accepted version"
+    says: "The words “child” and “slave” serve only to show that Socrates and the Laws are not equals. The Laws do not ask for blind obedience, since they let a citizen persuade them instead of obeying."
+  this-case:
+    at: "page 18 of the accepted version"
+    says: "The argument is enough for Socrates and is no general theory. Against somebody who thinks the laws unjust, was deceived about them, or could not leave, the Laws would have to argue differently."
+  other-things-equal:
+    at: "pages 18–19 of the accepted version"
+    says: "Brickhouse and Smith object that “obey the law when and only when the law is just” reduces to “always act justly”, and hold that obeying even an unjust law is just. Wasmuth dissolves the problem: what is just is not fixed apart from considerations such as lawfulness and harm. One should obey the law, other things being equal; in most cases that something is the law is reason enough to count doing it as just."
+  gowder:
+    at: "page 20, note 60, of the accepted version"
+    says: "Socrates presents the persuasion as a persuasion of the imagined Laws, whose words he composes himself. The voice of Socrates is in the voice of the Laws in a second way: as a citizen of a democracy he belongs to the body that gives itself laws. Wasmuth cites Gowder, for whom the Laws speak for Socrates as a member of the citizen body."
+  stop:
+    at: "pages 20–21, with note 63, of the accepted version"
+    says: "The end of the Crito raises the question when one may stop deliberating and act. Wasmuth takes the last words of Crito as a clue: one must be unable to think of a promising objection to the argument that seems best, and nobody else offers one although one is willing to listen. Wasmuth rejects two extremes, mere lack of wit and the exhaustion of every logically possible objection, and asks that the inability be genuine."
+  self-persuasion:
+    at: "page 20 of the accepted version"
+    says: "Besides the assembly and the court, Socrates has a third chance to persuade: the imagined conversation with the Laws, in which Socrates has to convince himself. Reasons alone count there, not fear, and nobody may make an exception for himself."
+  corybants:
+    at: "pages 10–11, note 29, of the accepted version"
+    says: "Neither the comparison with the Corybants nor the words about the god who leads the way (54d–e) show that Socrates keeps his distance from the arguments of the Laws."
+
+warren2023:
+  method:
+    at: "part II"
+    says: "Socrates stays constant in his way of deciding, which is to follow the argument that seems best on reflection (46b). The opinions of Socrates stay the same only because no better argument has been offered. To keep an opinion against good objections would be obstinacy and not integrity."
+  shared-plan:
+    at: "part II"
+    says: "Socrates wants himself and Crito to have one shared plan (49d). The two friends are first to agree on principles without looking at the case, then on the facts, and then to apply the principles. So Socrates insists that Crito say what Crito really thinks."
+  agreed-just:
+    at: "part II, with notes 26 and 27"
+    says: "When Socrates asks at 50a whether they are abiding by what they agreed to be just, he means what he and Crito have agreed in their conversations. An agreement between Socrates and the city comes up only later. Warren follows Lane here and disagrees with Brown, who hears a question about keeping promises."
+  two-bonds:
+    at: "part III"
+    says: "The Laws claim obedience because of birth and rank, whatever Socrates may have agreed to. The Laws also claim obedience because Socrates was free to choose and agreed. The two claims are hard to hold together, and the Laws do not try to reconcile them."
+  no-standard:
+    at: "part III"
+    says: "Socrates tells Crito how a new argument would be tested. The Laws ask only to be persuaded and name no standard for an argument, as in a law court or an assembly, which Socrates thinks no way to settle right and wrong."
+  second-best:
+    at: "part III"
+    says: "Socrates first tries to agree with Crito on principles. When Crito cannot answer at 50a, Socrates turns to a speech in the manner of an orator, which calms Crito by answering the worries of Crito one by one. The speech is openly given to the Laws and not to Socrates."
+  phaedo:
+    at: "note 35"
+    says: "In the Phaedo (115b–c), two days later, Socrates tells his friends that to take care of themselves will please him even if they do not agree with him now. Agreeing strongly in the moment achieves nothing if they neglect themselves."
+  own-voice:
+    at: "note 29"
+    says: "Brown points to passages where Socrates says that he did agree with the laws. Warren answers that at 52a Socrates says only that the Laws would perhaps be right, and that at 52d Socrates asks Crito what they should answer."
+
+tilleczek2024:
+  apology:
+    at: "98"
+    says: "The Apology and the Crito do not contradict each other. In both works Socrates puts his philosophical mission first, and in the Crito he stays in prison for the sake of the philosophical life and not out of strict obedience."
+  care:
+    at: "100–102"
+    says: "Tilleczek reads the Crito with the notion of care that Foucault found in Socrates: attention to the goodness of one’s own soul, which carries with it the task of examining others and leading them to care for themselves. For Foucault the Crito is about the treatment of the soul of Crito. Tilleczek holds that the questions of authority, friendship and care cannot be separated in the Crito."
+  ban-any:
+    at: "103, with note 9"
+    says: "Brickhouse and Smith remove the conflict with the Apology by showing that a court of Athens could not lawfully forbid philosophy. Tilleczek, following Kraut, finds the argument unpersuasive: the commitment of Socrates to philosophy is strong enough to take precedence over any command of the city, lawful or unlawful."
+  harte-three:
+    at: "104–105"
+    says: "For Harte the Crito stages three systems of values: justice as duty to family and friends (Crito), justice as the good life of the philosopher (Socrates) and justice as duty to the city (the Laws). Tilleczek accepts that the reasoning of the Laws is not the reasoning of Socrates, and counts two reasonings, with Strauss: the speech of the Laws mirrors the values of Crito, because Socrates makes the speech to convince Crito."
+  zuckert:
+    at: "105–106, with notes 20–22"
+    says: "Zuckert holds that Socrates kept his integrity as a philosopher by staying, showed in deed that his kind of philosophy is compatible with the rule of law, and so sought to preserve philosophy for later times. Tilleczek replies that where justice and law conflict Socrates follows justice, so that the lawful outcome in the Crito is incidental: two distinct reasonings happen to reach one conclusion."
+  unexamined:
+    at: "107–108"
+    says: "Crito asks Socrates to listen and to do as Crito says, and claims that the time for thinking is over (44b, 45a, 46a). To a man for whom an unexamined life is not worth living, Crito offers an unexamined speech."
+  principles:
+    at: "109–113"
+    says: "The “same principles as before” (46b–c) are, for Tilleczek, four principles first set out in the Apology: examine; listen to the wise; do what is right; never do harm. Two further marks of the life of Socrates come with them: courage, the ability to keep to the principles whatever pain or reward is near, and the agreement of speech and deed. The post that must not be abandoned is the philosophical life."
+  expert:
+    at: "111, note 31"
+    says: "Socrates examines himself constantly and lives as he speaks. For Tilleczek, who follows the philosopher Foucault, the two together stand in for the expert on right and wrong who cannot be found."
+  test:
+    at: "114–115"
+    says: "Asking “shall we answer that the city wronged us?” (50c) is a test of Crito. Whoever had followed Socrates would answer that being wronged makes no difference. Crito swears that being wronged is the answer."
+  silence:
+    at: "117–119"
+    says: "From the debt of a son the Laws draw two consequences that Socrates could not accept. The Laws forbid only an inferior to injure a superior, where Socrates forbids every wrong and would allow a response that is no wrong, such as answering ignorance with criticism. And the Laws ask a citizen to endure in silence whatever the city orders (51b–c), which is contrary to the habit of Socrates: he tested the oracle, and did not submit to the orders about Leon and the generals."
+  who-agrees:
+    at: "117–121"
+    says: "In the first speech of the Laws Socrates agrees only that the Laws brought about his birth and education; he is silent on the consequences and puts the question of their truth to Crito, who agrees. In the second speech Socrates interjects one question and assents to nothing; again Crito agrees (52d). The third speech is the only one in which Socrates is entirely silent."
+  no-new-reason:
+    at: "123–124"
+    says: "Nothing in the Crito suggests that death has become an evil for Socrates. Only the nearness of death could change his mind, and to give in to it would be to act like a child (49b)."
+  self-harm:
+    at: "122–124"
+    says: "Tilleczek supplies the answer that Socrates himself would give at 50a: the escape would harm above all Socrates and his companions, in their souls and their way of life. Socrates would give up courage and the agreement of his words with his deeds."
+  example:
+    at: "124–126"
+    says: "By staying, Socrates also cares for others: he remains a model of the life he recommends. The speech of the Laws is a compromise that keeps Crito from a dangerous decision until Crito can see that philosophy lets a person die well."
+  not-content:
+    at: "119–121"
+    says: "Socrates stayed in Athens because he cared for the city and not because he was pleased with the city, which he thought corrupt. Socrates refused exile at his trial because he could not have practised philosophy abroad either (Apology 37c–e)."
+  strauss:
+    at: "104–105, note 18"
+    says: "The philosopher Leo Strauss distinguishes the reasoning that convinces Socrates from the reasoning that convinces Crito. Both lead to the same conclusion."
+
+  phaedo:
+    at: "126"
+    says: "The death of Socrates is a second defence, in deeds and not in words. Tilleczek recalls the scene in the Phaedo (116e–117a) in which Crito, just before the death of Socrates, begs him to prolong his life a little and is politely refused: however near fear and pleasure may be, Socrates disregards them."
+
+colen2013:
+  date:
+    at: "2–3, and 8, note 14"
+    says: "Most scholars take the Crito and the Apology to be close in date and among the first dialogues written, without decisive arguments. Colen answers that vivid writing does not show an early date, since mastery of dramatic expression rarely comes in the first attempts of a writer. Gomperz held that Plato wrote the Crito, after the Apology, to defend his circle against the charge of sharing revolutionary ideas; Popper thinks it more likely the defence of Socrates himself, written soon after his death."
+  two-audiences:
+    at: "3–4"
+    says: "Colen follows Strauss, who sets the two works side by side: the Apology is the public conversation of Socrates with the city, in daylight, and the Crito a conversation in strict privacy with his oldest friend. What Socrates says to a hearer prepared to listen need not match what he says to the crowd in court; Socrates may present different teachings to different hearers. Colen admits that today the reverse would be expected: defensive in public, outspoken in private."
+  kraut-democrat:
+    at: "3, note 7, and 8"
+    says: "Kraut, as Colen reports him, explains the position of Socrates as that of a good democratic patriot. Under a tyranny, resisting injustice is a duty; under a regime that allows protest, the duty is to follow decisions reached by lawful procedure, even when they seem unjust."
+  dark:
+    at: "5–6"
+    says: "Socrates is asleep when Crito arrives before dawn. Nothing in the text says that the sun rises or that Socrates sits up or walks. Colen, citing Strauss, supposes that the conversation, which lasts no more than an hour, is not all held in daylight, and that Socrates stays lying in the dark, as an anticipation of death."
+  dream:
+    at: "5, note 12, and 13"
+    says: "The woman in the dream uses the words of Achilles in the Iliad, turned into the second person. Strauss explains that the dream joins two passages of the Iliad and that the woman suggests the goddess Thetis, who foretells the death of Achilles. Colen adds that Socrates could have taken the dream to announce a journey to Thessaly, as Crito proposes, and reads it instead as the return to his true home, Hades."
+  test:
+    at: "6"
+    says: "Death is the supreme test: does Socrates keep the opinions he defended before, or were they edifying conventions that lose their force before death? Fear of a near death affects judgment, and Socrates tells Crito that Crito is better placed to weigh the arguments, because Crito is not about to die (46d–e)."
+  popper:
+    at: "7–8, with note 14"
+    says: "Popper, as Colen quotes him, reads the Crito as a lesson in loyalty to the democratic constitution of Athens: only by staying can Socrates put his loyalty to the state and its democratic laws beyond doubt and prove that he was never its enemy. In a note Popper adds that an escape would confirm the judges, since whoever corrupts the laws can corrupt the young. Popper discounts the praise of Sparta and Crete at 52e as an interpolation."
+  not-a-state:
+    at: "9–10"
+    says: "Colen advises against the word “state” for the Greek city: “state” is used in opposition to “society”, and the city is older than the separation of the two. The nearest modern equivalent in practice is one’s country or fatherland, and even that equivalence is far from perfect."
+  zeal:
+    at: "10–13"
+    says: "The modern state leaves the happiness of individuals to themselves. The ancient city aimed at the excellence of its citizens and expected their complete devotion: on Plato’s ship there are no passengers, only crew. Obeying the laws is therefore more than avoiding offences: it is caring for the laws with zeal, which is what Socrates tries to show Crito. Disobeying the laws or the courts destroys the city as the indifference of its members weakens a party."
+  portrait:
+    at: "13–14"
+    says: "Crito appears as the citizen who sets private interests above the public good: a practical man for whom the messenger with news of the ship is more trustworthy than the woman in the dream, and who never refers to the gods, apart from two oaths, nor to Hades. Colen quotes Strauss on Crito as drowsy about whatever lies beyond his own sphere. Crito speaks more of his goods than of duty, and his idea of justice merges with nobility and honour."
+  private-duties:
+    at: "14"
+    says: "The duties of justice that Crito names are private: the duties of Socrates to himself, to his friends and to his sons. Crito never mentions a duty to the city."
+  fickle:
+    at: "14"
+    says: "Socrates has to dismiss the opinion of most people, who would themselves escape, and whose fickleness goes so far that they condemn a man to death and then wish to bring him back to life (48c). Socrates does not despise the argument of Crito that most people can kill; in the Republic (496d–e) Socrates says that one must sometimes yield to most people."
+  logos:
+    at: "15"
+    says: "Socrates does not appeal to the laws at first but to reason: he will obey only what his own reasoning shows to be best. The principles of Socrates are not unchangeable: other reasons could overcome them."
+  expert-doubt:
+    at: "15–16"
+    says: "The central question is whether there is an expert in what is just, as there are experts for the body. Socrates is not explicit, but his doubt shows in the words “if there is one” (47d), and the Apology (22d) shows the ignorance of everybody. Following Strauss, Colen says that the laws appear as the second-best possibility if the expert in justice does not exist, and that it is unwise not to treat legal justice as a rule that holds roughly."
+  gulf:
+    at: "15–16"
+    says: "The gap of 49d does not lie between philosophers and others (philosophy is not mentioned in the Crito), nor between people who understand and people who do not, but between people who answer evil with evil and the few who do not, who despise each other and hardly understand each other. Colen asks how a city can exist without common deliberation, and whether being a citizen then means answering evil with evil."
+  new-words:
+    at: "16–17"
+    says: "From 50a on, the Athenians, the city and most people appear as one, and Socrates speaks of fatherland, laws and city, words that had not appeared while only justice was in question. Crito, who is not a political man, does not understand the question of Socrates. Strauss suggests that the agreement between the two friends covers excellence and not political matters, and Plato brings in the chorus of the laws at that point."
+  parody:
+    at: "17–18"
+    says: "Following Steadman, Colen reads the scene as a suit against an unlawful decree, with Crito as the accuser, the laws as the defender of the decree and Socrates as the jury. Colen calls the parallel a parody of the procedure, because the arguments are extremely one-sided, and reports that Havelock thought the scene inspired by the Laws of Cratinus, a poet of the Old Comedy."
+  two-grounds:
+    at: "18–19"
+    says: "The laws of Athens are not of divine origin and can easily err, which is why the citizen may try to persuade the court of what is just by nature. Obedience had two grounds: the laws brought the citizen up, who is their slave, and made an agreement with him as a free man. With Strauss, Colen holds that in the end the only ground the laws have left to offer is the silent agreement."
+  not-positivist:
+    at: "19"
+    says: "The laws do not defend themselves with the argument of legal positivism, which identifies what has been enacted with justice. Unlike the perfect laws of Hades, the laws of Athens admit that they are imperfect, and appeal to the honour of Socrates."
+  for-crito:
+    at: "20"
+    says: "The speech of the laws convinces Crito. Colen notes that the speech is not identical with what Socrates himself proposed when he examined the question, namely to settle whether the proposal is just and always to follow the just course (48b–50a): the speech of the laws is one that Crito can repeat to most people."
+  never-agrees:
+    at: "18"
+    says: "Following Strauss, Colen notes that Socrates approves what the Laws conclude and never says that he agrees with the reasons the Laws give."
+  insoluble:
+    at: "20–21"
+    says: "Readers are divided over whether the Laws speak for Socrates, and the dispute may have no solution."
+
+  individual:
+    at: "20–21"
+    says: "Berlin looked for the origin of the turn, at the end of the fourth century BC, by which Epicureans and Stoics question the rights of the city in the name of individual happiness; before, the natural life of a man was taken to be the life of the city. Colen holds that a careful reading of the Crito shows the tension already present in Plato’s text."
+  words:
+    at: "29–30, notes 54–56, and 36, note 60"
+    says: "In the notes to his translation Colen keeps “do injustice” for the Greek verb, which has a wider sense, so that some translators prefer “do wrong”. The statement that doing harm to people is the same as doing injustice cannot be read as a near tautology, against Allen, since Socrates calls the principle disputed (49c–d). At 54c the laws use the verbs for returning injustice and returning harm without distinction."
+
+depaoli2017:
+  ship:
+    at: "16, note 1"
+    says: "While the ship was away on its sacred mission, Athens had to remain pure, and nobody could be executed."
+  homeric-model:
+    at: "17–21 and 26–27"
+    says: "The dream of Socrates follows the pattern of dreams in Homer: a figure approaches the sleeper, addresses him by name and delivers a clear message in direct speech. The message is a line of the Iliad, changed from the first person to the second. De Paoli adds that lines of Homer were used as oracles, as a parody by the comic poet Aristophanes already shows."
+  home:
+    at: "22–23"
+    says: "For most commentators the key lies in Phthia, the home of Achilles: the line is taken as a picture, with fertile Phthia standing for death. De Paoli cites Dyer, Burnet, and Grube and Cooper, for whom Socrates thinks of dying as going home. Taylor adds that the woman stands for the ship from Delos, and her white clothes for its sails."
+  kramer:
+    at: "23"
+    says: "Kramer takes the line literally. Phthia is a town in Thessaly, where Crito offers Socrates a refuge, so the dream announces the plea of Crito to escape, and not the death of Socrates. Kramer also compares the two fates that Achilles names a little later in Homer, a long ordinary life at home or an early death with undying fame, with the choice of Socrates between escaping and staying."
+  own-reading:
+    at: "23–24"
+    says: "Against Kramer, De Paoli points out that Socrates himself explains the dream: the ship will come a day later, and he will die on the third day. Socrates is decided from the start of the dialogue."
+  perish:
+    at: "24–26"
+    says: "The name Phthia resembles the Greek verb for perishing. In a well-known kind of Greek divination a word with a second meaning was taken as a sign, so the name can announce the death of Socrates."
+
+  lambinus:
+    at: "25, with notes 8–10"
+    says: "A third reading is the one most generally rejected. Lambinus, a French philologist of the sixteenth century, first proposed that the name Phthia plays on the Greek verb for perishing. Burnet could not believe it; Adam felt sure that Socrates connected the two words; Vicaire does not rule the reading out."
+
+magoja2015:
+  dasti-expert:
+    at: "13, note 7"
+    says: "In the first half Socrates says that one must follow the experts and not most people, but he does not take the part of the expert himself: he calls in the Laws to fill the place. Magoja quotes Dasti, for whom the Laws let Socrates argue for a decision without falsely claiming to be a moral expert."
+  courts:
+    at: "19"
+    says: "Magoja reports the view that the law of Athens was essentially rhetorical. The law applied in a case came out of the persuasive arguments of the two sides, and the judges only voted for or against a side, according to who had given the more persuasive arguments. Citizens even hired writers of speeches, although the practice was forbidden."
+  written:
+    at: "20"
+    says: "The revision of the laws in the last years of the fifth century BC gave written law absolute priority, and forbade any appeal to an unwritten law that had not been taken expressly into the collected laws."
+  other-views:
+    at: "20–22"
+    says: "Scholars do not agree on what kind of laws speak. For Kraut they are an ingenious combination of the real and the ideal; for Euben, idealisations of an abstract archaic law; for Eggers Lan, one speaker, the Athenian state with its legal order; for Adam, laws whose validity is of divine origin and needs no confirmation by human reason."
+  enacted:
+    at: "22–23"
+    says: "The Laws are above all the enacted laws of Athens, taken together as one legal order. The Laws let themselves be changed by persuasion, which divine law would not, and spend most of the speech arguing for obedience, which divine law would not need to do."
+  mcneal:
+    at: "21–22"
+    says: "McNeal holds that the Laws are in essence natural laws: legal and moral right are one, law comes from the gods, and obedience is owed without condition. The Laws call the laws of the underworld their sisters (54c)."
+  garver:
+    at: "24, note 48, and 26"
+    says: "Magoja quotes Garver: “persuade or obey” never makes disobedience an option, since if Socrates persuades the laws that they are wrong, the laws change and Socrates will obey the new one. If the offer means changing a law in the assembly, Garver is right that the offer reaches Socrates too late."
+  positivism:
+    at: "24, note 52"
+    says: "Guarinoni calls Socrates an ideological positivist who defends absolute obedience. Magoja finds the view hasty: nowhere does Socrates say that the sentence is just and must be obeyed because it exists, or that all enacted laws are just. Socrates holds only that obeying the law is what is just; Wade showed long ago that the Crito does not defend unconditional obedience."
+  against-kraut:
+    at: "25"
+    says: "Following Colson, Magoja objects that on Kraut’s reading a condemned man could refuse the penalty simply by choosing to persuade. Kraut’s reading leaves unexplained why Socrates does not do so."
+  trial:
+    at: "26–28"
+    says: "Building on Steadman, Magoja reads the dialogue as a trial of Crito’s proposal, like the suit against an unlawful decree. The Laws accuse the proposal, Socrates is the judge, and the chance to persuade the Laws lies in the conversation itself. The setting moves Socrates from the place of the accused, which he had in the Apology, to the place of the judge."
+  colaiaco:
+    at: "28–29, note 69"
+    says: "Magoja quotes Colaiaco, for whom the arguments of the Laws are not those of Socrates. To identify the two would make the Crito contradict itself, since the Socrates of the first part lives by the rule never to do injustice and the Laws ask for obedience without exception, and would make the Crito contradict the Apology, which allows principled disobedience."
+  dasti:
+    at: "28–29, note 69"
+    says: "With Dasti, Magoja takes the speech of the Laws to be Socrates’ own voice, because the speech rests on three principles that Socrates set out before: heed the expert, never do wrong, keep just agreements."
+
+  co-author:
+    at: "29–30"
+    says: "In Athens the citizens made the laws directly, in the assembly, where any citizen could argue for a new law or for a change. Socrates calls in the Laws as defenders of the legal order because he was, in a way, a co-author of its rules. Magoja grants that Socrates kept out of political life in his last years (Apology 31d–32e)."
+  men-not-laws:
+    at: "31, with note 76"
+    says: "At 54b–c the Laws disown the wrong done to Socrates. Eggers Lan explains: if the men of the court condemn him unjustly, the existence of courts and judges is not thereby discredited; the state is to be kept safe and the unjust proceedings denounced. Martin distinguishes a wrong in the procedure from a wrong in the law: Socrates objected to one verdict, not to the laws, the jury system or the death penalty."
+  rule-of-law:
+    at: "32–34"
+    says: "The rule of law that shows in the Crito rests on three principles: no individual stands above the laws; all citizens are equal before the laws; and the rule of the laws does not rest on coercion but on the free and willing acceptance of the citizens."
+  scrutiny:
+    at: "33"
+    says: "At 51d the Greek speaks of a man who has been admitted to the rights of a citizen. The verb refers to the examination that young Athenians had to pass to obtain citizenship, which placed the men of Athens on an equal footing before the laws."
+
+magoja2017:
+  widening:
+    at: "420–421"
+    says: "At first the laws speak only of the act of Socrates, which they say would destroy the city. Magoja calls the first part exaggerated, since the act of one man could never endanger Athens. The argument gains force in its second part, where the laws speak of verdicts set aside by private persons in general."
+  act-by-act:
+    at: "421–422"
+    says: "If each act is judged by its own results, some breaches of the law do more good than harm. The charge of harming the city then justifies obedience in some cases and disobedience in others. Following Allen, Magoja adds that an escape of Socrates would probably have done Athens more good: the unjust sentence would give the city and the judges a poor name (Apology 38c)."
+  generalization:
+    at: "422–423"
+    says: "On the test of what would follow if everybody disobeyed, general disobedience ruins a government only where obedience has the better results. Following Smith, Magoja concludes that the test shows a duty to obey only in such cases, and the sources do not say whether obedience had the better results in the Athens of the early fourth century BC."
+  rule:
+    at: "423–424"
+    says: "Following M. B. E. Smith, Magoja doubts that a city must fall into disorder where people do not accept a rule of obeying the law. Penalties and other moral rules, such as not harming others, also keep people within the law."
+  label:
+    at: "425–426"
+    says: "Following Woozley, Magoja finds a rhetorical side in the argument: with strong and moving words the laws brand Socrates a destroyer of the laws (50c–d, 52c–d) and an enemy of well-governed cities, who would meet the consequences wherever the law is respected (53b–c)."
+  authority:
+    at: "426–428"
+    says: "Law cannot rest on force alone and needs to be accepted. Where citizens no longer feel bound to obey, law loses its authority. Magoja compares Aristotle, for whom trials are useless if the verdicts are not carried out (Politics 1322a)."
+
+garciamaynez1974:
+  gaus:
+    at: "10, note 3"
+    says: "Phthia was an old town of Thessaly and the home of Achilles. According to Gaus, its mention in the dream of Socrates is to be read as an omen of a better life after death."
+  fowler:
+    at: "10, note 1"
+    says: "García Máynez quotes Fowler’s introduction to the Crito: Crito was a man of standing and wealth, devoted to Socrates; Plato draws him as a kindly man of practical common sense, without originality and without any talent for inquiry."
+  verdict:
+    at: "13–14"
+    says: "The duty to accept verdicts comes, in the end, from the law. A verdict has a ground only as an act that applies the general rules to one matter: it is a rule for a single case. Plato recalls the tie when the laws mention the law that orders verdicts to take effect (50b)."
+  old-laws:
+    at: "14, with note 21"
+    says: "For Plato the laws are right and holy: less the result of an act of legislation in the present sense than old formulations of what the religious feeling and sense of justice of earlier generations found. García Máynez follows Barker, for whom the Greek word for law covers written and unwritten rules and reaches into social morals."
+  gratitude:
+    at: "16"
+    says: "The first reason given for the duty to respect the laws is a moral one: gratitude for the benefits received obliges the citizen."
+  threefold:
+    at: "17"
+    says: "The duty to obey the city has a threefold ground: whoever fails in it forgets that the state is like a parent, that he was reared and educated under its rules, and that he has silently agreed to obey."
+  certainty:
+    at: "19–20"
+    says: "The Crito holds a view of what modern authors call legal certainty: no state can last if private persons disregard its laws and the verdicts of its judges. Many modern doctrines hold that certainty often conflicts with justice and should prevail; in the Crito no such conflict appears."
+  educator:
+    at: "20"
+    says: "The words that Plato gives to the laws are those of an educator and not of a tyrant. The laws of Athens do not ask for blind compliance: they try to persuade and admit that they can be persuaded."
+  unjust-to-self:
+    at: "12"
+    says: "Crito says that by staying Socrates would be unjust to himself. García Máynez answers that Socrates would be unjust to himself only by betraying his convictions."
+  sons:
+    at: "12"
+    says: "Friends will see to the upkeep and the education of the sons. Socrates has no fortune to leave, but leaves his sons something of greater value: the example of his life and death."
+  natural:
+    at: "14–16"
+    says: "The Laws speak of persuading the city about what is just by nature (51c). So Plato allows that what is legal and what is just by nature can differ, and that a law, being made by men, can be unjust."
+  validity:
+    at: "20–22"
+    says: "In some modern theories a law binds only those who recognise the law. In the Crito the silent agreement creates the duty of the citizen to submit, and the laws are valid for a reason of their own: their worth."
+
+jedan2010:
+  hatred:
+    at: "34–35"
+    says: "In the Apology Socrates explains the hatred against him by his questioning, which uncovered the ignorance of the people he talked to. Vlastos adds a second explanation: Socrates was widely seen as a hater of the people, because he had kept company with Critias, one of the Thirty Tyrants, and with Alcibiades; after the amnesty of 403 BC the old wrongs could not be named in court, which may explain the odd charge."
+  vlastos:
+    at: "38–39"
+    says: "The Laws remind Socrates that he calls Sparta and Crete well ordered (52e). Vlastos takes “well ordered” to mean strict in keeping the laws, and concludes that Socrates preferred Athens for the content of its laws, which means for its democracy."
+  well-ordered:
+    at: "39"
+    says: "Jedan answers that the passage contrasts well-ordered cities, Athens among them, with lawless places such as Thessaly. The passage draws no line between democracy and the rule of a few, so it shows no preference for democracy."
+
+bezus2024:
+  paradox:
+    at: "7–8"
+    says: "From the Apology Bezus draws a paradox: even with a rational justification for obeying the law, a person might judge in a particular case that obedience means doing unjust acts. Political obligation covers all laws, while the demand to examine one’s own acts asks a person to do only what is just."
+  together:
+    at: "10 and 13"
+    says: "The three arguments of the laws are not alternatives: they complete one another. If one were refuted, the others would still carry the duty to obey; but because the arguments are closely tied, a fault in any of them weakens the others. The argument from gratitude holds only together with the argument from results, on which disobeying the laws destroys them."
+  no-force:
+    at: "11"
+    says: "The force of the laws lies in their authority to have their rulings carried out: without that the laws have no force, cannot reach their end and are no laws. Bezus reports Spangenberg: for Socrates the body of law is what the Athenians have in common, so that destroying it destroys the political community."
+  spread:
+    at: "11–12"
+    says: "Bezus reports the view of Shklar that an escape by Socrates would hardly be copied, because few condemned people are innocent and have the means to escape. Bezus adds that the escape could still make people doubt that the law can assert itself, and neglect their duties."
+  gratitude:
+    at: "12–13"
+    says: "Even if gratitude is owed to the laws, obedience need not be the only or the best way to show gratitude. A duty not to destroy the laws is not a duty to obey in everything, unless disobedience does destroy the laws."
+  parents-limited:
+    at: "12"
+    says: "The argument from gratitude joins three things: an unquestionable authority of parents over children, gratitude as its ground, and a likeness between parents and laws. Each can be denied. Bezus follows Locke, for whom the power of parents is limited and passing, and a grown child owes honour and help, nothing like absolute obedience. Walker thinks the argument is discredited because only the weak version of the Crito is discussed."
+  friendship:
+    at: "26, note 19"
+    says: "Shklar points out that Socrates attends only to the argument from what most people will say and passes over the argument from friendship without a word. Rosen holds that friendship is a central theme of the dialogue, which Socrates avoids by turning to the relation between citizens and laws."
+  terms-open:
+    at: "14"
+    says: "The terms of a silent agreement are vague. Who decides whether the agreement covers plainly unjust acts against the person who agreed? Bezus adds a question of Rosen: whether a contract between a person and an abstract or imagined being such as the Laws is possible at all."
+  breach:
+    at: "14–15"
+    says: "A contract may end when one side breaks its duties. Since Socrates was condemned unjustly first, he could argue that the agreement had been broken and was at an end."
+
+woodruff2022:
+  tested:
+    at: "section 2"
+    says: "The puzzle of the questioning method of Socrates is how it can give a firm result when its premises rest only on the agreement of the partner. Woodruff reports the answer of Vlastos: Socrates believes that he has grounds for holding on to beliefs of his that have been well tested and not refuted. In the Gorgias Socrates seems to use the method in support of the principle that one should never commit injustice, on which the Crito relies."
+  right-wrong:
+    at: "section 12"
+    says: "The first conclusion of Socrates is that nothing matters except whether the act would be just or unjust. Woodruff adds that the Greek words for justice and injustice cover here all ethical matters that concern other people, and may be translated “right” and “wrong”."
+  own-person:
+    at: "section 12"
+    says: "Because Crito cannot answer, Socrates personifies the laws and imagines their reply. Woodruff notes that here as elsewhere, with the exception of the Apology, Socrates avoids giving an extensive speech in his own person."
+  expert:
+    at: "section 12"
+    says: "Socrates looks for an expert on right and wrong as one looks for a doctor. In the absence of such an expert, Socrates has to make up his own mind."
+  clash:
+    at: "section 12"
+    says: "The Laws conclude that a citizen must obey the city in all things (51b–c). In the Apology (29d) Socrates promises to disobey an order to give up his mission. Grote was the first to point out the conflict, and scholars differ on how to resolve the conflict."
+
+lane2023:
+  tolerated:
+    at: "section 3.2"
+    says: "Crito urges Socrates to escape for the sake of his friends and family. Lane notes that such an escape was a practice frequently tolerated in Athens, so long as the escaped prisoner fled into exile."
+  undefined:
+    at: "section 3.3"
+    says: "The Crito depends on a notion of justice and injustice that the Crito never defines; the Republic, by contrast, offers an account of justice."
+  suffers:
+    at: "section 3.2"
+    says: "On any reading, the verdict that Socrates obeys requires him to suffer what is arguably a wrong and not to commit one. Accepting the sentence therefore agrees with his principle that suffering a wrong is better than doing one."
+
+dagger2021:
+  four-kinds:
+    at: "section 1.1"
+    says: "The speech of the Laws contains at least four kinds of argument for obeying the law: agreement, membership, fairness to fellow citizens, and usefulness. None of the four is fully developed in the Crito. The argument from fairness is found in the question at 50a, whether leaving would mistreat the people who should least be mistreated: to escape would be to enjoy what the obedience of fellow citizens provides without bearing the cost."
+  first:
+    at: "sections 1 and 1.1"
+    says: "Sophocles raised the problem of the ground of obedience to law in his Antigone, about 440 BC, and the Crito gives the philosophical response of Socrates some forty years later. The Crito is the first philosophical examination of the duty to obey the law, and the last to survive for centuries: the Cynics and others questioned political life but left no discussion as sustained as its few pages."
+
+nails2022:
+  rights:
+    at: "section 3"
+    says: "When Meletus delivered the charge, Socrates as a citizen had the right to bring a suit in return, to stay away from the preliminary hearing and let the suit go on uncontested, and to go into exile voluntarily, as the Laws later remind him (Crito 52c). Socrates used none of the rights. In the penalty phase he offered, at the last minute and at the urging of his friends, a fine of thirty minae, which the jury rejected."
+  one-day:
+    at: "section 3"
+    says: "In the penalty phase Socrates says that he would have convinced the court if Athens, like other cities, had a law that a trial for life should last many days and not one (Apology 37a–b). Nails and Monoson set the complaint against the remark of the Laws that Socrates was wronged by men and not by the laws (Crito 54c)."
+  month:
+    at: "section 3"
+    says: "According to the writer Xenophon, the voyage of the ship took thirty-one days in the year of the trial, so Socrates lived about a month after the sentence."
+  irony:
+    at: "section 3"
+    says: "From 403 BC it was a crime in Athens even to propose a law or decree that conflicted with the written laws. The demand of the Laws to be persuaded or obeyed is therefore ironic."
+
+# From Plato's Apology, whose arguments are in ../01-apology/.
+apology:
+  nobody-knows-death:
+    at: "29a–b"
+    quote: "no one knows whether death, which men in their fear apprehend to be the greatest evil, may not be the greatest good."
+  i-do-know:
+    at: "29b"
+    quote: "I do know that injustice and disobedience to a better, whether God or man, is evil and dishonourable, and I will never fear or avoid a possible good rather than a certain evil."
+  obey-god:
+    at: "29d"
+    quote: "I honour and love you; but I shall obey God rather than you, and while I have life and strength I shall never cease from the practice and teaching of philosophy"
+  went-home:
+    at: "32d"
+    quote: "my great and only care was lest I should do an unrighteous or unholy thing. … the other four went to Salamis and fetched Leon, but I went quietly home."
+  exile:
+    at: "37c–e"
+    quote: "I am quite sure that wherever I go, there, as here, the young men will flock to me; and if I drive them away, their elders will drive me out at their request; and if I let them come, their fathers and friends will drive me out for their sakes."
+  sons:
+    at: "41e–42a"
+    quote: "I would have you trouble them, as I have troubled you, if they seem to care about riches, or anything, more than about virtue; or if they pretend to be something when they are really nothing"
+
+burnet1924:
+  phthia:
+    at: "note on 44b2"
+    says: "Achilles means that he can be home in three days, and Socrates understands the dream to mean a going home. Burnet cannot believe that the name Phthia is meant to suggest the verb for perishing, as Lambinus supposed."
+  soul-new:
+    at: "note on 47d"
+    says: "Socrates actually taught that the soul is the seat of goodness and badness, a new idea in the fifth century BC. The newness is no doubt the reason why the word “soul” is avoided in the passage."
+
+taylor1926:
+  woman-in-white:
+    at: "page 169"
+    says: "Socrates evidently takes the fair woman of the dream for the wraith of the approaching ship, and her white clothes for the white sails."

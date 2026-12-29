@@ -1,0 +1,61 @@
+---
+// Every argument of a work in an abridged form, the statements with where
+// each comes from and whose reading it is, kept out of sight for the chart: when the pointer rests on a box, the script lays
+// the argument that the box belongs to over the text. Each of the other versions
+// of an argument, of the objections to it and of the answers to the questions about it has a form of its own. With them, for every argument, the
+// arguments it rests on, which the chart marks together with it.
+import Steps from "./Steps.astro";
+import { plain, type Topic } from "../lib/content";
+import { beside } from "../lib/tree";
+
+interface Props {
+	topic: Topic;
+}
+const { topic } = Astro.props;
+const none = new Map<string, number>();
+---
+
+<div class="peeks" hidden>
+	{
+		topic.arguments.map((arg) => (
+			<>
+				<template data-peek={arg.id}>
+					{topic.central.includes(arg.id) && <p class="kicker">Central argument</p>}
+					<p class="peek-title">{arg.title}</p>
+					<p class="aim">{plain(arg.aim)}</p>
+					{arg.steps && <Steps topic={topic} steps={arg.steps} mode="here" numbers={none} bare />}
+					{
+						/* A question about the work has no argument of its own: the answers given to it, each in a line. */
+						!arg.steps && arg.versions && (
+							<ul class="answers">
+								{arg.versions.map((side) => (
+									<li>
+										{plain(side.label)}
+										<span class="whose">{side.by}</span>
+									</li>
+								))}
+							</ul>
+						)
+					}
+					<p class="peek-more">
+						<span class="by-box">{arg.steps ? "The box leads to the argument with its references in full." : "The box leads to the answers, each set out as an argument."}</span>
+						<span class="by-press">{arg.steps ? "Press here for the argument with its references in full." : "Press here for the answers, each set out as an argument."}</span>
+					</p>
+				</template>
+				{beside(arg).map((entry) => (
+					<template data-peek={entry.form}>
+						<p class="peek-title">{entry.question ? plain(entry.question) : arg.title}</p>
+						<p class="aim">
+							{entry.whose}: {entry.side.label}
+						</p>
+						<Steps topic={topic} steps={entry.side.steps!} inherited={entry.side.refs} mode="here" numbers={none} bare />
+						<p class="peek-more">
+						<span class="by-box">The box leads to the argument with its references in full.</span>
+						<span class="by-press">Press here for the argument with its references in full.</span>
+					</p>
+					</template>
+				))}
+			</>
+		))
+	}
+</div>

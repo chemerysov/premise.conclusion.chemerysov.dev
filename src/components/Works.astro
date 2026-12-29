@@ -1,0 +1,37 @@
+---
+// The works behind the references of one page, by author: first the works the
+// AI read, with those that state no licence apart, then the works known only
+// through them.
+import Work from "./Work.astro";
+import { worksOf, type Numbers, type Topic } from "../lib/content";
+
+interface Props {
+	topic: Topic;
+	numbers: Numbers;
+}
+const { topic, numbers } = Astro.props;
+const works = worksOf(topic, numbers);
+const groups = [
+	{ title: "Read by AI", items: works.filter((work) => work.kind !== "reported" && !work.silent) },
+	{ title: "Read by AI; no open licence is stated", items: works.filter((work) => work.silent) },
+	{ title: "Not read; cited through the works above", items: works.filter((work) => work.kind === "reported") },
+].filter((group) => group.items.length);
+---
+
+{
+	groups.map((group) => (
+		<>
+			<h4>{group.title}</h4>
+			<ul class="sources bare">
+				{group.items.map((work) => (
+					<li id={`src-${work.id}`} data-source={work.id}>
+						<Work item={work} topic={topic} />
+						<button type="button" class="back" hidden>
+							Back
+						</button>
+					</li>
+				))}
+			</ul>
+		</>
+	))
+}

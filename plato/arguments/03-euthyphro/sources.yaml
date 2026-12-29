@@ -1,0 +1,636 @@
+# The works that the page of the Euthyphro rests on. The kinds and the parts of an
+# entry are explained in ../02-crito/sources.yaml.
+
+- id: plato
+  kind: primary
+  author: "Plato"
+  title: "Euthyphro"
+  detail: "translated by Benjamin Jowett; Project Gutenberg"
+  url: "https://www.gutenberg.org/ebooks/1642"
+  basis: "out of copyright. The translator died in 1893, more than 70 years ago, and the translation was first printed in 1871, more than 95 years ago"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Plato, Euthyphro"
+
+- id: adam1890
+  kind: read
+  author: "James Adam"
+  title: "Platonis Euthyphro, with Introduction and Notes"
+  year: 1890
+  detail: "Cambridge University Press; an edition of the Greek text"
+  url: "https://archive.org/details/euthyphroneuthyp00platuoft"
+  basis: "out of copyright. The author died in 1907, more than 70 years ago, and the book was printed in 1890, more than 95 years ago"
+  read: "the introduction and the notes"
+  checked: "2026-12-28"
+  short: "Adam (1890)"
+
+- id: burnet1924
+  kind: read
+  author: "John Burnet"
+  title: "Plato’s Euthyphro, Apology of Socrates and Crito"
+  year: 1924
+  detail: "edition with notes, Oxford, Clarendon Press"
+  url: "https://archive.org/details/PlatosEuthyphroApologyOfSocratesAndCritoJohnBurneted."
+  basis: "out of copyright. The author died in 1928, more than 70 years ago, and the book was printed in 1924, more than 95 years ago"
+  read: "the introductory note and the notes on the Euthyphro"
+  checked: "2026-12-28"
+  short: "Burnet (1924)"
+
+- id: grote1865
+  kind: read
+  author: "George Grote"
+  title: "Plato and the Other Companions of Sokrates, volume 1"
+  year: 1865
+  detail: "chapter 11, on the Euthyphro; Project Gutenberg"
+  url: "https://www.gutenberg.org/ebooks/40435"
+  basis: "out of copyright. The author died in 1871, more than 70 years ago, and the book was printed in 1865, more than 95 years ago"
+  read: "the chapter on the Euthyphro"
+  checked: "2026-12-28"
+  short: "Grote (1865)"
+
+- id: heidel1900
+  kind: read
+  author: "William Arthur Heidel"
+  title: "On Plato’s Euthyphro"
+  year: 1900
+  detail: "Transactions and Proceedings of the American Philological Association 31, 163–181"
+  url: "https://archive.org/details/jstor-282645"
+  basis: "out of copyright. The author died in 1941, more than 70 years ago, and the article was printed in 1900, more than 95 years ago"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Heidel (1900)"
+
+- id: heidel1902
+  kind: read
+  author: "William Arthur Heidel"
+  title: "Plato’s Euthyphro, with Introduction and Notes"
+  year: 1902
+  detail: "New York, American Book Company; an edition of the Greek text"
+  url: "https://archive.org/details/platoseuthyphrow00platuoft"
+  basis: "out of copyright. The author died in 1941, more than 70 years ago, and the book was printed in 1902, more than 95 years ago"
+  read: "the introduction and the notes"
+  checked: "2026-12-28"
+  short: "Heidel (1902)"
+
+- id: shorey1903
+  kind: read
+  author: "Paul Shorey"
+  title: "The Unity of Plato’s Thought"
+  year: 1903
+  detail: "The University of Chicago Press"
+  url: "https://archive.org/details/unityofplatostho00shorrich"
+  basis: "out of copyright. The author died in 1934, more than 70 years ago, and the book was printed in 1903, more than 95 years ago"
+  read: "the parts on the Euthyphro"
+  checked: "2026-12-28"
+  short: "Shorey (1903)"
+
+- id: taylor1926
+  kind: read
+  author: "A. E. Taylor"
+  title: "Plato: The Man and His Work"
+  year: 1926
+  detail: "London, Methuen"
+  url: "https://archive.org/details/in.ernet.dli.2015.476421"
+  basis: "out of copyright. The author died in 1945, more than 70 years ago, and the book was printed in 1926, more than 95 years ago"
+  read: "the section on the Euthyphro"
+  checked: "2026-12-28"
+  short: "Taylor (1926)"
+
+- id: zeller1876
+  kind: read
+  author: "Eduard Zeller"
+  title: "Plato and the Older Academy"
+  year: 1876
+  detail: "translated from the German by Sarah Frances Alleyne and Alfred Goodwin, London, Longmans"
+  url: "https://archive.org/details/platoolderacadem00zell"
+  basis: "out of copyright. The author died in 1908 and the translators before the end of the nineteenth century, more than 70 years ago, and the translation was printed in 1876, more than 95 years ago"
+  read: "the parts on the Euthyphro"
+  checked: "2026-12-28"
+  short: "Zeller (1876)"
+
+- id: banicki2011
+  kind: read
+  author: "Konrad Banicki"
+  title: "Eutyfron i Sokrates: studium dwóch typów religijności"
+  year: 2011
+  detail: "Hybris 15, 1–27; in Polish"
+  url: "https://czasopisma.uni.lodz.pl/hybris/article/view/15180"
+  licence: "CC BY-NC-ND 4.0"
+  licenceUrl: "https://czasopisma.uni.lodz.pl/hybris/article/view/15180"
+  licenceNote: "The licence gives no right to share a changed version, so the work is summarised loosely and not translated."
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Banicki (2011)"
+
+- id: bohacek2015
+  kind: read
+  author: "Kryštof Boháček"
+  title: "Tragikomický Euthyfrón: frustrace, vertikála, Homér"
+  year: 2015
+  detail: "Aither 14, 34–55; in Czech"
+  url: "https://aither.eu/doi/10.5507/aither.2015.013.pdf"
+  licence: "CC BY-SA 4.0"
+  licenceUrl: "https://aither.eu/doi/10.5507/aither.2015.013.pdf"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Boháček (2015)"
+
+- id: bolzani2008
+  kind: read
+  author: "Roberto Bolzani Filho"
+  title: "Platão trágico e antitrágico"
+  year: 2008
+  detail: "Letras Clássicas 12, 151–168; in Portuguese"
+  url: "https://revistas.usp.br/letrasclassicas/pt_BR/article/view/73905"
+  licence: "CC BY-NC 4.0"
+  licenceUrl: "https://revistas.usp.br/letrasclassicas/pt_BR/article/view/73905"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Bolzani (2008)"
+
+- id: cox2020
+  kind: read
+  author: "Donovan Cox"
+  title: "Socratic Piety, Reciprocity, and the Last Elenchos of Plato’s Euthyphro"
+  year: 2020
+  detail: "doctoral thesis, University of Massachusetts Amherst"
+  url: "https://scholarworks.umass.edu/dissertations_2/1916"
+  licence: "CC BY-NC-ND 4.0"
+  licenceUrl: "https://scholarworks.umass.edu/dissertations_2/1916"
+  licenceNote: "The file states the licence, and on its next page that all rights are reserved; the licence is given for the whole thesis. The licence gives no right to share a changed version, so the work is summarised loosely and not translated."
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Cox (2020)"
+
+- id: debravo2019
+  kind: read
+  author: "Cristián De Bravo Delorme"
+  title: "Sócrates como principiante. La piedad del preguntar en el Eutifrón de Platón"
+  year: 2019
+  detail: "Hybris. Revista de Filosofía 10 (1), 169–195; in Spanish"
+  url: "https://zenodo.org/records/3234865"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://zenodo.org/records/3234865"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "De Bravo Delorme (2019)"
+
+- id: dottori2011
+  kind: read
+  author: "Riccardo Dottori"
+  title: "Hosion, eu dzen und dikaiousune in der Apologie des Sokrates und im Euthyphron"
+  year: 2011
+  detail: "Peitho. Examina Antiqua 1 (2), 57–78; in German"
+  url: "https://pressto.amu.edu.pl/index.php/peitho/article/view/7837"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://api.crossref.org/works/10.14746/pea.2011.1.4"
+  licenceNote: "The licence stands in the record that the publisher deposited with the index Crossref."
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Dottori (2011)"
+
+- id: gonzalezvarela2026
+  kind: read
+  author: "Edgar González Varela"
+  title: "La copresencia de opuestos en el Eutifrón"
+  year: 2026
+  detail: "Diánoia 71 (97), e2185; in Spanish"
+  url: "https://dianoia.filosoficas.unam.mx/index.php/dianoia/article/view/2185"
+  licence: "CC BY-NC-ND 4.0"
+  licenceUrl: "https://dianoia.filosoficas.unam.mx/index.php/dianoia/article/view/2185"
+  licenceNote: "The licence gives no right to share a changed version, so the work is summarised loosely and not translated."
+  read: "full text"
+  checked: "2026-12-28"
+  short: "González Varela (2026)"
+
+- id: koehn2011
+  kind: read
+  author: "Glen Koehn"
+  title: "Divine Command and Socratic Piety in the Euthyphro"
+  year: 2011
+  detail: "Peitho. Examina Antiqua 1 (2), 13–23"
+  url: "https://pressto.amu.edu.pl/index.php/peitho/article/view/7834"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://pressto.amu.edu.pl/index.php/peitho/about"
+  licenceNote: "The journal states the licence."
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Koehn (2011)"
+
+- id: lorenz2025
+  kind: read
+  author: "Hendrik Lorenz"
+  title: "La piedad y su esencia en el Eutifrón de Platón"
+  year: 2025
+  detail: "Tópicos. Revista de Filosofía 74 (2026), 111–131, published online in 2025; in Spanish"
+  url: "https://revistas.up.edu.mx/topicos/es/article/view/3348"
+  licence: "CC BY-NC-SA 4.0"
+  licenceUrl: "https://revistas.up.edu.mx/topicos/es/article/view/3348"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Lorenz (2025)"
+
+- id: matos2026
+  kind: read
+  author: "Eduardo Sales de Lima"
+  title: "A certeza violenta: Sócrates e a humildade epistêmica como resposta à violência religiosa"
+  year: 2026
+  detail: "Fronteiras 9 (1), 111–139; in Portuguese"
+  url: "https://periodicos.unicap.br/fronteiras/article/view/3654"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://periodicos.unicap.br/fronteiras/article/view/3654"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Sales de Lima (2026)"
+
+- id: motta2015
+  kind: read
+  author: "Guilherme Domingues da Motta"
+  title: "A piedade socrática segundo Gregory Vlastos"
+  year: 2015
+  detail: "Classica 28 (2), 149–159; in Portuguese"
+  url: "https://revista.classica.org.br/classica/article/view/368"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://revista.classica.org.br/classica/article/view/368"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Motta (2015)"
+
+- id: motta2018
+  kind: read
+  author: "Guilherme Domingues da Motta and Silvia Regina da Silva Barros da Cunha"
+  title: "O Críton de Platão e a dignidade do direito"
+  year: 2018
+  detail: "Prometeus 11 (27), 199–215; in Portuguese"
+  url: "https://periodicos.ufs.br/prometeus/article/download/7548/7223"
+  licence: "CC BY-NC-ND"
+  licenceUrl: "https://periodicos.ufs.br/prometeus/about"
+  licenceNote: "The journal states the licence without a version number. The licence gives no right to share a changed version, so the work is summarised loosely and not translated."
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Motta and Cunha (2018)"
+
+- id: mroz2011
+  kind: read
+  author: "Tomasz Mróz"
+  title: "Some Remarks on the Nineteenth Century Studies of the Euthyphro in Poland"
+  year: 2011
+  detail: "Peitho. Examina Antiqua 1 (2), 191–202"
+  url: "https://pressto.amu.edu.pl/index.php/peitho/article/view/7846"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://pressto.amu.edu.pl/index.php/peitho/about"
+  licenceNote: "The journal states the licence."
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Mróz (2011)"
+
+- id: ooms2013
+  kind: read
+  author: "Nicole Ooms"
+  title: "Dédalo y Platón: el espacio escultórico del Eutifrón"
+  year: 2006
+  detail: "Tópicos. Revista de Filosofía 31, 147–163; in Spanish"
+  url: "https://revistas.up.edu.mx/topicos/es/article/view/188"
+  licence: "CC BY-NC-SA 4.0"
+  licenceUrl: "https://revistas.up.edu.mx/topicos/es/article/view/188"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Ooms (2006)"
+
+- id: pascual2020
+  kind: read
+  author: "José Pascual"
+  title: "Piedad, impiedad y justicia en la polis (a propósito del Eutifrón de Platón)"
+  year: 2020
+  detail: "Emerita 88 (1), 73–100; in Spanish"
+  url: "https://emerita.revistas.csic.es/index.php/emerita/article/view/1183"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://emerita.revistas.csic.es/index.php/emerita/article/view/1183"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Pascual (2020)"
+
+- id: rodriguez2014
+  kind: read
+  author: "Pablo Uriel Rodríguez"
+  title: "Teología y política en el Eutifrón de Platón"
+  year: 2014
+  detail: "Cuadernos de Teología 33, 155–170; in Spanish"
+  url: "https://ri.conicet.gov.ar/server/api/core/bitstreams/70f62fe8-301c-4257-a9f2-f00c86fec84c/content"
+  licence: "CC BY-NC-SA 2.5 AR"
+  licenceUrl: "https://ri.conicet.gov.ar/server/api/discover/search/objects?query=Eutifr%C3%B3n%20Teolog%C3%ADa%20pol%C3%ADtica"
+  licenceNote: "The licence stands in the record of the repository of CONICET, the research council of Argentina."
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Rodríguez (2014)"
+
+- id: rossetti2011
+  kind: read
+  author: "Livio Rossetti"
+  title: "Un Socrate che non ascolta: per esempio nell’Eutifrone"
+  year: 2011
+  detail: "Peitho. Examina Antiqua 1 (2), 25–38; in Italian"
+  url: "https://pressto.amu.edu.pl/index.php/peitho/article/view/7835"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://pressto.amu.edu.pl/index.php/peitho/about"
+  licenceNote: "The journal states the licence."
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Rossetti (2011)"
+
+- id: shannon2011
+  kind: read
+  author: "Phillip Shannon"
+  title: "The Piety of Escape"
+  year: 2011
+  detail: "Stance 4, 3–14"
+  url: "https://openjournals.bsu.edu/stance/article/view/1757"
+  licence: "CC BY-NC-ND 4.0"
+  licenceUrl: "https://openjournals.bsu.edu/stance/article/view/1757"
+  licenceNote: "The licence gives no right to share a changed version, so the work is summarised loosely and not translated."
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Shannon (2011)"
+
+- id: soloviev2023
+  kind: read
+  author: "Roman S. Soloviev"
+  title: "Ранние сочинения Аристотеля как ключ к пониманию платоновского «Евтифрона»"
+  year: 2023
+  detail: "Filosofskaya mysl 2023 (6), 68–83; in Russian"
+  url: "https://nbpublish.com/library_read_article.php?id=40609"
+  licence: "CC BY-NC 4.0"
+  licenceUrl: "https://nbpublish.com/library_read_article.php?id=40609"
+  licenceNote: "The article states the licence. The foot of the site says that the rights in all works of the publisher are protected by Russian law."
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Soloviev (2023)"
+
+- id: sovik2023
+  kind: read
+  author: "Atle Ottesen Søvik"
+  title: "A New Explanation of Why the Euthyphro Dilemma Is a False Dilemma"
+  year: 2023
+  detail: "Religions 14 (8), 1038"
+  url: "https://www.mdpi.com/2077-1444/14/8/1038"
+  licence: "CC BY 4.0"
+  licenceUrl: "https://www.mdpi.com/2077-1444/14/8/1038"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Søvik (2023)"
+
+- id: wallace2018
+  kind: read
+  author: "Robert W. Wallace"
+  title: "Socrate interrotto? L’Eutifrone di Platone"
+  year: 2018
+  detail: "Teoria 38 (1), 37–48; in Italian"
+  url: "https://rivistateoria.eu/index.php/teoria/en/article/view/29"
+  licence: "CC BY-NC-ND 4.0"
+  licenceUrl: "https://rivistateoria.eu/index.php/teoria/en/article/view/29"
+  licenceNote: "The licence gives no right to share a changed version, so the work is summarised loosely and not translated."
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Wallace (2018)"
+
+- id: zecchin2016
+  kind: read
+  author: "Graciela C. Zecchin de Fasano and others"
+  title: "Eutifrón. Griego clásico: cuadernos de textos"
+  year: 2016
+  detail: "La Plata, Edulp; in Spanish"
+  url: "https://sedici.unlp.edu.ar/handle/10915/46748"
+  licence: "CC BY-NC-SA 4.0"
+  licenceUrl: "https://sedici.unlp.edu.ar/handle/10915/46748"
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Zecchin de Fasano (2016)"
+
+# Works with no open licence: read for non-commercial research. "terms" says what
+# the place of the work states.
+
+- id: egan1983
+  kind: read
+  silent: true
+  author: "Rory B. Egan"
+  title: "Tragic Piety in Plato’s Euthyphro"
+  year: 1983
+  detail: "Dionysius 7, 17–32"
+  url: "https://ojs.library.dal.ca/dionysius/article/view/6191"
+  terms: "Neither the page of the article nor the file states a licence or terms."
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Egan (1983)"
+
+- id: fanticelli2015
+  kind: read
+  silent: true
+  author: "Lutecildo Fanticelli"
+  title: "A questão da aporia em Platão"
+  year: 2015
+  detail: "Controvérsia 11 (2), 71–82; in Portuguese"
+  url: "https://revistas.unisinos.br/index.php/controversia/article/view/10399"
+  terms: "The page of the article names a Creative Commons licence without a link or a version and leaves the field for the rights empty; the file states nothing."
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Fanticelli (2015)"
+
+- id: gilley2019
+  kind: read
+  silent: true
+  author: "Andrew Gilley"
+  title: "A (Partial) Rehabilitation of Euthyphro"
+  year: 2019
+  detail: "master’s thesis, Georgia State University"
+  url: "https://scholarworks.gsu.edu/philosophy_theses/266"
+  terms: "The file says “Copyright by Andrew Christopher Gilley 2019”; no terms of use are stated."
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Gilley (2019)"
+
+- id: glucker1993
+  kind: read
+  silent: true
+  author: "John Glucker"
+  title: "Piety, Dogs and a Platonic Reminiscence: Philo, Quod Deterius 54–56 and Plato, Euthyphro 12e–15a"
+  year: 1993
+  detail: "Illinois Classical Studies 18, 131–138"
+  url: "https://www.ideals.illinois.edu/items/13032"
+  terms: "The record of the repository says “Copyright 1993 Board of Trustees of the University of Illinois”; no terms of use are stated."
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Glucker (1993)"
+
+- id: hew2007
+  kind: read
+  silent: true
+  author: "I U"
+  title: "“Eutyupuron” ni okeru Sokuratesu no taiwajutsu (The Art of Dialogue of Socrates in the Euthyphro)"
+  year: 2007
+  detail: "Studies in Comparative Logic 4, Hiroshima University, 19–29; in Japanese"
+  url: "https://hiroshima.repo.nii.ac.jp/record/2025815/files/Ann-ResProjCent-CompStudLogic_4_19.pdf"
+  terms: "The file in the repository of Hiroshima University states no licence and no terms."
+  read: "full text"
+  checked: "2026-12-28"
+  short: "I U (2007)"
+
+- id: kearney2015
+  kind: read
+  silent: true
+  author: "Lindsay Kearney"
+  title: "Socratic Piety and the State"
+  year: 2015
+  detail: "master’s thesis, University of Ottawa"
+  url: "https://ruor.uottawa.ca/items/3335e807-22ec-4f29-8419-3ee49c190a84"
+  terms: "The file says “© Lindsay Kearney, Ottawa, Canada, 2015”; no terms of use are stated."
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Kearney (2015)"
+
+- id: soloviev2020
+  kind: read
+  silent: true
+  author: "Roman S. Soloviev"
+  title: "«Евтифрон» в системе диалогов определения Платона"
+  year: 2020
+  detail: "Bogoslovsky vestnik 1 (36), 298–321; in Russian"
+  url: "https://publishing.mpda.ru/index.php/theological-herald/article/view/149"
+  terms: "The page of the article says “Copyright (c) 2021” and states no terms of use."
+  read: "full text"
+  checked: "2026-12-28"
+  short: "Soloviev (2020)"
+
+- id: woodruff2022
+  kind: read
+  silent: true
+  author: "Paul Woodruff"
+  title: "Plato’s Shorter Ethical Works"
+  year: 2022
+  detail: "Stanford Encyclopedia of Philosophy, first published in 2005"
+  url: "https://plato.stanford.edu/entries/plato-ethics-shorter/"
+  terms: "The terms of the site give each user a licence “to read, download, make copies, print, search, or link to the full text of each SEP entry” and do not mention AI. Only the parts on the Euthyphro and on questions of definition were read."
+  read: "the parts on the Euthyphro"
+  checked: "2026-12-28"
+  short: "Woodruff (2022)"
+
+# Not read: known through the works named.
+
+- id: adler2008
+  kind: reported
+  author: "Jonathan Adler and Iakovos Vasiliou"
+  title: "Inferring Character from Reasoning: The Example of Euthyphro"
+  detail: "American Philosophical Quarterly 45 (1), 2008, 43–56"
+  via: [gilley2019]
+  short: "Adler and Vasiliou (2008)"
+
+- id: cohen1971
+  kind: reported
+  author: "S. Marc Cohen"
+  title: "Socrates on the Definition of Piety: Euthyphro 10a–11b"
+  detail: "Journal of the History of Philosophy 9, 1971, 1–13"
+  via: [dottori2011, koehn2011]
+  short: "Cohen (1971)"
+
+- id: diogenes
+  kind: reported
+  author: "Diogenes Laertius"
+  title: "Lives of Eminent Philosophers"
+  detail: "an ancient collection of lives; book 2, § 29"
+  via: [heidel1902]
+  short: "Diogenes Laertius"
+
+- id: geach1966
+  kind: reported
+  author: "P. T. Geach"
+  title: "Plato’s Euthyphro: An Analysis and Commentary"
+  detail: "The Monist 50, 1966, 369–382"
+  via: [wallace2018, woodruff2022, koehn2011, dottori2011]
+  short: "Geach (1966)"
+
+- id: lutoslawski1897
+  kind: reported
+  author: "Wincenty Lutosławski"
+  title: "The Origin and Growth of Plato’s Logic"
+  detail: "London, 1897"
+  via: [mroz2011]
+  short: "Lutosławski (1897)"
+
+- id: mcpherran2002
+  kind: reported
+  author: "Mark L. McPherran"
+  title: "Justice and Pollution in the Euthyphro"
+  detail: "Apeiron 35 (2), 2002, 105–129"
+  via: [wallace2018, gilley2019]
+  short: "McPherran (2002)"
+
+- id: mcpherran2003
+  kind: reported
+  author: "Mark L. McPherran"
+  title: "The Aporetic Interlude and Fifth Elenchus of Plato’s Euthyphro"
+  detail: "Oxford Studies in Ancient Philosophy 25, 2003, 1–37"
+  via: [cox2020]
+  short: "McPherran (2003)"
+
+- id: mikalson2005
+  kind: reported
+  author: "Jon D. Mikalson"
+  title: "Ancient Greek Religion"
+  detail: "Malden, Blackwell, 2005"
+  via: [kearney2015]
+  short: "Mikalson (2005)"
+
+- id: panagiotou1974
+  kind: reported
+  author: "Spiro Panagiotou"
+  title: "Plato’s Euthyphro and the Attic Code on Homicide"
+  detail: "Hermes 102, 1974, 419–437"
+  via: [gilley2019]
+  short: "Panagiotou (1974)"
+
+- id: parker2011
+  kind: reported
+  author: "Robert Parker"
+  title: "On Greek Religion"
+  detail: "Ithaca, Cornell University Press, 2011"
+  via: [gilley2019]
+  short: "Parker (2011)"
+
+- id: strauss
+  kind: reported
+  author: "Leo Strauss"
+  title: "a lecture on the Euthyphro"
+  detail: "cited in the Spanish translation, “Sobre el Eutifrón”, in El renacimiento del racionalismo político clásico, Buenos Aires, 2007"
+  via: [rodriguez2014]
+  short: "Strauss"
+
+- id: ueberweg
+  kind: reported
+  author: "Friedrich Ueberweg"
+  title: "Untersuchungen über die Echtheit und Zeitfolge platonischer Schriften"
+  detail: "Vienna, 1861"
+  via: [glucker1993]
+  short: "Ueberweg (1861)"
+
+- id: vlastos1991
+  kind: reported
+  author: "Gregory Vlastos"
+  title: "Socrates, Ironist and Moral Philosopher"
+  detail: "Ithaca and Cambridge, 1991"
+  via: [motta2015, cox2020]
+  short: "Vlastos (1991)"
+
+- id: weiss1986
+  kind: reported
+  author: "Roslyn Weiss"
+  title: "Euthyphro’s Failure"
+  detail: "Journal of the History of Philosophy 24 (4), 1986"
+  via: [wallace2018, cox2020]
+  short: "Weiss (1986)"
+
+- id: wolfsdorf2005
+  kind: reported
+  author: "David Wolfsdorf"
+  title: "Euthyphro 10a2–11b1: A Study in Platonic Metaphysics and Its Reception Since 1960"
+  detail: "Apeiron 38, 2005, 1–71"
+  via: [dottori2011]
+  short: "Wolfsdorf (2005)"

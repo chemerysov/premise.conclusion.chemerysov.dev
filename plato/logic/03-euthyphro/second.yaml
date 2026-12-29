@@ -1,0 +1,2041 @@
+killed-unjustly:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const father Person) ; Euthyphro's father
+    (declare-const hired-man Person) ; the hired man
+    (declare-fun has-tied-up (Person Person) Bool) ; the first has the second tied up
+    (declare-fun has-thrown-into-ditch (Person Person) Bool) ; the first has the second thrown into a ditch
+    (declare-fun dies-of-being-tied (Person) Bool) ; the person dies of being tied up
+    (declare-fun dies-in-cold-and-hunger (Person) Bool) ; the person dies in cold and hunger
+    (declare-fun dies-before-law-spoke (Person) Bool) ; the person dies before religious law has spoken through its interpreters
+    (declare-fun kills-unjustly (Person Person) Bool) ; the first kills the second unjustly
+  steps:
+    - says: Euthyphro’s father had a hired man tied up and thrown into a ditch.
+      means: (and (has-tied-up father hired-man) (has-thrown-into-ditch father hired-man))
+    - says: The hired man died of being tied up, in cold and hunger, before religious law had spoken through its interpreters.
+      means: (and (dies-of-being-tied hired-man) (dies-in-cold-and-hunger hired-man) (dies-before-law-spoke hired-man))
+    - says: Whoever has a man tied up kills him unjustly if he dies of being tied up before religious law has spoken.
+      means: (forall ((x Person) (y Person)) (=> (and (has-tied-up x y) (dies-of-being-tied y) (dies-before-law-spoke y)) (kills-unjustly x y)))
+    - says: Euthyphro’s father killed the hired man unjustly.
+      means: (kills-unjustly father hired-man)
+killed-unjustly > The father did not kill anybody:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const hired-man Person) ; the hired man
+    (declare-fun died-of-hunger (Person) Bool) ; the person died of hunger
+    (declare-fun died-of-cold (Person) Bool) ; the person died of cold
+    (declare-fun died-of-bonds (Person) Bool) ; the person died of his bonds
+    (declare-fun puts-to-death (Person Person) Bool) ; the first puts the second to death
+    (declare-fun kills (Person Person) Bool) ; the first kills the second
+  steps:
+    - says: The hired man died of hunger, cold and his bonds, and nobody put him to death.
+      means: (and (died-of-hunger hired-man) (died-of-cold hired-man) (died-of-bonds hired-man) (not (exists ((x Person)) (puts-to-death x hired-man))))
+    - says: Whoever is put to death by nobody is killed by nobody.
+      means: (forall ((y Person)) (=> (not (exists ((x Person)) (puts-to-death x y))) (not (exists ((x Person)) (kills x y)))))
+    - says: The hired man was killed by nobody.
+      means: (not (exists ((x Person)) (kills x hired-man)))
+pollution-same:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-fun kills-unjustly (Person Person) Bool) ; the first kills, or has killed, the second unjustly
+    (declare-fun polluted-by-killing (Person) Bool) ; the person is polluted by a killing
+    (declare-fun knowingly-lives-with (Person Person) Bool) ; the first knowingly lives with the second
+    (declare-fun cleanses-both-by-prosecuting (Person Person) Bool) ; the first cleanses both himself and the second by prosecuting the second
+    (declare-fun prosecutes (Person Person) Bool) ; the first prosecutes the second
+    (declare-fun shares-pollution (Person Person) Bool) ; the first shares the pollution of the second
+  steps:
+    - says: Whoever kills a man unjustly is polluted by the killing, whether the dead man was a relative of his or a stranger.
+      means: (forall ((k Person) (v Person)) (=> (kills-unjustly k v) (polluted-by-killing k)))
+    - says: Whoever knowingly lives with a man polluted by a killing, and does not cleanse both by prosecuting him, shares the pollution.
+      means: (forall ((p Person) (m Person)) (=> (and (knowingly-lives-with p m) (polluted-by-killing m) (not (cleanses-both-by-prosecuting p m))) (shares-pollution p m)))
+    - says: Whoever knowingly lives with a man who has killed unjustly, a relative or a stranger, and does not prosecute him, shares the pollution.
+      means: (forall ((p Person) (m Person)) (=> (and (knowingly-lives-with p m) (exists ((v Person)) (kills-unjustly m v)) (not (prosecutes p m))) (shares-pollution p m)))
+  truths:
+    - says: Whoever cleanses both by prosecuting a man prosecutes him.
+      means: (forall ((p Person) (m Person)) (=> (cleanses-both-by-prosecuting p m) (prosecutes p m)))
+pollution-same > Euthyphro himself:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const euthyphro Person) ; Euthyphro
+    (declare-fun names-several-reasons (Person) Bool) ; the person names several reasons
+    (declare-fun own-stain-seems-most-sincere (Person) Bool) ; of the reasons the person names, his own stain from living with a killer seems the most sincere
+    (declare-fun probably-acts-for-own-sake (Person) Bool) ; the person probably acts for his own sake
+  steps:
+    - says: Euthyphro names several reasons, and of the reasons his own stain from living with a killer seems the most sincere.
+      means: (and (names-several-reasons euthyphro) (own-stain-seems-most-sincere euthyphro))
+    - says: Whoever names several reasons, of which his own stain from living with a killer seems the most sincere, probably acts for his own sake.
+      means: (forall ((p Person)) (=> (and (names-several-reasons p) (own-stain-seems-most-sincere p)) (probably-acts-for-own-sake p)))
+    - says: Euthyphro probably acts for his own sake.
+      means: (probably-acts-for-own-sake euthyphro)
+pollution-same > Euthyphro’s father as well:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const euthyphro Person) ; Euthyphro
+    (declare-fun father (Person) Person) ; the father of the person
+    (declare-const the-killer Person) ; the killer
+    (declare-fun son (Person) Bool) ; the person is a son
+    (declare-fun could-cleanse-without-court (Person) Bool) ; the person could cleanse himself without any court
+    (declare-fun could-by-custom-cleanse-by-avoiding-and-sacrificing (Person Person) Bool) ; by traditional custom the person could cleanse himself by keeping away from the other and sacrificing
+    (declare-fun prosecutes-over-pollution (Person Person) Bool) ; the person prosecutes the other over pollution
+    (declare-fun acts-for-as-well (Person Person) Bool) ; the person acts for the other as well
+  steps:
+    - says: By traditional custom Euthyphro could cleanse himself without any court, by keeping away from the killer and sacrificing.
+      means: (and (could-cleanse-without-court euthyphro) (could-by-custom-cleanse-by-avoiding-and-sacrificing euthyphro the-killer))
+    - says: Euthyphro prosecutes his father, the killer, over pollution.
+      means: (and (son euthyphro) (prosecutes-over-pollution euthyphro (father euthyphro)) (= (father euthyphro) the-killer))
+    - says: A son who prosecutes his father over pollution, when he could cleanse himself without any court, acts for his father as well.
+      means: (forall ((x Person)) (=> (and (son x) (prosecutes-over-pollution x (father x)) (could-cleanse-without-court x)) (acts-for-as-well x (father x))))
+    - says: Euthyphro acts for his father as well.
+      means: (acts-for-as-well euthyphro (father euthyphro))
+zeus-example:
+  declare: |
+    (declare-sort Person 0) ; people and gods
+    (declare-const zeus Person) ; Zeus
+    (declare-fun best-and-most-just-god (Person) Bool) ; the one is the best and most just god
+    (declare-fun rightly-punishes-father (Person) Bool) ; the one rightly punishes the one's father for doing wrong
+    (declare-fun son (Person) Bool) ; the one is a son
+    (declare-fun may-rightly-punish-father (Person) Bool) ; the one may rightly punish the one's father for doing wrong
+  steps:
+    - says: Zeus, the best and most just god, rightly punished his father for doing wrong.
+      means: (and (best-and-most-just-god zeus) (rightly-punishes-father zeus))
+    - says: If the best and most just god rightly punished his father for doing wrong, any son may rightly punish his father for doing wrong.
+      means: (=> (exists ((g Person)) (and (best-and-most-just-god g) (rightly-punishes-father g))) (forall ((x Person)) (=> (son x) (may-rightly-punish-father x))))
+    - says: Any son may rightly punish his father for doing wrong.
+      means: (forall ((x Person)) (=> (son x) (may-rightly-punish-father x)))
+zeus-example > Why follow Zeus and not another god?:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort God 0) ; gods
+    (declare-const euthyphro Person) ; Euthyphro
+    (declare-const zeus God) ; Zeus
+    (declare-const story-gods-act-oppositely Bool) ; the gods of the stories act in opposite ways
+    (declare-fun follows (Person God) Bool) ; the person follows the god
+    (declare-fun needs-standard (Person God) Bool) ; the person needs a standard for choosing the god
+    (declare-fun gives-standard (Person God) Bool) ; the person gives a standard for choosing the god
+    (declare-fun follows-arbitrarily (Person God) Bool) ; the person follows the god arbitrarily
+  steps:
+    - says: The gods of the stories act in opposite ways.
+      means: story-gods-act-oppositely
+    - says: Whoever follows one god, when the gods of the stories act in opposite ways, needs a standard for choosing the god.
+      means: (forall ((p Person) (g God)) (=> (and (follows p g) story-gods-act-oppositely) (needs-standard p g)))
+    - says: Euthyphro follows Zeus and gives no standard for choosing Zeus.
+      means: (and (follows euthyphro zeus) (not (gives-standard euthyphro zeus)))
+    - says: Whoever needs a standard for choosing the god he follows, and gives none, follows the god arbitrarily.
+      means: (forall ((p Person) (g God)) (=> (and (follows p g) (needs-standard p g) (not (gives-standard p g))) (follows-arbitrarily p g)))
+    - says: Euthyphro follows Zeus arbitrarily.
+      means: (follows-arbitrarily euthyphro zeus)
+euthyphro-case:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const euthyphro Person) ; Euthyphro
+    (declare-const father Person) ; Euthyphro's father
+    (declare-const hired Person) ; the hired man
+    (declare-fun kills (Person Person) Bool) ; the first kills the second
+    (declare-fun unjustly (Person Person) Bool) ; the first's killing of the second is unjust
+    (declare-fun knowingly-lives-with (Person Person) Bool) ; the first knowingly lives with the second
+    (declare-fun prosecutes (Person Person) Bool) ; the first prosecutes the second
+    (declare-fun shares-pollution (Person Person) Bool) ; the first shares the pollution of the second's killing
+    (declare-fun ought-to-prosecute (Person Person) Bool) ; the first ought to prosecute the second
+  steps:
+    - says: Euthyphro’s father killed the hired man unjustly.
+      means: (and (kills father hired) (unjustly father hired))
+    - says: Whoever knowingly lives with a man who has killed unjustly, a relative or a stranger, and does not prosecute him, shares the pollution.
+      means: (forall ((x Person) (y Person)) (=> (and (knowingly-lives-with x y) (exists ((z Person)) (and (kills y z) (unjustly y z))) (not (prosecutes x y))) (shares-pollution x y)))
+    - says: Euthyphro knowingly lives with his father.
+      means: (knowingly-lives-with euthyphro father)
+    - says: Whoever would share the pollution of a killing unless he prosecuted the killer ought to prosecute the killer.
+      means: (forall ((x Person) (k Person)) (=> (and (exists ((v Person)) (kills k v)) (=> (not (prosecutes x k)) (shares-pollution x k))) (ought-to-prosecute x k)))
+    - says: Euthyphro ought to prosecute his father.
+      means: (ought-to-prosecute euthyphro father)
+euthyphro-case > So grave a step needs full weighing first:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Consideration 0) ; things that may be weighed
+    (declare-const euthyphro Person) ; Euthyphro
+    (declare-const may-be-impious Consideration) ; that the act may be impious towards his father
+    (declare-fun may-bring-about-unjust-execution-of-own-father (Person) Bool) ; by prosecuting, the person may bring about the unjust execution of his own father
+    (declare-fun ought-not-act-without-weighing (Person) Bool) ; the person ought not to act without weighing what speaks against the act
+    (declare-fun speaks-against (Consideration) Bool) ; the consideration speaks against the act
+    (declare-fun weighs (Person Consideration) Bool) ; the person weighs the consideration
+  steps:
+    - says: By prosecuting, Euthyphro may bring about the unjust execution of his own father.
+      means: (may-bring-about-unjust-execution-of-own-father euthyphro)
+    - says: Whoever may bring about the unjust execution of his own father ought not to act without weighing what speaks against the act.
+      means: (forall ((p Person)) (=> (may-bring-about-unjust-execution-of-own-father p) (ought-not-act-without-weighing p)))
+    - says: Euthyphro does not weigh that the act may be impious towards his father, which speaks against the act.
+      means: (and (not (weighs euthyphro may-be-impious)) (speaks-against may-be-impious))
+    - says: Euthyphro ought not to act as he does, without weighing what speaks against the act.
+      means: (and (ought-not-act-without-weighing euthyphro) (exists ((c Consideration)) (and (speaks-against c) (not (weighs euthyphro c)))))
+family-objects:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-fun son (Person) Bool) ; the person is a son
+    (declare-fun fails-in-respect (Person) Bool) ; the person fails in the respect that a son owes his father
+    (declare-fun impious (Person) Bool) ; the person is impious
+    (declare-fun prosecutes-father-for-murder (Person) Bool) ; the person prosecutes the person's father for murder
+  steps:
+    - says: Whoever fails in the respect that a son owes his father is impious.
+      means: (forall ((x Person)) (=> (fails-in-respect x) (impious x)))
+    - says: A son who prosecutes his father for murder fails in the respect that a son owes his father.
+      means: (forall ((x Person)) (=> (and (son x) (prosecutes-father-for-murder x)) (fails-in-respect x)))
+    - says: A son who prosecutes his father for murder is impious.
+      means: (forall ((x Person)) (=> (and (son x) (prosecutes-father-for-murder x)) (impious x)))
+doubt-stories:
+  declare: |
+    (declare-sort God 0) ; gods
+    (declare-sort Story 0) ; stories
+    (declare-fun perfectly-good (God) Bool) ; the god is perfectly good
+    (declare-fun tells-of-gods-wronging (Story) Bool) ; in the story gods wrong one another
+    (declare-fun true-story (Story) Bool) ; the story is true
+  steps:
+    - says: The gods are perfectly good.
+      means: (forall ((g God)) (perfectly-good g))
+    - says: If the gods are perfectly good, no story in which gods wrong one another is true.
+      means: (=> (forall ((g God)) (perfectly-good g)) (forall ((s Story)) (=> (tells-of-gods-wronging s) (not (true-story s)))))
+    - says: No story in which gods wrong one another is true.
+      means: (forall ((s Story)) (=> (tells-of-gods-wronging s) (not (true-story s))))
+doubt-stories > Gods who are never mistaken do not quarrel:
+  declare: |
+    (declare-sort God 0) ; gods
+    (declare-fun quarrels (God) Bool) ; the god quarrels
+    (declare-fun quarrels-about-just-and-good (God) Bool) ; the god quarrels about what is just and good
+    (declare-fun mistaken-about-just-and-good (God) Bool) ; the god is mistaken about what is just and good
+  steps:
+    - says: If gods quarrelled, the gods would quarrel about what is just and good.
+      means: (=> (exists ((g God)) (quarrels g)) (exists ((g God)) (quarrels-about-just-and-good g)))
+    - says: If gods quarrelled about what is just and good, some gods would be mistaken about what is just and good.
+      means: (=> (exists ((g God)) (quarrels-about-just-and-good g)) (exists ((g God)) (mistaken-about-just-and-good g)))
+    - says: No god is mistaken about what is just and good.
+      means: (forall ((g God)) (not (mistaken-about-just-and-good g)))
+    - says: The gods do not quarrel.
+      means: (forall ((g God)) (not (quarrels g)))
+doubt-stories > Socrates attacks the tragic poets too:
+  declare: |
+    (declare-sort Party 0) ; people and groups of people
+    (declare-const socrates Party) ; Socrates
+    (declare-const euthyphro Party) ; Euthyphro
+    (declare-const tragic-poets Party) ; the tragic poets
+    (declare-fun stands-for (Party Party) Bool) ; the first stands in the dialogue for the second
+    (declare-fun attacks (Party Party) Bool) ; the first attacks the second
+    (declare-fun speaks-of-piety-without-asking (Party) Bool) ; the party speaks of piety without asking what piety is
+    (declare-fun attacks-for-speaking-without-asking (Party Party) Bool) ; the first attacks the second for speaking of piety without asking what piety is
+  steps:
+    - says: Euthyphro stands in the dialogue for the tragic poets.
+      means: (stands-for euthyphro tragic-poets)
+    - says: Socrates attacks Euthyphro for speaking of piety, like the tragic poets, without asking what piety is.
+      means: (and (attacks socrates euthyphro) (attacks-for-speaking-without-asking socrates euthyphro) (speaks-of-piety-without-asking euthyphro) (speaks-of-piety-without-asking tragic-poets))
+    - says: Whoever attacks a man who stands for the tragic poets attacks the tragic poets as well.
+      means: (forall ((x Party) (y Party)) (=> (and (attacks x y) (stands-for y tragic-poets)) (attacks x tragic-poets)))
+    - says: Socrates attacks the tragic poets as well.
+      means: (attacks socrates tragic-poets)
+laughed-or-hated:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const euthyphro Person) ; Euthyphro
+    (declare-const socrates Person) ; Socrates
+    (declare-fun angry-for-wisdom (Person) Bool) ; the Athenians are angry with the person for the person's wisdom
+    (declare-fun think-makes-others-wise (Person) Bool) ; the Athenians think that the person makes others wise like the person
+  steps:
+    - says: The Athenians are angry with a man for his wisdom only when they think that he makes others wise like himself.
+      means: (forall ((x Person)) (=> (angry-for-wisdom x) (think-makes-others-wise x)))
+    - says: The Athenians do not think that Euthyphro makes others wise like himself.
+      means: (not (think-makes-others-wise euthyphro))
+    - says: The Athenians are angry with Socrates for his wisdom.
+      means: (angry-for-wisdom socrates)
+    - says: The Athenians are not angry with Euthyphro for his wisdom, and think that Socrates makes others wise like himself.
+      means: (and (not (angry-for-wisdom euthyphro)) (think-makes-others-wise socrates))
+exact-knowledge:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const euthyphro Person) ; Euthyphro
+    (declare-fun prosecutes-own-father (Person) Bool) ; the person prosecutes the person's own father
+    (declare-fun fears-doing-impious (Person) Bool) ; the person has any fear of doing something impious
+    (declare-fun claims-exact-knowledge (Person) Bool) ; the person claims to know exactly what is pious
+  steps:
+    - says: Euthyphro prosecutes his own father without any fear of doing something impious.
+      means: (and (prosecutes-own-father euthyphro) (not (fears-doing-impious euthyphro)))
+    - says: Whoever prosecutes his own father without any fear of doing something impious claims to know exactly what is pious.
+      means: (forall ((x Person)) (=> (and (prosecutes-own-father x) (not (fears-doing-impious x))) (claims-exact-knowledge x)))
+    - says: Euthyphro claims to know exactly what is pious.
+      means: (claims-exact-knowledge euthyphro)
+why-ask:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const socrates Person) ; Socrates
+    (declare-const euthyphro Person) ; Euthyphro
+    (declare-fun charged-with-impiety (Person) Bool) ; the person is charged with impiety
+    (declare-fun claims-to-know-exactly-what-is-pious (Person) Bool) ; the person claims to know exactly what is pious
+    (declare-fun does-well-to-ask-what-piety-is (Person Person) Bool) ; the first does well to ask the second what piety is
+  steps:
+    - says: Socrates is charged with impiety.
+      means: (charged-with-impiety socrates)
+    - says: Euthyphro claims to know exactly what is pious.
+      means: (claims-to-know-exactly-what-is-pious euthyphro)
+    - says: Whoever is charged with impiety does well to ask a man who claims to know exactly what is pious what piety is.
+      means: (forall ((p Person) (q Person)) (=> (and (charged-with-impiety p) (claims-to-know-exactly-what-is-pious q)) (does-well-to-ask-what-piety-is p q)))
+    - says: Socrates does well to ask Euthyphro what piety is.
+      means: (does-well-to-ask-what-piety-is socrates euthyphro)
+why-ask > Less and less:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Time 0) ; stages of the conversation
+    (declare-const socrates Person) ; Socrates
+    (declare-const early Time) ; early in the conversation
+    (declare-const later Time) ; later in the conversation
+    (declare-fun attends-closely (Person Time) Bool) ; the person attends closely to the other speaker at the stage
+    (declare-fun keeps-unsettling-by-own-plan (Person Time) Bool) ; the person keeps unsettling the other speaker by a plan of his own at the stage
+    (declare-fun aims-at-surprising-more-than-listening (Person Time) Bool) ; the person aims at surprising more than at listening at the stage
+  steps:
+    - says: Early in the conversation Socrates attends closely to Euthyphro, and later keeps unsettling him by a plan of his own.
+      means: (and (attends-closely socrates early) (keeps-unsettling-by-own-plan socrates later))
+    - says: Whoever keeps unsettling the other speaker by a plan of his own aims at surprising more than at listening.
+      means: (forall ((p Person) (t Time)) (=> (keeps-unsettling-by-own-plan p t) (aims-at-surprising-more-than-listening p t)))
+    - says: Later in the conversation Socrates aims at surprising more than at listening.
+      means: (aims-at-surprising-more-than-listening socrates later)
+why-ask > Socrates uses only what Euthyphro grants:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Refutation 0) ; refutations
+    (declare-const euthyphro Person) ; Euthyphro
+    (declare-const socrates Person) ; Socrates
+    (declare-fun builds (Person Refutation Person) Bool) ; the first builds the refutation against the second
+    (declare-fun only-on-agreed (Refutation Person) Bool) ; the refutation is built only on statements to which the person has agreed
+    (declare-fun examines-by (Person Refutation Person) Bool) ; by the refutation the first examines what the second believes
+  steps:
+    - says: Socrates builds every refutation only on statements to which Euthyphro has agreed.
+      means: (forall ((r Refutation)) (=> (builds socrates r euthyphro) (only-on-agreed r euthyphro)))
+    - says: Whoever builds a refutation only on what the other has agreed to examines what the other believes.
+      means: (forall ((x Person) (r Refutation) (y Person)) (=> (and (builds x r y) (only-on-agreed r y)) (examines-by x r y)))
+    - says: By every refutation Socrates examines what Euthyphro believes.
+      means: (forall ((r Refutation)) (=> (builds socrates r euthyphro) (examines-by socrates r euthyphro)))
+standard:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Thing 0) ; forms and whatever else is found in acts
+    (declare-sort Act 0) ; acts
+    (declare-const form Thing) ; the one form of piety
+    (declare-fun pious (Act) Bool) ; the act is pious
+    (declare-fun impious (Act) Bool) ; the act is impious
+    (declare-fun found-in (Thing Act) Bool) ; the thing is found in the act
+    (declare-fun knows (Person Thing) Bool) ; the person knows the thing
+    (declare-fun has-standard (Person) Bool) ; the person has a standard for telling whether an act is pious
+  steps:
+    - says: The one form of piety is found in every pious act and in no impious act.
+      means: (and (forall ((a Act)) (=> (pious a) (found-in form a))) (forall ((a Act)) (=> (impious a) (not (found-in form a)))))
+    - says: Whoever knows what is found in every pious act and in no impious act has a standard for telling whether an act is pious.
+      means: (forall ((x Person) (f Thing)) (=> (and (knows x f) (forall ((a Act)) (=> (pious a) (found-in f a))) (forall ((a Act)) (=> (impious a) (not (found-in f a))))) (has-standard x)))
+    - says: Whoever knows the one form of piety has a standard for telling whether an act is pious.
+      means: (forall ((x Person)) (=> (knows x form) (has-standard x)))
+one-form:
+  declare: |
+    (declare-sort Form 0) ; forms
+    (declare-sort Kind 0) ; kinds of things
+    (declare-sort Answer 0) ; answers
+    (declare-const piety Kind) ; piety, the kind to which pious acts belong
+    (declare-fun makes-all (Form Kind) Bool) ; the form makes all things of the kind what they are ("makes all pious acts pious")
+    (declare-fun tells (Answer Kind) Bool) ; the answer tells what the kind is
+    (declare-fun names (Answer Form) Bool) ; the answer names the form
+  steps:
+    - says: One form makes all pious acts pious.
+      means: (exists ((f Form)) (makes-all f piety))
+    - says: If one form makes all things of a kind what they are, an answer tells what the kind is only by naming the form.
+      means: (forall ((f Form) (k Kind)) (=> (makes-all f k) (forall ((w Answer)) (=> (tells w k) (names w f)))))
+    - says: An answer tells what piety is only by naming the one form that makes all pious acts pious.
+      means: (forall ((w Answer)) (=> (tells w piety) (exists ((f Form)) (and (makes-all f piety) (names w f)))))
+example-fails:
+  declare: |
+    (declare-sort Answer 0) ; answers to the question what piety is
+    (declare-sort Kind 0) ; kinds of act
+    (declare-const first-answer Answer) ; Euthyphro's first answer
+    (declare-const prosecution Kind) ; the prosecution of wrongdoers
+    (declare-fun names-only (Answer Kind) Bool) ; the answer names only this one kind of pious act
+    (declare-fun one-of-many-pious-kinds (Kind) Bool) ; the kind is only one of many kinds of pious act
+    (declare-fun names-the-form (Answer) Bool) ; the answer names the one form that makes all pious acts pious
+    (declare-fun tells-what-piety-is (Answer) Bool) ; the answer tells what piety is
+  steps:
+    - says: Euthyphro’s first answer names only one kind of pious act, the prosecution of wrongdoers.
+      means: (names-only first-answer prosecution)
+    - says: The prosecution of wrongdoers is only one of many kinds of pious act.
+      means: (one-of-many-pious-kinds prosecution)
+    - says: An answer that names only one of many kinds of pious act does not name the one form that makes all pious acts pious.
+      means: (forall ((a Answer) (k Kind)) (=> (and (names-only a k) (one-of-many-pious-kinds k)) (not (names-the-form a))))
+    - says: An answer tells what piety is only by naming the one form that makes all pious acts pious.
+      means: (forall ((a Answer)) (=> (tells-what-piety-is a) (names-the-form a)))
+    - says: Euthyphro’s first answer does not tell what piety is.
+      means: (not (tells-what-piety-is first-answer))
+"example-fails > Yes: be like the gods":
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Being 0) ; beings whose acts may be cited
+    (declare-const euthyphro Person) ; Euthyphro
+    (declare-const zeus Being) ; Zeus
+    (declare-fun god (Being) Bool) ; the being is a god
+    (declare-fun justifies-by-act-of (Person Being) Bool) ; the person justifies the person's act by the act of the being
+    (declare-fun treats-piety-as-doing-as-gods (Person) Bool) ; the person treats piety as doing what the gods do
+  steps:
+    - says: Euthyphro justifies his act by the act of a god, Zeus.
+      means: (and (justifies-by-act-of euthyphro zeus) (god zeus))
+    - says: Whoever justifies his act by the act of a god treats piety as doing what the gods do.
+      means: (forall ((p Person) (b Being)) (=> (and (justifies-by-act-of p b) (god b)) (treats-piety-as-doing-as-gods p)))
+    - says: Euthyphro treats piety as doing what the gods do.
+      means: (treats-piety-as-doing-as-gods euthyphro)
+example-fails > Yes, but a list of cases is still no definition:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Case 0) ; cases
+    (declare-sort Way 0) ; ways of looking for something, among them lists of cases
+    (declare-const euthyphro Person) ; Euthyphro
+    (declare-const murder Case) ; murder
+    (declare-const temple-robbery Case) ; temple robbery
+    (declare-fun names (Person Case) Bool) ; the person names the case
+    (declare-fun adds-any-similar (Person) Bool) ; the person adds "any similar crime"
+    (declare-fun list-of-cases (Way) Bool) ; the way is a listing of cases
+    (declare-fun looks-for-general (Person Way) Bool) ; the person is looking for something general in that way
+    (declare-fun says-what-makes-alike (Way) Bool) ; the way says what makes the cases alike
+  steps:
+    - says: Euthyphro names murder and temple robbery and adds “any similar crime”.
+      means: (and (names euthyphro murder) (names euthyphro temple-robbery) (adds-any-similar euthyphro))
+    - says: Whoever names cases and adds “any similar crime” is looking for something general by listing cases.
+      means: (forall ((x Person)) (=> (and (exists ((c Case)) (names x c)) (adds-any-similar x)) (exists ((w Way)) (and (list-of-cases w) (looks-for-general x w)))))
+    - says: Even a complete list of cases does not say what makes the cases alike.
+      means: (forall ((w Way)) (=> (list-of-cases w) (not (says-what-makes-alike w))))
+    - says: Euthyphro is looking for something general in a way that does not say what makes the cases alike.
+      means: (exists ((w Way)) (and (looks-for-general euthyphro w) (not (says-what-makes-alike w))))
+enemies-differ:
+  declare: |
+    (declare-sort Person 0) ; anybody
+    (declare-sort Difference 0) ; differences
+    (declare-fun enemy-over (Person Difference) Bool) ; the one becomes an enemy over the difference
+    (declare-fun can-be-settled (Difference) Bool) ; counting, measuring or weighing can settle the difference
+    (declare-fun about-just (Difference) Bool) ; the difference is about what is just, good or honourable
+  steps:
+    - says: Nobody becomes an enemy over a difference that counting, measuring or weighing can settle.
+      means: (forall ((x Person) (d Difference)) (=> (can-be-settled d) (not (enemy-over x d))))
+    - says: Counting, measuring or weighing can settle every difference except a difference about what is just, good or honourable.
+      means: (forall ((d Difference)) (= (can-be-settled d) (not (about-just d))))
+    - says: Nobody becomes an enemy over a difference, except over a difference about what is just, good or honourable.
+      means: (forall ((x Person) (d Difference)) (=> (enemy-over x d) (about-just d)))
+gods-disagree:
+  declare: |
+    (declare-sort Being 0) ; anybody, god or man
+    (declare-sort Difference 0) ; differences
+    (declare-fun god (Being) Bool) ; the one is a god
+    (declare-fun differs (Being Difference) Bool) ; the one is a party to the difference
+    (declare-fun enemy-over (Being Difference) Bool) ; the one becomes an enemy over the difference
+    (declare-fun about-just (Difference) Bool) ; the difference is about what is just, good or honourable
+  steps:
+    - says: Some gods become enemies over a difference.
+      means: (exists ((g Being) (d Difference)) (and (god g) (differs g d) (enemy-over g d)))
+    - says: Nobody becomes an enemy over a difference, except over a difference about what is just, good or honourable.
+      means: (forall ((x Being) (d Difference)) (=> (enemy-over x d) (about-just d)))
+    - says: Some gods differ about what is just, good or honourable.
+      means: (exists ((g Being) (d Difference)) (and (god g) (differs g d) (about-just d)))
+loved-and-hated:
+  declare: |
+    (declare-sort God 0) ; gods
+    (declare-sort Act 0) ; acts
+    (declare-fun differ-about-just-good-honourable (God God) Bool) ; the two gods differ about what is just, good or honourable
+    (declare-fun seems-right (Act God) Bool) ; the act seems right to the god
+    (declare-fun seems-wrong (Act God) Bool) ; the act seems wrong to the god
+    (declare-fun loves (God Act) Bool) ; the god loves the act
+    (declare-fun hates (God Act) Bool) ; the god hates the act
+  steps:
+    - says: Some gods differ about what is just, good or honourable.
+      means: (exists ((g God) (h God)) (differ-about-just-good-honourable g h))
+    - says: Whenever gods differ about what is just, good or honourable, some act seems right to one god and wrong to another.
+      means: (forall ((g God) (h God)) (=> (differ-about-just-good-honourable g h) (exists ((a Act) (x God) (y God)) (and (distinct x y) (seems-right a x) (seems-wrong a y)))))
+    - says: Every god loves what seems right to him, and hates what seems wrong to him.
+      means: (forall ((g God) (a Act)) (and (=> (seems-right a g) (loves g a)) (=> (seems-wrong a g) (hates g a))))
+    - says: Some acts are loved by one god and hated by another.
+      means: (exists ((a Act) (x God) (y God)) (and (distinct x y) (loves x a) (hates y a)))
+all-gods-agree:
+  declare: |
+    (declare-sort God 0) ; gods
+    (declare-sort Person 0) ; people
+    (declare-const father Person) ; Euthyphro's father
+    (declare-const hired Person) ; the hired man
+    (declare-fun for-god-kills-unjustly (God Person Person) Bool) ; the god holds that the first person killed the second unjustly
+    (declare-fun for-god-ought-punished (God Person) Bool) ; the god holds that the person ought to be punished
+  steps:
+    - says: Every god holds that whoever kills a man unjustly ought to be punished.
+      means: (forall ((g God) (x Person) (y Person)) (=> (for-god-kills-unjustly g x y) (for-god-ought-punished g x)))
+    - says: Every god holds that Euthyphro’s father killed the hired man unjustly.
+      means: (forall ((g God)) (for-god-kills-unjustly g father hired))
+    - says: Every god holds that Euthyphro’s father ought to be punished.
+      means: (forall ((g God)) (for-god-ought-punished g father))
+quarrel-over-the-act:
+  declare: |
+    (declare-sort Quarrel 0) ; quarrels among gods or people
+    (declare-fun about-whether-unjust-killers-ought-to-be-punished (Quarrel) Bool) ; the quarrel is about whether unjust killers ought to be punished
+    (declare-fun over-punishment-of-a-killer (Quarrel) Bool) ; the quarrel is over the punishment of a killer
+    (declare-fun about-whether-the-killing-was-unjust (Quarrel) Bool) ; the quarrel is about whether the killing was unjust
+  steps:
+    - says: No quarrel, among gods or people, is about whether unjust killers ought to be punished.
+      means: (forall ((q Quarrel)) (not (about-whether-unjust-killers-ought-to-be-punished q)))
+    - says: Every quarrel over the punishment of a killer is about whether unjust killers ought to be punished or about whether the killing was unjust.
+      means: (forall ((q Quarrel)) (=> (over-punishment-of-a-killer q) (or (about-whether-unjust-killers-ought-to-be-punished q) (about-whether-the-killing-was-unjust q))))
+    - says: Every quarrel over the punishment of a killer, among gods or people, is about whether the killing was unjust.
+      means: (forall ((q Quarrel)) (=> (over-punishment-of-a-killer q) (about-whether-the-killing-was-unjust q)))
+no-proof:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Killing 0) ; killings
+    (declare-sort Quarrel 0) ; quarrels that there are or may be, among gods or people
+    (declare-const euthyphro Person) ; Euthyphro
+    (declare-const father Person) ; Euthyphro's father
+    (declare-const killing-of-hired-man Killing) ; the killing of the hired man
+    (declare-fun killed-in (Person Killing) Bool) ; the person is the killer in the killing
+    (declare-fun over-punishment (Quarrel Person Killing) Bool) ; the quarrel is over the punishment of the killer for the killing
+    (declare-fun about-whether-unjust (Quarrel Killing) Bool) ; the quarrel is about whether the killing was unjust
+    (declare-fun gods-may-have (Quarrel) Bool) ; the gods may have the quarrel
+    (declare-fun says-every-god-holds-unjust (Person Killing) Bool) ; the person says that every god holds the killing unjust
+    (declare-fun owes-proof (Person Killing) Bool) ; the person owes a proof that every god holds the killing unjust
+  steps:
+    - says: Every quarrel over the punishment of a killer, among gods or people, is about whether the killing was unjust.
+      means: (forall ((q Quarrel) (p Person) (k Killing)) (=> (over-punishment q p k) (about-whether-unjust q k)))
+    - says: The gods may quarrel over the punishment of Euthyphro’s father, who killed the hired man.
+      means: (and (killed-in father killing-of-hired-man) (exists ((q Quarrel)) (and (gods-may-have q) (over-punishment q father killing-of-hired-man))))
+    - says: Whoever says that every god holds a killing unjust, when the gods may quarrel about whether it was unjust, owes a proof.
+      means: (forall ((p Person) (k Killing)) (=> (and (says-every-god-holds-unjust p k) (exists ((q Quarrel)) (and (gods-may-have q) (about-whether-unjust q k)))) (owes-proof p k)))
+    - says: Euthyphro says that every god holds the killing of the hired man unjust.
+      means: (says-every-god-holds-unjust euthyphro killing-of-hired-man)
+    - says: Euthyphro owes a proof that every god holds the killing of the hired man unjust.
+      means: (owes-proof euthyphro killing-of-hired-man)
+some-god-fails:
+  declare: |
+    (declare-sort God 0) ; gods
+    (declare-sort Act 0) ; acts
+    (declare-sort Answer 0) ; answers
+    (declare-const loved-answer Answer) ; the answer that piety is what some god loves
+    (declare-fun loves (God Act) Bool) ; the god loves the act
+    (declare-fun hates (God Act) Bool) ; the god hates the act
+    (declare-fun pious (Act) Bool) ; the act is pious
+    (declare-fun impious (Act) Bool) ; the act is impious
+    (declare-fun false-answer (Answer) Bool) ; the answer is false
+    (declare-fun tells-piety (Answer) Bool) ; the answer tells what piety is
+  steps:
+    - says: Some acts are loved by one god and hated by another.
+      means: (exists ((a Act) (g God) (h God)) (and (distinct g h) (loves g a) (hates h a)))
+    - says: If piety is what some god loves, impiety is what some god hates.
+      means: (=> (forall ((a Act)) (= (pious a) (exists ((g God)) (loves g a)))) (forall ((a Act)) (= (impious a) (exists ((g God)) (hates g a)))))
+    - says: No act is both pious and impious.
+      means: (forall ((a Act)) (not (and (pious a) (impious a))))
+    - says: A false answer does not tell what piety is.
+      means: (forall ((w Answer)) (=> (false-answer w) (not (tells-piety w))))
+    - says: The answer that piety is what some god loves does not tell what piety is.
+      means: (not (tells-piety loved-answer))
+  truths:
+    - says: The answer that piety is what some god loves is false if piety is not what some god loves.
+      means: (=> (not (forall ((a Act)) (= (pious a) (exists ((g God)) (loves g a))))) (false-answer loved-answer))
+some-god-fails > Being loved by this or that god is too unstable to be piety:
+  declare: |
+    (declare-sort Feature 0) ; features that acts may have
+    (declare-const piety Feature) ; piety
+    (declare-const loved-by-this-or-that-god Feature) ; being loved by this or that god
+    (declare-const gods-at-war Bool) ; the gods are at war
+    (declare-fun changes-with-the-god (Feature) Bool) ; the feature changes with the god in question
+    (declare-fun same-in-every-pious-act (Feature) Bool) ; the feature is the same in every pious act
+  steps:
+    - says: If the gods are at war, being loved by this or that god changes with the god in question.
+      means: (=> gods-at-war (changes-with-the-god loved-by-this-or-that-god))
+    - says: What changes with the god in question is not the same in every pious act.
+      means: (forall ((f Feature)) (=> (changes-with-the-god f) (not (same-in-every-pious-act f))))
+    - says: Piety is the same in every pious act.
+      means: (same-in-every-pious-act piety)
+    - says: If the gods are at war, piety is not being loved by this or that god.
+      means: (=> gods-at-war (distinct piety loved-by-this-or-that-god))
+some-god-fails > The answer gives no standard:
+  declare: |
+    (declare-sort God 0) ; gods
+    (declare-sort Act 0) ; acts
+    (declare-sort Standard 0) ; things that might settle whether an act is pious
+    (declare-const piety Standard) ; piety
+    (declare-const love-of-a-god Standard) ; the love of a god
+    (declare-fun loves (God Act) Bool) ; the god loves the act
+    (declare-fun hates (God Act) Bool) ; the god hates the act
+    (declare-fun settles (Standard Act) Bool) ; the thing settles whether the act is pious
+  steps:
+    - says: If one god loves an act and another god hates it, the love of a god does not settle whether the act is pious.
+      means: (forall ((a Act) (g God) (h God)) (=> (and (distinct g h) (loves g a) (hates h a)) (not (settles love-of-a-god a))))
+    - says: Piety is something that settles of every act whether the act is pious.
+      means: (forall ((a Act)) (settles piety a))
+    - says: If one god loves an act and another god hates it, piety is not the love of a god.
+      means: (=> (exists ((a Act) (g God) (h God)) (and (distinct g h) (loves g a) (hates h a))) (distinct piety love-of-a-god))
+some-god-fails > Socrates does not believe his own first premise:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Answer 0) ; answers
+    (declare-sort Matter 0) ; things that can be believed or used in a refutation
+    (declare-const socrates Person) ; Socrates
+    (declare-const the-answer Answer) ; the answer
+    (declare-const quarrels Matter) ; quarrels among the gods ("the stories of quarrels among the gods")
+    (declare-fun refutes-by (Person Answer Matter) Bool) ; the person refutes the answer by the matter
+    (declare-fun believes (Person Matter) Bool) ; the person believes the matter
+    (declare-fun leaves-doubtful-how-much-shown (Person) Bool) ; the person leaves it doubtful how much the person has shown
+  steps:
+    - says: Socrates refutes the answer by quarrels among the gods.
+      means: (refutes-by socrates the-answer quarrels)
+    - says: Socrates does not believe the stories of quarrels among the gods.
+      means: (not (believes socrates quarrels))
+    - says: Whoever refutes an answer by what he does not believe leaves it doubtful how much he has shown.
+      means: (forall ((p Person) (a Answer) (m Matter)) (=> (and (refutes-by p a m) (not (believes p m))) (leaves-doubtful-how-much-shown p)))
+    - says: Socrates leaves it doubtful how much he has shown.
+      means: (leaves-doubtful-how-much-shown socrates)
+"some-god-fails > Reply: the answer is Euthyphro’s, and so is the belief":
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Belief 0) ; things believed
+    (declare-sort Objection 0) ; objections
+    (declare-const euthyphro Person) ; Euthyphro
+    (declare-const quarrels-among-gods Belief) ; that there are quarrels among the gods
+    (declare-const objection-of-socrates Objection) ; the objection of Socrates
+    (declare-fun believes (Person Belief) Bool) ; the person believes it
+    (declare-fun offers-the-answer (Person) Bool) ; the person offers the answer himself
+    (declare-fun drawn-from (Objection Belief) Bool) ; the objection is drawn from the belief
+    (declare-fun holds-against (Objection Person) Bool) ; the objection holds against the person
+  steps:
+    - says: Euthyphro believes in quarrels among the gods and offers the answer himself.
+      means: (and (believes euthyphro quarrels-among-gods) (offers-the-answer euthyphro))
+    - says: An objection drawn from what a man believes holds against him if he offers the answer himself.
+      means: (forall ((o Objection) (b Belief) (p Person)) (=> (and (drawn-from o b) (believes p b) (offers-the-answer p)) (holds-against o p)))
+    - says: The objection of Socrates is drawn from the belief in quarrels among the gods.
+      means: (drawn-from objection-of-socrates quarrels-among-gods)
+    - says: The objection of Socrates holds against Euthyphro.
+      means: (holds-against objection-of-socrates euthyphro)
+some-god-fails > An act may be pious for one god and impious for another:
+  declare: |
+    (declare-sort God 0) ; gods
+    (declare-sort Act 0) ; acts
+    (declare-fun thinks-pious (God Act) Bool) ; the god thinks the act pious
+    (declare-fun thinks-impious (God Act) Bool) ; the god thinks the act impious
+    (declare-fun pious-for (Act God) Bool) ; the act is pious for the god
+    (declare-fun impious-for (Act God) Bool) ; the act is impious for the god
+  steps:
+    - says: An act is pious for the gods who think the act pious, and impious for the gods who think the act impious.
+      means: (forall ((a Act) (g God)) (and (=> (thinks-pious g a) (pious-for a g)) (=> (thinks-impious g a) (impious-for a g))))
+    - says: Some gods think an act pious that other gods think impious.
+      means: (exists ((a Act) (g God) (h God)) (and (distinct g h) (thinks-pious g a) (thinks-impious h a)))
+    - says: Some act is pious for some gods and impious for other gods.
+      means: (exists ((a Act) (g God) (h God)) (and (distinct g h) (pious-for a g) (impious-for a h)))
+act-before-state:
+  declare: |
+    (declare-sort Relation 0) ; things done to things
+    (declare-sort Property 0) ; what can hold of such a thing done and the things it is done to
+    (declare-const carrying Relation) ; carrying, with carried things
+    (declare-const loving Relation) ; loving, with loved things
+    (declare-const state-because-done Property) ; a thing is carried or loved because somebody carries or loves it
+    (declare-const not-done-because-state Property) ; nobody carries or loves a thing because it is a carried or loved thing
+    (declare-fun holds-of (Property Relation) Bool) ; the property holds of the relation
+  steps:
+    - says: A thing is a carried thing because somebody carries it, and nobody carries it because it is a carried thing.
+      means: (and (holds-of state-because-done carrying) (holds-of not-done-because-state carrying))
+    - says: What holds of carried things and carrying holds of loved things and loving.
+      means: (forall ((p Property)) (=> (holds-of p carrying) (holds-of p loving)))
+    - says: A thing is a loved thing because somebody loves it, and nobody loves it because it is a loved thing.
+      means: (and (holds-of state-because-done loving) (holds-of not-done-because-state loving))
+act-before-state > “Because” means something else with love:
+  declare: |
+    (declare-sort Relation 0) ; things done to things
+    (declare-sort Property 0) ; what can hold of such a thing done
+    (declare-sort Kind 0) ; kinds of reason
+    (declare-const carrying Relation) ; carrying
+    (declare-const loving Relation) ; loving
+    (declare-const love-reasons Kind) ; reasons that lie in the thing or in the person who loves, the kind for which a thing is loved
+    (declare-fun has-reasons (Relation Kind) Bool) ; the thing done is done for reasons of that kind
+    (declare-fun holds-of (Property Relation) Bool) ; the property holds of the relation
+  steps:
+    - says: A thing is loved for reasons that lie in the thing or in the person who loves.
+      means: (has-reasons loving love-reasons)
+    - says: A thing is not carried for reasons of the kind for which a thing is loved.
+      means: (not (has-reasons carrying love-reasons))
+    - says: If loving has reasons of a kind that carrying does not have, not everything that holds of carrying holds of loving.
+      means: (=> (exists ((k Kind)) (and (has-reasons loving k) (not (has-reasons carrying k)))) (not (forall ((p Property)) (=> (holds-of p carrying) (holds-of p loving)))))
+    - says: Not everything that holds of carrying holds of loving.
+      means: (not (forall ((p Property)) (=> (holds-of p carrying) (holds-of p loving))))
+"act-before-state > Reply: probably no reason of a person’s mind is meant":
+  declare: |
+    (declare-sort Word 0) ; words as used in a given sentence
+    (declare-const because-in-loved-thing Word) ; "because" in "a thing is a loved thing because somebody loves it"
+    (declare-fun probably-names-explanation-of-fact (Word) Bool) ; the word probably names what explains a fact, whatever anybody has in mind
+    (declare-fun probably-names-no-persons-reason (Word) Bool) ; the word probably names no person's reason
+  steps:
+    - says: In “a thing is a loved thing because somebody loves it”, “because” probably names what explains a fact, whatever anybody has in mind.
+      means: (probably-names-explanation-of-fact because-in-loved-thing)
+    - says: If “because” probably names what explains a fact, whatever anybody has in mind, “because” probably names no person’s reason.
+      means: (=> (probably-names-explanation-of-fact because-in-loved-thing) (probably-names-no-persons-reason because-in-loved-thing))
+    - says: In “a thing is a loved thing because somebody loves it”, “because” probably names no person’s reason.
+      means: (probably-names-no-persons-reason because-in-loved-thing)
+loved-because-pious:
+  declare: |
+    (declare-sort Act 0) ; acts
+    (declare-sort Reason 0) ; reasons
+    (declare-fun pious (Act) Bool) ; the act is pious
+    (declare-fun gods-love (Act) Bool) ; the gods love the act
+    (declare-fun gods-love-for (Act Reason) Bool) ; the gods love the act for the reason
+    (declare-fun that-pious (Act) Reason) ; the reason that the act is pious
+  steps:
+    - says: The gods love every pious act for a reason.
+      means: (forall ((a Act)) (=> (pious a) (and (gods-love a) (exists ((r Reason)) (gods-love-for a r)))))
+    - says: If the gods love a pious act for a reason, the reason is that the act is pious.
+      means: (forall ((a Act) (r Reason)) (=> (and (pious a) (gods-love-for a r)) (= r (that-pious a))))
+    - says: The gods love every pious act because the act is pious.
+      means: (forall ((a Act)) (=> (pious a) (and (gods-love a) (gods-love-for a (that-pious a)))))
+loved-because-pious > Because he thinks of just acts:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const euthyphro Person) ; Euthyphro
+    (declare-fun agrees (Person) Bool) ; the person agrees
+    (declare-fun probably-thinks-pious-as-just (Person) Bool) ; the person probably thinks of pious acts as just acts
+    (declare-fun probably-finds-it-easy-to-agree (Person) Bool) ; the person probably finds it easy to agree that the gods love pious acts for being pious
+  steps:
+    - says: Euthyphro, who agrees, probably thinks of pious acts as just acts.
+      means: (and (agrees euthyphro) (probably-thinks-pious-as-just euthyphro))
+    - says: Whoever probably thinks of pious acts as just acts probably finds it easy to agree that the gods love pious acts for being pious.
+      means: (forall ((p Person)) (=> (probably-thinks-pious-as-just p) (probably-finds-it-easy-to-agree p)))
+    - says: Euthyphro probably finds it easy to agree that the gods love pious acts for being pious.
+      means: (probably-finds-it-easy-to-agree euthyphro)
+not-pious-because-loved:
+  declare: |
+    (declare-sort Act 0) ; acts
+    (declare-sort Fact 0) ; things that are so
+    (declare-fun pious (Act) Bool) ; the act is pious
+    (declare-fun gods-love (Act) Bool) ; the gods love the act
+    (declare-fun that-pious (Act) Fact) ; that the act is pious
+    (declare-fun that-gods-love (Act) Fact) ; that the gods love the act
+    (declare-fun because (Fact Fact) Bool) ; the first is so because of the second
+  steps:
+    - says: If one thing is so because of a second, the second is not so because of the first.
+      means: (forall ((f Fact) (g Fact)) (=> (because f g) (not (because g f))))
+    - says: The gods love every pious act because the act is pious.
+      means: (forall ((a Act)) (=> (pious a) (and (gods-love a) (because (that-gods-love a) (that-pious a)))))
+    - says: No pious act is pious because the gods love the act.
+      means: (forall ((a Act)) (=> (pious a) (not (because (that-pious a) (that-gods-love a)))))
+not-pious-because-loved > The one “because” excludes the other:
+  declare: |
+    (declare-sort Act 0) ; acts
+    (declare-fun loved-because-pious (Act) Bool) ; the gods love the act because it is pious
+    (declare-fun pious-because-loved (Act) Bool) ; the act is pious because the gods love it
+    (declare-fun pious-before-loved (Act) Bool) ; the act is pious before the gods love it
+  steps:
+    - says: If the gods love an act because it is pious, the act is pious before the gods love it.
+      means: (forall ((a Act)) (=> (loved-because-pious a) (pious-before-loved a)))
+    - says: If an act is pious because the gods love it, the act is not pious before the gods love it.
+      means: (forall ((a Act)) (=> (pious-because-loved a) (not (pious-before-loved a))))
+    - says: The gods do not love an act because it is pious if the act is pious because the gods love it.
+      means: (forall ((a Act)) (=> (pious-because-loved a) (not (loved-because-pious a))))
+not-pious-because-loved > Both can be true, as with a good hammer:
+  declare: |
+    (declare-sort Thing 0) ; things
+    (declare-sort Fact 0) ; facts and grounds
+    (declare-fun hammer (Thing) Bool) ; the thing is a hammer
+    (declare-fun good (Thing) Bool) ; the thing is good
+    (declare-fun wanted (Thing) Bool) ; the thing is wanted
+    (declare-fun that-wanted (Thing) Fact) ; that the thing is wanted
+    (declare-fun that-good (Thing) Fact) ; that the thing is good
+    (declare-const what-people-want-to-do-with-hammers Fact) ; what people want to do with hammers
+    (declare-fun because (Fact Fact) Bool) ; the first is so because of the second
+    (declare-fun because-in-part (Fact Fact) Bool) ; the first is so in part because of the second
+  steps:
+    - says: A good hammer is wanted because it is good.
+      means: (forall ((h Thing)) (=> (and (hammer h) (good h)) (and (wanted h) (because (that-wanted h) (that-good h)))))
+    - says: A good hammer is good in part because of what people want to do with hammers.
+      means: (forall ((h Thing)) (=> (and (hammer h) (good h)) (because-in-part (that-good h) what-people-want-to-do-with-hammers)))
+    - says: A good hammer is wanted because it is good, and is good in part because of what people want to do with hammers.
+      means: (and (forall ((h Thing)) (=> (and (hammer h) (good h)) (and (wanted h) (because (that-wanted h) (that-good h))))) (forall ((h Thing)) (=> (and (hammer h) (good h)) (because-in-part (that-good h) what-people-want-to-do-with-hammers))))
+not-pious-because-loved > Euthyphro could answer the other way:
+  declare: |
+    (declare-sort Thing 0) ; things
+    (declare-sort Act 0) ; acts
+    (declare-fun apple (Thing) Bool) ; the thing is an apple
+    (declare-fun probably-good-because-found-good (Thing) Bool) ; the thing is probably good because somebody finds it good
+    (declare-fun may-be-pious-because-gods-love (Act) Bool) ; the act may be pious because the gods love the act
+  steps:
+    - says: An apple is probably good because somebody finds the apple good.
+      means: (forall ((x Thing)) (=> (apple x) (probably-good-because-found-good x)))
+    - says: If an apple is probably good because somebody finds the apple good, an act may be pious because the gods love the act.
+      means: (=> (forall ((x Thing)) (=> (apple x) (probably-good-because-found-good x))) (forall ((a Act)) (may-be-pious-because-gods-love a)))
+    - says: An act may be pious because the gods love the act.
+      means: (forall ((a Act)) (may-be-pious-because-gods-love a))
+not-pious-because-loved > Socrates tests an answer and need not take a side:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Answer 0) ; answers
+    (declare-sort Question 0) ; questions
+    (declare-const socrates Person) ; Socrates
+    (declare-const euthyphros-answer Answer) ; Euthyphro's answer
+    (declare-const the-question Question) ; the question
+    (declare-fun only-has-to-show-fails (Person Answer Question) Bool) ; the person only has to show that the answer does not withstand the question
+    (declare-fun need-not-take-side (Person Question) Bool) ; the person need not take a side in the question
+  steps:
+    - says: Socrates only has to show that Euthyphro’s answer does not withstand the question.
+      means: (only-has-to-show-fails socrates euthyphros-answer the-question)
+    - says: Whoever only has to show that an answer does not withstand a question need not take a side in the question.
+      means: (forall ((p Person) (a Answer) (q Question)) (=> (only-has-to-show-fails p a q) (need-not-take-side p q)))
+    - says: Socrates need not take a side in the question.
+      means: (need-not-take-side socrates the-question)
+god-dear-because-loved:
+  declare: |
+    (declare-sort Case 0) ; a state of a thing together with the loving that goes with it
+    (declare-sort Property 0) ; something that can hold of such a state and its loving
+    (declare-const loved-and-loving Case) ; loved things and loving
+    (declare-const god-dear-and-god-love Case) ; things dear to the gods and the love of the gods
+    (declare-const state-because-of-love Property) ; a thing is in the state (a loved thing, dear to the gods) because it is loved (by somebody, by the gods)
+    (declare-const no-love-because-of-state Property) ; nothing is loved (by anybody, by the gods) because it is in the state (a loved thing, dear to the gods)
+    (declare-fun holds-of (Property Case) Bool) ; the property holds of the state and its loving
+  steps:
+    - says: A thing is a loved thing because somebody loves it, and nobody loves it because it is a loved thing.
+      means: (and (holds-of state-because-of-love loved-and-loving) (holds-of no-love-because-of-state loved-and-loving))
+    - says: What holds of loved things and loving holds of things dear to the gods and the love of the gods.
+      means: (forall ((f Property)) (=> (holds-of f loved-and-loving) (holds-of f god-dear-and-god-love)))
+    - says: A thing is dear to the gods because the gods love it, and the gods love nothing because it is dear to the gods.
+      means: (and (holds-of state-because-of-love god-dear-and-god-love) (holds-of no-love-because-of-state god-dear-and-god-love))
+pious-not-god-dear:
+  declare: |
+    (declare-sort Thing 0) ; things, acts among them
+    (declare-sort Referent 0) ; what a word names
+    (declare-const named-by-pious Referent) ; what "pious" names
+    (declare-const named-by-god-dear Referent) ; what "dear to the gods" names
+    (declare-fun act (Thing) Bool) ; the thing is an act
+    (declare-fun pious (Thing) Bool) ; the thing is pious
+    (declare-fun gods-love (Thing) Bool) ; the gods love the thing
+    (declare-fun loved-because-pious (Thing) Bool) ; the gods love the thing because it is pious
+    (declare-fun loved-because-god-dear (Thing) Bool) ; the gods love the thing because it is dear to the gods
+  steps:
+    - says: The gods love every pious act because the act is pious.
+      means: (forall ((a Thing)) (=> (and (act a) (pious a)) (and (gods-love a) (loved-because-pious a))))
+    - says: The gods love nothing because it is dear to the gods.
+      means: (forall ((x Thing)) (not (loved-because-god-dear x)))
+    - says: If “pious” and “dear to the gods” name the same thing, acts loved because pious are loved because dear to the gods.
+      means: (=> (= named-by-pious named-by-god-dear) (forall ((a Thing)) (=> (and (act a) (loved-because-pious a)) (loved-because-god-dear a))))
+    - says: There are many pious acts.
+      means: (exists ((a Thing) (b Thing)) (and (distinct a b) (act a) (pious a) (act b) (pious b)))
+    - says: “Pious” and “dear to the gods” do not name the same thing.
+      means: (not (= named-by-pious named-by-god-dear))
+pious-not-god-dear > The same argument from the other side:
+  declare: |
+    (declare-sort Thing 0) ; things, acts among them
+    (declare-sort Referent 0) ; what a word names
+    (declare-const named-by-pious Referent) ; what "pious" names
+    (declare-const named-by-god-dear Referent) ; what "dear to the gods" names
+    (declare-fun act (Thing) Bool) ; the thing is an act
+    (declare-fun pious (Thing) Bool) ; the thing is pious
+    (declare-sort Reason 0) ; reasons why a thing is something
+    (declare-const the-gods-love-it Reason) ; that the gods love the thing
+    (declare-fun god-dear (Thing) Bool) ; the thing is dear to the gods
+    (declare-fun god-dear-for (Thing Reason) Bool) ; the reason makes the thing dear to the gods
+    (declare-fun pious-for (Thing Reason) Bool) ; the thing is pious for the reason
+  steps:
+    - says: Pious acts are dear to the gods because the gods love them.
+      means: (forall ((a Thing)) (=> (and (act a) (pious a)) (and (god-dear a) (god-dear-for a the-gods-love-it))))
+    - says: If “pious” and “dear to the gods” name the same thing, pious acts are pious for the reason that makes them dear.
+      means: (=> (= named-by-pious named-by-god-dear) (forall ((a Thing)) (=> (and (act a) (pious a)) (exists ((r Reason)) (and (god-dear-for a r) (pious-for a r) (forall ((s Reason)) (=> (god-dear-for a s) (= s r))))))))
+    - says: Pious acts are not pious because the gods love them.
+      means: (forall ((a Thing)) (=> (and (act a) (pious a)) (not (pious-for a the-gods-love-it))))
+    - says: There are many pious acts.
+      means: (exists ((a Thing) (b Thing)) (and (distinct a b) (act a) (pious a) (act b) (pious b)))
+    - says: “Pious” and “dear to the gods” do not name the same thing.
+      means: (not (= named-by-pious named-by-god-dear))
+pious-not-god-dear > The two stand at different places in an explanation:
+  declare: |
+    (declare-sort Feature 0) ; ways of being something
+    (declare-const being-pious Feature) ; being pious
+    (declare-const being-dear Feature) ; being dear to the gods
+    (declare-const love-explanation Feature) ; the explanation of the love of the gods
+    (declare-fun stands-first (Feature Feature) Bool) ; the first stands first in the explanation given second
+    (declare-fun stands-last (Feature Feature) Bool) ; the first stands last in the explanation given second
+  steps:
+    - says: In the explanation of the love of the gods, being pious stands first and being dear to the gods stands last.
+      means: (and (stands-first being-pious love-explanation) (stands-last being-dear love-explanation))
+    - says: What stands first in an explanation and what stands last in the explanation are not the same.
+      means: (forall ((x Feature) (y Feature) (e Feature)) (=> (and (stands-first x e) (stands-last y e)) (distinct x y)))
+    - says: Being pious and being dear to the gods are not the same.
+      means: (distinct being-pious being-dear)
+pious-not-god-dear > One name cannot always be put for another:
+  declare: |
+    (declare-sort Sentence 0) ; sentences
+    (declare-const gods-love-because-pious Sentence) ; "the gods love a pious act because it is pious"
+    (declare-fun may-name-a-motive (Sentence) Bool) ; the sentence may name a motive (here "the motive of the gods")
+    (declare-fun second-name-may-make-false (Sentence) Bool) ; in the sentence, a second name for the same thing may make the sentence false
+  steps:
+    - says: “The gods love a pious act because it is pious” may name the motive of the gods.
+      means: (may-name-a-motive gods-love-because-pious)
+    - says: Where a sentence may name a motive, a second name for the same thing may make the sentence false.
+      means: (forall ((s Sentence)) (=> (may-name-a-motive s) (second-name-may-make-false s)))
+    - says: In “the gods love a pious act because it is pious”, a second name for the same thing may make the sentence false.
+      means: (second-name-may-make-false gods-love-because-pious)
+"pious-not-god-dear > Reply: behind the motive stands what a thing is":
+  declare: |
+    (declare-const because-probably-names-nature Bool) ; "because" in the argument probably names, behind the motive, what makes a thing the thing it is
+    (declare-const names-probably-exchangeable Bool) ; in the argument two names for the same thing can probably be exchanged
+  steps:
+    - says: “Because” in the argument probably names, behind the motive, what makes a thing the thing it is.
+      means: because-probably-names-nature
+    - says: If “because” probably names what makes a thing the thing it is, two names for the same thing can probably be exchanged.
+      means: (=> because-probably-names-nature names-probably-exchangeable)
+    - says: In the argument two names for the same thing can probably be exchanged.
+      means: names-probably-exchangeable
+pious-not-god-dear > Yes, wholly:
+  declare: |
+    (declare-sort Thing 0) ; what something can be
+    (declare-const pious Thing) ; the pious
+    (declare-const god-dear Thing) ; the god-dear
+    (declare-fun gods-love-because (Thing Thing) Bool) ; the gods love the first because it is the second
+  steps:
+    - says: If the pious were the same as the god-dear, the gods would love the god-dear because it is god-dear.
+      means: (=> (= pious god-dear) (gods-love-because god-dear god-dear))
+    - says: The gods do not love the god-dear because it is god-dear.
+      means: (not (gods-love-because god-dear god-dear))
+    - says: The pious is not the same as the god-dear.
+      means: (distinct pious god-dear)
+pious-not-god-dear > Too subtle, and perhaps not conclusive:
+  declare: |
+    (declare-sort Argument 0) ; arguments
+    (declare-sort Difference 0) ; differences
+    (declare-const the-argument Argument) ; the argument in question
+    (declare-const carried-difference Difference) ; the difference between "is carried" and "is a carried thing"
+    (declare-fun rests-on (Argument Difference) Bool) ; the argument rests on the difference
+    (declare-fun hard-to-see (Difference) Bool) ; the difference is hard to see
+    (declare-fun too-subtle (Argument) Bool) ; the argument is too subtle
+  steps:
+    - says: The argument rests on a difference between “is carried” and “is a carried thing”.
+      means: (rests-on the-argument carried-difference)
+    - says: The difference between “is carried” and “is a carried thing” is hard to see.
+      means: (hard-to-see carried-difference)
+    - says: An argument that rests on a difference that is hard to see is too subtle.
+      means: (forall ((a Argument) (d Difference)) (=> (and (rests-on a d) (hard-to-see d)) (too-subtle a)))
+    - says: The argument is too subtle.
+      means: (too-subtle the-argument)
+not-what-makes-pious:
+  declare: |
+    (declare-sort Act 0) ; acts
+    (declare-sort Thing 0) ; things that may be a form
+    (declare-const being-loved Thing) ; being loved by the gods
+    (declare-fun pious (Act) Bool) ; the act is pious
+    (declare-fun form (Thing) Bool) ; the thing is a form
+    (declare-fun makes-pious (Thing Act) Bool) ; the thing makes the act pious
+    (declare-fun pious-because-of (Act Thing) Bool) ; the act is pious because of the thing ("because the gods love the act" is because of being loved by the gods)
+  steps:
+    - says: No pious act is pious because the gods love the act.
+      means: (forall ((x Act)) (=> (pious x) (not (pious-because-of x being-loved))))
+    - says: If a form makes all pious acts pious, every pious act is pious because of the form.
+      means: (forall ((f Thing)) (=> (and (form f) (forall ((x Act)) (=> (pious x) (makes-pious f x)))) (forall ((y Act)) (=> (pious y) (pious-because-of y f)))))
+    - says: There are many pious acts.
+      means: (exists ((x Act) (y Act)) (and (distinct x y) (pious x) (pious y)))
+    - says: Being loved by the gods is not the form that makes all pious acts pious.
+      means: (not (and (form being-loved) (forall ((x Act)) (=> (pious x) (makes-pious being-loved x)))))
+not-what-makes-pious > The gods may still contribute to what is pious:
+  declare: |
+    (declare-sort Argument 0) ; arguments
+    (declare-sort Thing 0) ; things that may be the same or not
+    (declare-const the-argument Argument) ; the argument in question
+    (declare-const being-pious Thing) ; being pious
+    (declare-const being-loved Thing) ; being loved by the gods
+    (declare-fun shows-only-not-same (Argument Thing Thing) Bool) ; the argument shows only that the two things are not the same
+    (declare-fun leaves-open-influence (Argument) Bool) ; the argument leaves open whether the gods influence what is pious
+  steps:
+    - says: The argument shows only that being pious is not the same as being loved by the gods.
+      means: (shows-only-not-same the-argument being-pious being-loved)
+    - says: An argument that shows only that two things are not the same leaves open whether the gods influence what is pious.
+      means: (forall ((a Argument) (x Thing) (y Thing)) (=> (shows-only-not-same a x y) (leaves-open-influence a)))
+    - says: The argument leaves open whether the gods influence what is pious.
+      means: (leaves-open-influence the-argument)
+all-gods-fails:
+  declare: |
+    (declare-sort Form 0) ; what can be named as making acts pious
+    (declare-sort Answer 0) ; answers to what piety is
+    (declare-const being-loved Form) ; being loved by the gods
+    (declare-const all-love-answer Answer) ; the answer that piety is what all the gods love
+    (declare-fun makes-all-pious (Form) Bool) ; the form is one that makes all pious acts pious
+    (declare-fun names (Answer Form) Bool) ; the answer names the form
+    (declare-fun tells-piety (Answer) Bool) ; the answer tells what piety is
+  steps:
+    - says: Being loved by the gods is not the form that makes all pious acts pious.
+      means: (not (makes-all-pious being-loved))
+    - says: The answer that piety is what all the gods love names nothing but being loved by the gods.
+      means: (and (names all-love-answer being-loved) (forall ((f Form)) (=> (names all-love-answer f) (= f being-loved))))
+    - says: An answer tells what piety is only by naming the one form that makes all pious acts pious.
+      means: (forall ((a Answer)) (=> (tells-piety a) (exists ((f Form)) (and (makes-all-pious f) (forall ((g Form)) (=> (makes-all-pious g) (= g f))) (names a f)))))
+    - says: The answer that piety is what all the gods love does not tell what piety is.
+      means: (not (tells-piety all-love-answer))
+all-gods-fails > An answer about one act says nothing about all acts:
+  declare: |
+    (declare-sort Evidence 0) ; things that can show something
+    (declare-sort Act 0) ; acts
+    (declare-const hatred Evidence) ; the hatred of all the gods for one unjust killing
+    (declare-const killing Act) ; the one unjust killing
+    (declare-fun shows-at-most-impious (Evidence Act) Bool) ; the thing shows at most that the act is impious
+    (declare-fun tells-what-makes-impious (Evidence) Bool) ; the thing tells what makes all impious acts impious
+  steps:
+    - says: The hatred of all the gods for one unjust killing shows at most that the one killing is impious.
+      means: (shows-at-most-impious hatred killing)
+    - says: What shows at most that one act is impious does not tell what makes all impious acts impious.
+      means: (forall ((e Evidence) (a Act)) (=> (shows-at-most-impious e a) (not (tells-what-makes-impious e))))
+    - says: The hatred of all the gods for one unjust killing does not tell what makes all impious acts impious.
+      means: (not (tells-what-makes-impious hatred))
+all-gods-fails > Agreement by chance is not enough:
+  declare: |
+    (declare-sort Agreement 0) ; agreements
+    (declare-sort Thing 0) ; things that might bind the gods
+    (declare-const agreement-of-all-gods Agreement) ; the agreement of all the gods
+    (declare-const all-gods-agree Bool) ; all the gods agree
+    (declare-fun by-chance (Agreement) Bool) ; the agreement is by chance
+    (declare-fun can-end-at-any-time (Agreement) Bool) ; the agreement can end at any time
+    (declare-fun above-their-wills (Thing) Bool) ; the thing is above the wills of the gods
+    (declare-fun binds-every-god (Thing) Bool) ; the thing binds every god
+    (declare-fun agree-because-of (Thing) Bool) ; all the gods agree because the thing binds every god
+    (declare-fun piety-can-rest-on (Agreement) Bool) ; what piety is can rest on the agreement
+    (declare-fun piety-rests-on (Agreement) Bool) ; what piety is rests on the agreement
+  steps:
+    - says: Either all the gods agree by chance, or all the gods agree because something above their wills binds every god.
+      means: (or (and all-gods-agree (by-chance agreement-of-all-gods)) (and all-gods-agree (exists ((t Thing)) (and (above-their-wills t) (binds-every-god t) (agree-because-of t)))))
+    - says: What piety is cannot rest on an agreement by chance, which can end at any time.
+      means: (forall ((g Agreement)) (=> (by-chance g) (and (not (piety-can-rest-on g)) (can-end-at-any-time g))))
+    - says: If what piety is rests on the agreement of all the gods, something above their wills binds every god.
+      means: (=> (piety-rests-on agreement-of-all-gods) (exists ((t Thing)) (and (above-their-wills t) (binds-every-god t))))
+  truths:
+    - says: What rests on an agreement can rest on it.
+      means: (forall ((g Agreement)) (=> (piety-rests-on g) (piety-can-rest-on g)))
+dear-fails:
+  declare: |
+    (declare-sort Meaning 0) ; what words can mean
+    (declare-sort Answer 0) ; answers to what piety is
+    (declare-const dear-to-gods Meaning) ; what "dear to the gods" means
+    (declare-const loved-by-some Meaning) ; loved by some god
+    (declare-const loved-by-all Meaning) ; loved by all the gods
+    (declare-fun answer-piety-is (Meaning) Answer) ; the answer that piety is what is so described
+    (declare-fun tells-piety (Answer) Bool) ; the answer tells what piety is
+  steps:
+    - says: “Dear to the gods” means either “loved by some god” or “loved by all the gods”.
+      means: (or (= dear-to-gods loved-by-some) (= dear-to-gods loved-by-all))
+    - says: The answer that piety is what some god loves does not tell what piety is.
+      means: (not (tells-piety (answer-piety-is loved-by-some)))
+    - says: The answer that piety is what all the gods love does not tell what piety is.
+      means: (not (tells-piety (answer-piety-is loved-by-all)))
+    - says: The answer that piety is what is dear to the gods does not tell what piety is.
+      means: (not (tells-piety (answer-piety-is dear-to-gods)))
+fear-and-shame:
+  declare: |
+    (declare-sort Kind 0) ; kinds
+    (declare-sort Feeling 0) ; feelings
+    (declare-const shame Kind) ; shame
+    (declare-const fear Kind) ; fear
+    (declare-fun of-kind (Feeling Kind) Bool) ; the feeling is of the kind
+    (declare-fun fear-of-bad-reputation (Feeling) Bool) ; the feeling is the fear of a bad reputation
+    (declare-fun fear-of-poverty-and-disease (Feeling) Bool) ; the feeling is the fear of poverty and disease
+    (declare-fun part-of (Kind Kind) Bool) ; the first is a part of the second
+  steps:
+    - says: All shame is fear, the fear of a bad reputation.
+      means: (forall ((x Feeling)) (=> (of-kind x shame) (and (of-kind x fear) (fear-of-bad-reputation x))))
+    - says: Not all fear is shame, as the fear of poverty and disease shows.
+      means: (and (not (forall ((x Feeling)) (=> (of-kind x fear) (of-kind x shame)))) (exists ((x Feeling)) (and (fear-of-poverty-and-disease x) (of-kind x fear) (not (of-kind x shame)))))
+    - says: If everything of one kind is of another kind, but not the other way round, the first is a part of the second.
+      means: (forall ((k Kind) (l Kind)) (=> (and (forall ((x Feeling)) (=> (of-kind x k) (of-kind x l))) (not (forall ((x Feeling)) (=> (of-kind x l) (of-kind x k))))) (part-of k l)))
+    - says: Shame is a part of fear.
+      means: (part-of shame fear)
+part-of-justice:
+  declare: |
+    (declare-sort Thing 0) ; things that can be pious or just
+    (declare-sort Kind 0) ; kinds
+    (declare-const piety Kind) ; piety, the kind of what is pious
+    (declare-const justice Kind) ; justice, the kind of what is just
+    (declare-fun of-kind (Thing Kind) Bool) ; the thing is of the kind ("is pious", "is just")
+    (declare-fun part-of (Kind Kind) Bool) ; the first is a part of the second
+  steps:
+    - says: Everything pious is just.
+      means: (forall ((x Thing)) (=> (of-kind x piety) (of-kind x justice)))
+    - says: Not everything just is pious.
+      means: (not (forall ((x Thing)) (=> (of-kind x justice) (of-kind x piety))))
+    - says: If everything of one kind is of another kind, but not the other way round, the first is a part of the second.
+      means: (forall ((a Kind) (b Kind)) (=> (and (forall ((x Thing)) (=> (of-kind x a) (of-kind x b))) (not (forall ((x Thing)) (=> (of-kind x b) (of-kind x a))))) (part-of a b)))
+    - says: Piety is a part of justice.
+      means: (part-of piety justice)
+part-of-justice > Two virtues that cannot be told apart:
+  declare: |
+    (declare-sort Thing 0) ; qualities
+    (declare-const piety Thing) ; piety
+    (declare-const justice Thing) ; justice
+    (declare-fun virtue (Thing) Bool) ; it is a virtue
+    (declare-fun knowledge-of-good (Thing) Bool) ; it is knowledge of what is good
+    (declare-fun covers-right-conduct (Thing) Bool) ; it covers the whole of right conduct
+  steps:
+    - says: Every virtue is knowledge of what is good.
+      means: (forall ((x Thing)) (=> (virtue x) (knowledge-of-good x)))
+    - says: Whatever is knowledge of what is good covers the whole of right conduct.
+      means: (forall ((x Thing)) (=> (knowledge-of-good x) (covers-right-conduct x)))
+    - says: Piety and justice are virtues.
+      means: (and (virtue piety) (virtue justice))
+    - says: Piety and justice each cover the whole of right conduct.
+      means: (and (covers-right-conduct piety) (covers-right-conduct justice))
+part-of-justice > One unknown explained by another:
+  declare: |
+    (declare-sort Thing 0) ; things to be explained or to explain by
+    (declare-const piety Thing) ; piety
+    (declare-const justice Thing) ; justice
+    (declare-fun quarrelled-about (Thing) Bool) ; people quarrel without end about it
+    (declare-fun explaining-helps-define (Thing Thing) Bool) ; to explain the first by the second helps to define the first
+  steps:
+    - says: People quarrel without end about justice.
+      means: (quarrelled-about justice)
+    - says: To explain one thing by another about which people quarrel without end does not help to define the first.
+      means: (forall ((x Thing) (y Thing)) (=> (quarrelled-about y) (not (explaining-helps-define x y))))
+    - says: To explain piety by justice does not help to define piety.
+      means: (not (explaining-helps-define piety justice))
+care-improves:
+  declare: |
+    (declare-sort Effect 0) ; what care can do for what is cared for
+    (declare-const making-better Effect) ; making better
+    (declare-fun animal-care-does (Effect) Bool) ; the care of horses, dogs and cattle does this for the animals
+    (declare-fun all-care-does (Effect) Bool) ; all care does this for whatever is cared for
+  steps:
+    - says: The care of horses, dogs and cattle makes the animals better.
+      means: (animal-care-does making-better)
+    - says: What the care of horses, dogs and cattle does for the animals, all care does for whatever is cared for.
+      means: (forall ((e Effect)) (=> (animal-care-does e) (all-care-does e)))
+    - says: All care makes better whatever is cared for.
+      means: (all-care-does making-better)
+care-improves > Care for a god is another kind of care:
+  declare: |
+    (declare-sort Care 0) ; kinds of care
+    (declare-sort Being 0) ; whatever can be cared for
+    (declare-const worship Care) ; worship
+    (declare-fun named-by-greek-word (Care) Bool) ; the Greek word for care names it
+    (declare-fun care-people-give-a-god (Care) Bool) ; it is the care that people give a god
+    (declare-fun god (Being) Bool) ; it is a god
+    (declare-fun cared-for (Care Being) Bool) ; the being is cared for by this care
+    (declare-fun makes-better (Care Being) Bool) ; the care makes the being better
+  steps:
+    - says: The Greek word for care also names worship, the care that people give a god.
+      means: (and (named-by-greek-word worship) (care-people-give-a-god worship))
+    - says: Worship does not make better the god who is cared for.
+      means: (and (exists ((g Being)) (and (god g) (cared-for worship g))) (forall ((h Being)) (=> (and (god h) (cared-for worship h)) (not (makes-better worship h)))))
+    - says: Not everything that the Greek word for care names makes better whatever is cared for.
+      means: (not (forall ((c Care)) (=> (named-by-greek-word c) (forall ((b Being)) (=> (cared-for c b) (makes-better c b))))))
+no-god-better:
+  declare: |
+    (declare-sort Thing 0) ; gods, acts and other things
+    (declare-fun god (Thing) Bool) ; it is a god
+    (declare-fun pious-act (Thing) Bool) ; it is a pious act
+    (declare-fun in-best-condition (Thing) Bool) ; it is already in the best condition
+    (declare-fun makes-better (Thing Thing) Bool) ; the first makes the second better
+  steps:
+    - says: The gods are already in the best condition.
+      means: (forall ((g Thing)) (=> (god g) (in-best-condition g)))
+    - says: Nothing makes better what is already in the best condition.
+      means: (forall ((x Thing) (y Thing)) (=> (in-best-condition y) (not (makes-better x y))))
+    - says: No pious act makes any god better.
+      means: (forall ((a Thing) (g Thing)) (=> (and (pious-act a) (god g)) (not (makes-better a g))))
+care-fails:
+  declare: |
+    (declare-sort Thing 0) ; gods, acts and other things
+    (declare-sort Answer 0) ; answers to what piety is
+    (declare-const care-answer Answer) ; the answer that piety is care for the gods
+    (declare-const piety-is-care Bool) ; piety is care for the gods
+    (declare-fun god (Thing) Bool) ; it is a god
+    (declare-fun pious-act (Thing) Bool) ; it is a pious act
+    (declare-fun care-for (Thing Thing) Bool) ; the first is care for the second
+    (declare-fun makes-better (Thing Thing) Bool) ; the first makes the second better
+    (declare-fun false-answer (Answer) Bool) ; the answer is false
+    (declare-fun tells-piety (Answer) Bool) ; the answer tells what piety is
+  steps:
+    - says: All care makes better whatever is cared for.
+      means: (forall ((c Thing) (x Thing)) (=> (care-for c x) (makes-better c x)))
+    - says: If piety is care for the gods, some pious acts are care for a god.
+      means: (=> piety-is-care (exists ((a Thing) (g Thing)) (and (pious-act a) (god g) (care-for a g))))
+    - says: No pious act makes any god better.
+      means: (forall ((a Thing) (g Thing)) (=> (and (pious-act a) (god g)) (not (makes-better a g))))
+    - says: A false answer does not tell what piety is.
+      means: (forall ((a Answer)) (=> (false-answer a) (not (tells-piety a))))
+    - says: The answer that piety is care for the gods does not tell what piety is.
+      means: (not (tells-piety care-answer))
+  truths:
+    - says: The answer that piety is care for the gods is false just when piety is not care for the gods.
+      means: (= (false-answer care-answer) (not piety-is-care))
+service-has-result:
+  declare: |
+    (declare-sort Service 0) ; kinds of service
+    (declare-sort Result 0) ; what can be brought about
+    (declare-sort Property 0) ; what can hold of a service
+    (declare-const doctor-service Service) ; service to a doctor
+    (declare-const shipbuilder-service Service) ; service to a shipbuilder
+    (declare-const housebuilder-service Service) ; service to a housebuilder
+    (declare-const health Result) ; health
+    (declare-const ship Result) ; a ship
+    (declare-const house Result) ; a house
+    (declare-const helps-bring-about Property) ; helping to bring something about
+    (declare-fun helps-bring (Service Result) Bool) ; the service helps to bring the result about
+    (declare-fun holds-of-craft-service (Property) Bool) ; it holds of service to a doctor, a shipbuilder or a housebuilder
+    (declare-fun holds-of-all-service (Property) Bool) ; it holds of all service
+  steps:
+    - says: "Service to a doctor, a shipbuilder or a housebuilder helps to bring something about: health, a ship or a house."
+      means: (and (holds-of-craft-service helps-bring-about) (helps-bring doctor-service health) (helps-bring shipbuilder-service ship) (helps-bring housebuilder-service house))
+    - says: What holds of service to a doctor, a shipbuilder or a housebuilder holds of all service.
+      means: (forall ((p Property)) (=> (holds-of-craft-service p) (holds-of-all-service p)))
+    - says: All service helps to bring something about.
+      means: (holds-of-all-service helps-bring-about)
+service-has-result > A slave’s service is something else:
+  declare: |
+    (declare-sort Service 0) ; kinds of service
+    (declare-const euthyphro-service Service) ; the service Euthyphro has in mind
+    (declare-const socrates-service Service) ; the service Socrates has in mind
+    (declare-const slave-service Service) ; the service of a slave who wants to win his master's favour ("a slave's service")
+    (declare-const apprentice-service Service) ; the service of an apprentice who helps to make something
+    (declare-fun need-not-carry-over (Service Service) Bool) ; what holds of the first need not hold of the second
+  steps:
+    - says: The service that Euthyphro has in mind is that of a slave who wants to win his master’s favour.
+      means: (= euthyphro-service slave-service)
+    - says: The service that Socrates has in mind is that of an apprentice who helps to make something.
+      means: (= socrates-service apprentice-service)
+    - says: What holds of an apprentice’s service need not hold of a slave’s service.
+      means: (need-not-carry-over apprentice-service slave-service)
+    - says: What holds of the service that Socrates has in mind need not hold of the service that Euthyphro has in mind.
+      means: (need-not-carry-over socrates-service euthyphro-service)
+service-unanswered:
+  declare: |
+    (declare-sort Service 0) ; services
+    (declare-const euthyphro-calls-service Bool) ; Euthyphro calls piety service to the gods
+    (declare-const names-result Bool) ; in calling piety service to the gods the result is named
+    (declare-const service-answer-tells Bool) ; calling piety service to the gods (Euthyphro's answer) tells what piety is
+    (declare-fun helps-bring-about (Service) Bool) ; the service helps to bring something about
+  steps:
+    - says: All service helps to bring something about.
+      means: (forall ((s Service)) (helps-bring-about s))
+    - says: If all service helps to bring something about, calling piety service to the gods tells what piety is only by naming the result.
+      means: (=> (forall ((s Service)) (helps-bring-about s)) (=> service-answer-tells names-result))
+    - says: Euthyphro calls piety service to the gods without naming the result.
+      means: (and euthyphro-calls-service (not names-result))
+    - says: Euthyphro’s answer that piety is service to the gods does not tell what piety is.
+      means: (not service-answer-tells)
+asking-and-giving:
+  declare: |
+    (declare-sort Means 0) ; ways of pleasing the gods
+    (declare-const prayer Means) ; prayer, to pray
+    (declare-const sacrifice Means) ; sacrifice, to sacrifice
+    (declare-const asking Means) ; asking the gods for something
+    (declare-const giving Means) ; giving the gods something
+    (declare-fun last-answer-pleasing-by (Means Means) Bool) ; Euthyphro's last answer is that piety is knowing how to please the gods by these two
+  steps:
+    - says: Euthyphro’s last answer is that piety is knowing how to please the gods by prayer and sacrifice.
+      means: (last-answer-pleasing-by prayer sacrifice)
+    - says: To pray is to ask the gods for something, and to sacrifice is to give the gods something.
+      means: (and (= prayer asking) (= sacrifice giving))
+    - says: On Euthyphro’s last answer, piety is knowing how to please the gods by asking and giving.
+      means: (last-answer-pleasing-by asking giving)
+trade:
+  declare: |
+    (declare-sort Activity 0) ; things one may know how to do
+    (declare-const please-by-asking-and-giving Activity) ; to please the gods by asking and giving
+    (declare-const ask-needs-and-give-in-return Activity) ; to ask for what one needs, and to give what the gods want in return
+    (declare-const trade-with-gods Activity) ; to trade with the gods
+    (declare-fun on-last-answer-piety-is-knowing (Activity) Bool) ; on Euthyphro's last answer, piety is knowing how to do the activity
+  steps:
+    - says: On Euthyphro’s last answer, piety is knowing how to please the gods by asking and giving.
+      means: (on-last-answer-piety-is-knowing please-by-asking-and-giving)
+    - says: To please the gods by asking and giving is to ask for what one needs, and to give what the gods want in return.
+      means: (= please-by-asking-and-giving ask-needs-and-give-in-return)
+    - says: To ask for what one needs, and to give what the gods want in return, is to trade with the gods.
+      means: (= ask-needs-and-give-in-return trade-with-gods)
+    - says: On Euthyphro’s last answer, piety is knowing how to trade with the gods.
+      means: (on-last-answer-piety-is-knowing trade-with-gods)
+trade > A gift is not a purchase:
+  declare: |
+    (declare-sort Giving 0) ; acts of giving
+    (declare-fun correct (Giving) Bool) ; the giving is correct
+    (declare-fun of-birthday-present (Giving) Bool) ; the giving is the giving of a birthday present
+    (declare-fun commercial-exchange (Giving) Bool) ; the giving is commercial exchange
+  steps:
+    - says: Some correct giving is the giving of a birthday present.
+      means: (exists ((g Giving)) (and (correct g) (of-birthday-present g)))
+    - says: The giving of a birthday present is not commercial exchange.
+      means: (forall ((g Giving)) (=> (of-birthday-present g) (not (commercial-exchange g))))
+    - says: Some correct giving is not commercial exchange.
+      means: (exists ((g Giving)) (and (correct g) (not (commercial-exchange g))))
+trade > Rightly understood, the giver works together with God:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-fun gives-gift-god-accepts (Person) Bool) ; the person gives the gift that God accepts
+    (declare-fun lives-life-caring-for-soul (Person) Bool) ; the person lives a life that cares for the soul
+    (declare-fun works-with-god (Person) Bool) ; the person works together with God
+  steps:
+    - says: Whoever gives the gift that God accepts lives a life that cares for the soul.
+      means: (forall ((p Person)) (=> (gives-gift-god-accepts p) (lives-life-caring-for-soul p)))
+    - says: Whoever lives a life that cares for the soul works together with God.
+      means: (forall ((p Person)) (=> (lives-life-caring-for-soul p) (works-with-god p)))
+    - says: Whoever gives the gift that God accepts works together with God.
+      means: (forall ((p Person)) (=> (gives-gift-god-accepts p) (works-with-god p)))
+gods-gain-nothing:
+  declare: |
+    (declare-sort Being 0) ; gods, people and others
+    (declare-fun god (Being) Bool) ; it is a god
+    (declare-fun person (Being) Bool) ; it is one of the people
+    (declare-fun lacks-nothing (Being) Bool) ; it lacks nothing
+    (declare-fun gains-from-gifts-of (Being Being) Bool) ; the first gains something from what the second gives
+  steps:
+    - says: The gods lack nothing.
+      means: (forall ((g Being)) (=> (god g) (lacks-nothing g)))
+    - says: Whoever lacks nothing gains nothing from what others give.
+      means: (forall ((x Being) (y Being)) (=> (and (lacks-nothing x) (distinct x y)) (not (gains-from-gifts-of x y))))
+    - says: The gods gain nothing from what people give.
+      means: (forall ((g Being) (p Being)) (=> (and (god g) (person p)) (not (gains-from-gifts-of g p))))
+  truths:
+    - says: People are others than the gods.
+      means: (forall ((g Being) (p Being)) (=> (and (god g) (person p)) (distinct g p)))
+gods-gain-nothing > What the gods want may still need people:
+  declare: |
+    (declare-sort Thing 0) ; things that can be wanted or needed
+    (declare-const people-have-wisdom Thing) ; people's having wisdom
+    (declare-const people-learning-and-teaching Thing) ; people learning and teaching one another ("people learn and teach one another", "people who learn and teach one another")
+    (declare-fun gods-want (Thing) Bool) ; the gods want the thing
+    (declare-fun cannot-come-about-without (Thing Thing) Bool) ; the first cannot come about without the second ("only if")
+    (declare-fun needs-in-a-sense (Thing Thing) Bool) ; in a sense the first needs the second
+  steps:
+    - says: The gods want people to have wisdom.
+      means: (gods-want people-have-wisdom)
+    - says: People have wisdom only if people learn and teach one another.
+      means: (cannot-come-about-without people-have-wisdom people-learning-and-teaching)
+    - says: In a sense, what the gods want needs whatever it cannot come about without.
+      means: (forall ((x Thing) (y Thing)) (=> (and (gods-want x) (cannot-come-about-without x y)) (needs-in-a-sense x y)))
+    - says: In a sense, what the gods want needs people who learn and teach one another.
+      means: (exists ((x Thing)) (and (gods-want x) (needs-in-a-sense x people-learning-and-teaching)))
+back-to-dear:
+  declare: |
+    (declare-const last-answer Bool) ; Euthyphro's last answer is taken as right
+    (declare-const gods-gain Bool) ; the gods gain something from what people give
+    (declare-const pious-because-dear Bool) ; an act is pious because it is dear to the gods
+  steps:
+    - says: On Euthyphro’s last answer, either the gods gain from what people give, or an act is pious because it is dear to the gods.
+      means: (=> last-answer (or gods-gain pious-because-dear))
+    - says: The gods gain nothing from what people give.
+      means: (not gods-gain)
+    - says: On Euthyphro’s last answer, an act is pious because it is dear to the gods.
+      means: (=> last-answer pious-because-dear)
+back-to-dear > Euthyphro could have answered otherwise:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Way 0) ; ways in which a person could have answered
+    (declare-const euthyphro Person) ; Euthyphro
+    (declare-fun calls-only-attribute (Person Way) Bool) ; in this way of answering the person calls being dear to the gods only an attribute of pious acts
+    (declare-fun calls-attribute (Person Way) Bool) ; in this way of answering the person calls being dear to the gods an attribute
+    (declare-fun says-makes-pious (Person Way) Bool) ; in this way of answering the person says that being dear to the gods makes an act pious
+  steps:
+    - says: Euthyphro could have called being dear to the gods only an attribute of pious acts.
+      means: (exists ((w Way)) (calls-only-attribute euthyphro w))
+    - says: Whoever calls being dear to the gods only an attribute need not say that being dear to the gods makes an act pious.
+      means: (forall ((p Person) (w Way)) (=> (calls-only-attribute p w) (exists ((v Way)) (and (calls-only-attribute p v) (not (says-makes-pious p v))))))
+    - says: Euthyphro could have called being dear to the gods an attribute, and need not have said that it makes an act pious.
+      means: (and (exists ((w Way)) (calls-attribute euthyphro w)) (exists ((v Way)) (not (says-makes-pious euthyphro v))))
+  truths:
+    - says: Whoever calls something only an attribute calls it an attribute.
+      means: (forall ((p Person) (w Way)) (=> (calls-only-attribute p w) (calls-attribute p w)))
+last-answer-fails:
+  declare: |
+    (declare-sort Answer 0) ; answers to what piety is
+    (declare-sort Act 0) ; acts
+    (declare-const last-answer Answer) ; Euthyphro's last answer
+    (declare-const dear-answer Answer) ; the answer that piety is what is dear to the gods
+    (declare-fun pious-on (Answer Act) Bool) ; on the answer the act is pious
+    (declare-fun because-dear-on (Answer Act) Bool) ; on the answer the act is pious because it is dear to the gods
+    (declare-fun tells-piety (Answer) Bool) ; the answer tells what piety is
+  steps:
+    - says: On Euthyphro’s last answer, an act is pious because it is dear to the gods.
+      means: (forall ((a Act)) (=> (pious-on last-answer a) (because-dear-on last-answer a)))
+    - says: The answer that piety is what is dear to the gods does not tell what piety is.
+      means: (not (tells-piety dear-answer))
+    - says: An answer on which acts are pious because dear to the gods is the answer that piety is what is dear to the gods.
+      means: (forall ((x Answer)) (=> (forall ((a Act)) (=> (pious-on x a) (because-dear-on x a))) (= x dear-answer)))
+    - says: Euthyphro’s last answer does not tell what piety is.
+      means: (not (tells-piety last-answer))
+last-answer-fails > The same fault under another name:
+  declare: |
+    (declare-sort Answer 0) ; answers
+    (declare-sort Kind 0) ; kinds of thing
+    (declare-sort Reason 0) ; reasons for being pious
+    (declare-const last-answer Answer) ; the last answer
+    (declare-const all-gods-love-answer Answer) ; the answer that piety is what all the gods love
+    (declare-const gift Kind) ; gifts
+    (declare-const act Kind) ; acts
+    (declare-const gods-require-it Reason) ; the gods require it
+    (declare-const gods-love-it Reason) ; the gods love it
+    (declare-fun makes-pious-whatever (Answer Kind Reason) Bool) ; the answer makes a thing of the kind pious for the reason, whatever the thing is
+    (declare-fun says-what-is-pious (Answer) Bool) ; the answer says what is pious about a pious thing
+  steps:
+    - says: The last answer makes a gift pious because the gods require it, whatever the gift is.
+      means: (makes-pious-whatever last-answer gift gods-require-it)
+    - says: The answer that piety is what all the gods love makes an act pious because the gods love it, whatever the act is.
+      means: (makes-pious-whatever all-gods-love-answer act gods-love-it)
+    - says: An answer that makes something pious whatever the thing is does not say what is pious about a pious thing.
+      means: (forall ((a Answer) (k Kind) (r Reason)) (=> (makes-pious-whatever a k r) (not (says-what-is-pious a))))
+    - says: Neither the last answer nor the answer that piety is what all the gods love says what is pious about a pious thing.
+      means: (and (not (says-what-is-pious last-answer)) (not (says-what-is-pious all-gods-love-answer)))
+last-answer-fails > The agreement was made about just acts, not about prayer:
+  declare: |
+    (declare-sort Refutation 0) ; refutations
+    (declare-sort Agreement 0) ; agreements
+    (declare-sort Field 0) ; matters an agreement or refutation can apply to
+    (declare-const dear-refutation Refutation) ; the refutation of what is dear to the gods
+    (declare-const because-pious Agreement) ; the agreement that the gods love a pious act because it is pious
+    (declare-const just-acts Field) ; just acts
+    (declare-const prayer-sacrifice Field) ; prayer and sacrifice
+    (declare-fun rests-on (Refutation Agreement) Bool) ; the refutation rests on the agreement
+    (declare-fun makes-sense-for (Agreement Field) Bool) ; the agreement makes sense for the matter
+    (declare-fun valid-for (Refutation Field) Bool) ; the refutation is valid for the matter
+  steps:
+    - says: The refutation of what is dear to the gods rests on the agreement that the gods love a pious act because it is pious.
+      means: (rests-on dear-refutation because-pious)
+    - says: The agreement that the gods love a pious act because it is pious makes sense for just acts, and not for prayer and sacrifice.
+      means: (and (makes-sense-for because-pious just-acts) (not (makes-sense-for because-pious prayer-sacrifice)))
+    - says: A refutation is not valid for prayer and sacrifice if it rests on an agreement that makes no sense for prayer and sacrifice.
+      means: (forall ((r Refutation) (g Agreement)) (=> (and (rests-on r g) (not (makes-sense-for g prayer-sacrifice))) (not (valid-for r prayer-sacrifice))))
+    - says: The refutation of what is dear to the gods is not valid for prayer and sacrifice.
+      means: (not (valid-for dear-refutation prayer-sacrifice))
+justice-part-fails:
+  declare: |
+    (declare-sort Answer 0) ; explanations of piety
+    (declare-const care-answer Answer) ; the answer that piety is care for the gods
+    (declare-const service-answer Answer) ; the answer that piety is service to the gods
+    (declare-const last-answer Answer) ; Euthyphro's last answer
+    (declare-fun euthyphro-explains-by (Answer) Bool) ; Euthyphro explains piety, as a part of justice, by it
+    (declare-fun tells-piety (Answer) Bool) ; it tells what piety is
+  steps:
+    - says: Euthyphro explains piety, as a part of justice, by care for the gods, by service to the gods, or by his last answer.
+      means: (forall ((a Answer)) (=> (euthyphro-explains-by a) (or (= a care-answer) (= a service-answer) (= a last-answer))))
+    - says: The answer that piety is care for the gods does not tell what piety is.
+      means: (not (tells-piety care-answer))
+    - says: Euthyphro’s answer that piety is service to the gods does not tell what piety is.
+      means: (not (tells-piety service-answer))
+    - says: Euthyphro’s last answer does not tell what piety is.
+      means: (not (tells-piety last-answer))
+    - says: No explanation of piety as a part of justice that Euthyphro gives tells what piety is.
+      means: (forall ((a Answer)) (=> (euthyphro-explains-by a) (not (tells-piety a))))
+no-answer:
+  declare: |
+    (declare-sort Answer 0) ; answers
+    (declare-const first-answer Answer) ; Euthyphro's first answer
+    (declare-const dear-answer Answer) ; the answer that piety is what is dear to the gods
+    (declare-fun gives (Answer) Bool) ; Euthyphro gives the answer
+    (declare-fun explains-as-part-of-justice (Answer) Bool) ; the answer is an explanation of piety as a part of justice
+    (declare-fun tells-piety (Answer) Bool) ; the answer tells what piety is
+  steps:
+    - says: Every answer that Euthyphro gives is his first answer, “dear to the gods”, or an explanation of piety as a part of justice.
+      means: (forall ((a Answer)) (=> (gives a) (or (= a first-answer) (= a dear-answer) (explains-as-part-of-justice a))))
+    - says: Euthyphro’s first answer does not tell what piety is.
+      means: (not (tells-piety first-answer))
+    - says: The answer that piety is what is dear to the gods does not tell what piety is.
+      means: (not (tells-piety dear-answer))
+    - says: No explanation of piety as a part of justice that Euthyphro gives tells what piety is.
+      means: (forall ((a Answer)) (=> (and (explains-as-part-of-justice a) (gives a)) (not (tells-piety a))))
+    - says: No answer that Euthyphro gives tells what piety is.
+      means: (forall ((a Answer)) (=> (gives a) (not (tells-piety a))))
+does-not-know:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Answer 0) ; answers
+    (declare-const euthyphro Person) ; Euthyphro
+    (declare-fun gives (Person Answer) Bool) ; the person gives the answer
+    (declare-fun tells-piety (Answer) Bool) ; the answer tells what piety is
+    (declare-fun knows-exactly (Person) Bool) ; the person knows exactly what is pious
+    (declare-fun asked-repeatedly (Person) Bool) ; the person is asked again and again what piety is
+  steps:
+    - says: No answer that Euthyphro gives tells what piety is.
+      means: (forall ((a Answer)) (=> (gives euthyphro a) (not (tells-piety a))))
+    - says: Whoever knew exactly what is pious would, when asked again and again what piety is, give an answer that tells what piety is.
+      means: (forall ((p Person)) (=> (and (knows-exactly p) (asked-repeatedly p)) (exists ((a Answer)) (and (gives p a) (tells-piety a)))))
+    - says: Euthyphro is asked again and again what piety is.
+      means: (asked-repeatedly euthyphro)
+    - says: Euthyphro does not know exactly what is pious.
+      means: (not (knows-exactly euthyphro))
+does-not-know > One can know a thing without being able to define it:
+  declare: |
+    (declare-const many-things-knowable-without-definition Bool) ; many things can be known without a definition
+    (declare-const failure-shows-euthyphro-knows-no-pious-act Bool) ; a failure to define piety shows that Euthyphro knows no pious act
+  steps:
+    - says: Many things can be known without a definition.
+      means: many-things-knowable-without-definition
+    - says: If many things can be known without a definition, a failure to define piety does not show that Euthyphro knows no pious act.
+      means: (=> many-things-knowable-without-definition (not failure-shows-euthyphro-knows-no-pious-act))
+    - says: A failure to define piety does not show that Euthyphro knows no pious act.
+      means: (not failure-shows-euthyphro-knows-no-pious-act)
+prosecution-risk:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const euthyphro Person) ; Euthyphro
+    (declare-fun knows-exactly (Person) Bool) ; the person knows exactly what is pious
+    (declare-fun prosecutes-own-father (Person) Bool) ; the person prosecutes his own father
+    (declare-fun risks-wrong (Person) Bool) ; the person risks doing wrong in the sight of the gods
+  steps:
+    - says: Euthyphro does not know exactly what is pious.
+      means: (not (knows-exactly euthyphro))
+    - says: Euthyphro prosecutes his own father.
+      means: (prosecutes-own-father euthyphro)
+    - says: Whoever prosecutes his own father without knowing exactly what is pious risks doing wrong in the sight of the gods.
+      means: (forall ((p Person)) (=> (and (prosecutes-own-father p) (not (knows-exactly p))) (risks-wrong p)))
+    - says: Euthyphro risks doing wrong in the sight of the gods.
+      means: (risks-wrong euthyphro)
+prosecution-risk > Probably, if an ancient report is right:
+  declare: |
+    (declare-sort Man 0) ; men
+    (declare-const diogenes-laertius Man) ; Diogenes Laertius
+    (declare-const socrates Man) ; Socrates
+    (declare-const reported-euthyphro Man) ; the Euthyphro of whom Diogenes Laertius speaks
+    (declare-const dialogue-euthyphro Man) ; the Euthyphro of the dialogue
+    (declare-fun ancient-writer (Man) Bool) ; the man is an ancient writer
+    (declare-fun says-turned-from-prosecuting (Man Man Man) Bool) ; the first says that the second turned the third away from prosecuting his father ("from prosecuting his father", "from prosecuting")
+    (declare-fun probably-turned-from-prosecuting (Man Man) Bool) ; the first probably turned the second away from prosecuting his father
+  steps:
+    - says: Diogenes Laertius, an ancient writer, says that Socrates turned a Euthyphro away from prosecuting his father.
+      means: (and (ancient-writer diogenes-laertius) (says-turned-from-prosecuting diogenes-laertius socrates reported-euthyphro))
+    - says: The Euthyphro of whom Diogenes Laertius speaks is the Euthyphro of the dialogue.
+      means: (= reported-euthyphro dialogue-euthyphro)
+    - says: If Diogenes Laertius says that Socrates turned a Euthyphro away from prosecuting, Socrates probably did so.
+      means: (forall ((e Man)) (=> (says-turned-from-prosecuting diogenes-laertius socrates e) (probably-turned-from-prosecuting socrates e)))
+    - says: Socrates probably turned the Euthyphro of the dialogue away from prosecuting his father.
+      means: (probably-turned-from-prosecuting socrates dialogue-euthyphro)
+prosecution-risk > There is nothing to find out:
+  declare: |
+    (declare-sort Person 0) ; people and characters
+    (declare-sort Work 0) ; works
+    (declare-const euthyphro Person) ; Euthyphro
+    (declare-const plato Person) ; Plato
+    (declare-const the-work Work) ; the work of fiction by Plato
+    (declare-fun character-in (Person Work) Bool) ; the first is a character in the work
+    (declare-fun fiction (Work) Bool) ; the work is a work of fiction
+    (declare-fun author-of (Work) Person) ; the author of the work
+    (declare-fun settled-after (Person Work) Bool) ; what the character does after the work ends is settled
+    (declare-fun writes-after (Person Person Work) Bool) ; the first writes what the character does after the work ends
+  steps:
+    - says: Euthyphro is a character in a work of fiction by Plato.
+      means: (and (character-in euthyphro the-work) (fiction the-work) (= (author-of the-work) plato))
+    - says: What a character in a work of fiction does after the work ends is settled only if the author writes it.
+      means: (forall ((c Person) (w Work)) (=> (and (character-in c w) (fiction w)) (=> (settled-after c w) (writes-after (author-of w) c w))))
+    - says: Plato does not write what Euthyphro does after the work ends.
+      means: (not (writes-after plato euthyphro the-work))
+    - says: What Euthyphro does after the work ends is not settled.
+      means: (not (settled-after euthyphro the-work))
+"hidden-answer > Yes: the answer that nobody refutes":
+  declare: |
+    (declare-sort Work 0) ; works
+    (declare-sort Answer 0) ; answers
+    (declare-const euthyphro-work Work) ; the Euthyphro
+    (declare-const service-answer Answer) ; the answer that piety is service to the gods
+    (declare-fun work-of-plato (Work) Bool) ; the work is a work of Plato
+    (declare-fun left-unrefuted (Work Answer) Bool) ; the work leaves the answer unrefuted
+    (declare-fun probably-wanted (Answer) Bool) ; the answer is probably the answer that Plato wants the reader to find
+  steps:
+    - says: In the Euthyphro, a work of Plato, only the answer that piety is service to the gods is left unrefuted.
+      means: (and (work-of-plato euthyphro-work) (left-unrefuted euthyphro-work service-answer) (forall ((a Answer)) (=> (left-unrefuted euthyphro-work a) (= a service-answer))))
+    - says: The answer that a work of Plato leaves unrefuted is probably the answer that Plato wants the reader to find.
+      means: (forall ((w Work) (a Answer)) (=> (and (work-of-plato w) (left-unrefuted w a)) (probably-wanted a)))
+    - says: The answer that Plato wants the reader to find is probably that piety is service to the gods.
+      means: (probably-wanted service-answer)
+"hidden-answer > Yes: the answer stands in the Apology":
+  declare: |
+    (declare-sort Activity 0) ; things that are done
+    (declare-sort Aim 0) ; things aimed at or brought about
+    (declare-const questioning Activity) ; the questioning of people by Socrates
+    (declare-const good-souls Aim) ; good souls
+    (declare-fun service-to-god (Activity) Bool) ; it is a service to the god
+    (declare-fun says-in-apology-service (Activity) Bool) ; Socrates says in Plato's Apology that it is a service to the god
+    (declare-fun aims-at (Activity Aim) Bool) ; the activity aims at it
+    (declare-fun brought-about-together (Aim) Bool) ; people and the gods bring it about together
+  steps:
+    - says: The questioning of people by Socrates is, as he says in Plato’s Apology, a service to the god.
+      means: (and (service-to-god questioning) (says-in-apology-service questioning))
+    - says: The questioning of people by Socrates aims at good souls.
+      means: (aims-at questioning good-souls)
+    - says: What a service to the god aims at is what people and the gods bring about together.
+      means: (forall ((s Activity) (g Aim)) (=> (and (service-to-god s) (aims-at s g)) (brought-about-together g)))
+    - says: Good souls are what people and the gods bring about together.
+      means: (brought-about-together good-souls)
+"hidden-answer > Yes: piety is no special skill":
+  declare: |
+    (declare-sort Skill 0) ; skills, and what might be a skill
+    (declare-sort Result 0) ; results
+    (declare-const piety Skill) ; piety
+    (declare-fun is-skill (Skill) Bool) ; it is a skill
+    (declare-fun special-skill (Skill) Bool) ; it is a special skill
+    (declare-fun good (Result) Bool) ; the result is good
+    (declare-fun could-bring-about (Skill Result) Bool) ; the skill could bring about the result
+    (declare-fun brings-about (Skill Result) Bool) ; the skill brings about the result
+  steps:
+    - says: Every good result that a skill could bring about is already brought about by some skill other than piety.
+      means: (forall ((r Result)) (=> (and (good r) (exists ((s Skill)) (and (is-skill s) (could-bring-about s r)))) (exists ((s Skill)) (and (is-skill s) (distinct s piety) (brings-about s r)))))
+    - says: If piety were a special skill, piety would bring about a good result that no other skill brings about.
+      means: (=> (special-skill piety) (exists ((r Result)) (and (good r) (brings-about piety r) (forall ((s Skill)) (=> (and (is-skill s) (distinct s piety)) (not (brings-about s r)))))))
+    - says: Piety is no special skill.
+      means: (not (special-skill piety))
+  truths:
+    - says: A special skill is a skill.
+      means: (forall ((s Skill)) (=> (special-skill s) (is-skill s)))
+    - says: What brings about a result could bring about the result.
+      means: (forall ((s Skill) (r Result)) (=> (brings-about s r) (could-bring-about s r)))
+"hidden-answer > Yes: piety cannot be told apart from justice":
+  declare: |
+    (declare-sort Thing 0) ; things that may be virtues or knowledge
+    (declare-sort Definition 0) ; definitions
+    (declare-const piety Thing) ; piety
+    (declare-const justice Thing) ; justice
+    (declare-fun virtue (Thing) Bool) ; the thing is a virtue
+    (declare-fun knowledge-of-good (Thing) Bool) ; the thing is a knowledge of what is good
+    (declare-fun tells-apart (Definition Thing Thing) Bool) ; the definition tells the first thing apart from the second
+  steps:
+    - says: All virtues are one and the same knowledge of what is good.
+      means: (exists ((k Thing)) (and (knowledge-of-good k) (forall ((v Thing)) (=> (virtue v) (= v k)))))
+    - says: No definition tells apart what is one and the same.
+      means: (forall ((d Definition) (x Thing) (y Thing)) (=> (= x y) (not (tells-apart d x y))))
+    - says: Piety and justice are virtues.
+      means: (and (virtue piety) (virtue justice))
+    - says: No definition tells piety apart from justice.
+      means: (forall ((d Definition)) (not (tells-apart d piety justice)))
+"hidden-answer > Yes: just acts are the care that gods want":
+  declare: |
+    (declare-sort Deed 0) ; kinds of doing
+    (declare-sort Means 0) ; ways by which something is done
+    (declare-const caring-for-gods Deed) ; to care for the gods
+    (declare-const honouring-gods Deed) ; to honour the gods
+    (declare-const truthful-speech Means) ; truthful speech
+    (declare-const just-acts Means) ; just acts
+    (declare-fun people-do-by (Deed Means) Bool) ; people do the deed by the means
+  steps:
+    - says: To care for the gods is to honour the gods.
+      means: (= caring-for-gods honouring-gods)
+    - says: People honour the gods by truthful speech and just acts.
+      means: (and (people-do-by honouring-gods truthful-speech) (people-do-by honouring-gods just-acts))
+    - says: People care for the gods by truthful speech and just acts.
+      means: (and (people-do-by caring-for-gods truthful-speech) (people-do-by caring-for-gods just-acts))
+"hidden-answer > No: Socrates does not know either":
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Matter 0) ; things that can be known
+    (declare-const socrates Person) ; Socrates
+    (declare-const what-piety-is Matter) ; what piety is
+    (declare-fun says-not-know (Person Matter) Bool) ; the person says that the person does not know the matter
+    (declare-fun knows (Person Matter) Bool) ; the person really knows the matter
+  steps:
+    - says: Socrates says that he does not know what piety is.
+      means: (says-not-know socrates what-piety-is)
+    - says: What Socrates says that he does not know, Socrates really does not know.
+      means: (forall ((m Matter)) (=> (says-not-know socrates m) (not (knows socrates m))))
+    - says: Socrates really does not know what piety is.
+      means: (not (knows socrates what-piety-is))
+"forms-here > Yes: the words are those of the later works":
+  declare: |
+    (declare-sort Word 0) ; words
+    (declare-sort Referent 0) ; what words name
+    (declare-const idea Word) ; "idea"
+    (declare-const eidos Word) ; "eidos"
+    (declare-const pattern Word) ; "pattern"
+    (declare-const forms Referent) ; the Forms
+    (declare-fun used-as-later (Word) Bool) ; the Euthyphro uses the word exactly as the later works of Plato do
+    (declare-fun names-in-later (Word Referent) Bool) ; in the later works of Plato the word names it
+    (declare-fun names-in-euthyphro (Word Referent) Bool) ; in the Euthyphro the word names it
+  steps:
+    - says: The Euthyphro uses the words “idea”, “eidos” and “pattern” exactly as the later works of Plato do.
+      means: (and (used-as-later idea) (used-as-later eidos) (used-as-later pattern))
+    - says: In the later works of Plato the words “idea”, “eidos” and “pattern” name the Forms.
+      means: (and (names-in-later idea forms) (names-in-later eidos forms) (names-in-later pattern forms))
+    - says: Words that are used exactly as in later works name what they name in the later works.
+      means: (forall ((w Word) (r Referent)) (=> (used-as-later w) (= (names-in-euthyphro w r) (names-in-later w r))))
+    - says: In the Euthyphro the words “idea”, “eidos” and “pattern” name the Forms.
+      means: (and (names-in-euthyphro idea forms) (names-in-euthyphro eidos forms) (names-in-euthyphro pattern forms))
+"forms-here > No: nothing is said of separate existence":
+  declare: |
+    (declare-sort Teaching 0) ; teachings
+    (declare-sort Work 0) ; works
+    (declare-sort Claim 0) ; what a teaching may say
+    (declare-const forms-teaching Teaching) ; Plato's teaching about the Forms
+    (declare-const euthyphro-work Work) ; the Euthyphro
+    (declare-const forms-apart Claim) ; that forms exist apart from the things people see
+    (declare-fun says-claim (Teaching Claim) Bool) ; the teaching says the claim
+    (declare-fun hints-at (Work Claim) Bool) ; the work at least hints at the claim
+    (declare-fun holds-teaching (Work Teaching) Bool) ; the work holds the teaching
+  steps:
+    - says: Plato’s teaching about the Forms says that forms exist apart from the things people see.
+      means: (says-claim forms-teaching forms-apart)
+    - says: The Euthyphro does not even hint that forms exist apart from the things people see.
+      means: (not (hints-at euthyphro-work forms-apart))
+    - says: A work that does not even hint at what a teaching says does not hold the teaching.
+      means: (forall ((w Work) (t Teaching) (c Claim)) (=> (and (says-claim t c) (not (hints-at w c))) (not (holds-teaching w t))))
+    - says: The Euthyphro does not hold Plato’s teaching about the Forms.
+      means: (not (holds-teaching euthyphro-work forms-teaching))
+forms-here > Not yet, but the later teaching grew from here:
+  declare: |
+    (declare-sort Thing 0) ; works, teachings and other things
+    (declare-const teaching-about-forms Thing) ; Plato's teaching about the Forms
+    (declare-const definitions Thing) ; the definitions that Socrates looked for
+    (declare-const euthyphro-work Thing) ; the Euthyphro
+    (declare-fun grew-chiefly-out-of (Thing Thing) Bool) ; the first grew chiefly out of the second
+    (declare-fun grew-out-of (Thing Thing) Bool) ; the first grew out of the second
+    (declare-fun shows-use-for (Thing Thing) Bool) ; the work shows a use for the thing
+    (declare-fun shows-use-as-patterns (Thing Thing) Bool) ; the work shows a use for the thing, to serve as patterns
+    (declare-fun link-in-growth-of (Thing Thing) Bool) ; the work is a link in the growth of the teaching
+  steps:
+    - says: Plato’s teaching about the Forms grew chiefly out of the definitions that Socrates looked for.
+      means: (grew-chiefly-out-of teaching-about-forms definitions)
+    - says: "The Euthyphro shows a use for the definitions that Socrates looked for: to serve as patterns."
+      means: (and (shows-use-for euthyphro-work definitions) (shows-use-as-patterns euthyphro-work definitions))
+    - says: A work that shows a use for the thing out of which a teaching grew is a link in the growth of the teaching.
+      means: (forall ((w Thing) (x Thing) (t Thing)) (=> (and (shows-use-for w x) (grew-out-of t x)) (link-in-growth-of w t)))
+    - says: The Euthyphro is a link in the growth of Plato’s teaching about the Forms.
+      means: (link-in-growth-of euthyphro-work teaching-about-forms)
+  truths:
+    - says: What grew chiefly out of a thing grew out of it.
+      means: (forall ((t Thing) (x Thing)) (=> (grew-chiefly-out-of t x) (grew-out-of t x)))
+"gods-and-right > Yes: duty does not depend on the will of a god":
+  declare: |
+    (declare-sort Act 0) ; acts
+    (declare-fun pious (Act) Bool) ; the act is pious
+    (declare-fun loved-because-pious (Act) Bool) ; the gods love the act because it is pious
+    (declare-fun pious-because-loved (Act) Bool) ; the act is pious because the gods love it
+    (declare-const duty-depends-on-will-of-a-god Bool) ; what is a duty depends on the will of a god
+  steps:
+    - says: The gods love an act because it is pious, and no act is pious because the gods love it.
+      means: (and (forall ((a Act)) (=> (pious a) (loved-because-pious a))) (forall ((a Act)) (not (pious-because-loved a))))
+    - says: If no act is pious because the gods love it, what is a duty does not depend on the will of a god.
+      means: (=> (forall ((a Act)) (not (pious-because-loved a))) (not duty-depends-on-will-of-a-god))
+    - says: What is a duty does not depend on the will of a god.
+      means: (not duty-depends-on-will-of-a-god)
+"gods-and-right > Yes: the gods themselves are bound":
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Claim 0) ; what somebody may hold
+    (declare-const socrates Person) ; Socrates
+    (declare-const piety-fixed Claim) ; that piety is what it is, whatever the gods prefer
+    (declare-const piety-standard Claim) ; that piety is a standard for gods and people alike
+    (declare-fun holds (Person Claim) Bool) ; the person holds the claim
+  steps:
+    - says: Socrates holds that piety is what it is, whatever the gods prefer.
+      means: (holds socrates piety-fixed)
+    - says: Whoever holds that piety is what it is, whatever the gods prefer, holds piety to be a standard for gods and people alike.
+      means: (forall ((p Person)) (=> (holds p piety-fixed) (holds p piety-standard)))
+    - says: Socrates holds piety to be a standard for gods and people alike.
+      means: (holds socrates piety-standard)
+"gods-and-right > No: only that piety is not the same as being loved":
+  declare: |
+    (declare-sort Argument 0) ; arguments
+    (declare-sort Property 0) ; ways of being
+    (declare-const the-argument Argument) ; the argument
+    (declare-const being-pious Property) ; being pious
+    (declare-const being-god-loved Property) ; being loved by the gods
+    (declare-fun shows-only-not-same (Argument Property Property) Bool) ; the argument shows only that the two are not the same
+    (declare-fun leaves-open-dependence (Argument Property Property) Bool) ; the argument leaves open whether the first depends on the second
+  steps:
+    - says: The argument shows only that being pious and being loved by the gods are not the same.
+      means: (shows-only-not-same the-argument being-pious being-god-loved)
+    - says: An argument that shows only that two things are not the same leaves open whether the first depends on the second.
+      means: (forall ((a Argument) (x Property) (y Property)) (=> (shows-only-not-same a x y) (leaves-open-dependence a x y)))
+    - says: The argument leaves open whether being pious depends on being loved by the gods.
+      means: (leaves-open-dependence the-argument being-pious being-god-loved)
+gods-and-right > The question holds for one God as well:
+  declare: |
+    (declare-sort Question 0) ; questions
+    (declare-const loved-question Question) ; the question whether an act is pious because it is loved
+    (declare-fun turns-on-gods-agreeing (Question) Bool) ; the question turns on whether the gods agree
+    (declare-fun askable-about-one-god (Question) Bool) ; the question can be asked about one God as well
+  steps:
+    - says: The question whether an act is pious because it is loved does not turn on whether the gods agree.
+      means: (not (turns-on-gods-agreeing loved-question))
+    - says: A question that does not turn on whether the gods agree can be asked about one God as well.
+      means: (forall ((q Question)) (=> (not (turns-on-gods-agreeing q)) (askable-about-one-god q)))
+    - says: The question whether an act is pious because it is loved can be asked about one God as well.
+      means: (askable-about-one-god loved-question)
+gods-and-right > For a God who knows all, the two halves coincide:
+  declare: |
+    (declare-sort Thing 0) ; what can be wanted or be good
+    (declare-const the-good Thing) ; the good
+    (declare-fun god-wants (Thing) Bool) ; God wants the thing
+    (declare-fun is-good (Thing) Bool) ; the thing is good
+    (declare-fun god-wants-because-it-is-good (Thing) Bool) ; the reason God wants the thing is that it is good
+    (declare-fun defined-as-what-god-wants (Thing) Bool) ; the thing is defined as what God wants
+    (declare-const two-halves-coincide Bool) ; the question's two halves coincide
+  steps:
+    - says: God wants the good because the good is good.
+      means: (and (god-wants the-good) (is-good the-good) (god-wants-because-it-is-good the-good))
+    - says: The good is defined as what God wants.
+      means: (defined-as-what-god-wants the-good)
+    - says: If God wants the good because it is good, and the good is defined as what God wants, the question’s two halves coincide.
+      means: (=> (and (and (god-wants the-good) (is-good the-good) (god-wants-because-it-is-good the-good)) (defined-as-what-god-wants the-good)) two-halves-coincide)
+    - says: The question’s two halves coincide.
+      means: two-halves-coincide
+"whose-religion > Yes: the common belief, held and acted on":
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const euthyphro Person) ; Euthyphro
+    (declare-fun believes-as-others (Person) Bool) ; the person believes what other Athenians believe about the gods
+    (declare-fun acts-on-belief (Person) Bool) ; the person acts on the belief
+    (declare-fun stands-for-serious-belief (Person) Bool) ; the person stands for the common belief taken seriously
+  steps:
+    - says: Euthyphro believes what other Athenians believe about the gods, and also acts on the belief.
+      means: (and (believes-as-others euthyphro) (acts-on-belief euthyphro))
+    - says: Whoever believes what other Athenians believe about the gods, and also acts on the belief, stands for the common belief taken seriously.
+      means: (forall ((p Person)) (=> (and (believes-as-others p) (acts-on-belief p)) (stands-for-serious-belief p)))
+    - says: Euthyphro stands for the common belief taken seriously.
+      means: (stands-for-serious-belief euthyphro)
+"whose-religion > No: he is a member of a sect":
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-const euthyphro Person) ; Euthyphro
+    (declare-const socrates Person) ; Socrates
+    (declare-fun athenians-laugh-at-what-says-about-gods (Person) Bool) ; the Athenians laugh at what the person says about the gods
+    (declare-fun sides-with (Person Person) Bool) ; the first sides with the second
+    (declare-fun counts-himself-among-slandered (Person) Bool) ; the person counts himself among the people whom the city slanders
+    (declare-fun stands-for-religion-of-athens (Person) Bool) ; the person stands for the religion of Athens
+  steps:
+    - says: The Athenians laugh at what Euthyphro says about the gods.
+      means: (athenians-laugh-at-what-says-about-gods euthyphro)
+    - says: Euthyphro sides with Socrates, and counts himself among the people whom the city slanders.
+      means: (and (sides-with euthyphro socrates) (counts-himself-among-slandered euthyphro))
+    - says: Whoever sides with Socrates, and says about the gods what the Athenians laugh at, does not stand for the religion of Athens.
+      means: (forall ((p Person)) (=> (and (sides-with p socrates) (athenians-laugh-at-what-says-about-gods p)) (not (stands-for-religion-of-athens p))))
+    - says: Euthyphro does not stand for the religion of Athens.
+      means: (not (stands-for-religion-of-athens euthyphro))
+"whose-religion > Nearly: a common fear in an uncommon case":
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Act 0) ; things done
+    (declare-sort Motive 0) ; what a person acts from
+    (declare-sort View 0) ; views of life
+    (declare-const euthyphro Person) ; Euthyphro
+    (declare-const prosecuting-own-father Act) ; Euthyphro's prosecuting his own father
+    (declare-const fear-of-pollution Motive) ; the fear of pollution
+    (declare-fun does (Person Act) Bool) ; the person does the thing
+    (declare-fun acts-from (Person Act Motive) Bool) ; the person does the thing from the motive
+    (declare-fun belongs-to (Motive View) Bool) ; the motive belongs to the view of life
+    (declare-fun shared-by-all-greek-public-life (View) Bool) ; all of Greek public life shares the view
+    (declare-fun hardly-irrational-in (Person Act) Bool) ; the person, in doing the thing, can hardly be called irrational
+  steps:
+    - says: Euthyphro prosecutes his own father from the fear of pollution.
+      means: (and (does euthyphro prosecuting-own-father) (acts-from euthyphro prosecuting-own-father fear-of-pollution))
+    - says: The fear of pollution belongs to a view of life that all of Greek public life shares.
+      means: (exists ((v View)) (and (belongs-to fear-of-pollution v) (shared-by-all-greek-public-life v)))
+    - says: Whoever acts from what belongs to a view of life that all of Greek public life shares can hardly be called irrational.
+      means: (forall ((x Person) (a Act) (m Motive) (v View)) (=> (and (acts-from x a m) (belongs-to m v) (shared-by-all-greek-public-life v)) (hardly-irrational-in x a)))
+    - says: Euthyphro, in prosecuting his own father, can hardly be called irrational.
+      means: (hardly-irrational-in euthyphro prosecuting-own-father)
+"defence-of-socrates > Yes: blind faith, not free thought, turns the son against the father":
+  declare: |
+    (declare-sort Work 0) ; works
+    (declare-sort Force 0) ; ways of thinking or believing
+    (declare-sort Deed 0) ; what a way of thinking or believing may do
+    (declare-const clouds Work) ; the Clouds
+    (declare-const euthyphro-work Work) ; the Euthyphro
+    (declare-const free-thought Force) ; free thought
+    (declare-const faith-in-old-stories Force) ; faith in the old stories
+    (declare-const turns-son-against-father Deed) ; turning a son against his father
+    (declare-fun comedy (Work) Bool) ; the work is a comedy
+    (declare-fun teaching-of-socrates (Force) Bool) ; it is the teaching of Socrates
+    (declare-fun is-faith (Force) Bool) ; it is faith
+    (declare-fun does-in (Work Force Deed) Bool) ; in the work the force does the deed
+    (declare-fun turns-back-reproach (Work Work) Bool) ; the first work turns the reproach of the second back
+  steps:
+    - says: In the comedy the Clouds free thought, the teaching of Socrates, turns a son against his father.
+      means: (and (comedy clouds) (teaching-of-socrates free-thought) (does-in clouds free-thought turns-son-against-father))
+    - says: In the Euthyphro faith in the old stories turns a son against his father.
+      means: (does-in euthyphro-work faith-in-old-stories turns-son-against-father)
+    - says: A work in which faith does what free thought does in a comedy turns the reproach of the comedy back.
+      means: (forall ((w Work) (c Work) (f Force) (d Deed)) (=> (and (comedy c) (is-faith f) (does-in c free-thought d) (does-in w f d)) (turns-back-reproach w c)))
+    - says: The Euthyphro turns the reproach of the comedy the Clouds back.
+      means: (turns-back-reproach euthyphro-work clouds)
+  truths:
+    - says: Faith in the old stories is faith.
+      means: (is-faith faith-in-old-stories)
+"defence-of-socrates > Yes: jurors cannot judge what an expert cannot explain":
+  declare: |
+    (declare-sort Agent 0) ; people and juries
+    (declare-const euthyphro Agent) ; Euthyphro
+    (declare-const socrates Agent) ; Socrates
+    (declare-fun expert (Agent) Bool) ; the one is an expert
+    (declare-fun expert-in-religion (Agent) Bool) ; the one is an expert in religion
+    (declare-fun can-say-piety (Agent) Bool) ; the one can say what piety is
+    (declare-fun helps (Agent Agent) Bool) ; the first helps the second
+    (declare-fun jury-by-lot (Agent) Bool) ; the one is a jury chosen by lot
+    (declare-fun can-hardly-say-piety (Agent) Bool) ; the one can hardly say what piety is
+    (declare-fun can-hardly-judge-impiety (Agent) Bool) ; the one can hardly judge a charge of impiety well
+  steps:
+    - says: Euthyphro, an expert in religion, cannot say what piety is, although Socrates helps him.
+      means: (and (expert-in-religion euthyphro) (not (can-say-piety euthyphro)) (helps socrates euthyphro))
+    - says: If an expert cannot say what piety is, a jury chosen by lot can hardly say what piety is.
+      means: (=> (exists ((e Agent)) (and (expert e) (not (can-say-piety e)))) (forall ((j Agent)) (=> (jury-by-lot j) (can-hardly-say-piety j))))
+    - says: Whoever can hardly say what piety is can hardly judge a charge of impiety well.
+      means: (forall ((x Agent)) (=> (can-hardly-say-piety x) (can-hardly-judge-impiety x)))
+    - says: A jury chosen by lot can hardly judge a charge of impiety well.
+      means: (forall ((j Agent)) (=> (jury-by-lot j) (can-hardly-judge-impiety j)))
+  truths:
+    - says: An expert in religion is an expert.
+      means: (forall ((x Agent)) (=> (expert-in-religion x) (expert x)))
+"defence-of-socrates > Yes: Socrates is no sectarian":
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Sect 0) ; sects
+    (declare-sort Stories 0) ; kinds of stories about the gods
+    (declare-sort Work 0) ; written works
+    (declare-const socrates Person) ; Socrates
+    (declare-const believers Sect) ; the ascetic believers
+    (declare-const like-euthyphros Stories) ; stories about the gods like those of Euthyphro
+    (declare-const euthyphro-work Work) ; the Euthyphro
+    (declare-fun ascetic-believers (Sect) Bool) ; the sect is one of ascetic believers
+    (declare-fun seen-in-company (Person Sect) Bool) ; the person was seen in the company of the sect
+    (declare-fun told (Sect Stories) Bool) ; the sect told the stories
+    (declare-fun shows-far-from-believing (Work Person Stories) Bool) ; the work shows that the person is far from believing the stories
+    (declare-fun defends (Work Person) Bool) ; the work defends the person
+  steps:
+    - says: Socrates was seen in the company of ascetic believers, a sect that told stories about the gods like those of Euthyphro.
+      means: (and (seen-in-company socrates believers) (ascetic-believers believers) (told believers like-euthyphros))
+    - says: The Euthyphro shows that Socrates is far from believing stories about the gods like those of Euthyphro.
+      means: (shows-far-from-believing euthyphro-work socrates like-euthyphros)
+    - says: A work that shows a man to be far from believing stories told by a sect in whose company he was seen defends him.
+      means: (forall ((w Work) (p Person) (k Stories)) (=> (and (shows-far-from-believing w p k) (exists ((s Sect)) (and (told s k) (seen-in-company p s)))) (defends w p)))
+    - says: The Euthyphro defends Socrates.
+      means: (defends euthyphro-work socrates)
+defence-of-socrates > Yes, but not the best one:
+  declare: |
+    (declare-sort Work 0) ; works
+    (declare-const euthyphro-work Work) ; the Euthyphro
+    (declare-fun socrates-looks-down-on-poor-man (Work) Bool) ; in the work Socrates looks down on a poor man (the dead labourer)
+    (declare-fun socrates-denies-being-teacher (Work) Bool) ; in the work Socrates denies being a teacher
+    (declare-fun best-defence-of-socrates (Work) Bool) ; the work is the best defence of Socrates
+  steps:
+    - says: In the Euthyphro Socrates looks down on the dead labourer, a poor man, and does not deny being a teacher.
+      means: (and (socrates-looks-down-on-poor-man euthyphro-work) (not (socrates-denies-being-teacher euthyphro-work)))
+    - says: A work in which Socrates looks down on a poor man, and does not deny being a teacher, is not his best defence.
+      means: (forall ((w Work)) (=> (and (socrates-looks-down-on-poor-man w) (not (socrates-denies-being-teacher w))) (not (best-defence-of-socrates w))))
+    - says: The Euthyphro is not the best defence of Socrates.
+      means: (not (best-defence-of-socrates euthyphro-work))
+"defence-of-socrates > More than a defence: Plato does not soften Socrates":
+  declare: |
+    (declare-sort Writer 0) ; writers
+    (declare-sort Work 0) ; works
+    (declare-sort Saying 0) ; things said
+    (declare-const plato Writer) ; Plato
+    (declare-const euthyphro-work Work) ; the Euthyphro
+    (declare-fun lets-socrates-say (Writer Work Saying) Bool) ; in the work the writer lets Socrates say the thing
+    (declare-fun about-religion (Saying) Bool) ; the thing is about religion
+    (declare-fun might-support-charge (Saying) Bool) ; the thing might support the charge against Socrates
+    (declare-fun wants-only-to-defend (Writer Work) Bool) ; in the work the writer wants only to defend Socrates
+  steps:
+    - says: In the Euthyphro Plato lets Socrates say things about religion that might support the charge against Socrates.
+      means: (exists ((s Saying)) (and (lets-socrates-say plato euthyphro-work s) (about-religion s) (might-support-charge s)))
+    - says: A writer who wants only to defend Socrates does not let Socrates say things that might support the charge against Socrates.
+      means: (forall ((a Writer) (w Work)) (=> (wants-only-to-defend a w) (not (exists ((s Saying)) (and (lets-socrates-say a w s) (might-support-charge s))))))
+    - says: In the Euthyphro Plato does not want only to defend Socrates.
+      means: (not (wants-only-to-defend plato euthyphro-work))
+why-no-end > To shake false certainty:
+  declare: |
+    (declare-sort Thing 0) ; things that can be worth while
+    (declare-const questions-of-socrates Thing) ; the questions of Socrates
+    (declare-fun brings-out-ignorance (Thing) Bool) ; it brings out that people do not know what they feel sure of
+    (declare-fun worth-while-without-answer (Thing) Bool) ; it is worth while without a new answer
+  steps:
+    - says: The questions of Socrates bring out that people do not know what they feel sure of.
+      means: (brings-out-ignorance questions-of-socrates)
+    - says: Bringing out that people do not know what they feel sure of is worth while without a new answer.
+      means: (forall ((x Thing)) (=> (brings-out-ignorance x) (worth-while-without-answer x)))
+    - says: The questions of Socrates are worth while without a new answer.
+      means: (worth-while-without-answer questions-of-socrates)
+why-no-end > To let the other examine himself:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Offer 0) ; offers
+    (declare-const socrates Person) ; Socrates
+    (declare-const euthyphro Person) ; Euthyphro
+    (declare-const end-offer Offer) ; the offer at the end of the Euthyphro
+    (declare-fun made-by (Offer Person) Bool) ; the person makes the offer
+    (declare-fun offer-to-examine (Offer Person) Bool) ; the offer is to go on with the examination of the person
+    (declare-fun calls-on-to-examine (Offer Person) Bool) ; the offer calls on the person to go on examining what the person thinks the person knows
+  steps:
+    - says: At the end of the Euthyphro Socrates offers to go on with the examination of Euthyphro.
+      means: (and (made-by end-offer socrates) (offer-to-examine end-offer euthyphro))
+    - says: An offer to go on with the examination of a man calls on the man to go on examining what he thinks he knows.
+      means: (forall ((o Offer) (p Person)) (=> (offer-to-examine o p) (calls-on-to-examine o p)))
+    - says: The offer at the end of the Euthyphro calls on Euthyphro to go on examining what he thinks he knows.
+      means: (calls-on-to-examine end-offer euthyphro)
+why-no-end > Because nobody knows enough to do violence for piety:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-fun in-conversation (Person) Bool) ; the person is in the conversation
+    (declare-fun would-be-justified-in-violence (Person) Bool) ; the person would be justified in doing violence in the name of piety
+    (declare-fun knows-exactly-what-piety-is (Person) Bool) ; the person knows exactly what piety is
+  steps:
+    - says: Whoever would be justified in doing violence in the name of piety knows exactly what piety is.
+      means: (forall ((p Person)) (=> (would-be-justified-in-violence p) (knows-exactly-what-piety-is p)))
+    - says: As the open ending shows, nobody in the conversation knows exactly what piety is.
+      means: (forall ((p Person)) (=> (in-conversation p) (not (knows-exactly-what-piety-is p))))
+    - says: Nobody in the conversation would be justified in doing violence in the name of piety.
+      means: (forall ((p Person)) (=> (in-conversation p) (not (would-be-justified-in-violence p))))
+why-no-end > Because asking is itself the piety of Socrates:
+  declare: |
+    (declare-sort Thing 0) ; things that can consist in something
+    (declare-const piety-of-socrates Thing) ; the piety of Socrates
+    (declare-fun consists-in-asking (Thing) Bool) ; it consists in asking what piety is, in the knowledge that human wisdom has limits
+    (declare-fun ends-with-answer (Thing) Bool) ; it ends with an answer
+  steps:
+    - says: The piety of Socrates consists in asking what piety is, in the knowledge that human wisdom has limits.
+      means: (consists-in-asking piety-of-socrates)
+    - says: What consists in asking what piety is, in the knowledge that human wisdom has limits, does not end with an answer.
+      means: (forall ((x Thing)) (=> (consists-in-asking x) (not (ends-with-answer x))))
+    - says: The piety of Socrates does not end with an answer.
+      means: (not (ends-with-answer piety-of-socrates))
+why-no-end > To show philosophy in the place of tragedy:
+  declare: |
+    (declare-sort Work 0) ; works
+    (declare-const euthyphro-work Work) ; the Euthyphro
+    (declare-const poets-told-of-acts Bool) ; the tragic poets told of acts both pious and impious
+    (declare-const poets-asked Bool) ; the tragic poets asked what piety is
+    (declare-fun asks-what-piety-is (Work) Bool) ; the work asks what piety is
+    (declare-fun philosophy-for-tragedy (Work) Bool) ; the work puts philosophy in the place of tragedy
+  steps:
+    - says: The tragic poets told of acts both pious and impious, and did not ask what piety is.
+      means: (and poets-told-of-acts (not poets-asked))
+    - says: The Euthyphro asks what piety is.
+      means: (asks-what-piety-is euthyphro-work)
+    - says: A work that asks what piety is, when the tragic poets did not, puts philosophy in the place of tragedy.
+      means: (forall ((w Work)) (=> (and (asks-what-piety-is w) (not poets-asked)) (philosophy-for-tragedy w)))
+    - says: The Euthyphro puts philosophy in the place of tragedy.
+      means: (philosophy-for-tragedy euthyphro-work)
+when-written > Early among the works of Plato:
+  declare: |
+    (declare-sort Work 0) ; works
+    (declare-const euthyphro-work Work) ; the Euthyphro
+    (declare-fun in-language-and-form-of-earlier-works (Work) Bool) ; the work is in the language and form of Plato's earlier works
+    (declare-fun probably-written-early (Work) Bool) ; the work was probably written early
+  steps:
+    - says: The language and form of the Euthyphro are those of Plato’s earlier works.
+      means: (in-language-and-form-of-earlier-works euthyphro-work)
+    - says: A work in the language and form of Plato’s earlier works was probably written early.
+      means: (forall ((w Work)) (=> (in-language-and-form-of-earlier-works w) (probably-written-early w)))
+    - says: The Euthyphro was probably written early.
+      means: (probably-written-early euthyphro-work)
+when-written > Some years later, after the Apology:
+  declare: |
+    (declare-sort Person 0) ; people
+    (declare-sort Work 0) ; written works
+    (declare-sort Event 0) ; cases and trials
+    (declare-const plato Person) ; Plato
+    (declare-const euthyphro-work Work) ; the Euthyphro
+    (declare-const case-of-euthyphro Event) ; the case of Euthyphro
+    (declare-const trial-of-socrates Event) ; the trial of Socrates
+    (declare-fun knowingly-sets-years-too-late (Person Event) Bool) ; the person knowingly sets the case years too late
+    (declare-fun sets-beside (Person Event Event) Bool) ; the person sets the first event beside the second
+    (declare-fun wrote-when-false-date-unnoticed (Person Work) Bool) ; the person wrote the work when readers no longer noticed the false date
+    (declare-fun wrote-considerable-years-after (Person Work Event) Bool) ; the person wrote the work a considerable number of years after the event
+  steps:
+    - says: Plato knowingly sets the case of Euthyphro years too late, beside the trial of Socrates.
+      means: (and (knowingly-sets-years-too-late plato case-of-euthyphro) (sets-beside plato case-of-euthyphro trial-of-socrates))
+    - says: If Plato knowingly sets the case of Euthyphro years too late, Plato wrote the Euthyphro when readers no longer noticed the false date.
+      means: (=> (knowingly-sets-years-too-late plato case-of-euthyphro) (wrote-when-false-date-unnoticed plato euthyphro-work))
+    - says: If Plato wrote the Euthyphro when readers no longer noticed the false date, Plato wrote it a considerable number of years after the trial.
+      means: (=> (wrote-when-false-date-unnoticed plato euthyphro-work) (wrote-considerable-years-after plato euthyphro-work trial-of-socrates))
+    - says: Plato wrote the Euthyphro a considerable number of years after the trial of Socrates.
+      means: (wrote-considerable-years-after plato euthyphro-work trial-of-socrates)
+when-written > Late, and probably by a pupil:
+  declare: |
+    (declare-sort Work 0) ; works
+    (declare-const euthyphro-work Work) ; the Euthyphro
+    (declare-fun takes-up-late-questions (Work) Bool) ; the work takes up questions discussed late in Plato's life
+    (declare-fun depends-on-other-works (Work) Bool) ; the work depends on other works
+    (declare-fun probably-pupils-late-work (Work) Bool) ; the work is probably a pupil's late work
+  steps:
+    - says: The Euthyphro takes up questions discussed late in Plato’s life, and depends on other works.
+      means: (and (takes-up-late-questions euthyphro-work) (depends-on-other-works euthyphro-work))
+    - says: A work that takes up questions discussed late in Plato’s life, and depends on other works, is probably a pupil’s late work.
+      means: (forall ((w Work)) (=> (and (takes-up-late-questions w) (depends-on-other-works w)) (probably-pupils-late-work w)))
+    - says: The Euthyphro is probably a pupil’s late work.
+      means: (probably-pupils-late-work euthyphro-work)

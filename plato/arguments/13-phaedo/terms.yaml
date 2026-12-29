@@ -1,0 +1,89 @@
+# The terms that later places link to, each explained once in the running text
+# where it first comes up; the parts are explained in ../02-crito/terms.yaml.
+
+- id: apology-work
+  match: "(?:Plato’s|[Tt]he) Apology"
+
+- id: apollo
+  match: "Apollo"
+
+- id: theseus
+  match: "Theseus"
+
+- id: phaedo
+  match: "(?<![Tt]he |s |“|In |’s )Phaedo(?! [0-9])"
+  once: true
+
+- id: echecrates
+  match: "Echecrates|Phlius"
+
+- id: simmias-cebes
+  match: "Simmias|Cebes"
+  once: true
+
+- id: philolaus
+  match: "Philolaus"
+
+- id: pythagoreans
+  match: "Pythagoreans?"
+  once: true
+
+- id: hades
+  match: "Hades|world of the dead"
+  once: true
+
+- id: evenus
+  match: "Evenus"
+
+- id: phroura
+  match: "phroura"
+
+- id: orphics
+  match: "Orphics?|mysteries"
+  once: true
+
+- id: forms
+  match: "[Ff]orms(?= |,|\\.|;|:)"
+  once: true
+
+- id: tertullian
+  match: "Tertullian"
+  once: true
+
+- id: anaxagoras
+  match: "Anaxagoras"
+  once: true
+
+- id: recollection
+  match: "[Rr]ecollection"
+  once: true
+
+- id: meno-work
+  match: "(?:Plato’s|[Tt]he) Meno"
+
+- id: lucretius
+  match: "Lucretius|Epicurus"
+  once: true
+
+- id: attunement
+  match: "[Aa]ttunement"
+  once: true
+
+- id: misology
+  match: "[Hh]atred of arguments|[Hh]aters of arguments"
+  once: true
+
+- id: second-voyage
+  match: "[Ss]econd voyage"
+  once: true
+
+- id: crito-person
+  match: "(?<![Tt]he |Plato’s |“)Crito(?! [0-9])"
+  once: true
+
+- id: asclepius
+  match: "Asclepius"
+  once: true
+
+- id: republic-work
+  match: "(?:Plato’s|[Tt]he) Republic"

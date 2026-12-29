@@ -1,0 +1,126 @@
+# What the page of Plato's Euthyphro is made of, apart from the arguments; the
+# parts are explained in ../02-crito/topic.yaml.
+
+slug: euthyphro
+philosopher: plato
+philosopherName: Plato
+short: "Euthyphro"
+when: "Shortly before Socrates’ trial"
+passage: "Euthyphro 2a–16a"
+summary: >-
+  Socrates, charged with impiety, asks a seer who is prosecuting his own father
+  to say what piety is.
+primary: plato
+done: "2026-12-28"
+
+intro: >-
+  The philosopher Socrates has been charged with impiety, which means wrongdoing in matters that concern the gods. The first hearing in such cases is held by the
+  [[d:king-archon|King Archon]], a yearly official of Athens who had taken over the religious duties of the former kings [^burnet1924:who-may-prosecute]. In front of
+  his office [^plato:porch] Socrates meets Euthyphro, a [[d:seer|seer]], who claims to know from signs and by inspiration what the gods want and what will happen
+  [^pascual2020:why-euthyphro]. Euthyphro has come to prosecute his own father for the death of a hired man. Euthyphro says that he knows exactly what piety demands, and
+  Socrates asks him what piety is. The work, written by Plato, a follower of Socrates, is the conversation of the two men, held shortly before the trial at which Socrates was
+  condemned to death. What Socrates said at the trial, Plato tells in [[d:apology-work|the Apology]].
+
+# The first key argument opens the page: Euthyphro's own case.
+key: [euthyphro-case, no-answer, prosecution-risk]
+central: [no-answer]
+disputes: [hidden-answer, forms-here, gods-and-right, whose-religion, defence-of-socrates, why-no-end, when-written]
+replies: [family-objects, doubt-stories]
+
+parts:
+  - title: "Euthyphro’s case against his father"
+    intro: >-
+      Euthyphro is a man of whom little is known outside the work. The scholar John Burnet thinks that he may be the same Euthyphro whom Plato mentions in another work, the Cratylus, as an eager interpreter of the origins of words
+      [^burnet1924:sectary]. In the conversation he appears as a specialist in everything that concerns the gods, and he sees his lawsuit as a case for a specialist.
+
+
+      Two ideas have to be known in order to follow him. Piety, in Greek hosion, is wider than the English word: whatever divine law commands or permits is hosion
+      [^pascual2020:hosion], in rites and also in conduct towards other people, above all parents. “Holy”, in the translation by Jowett, means the same. The other idea is
+      [[d:pollution|pollution]], in Greek miasma, the stain that a killing leaves on the killer and on everybody who knowingly lives with him
+      [^gilley2019:miasma][^bohacek2015:miasma]. A killing was therefore not only a private matter, and a city that let a killer go about freely had to fear for itself.
+    sections:
+      - title: "Why Euthyphro goes to court"
+        until: euthyphro-case
+      - title: "What speaks against Euthyphro"
+        until: doubt-stories
+  - title: "The first answer: what Euthyphro is doing"
+    intro: >-
+      A man who is about to be tried for impiety stands before a man who says that he understands piety better than anybody else. Socrates recognises the opportunity at once. If Euthyphro teaches him what piety is, he will
+      know what to say to his judges.
+    sections:
+      - title: "Socrates asks to be taught"
+        until: why-ask
+      - title: "What an answer has to do"
+        until: one-form
+      - title: "An example instead of an answer"
+        until: example-fails
+  - title: "The second answer: what the gods love"
+    intro: >-
+      Euthyphro tries again, and says that piety is what the gods love, and many people since have said something similar about what is right.
+      The answer is general, easy to remember and sounds devout. Socrates examines it twice, first for gods who quarrel and then for gods who agree.
+    sections:
+      - title: "Gods who quarrel"
+        until: loved-and-hated
+      - title: "Euthyphro’s own case once more"
+        until: no-proof
+      - title: "The love of one god"
+        until: some-god-fails
+      - title: "What comes first, the love or the piety"
+        until: not-what-makes-pious
+      - title: "Two names for one thing?"
+        until: pious-not-god-dear
+      - title: "The love of all the gods"
+        until: dear-fails
+  - title: "Piety as a part of justice"
+    intro: >-
+      Two answers have failed, and Euthyphro does not know how to continue. Now Socrates himself says where to look. Whatever is pious, he thinks, must also be just, and perhaps the way to piety leads
+      through justice. Euthyphro takes up the suggestion, and tries three times to say which part of justice piety is.
+    sections:
+      - title: "How one thing is a part of another"
+        until: part-of-justice
+      - title: "Care for the gods"
+        until: care-fails
+      - title: "Service to the gods"
+        until: service-unanswered
+      - title: "Prayer and sacrifice"
+        until: last-answer-fails
+      - title: "Three attempts together"
+        until: justice-part-fails
+  - title: "Where the conversation ends"
+    intro: >-
+      The conversation has returned to its beginning. No answer has been found, and yet something has been shown about Euthyphro, who came to the court with a serious charge and a great deal of
+      confidence.
+    sections:
+      - title: "What Euthyphro has said"
+        until: no-answer
+      - title: "What follows for Euthyphro"
+        until: prosecution-risk
+  - title: "Questions about the whole work"
+    intro: >-
+      The Euthyphro is short and ends without a result. Scholars have asked what Plato intended with such a work. Some look for an answer hidden in it, others for a theory that is just beginning,
+      and others again for a judgment on Athens, which put Socrates to death for impiety.
+    sections:
+      - title: "What the work teaches"
+        until: gods-and-right
+      - title: "What the work says about Athens and Socrates"
+        until: defence-of-socrates
+      - title: "How the work was written"
+        until: when-written
+
+gaps:
+  - >-
+    Several studies that scholars often cite on the Euthyphro were not read, because none of them is freely
+    accessible: Geach’s article of 1966, Cohen’s of 1971, McPherran’s The Religion of Socrates, and the books of
+    Allen and Vlastos. The views in these studies appear only as other works report them.
+  - >-
+    The view that piety is service to the gods for the sake of human souls rests here mainly on one doctoral
+    thesis, by Cox, which discusses the older scholarship at length.
+  - >-
+    Three of the works read are students’ theses and one is an article in a journal for students’ work.
+    Statements from these four works are given under the names of the authors.
+  - >-
+    Of the books by Grote, Shorey, Taylor and Zeller, and of the entry by Woodruff in the Stanford Encyclopedia
+    of Philosophy, only the parts on the Euthyphro were read.
+  - >-
+    Plato’s Republic, Gorgias, Laches, Meno and Protagoras were not read. Passages from the five works are cited
+    as the works read give them.

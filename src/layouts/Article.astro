@@ -1,0 +1,69 @@
+---
+// The page of one work, or of a survey: every argument after the arguments its steps rest on,
+// then the sources. A name or word is explained in the running text where it first comes up.
+// The chart of the work stands beside the text and marks the argument being
+// read.
+import Base from "./Base.astro";
+import ArgBody from "../components/ArgBody.astro";
+import Sources from "../components/Sources.astro";
+import Chart from "../components/Chart.astro";
+import Peeks from "../components/Peeks.astro";
+import Prose from "../components/Prose.astro";
+import { downloads } from "../lib/file";
+import { argument, bridge, numbersOf, type Topic } from "../lib/content";
+
+interface Props {
+	topic: Topic;
+}
+const { topic } = Astro.props;
+const numbers = numbersOf(topic);
+let from = 0;
+const parts = topic.parts.map((part) => ({
+	title: part.title,
+	intro: part.intro,
+	sections: part.sections.map((section) => {
+		const to = topic.order.indexOf(section.until) + 1;
+		const args = topic.order.slice(from, to).map((id) => argument(topic, id));
+		from = to;
+		return { title: section.title, args };
+	}),
+}));
+---
+
+<Base title={topic.title} description={`${topic.when}. ${topic.summary}`} notice depth={4} files={downloads(topic)}>
+	{topic.philosopher && <nav class="crumbs" aria-label="Where this page is"><a href="/works/">Works</a></nav>}
+	<hgroup>
+		<h1>{topic.title}</h1>
+		<p class="when">{topic.when}</p>
+	</hgroup>
+	<Prose topic={topic} text={topic.intro} mode="here" numbers={numbers} name="lead" />
+
+	{
+		parts.map((part) => (
+			<>
+				<h2 class="part">{part.title}</h2>
+				<Prose topic={topic} text={part.intro} mode="here" numbers={numbers} />
+				{part.sections.map((section) => (
+					<>
+						<h3 class="section">{section.title}</h3>
+						{section.args.map((arg, i) => (
+							<>
+								<Prose topic={topic} text={bridge(section.args[i - 1]?.after, arg.before)} mode="here" numbers={numbers} />
+								<section class="full-arg" data-reads={arg.id}>
+									<ArgBody topic={topic} arg={arg} mode="here" numbers={numbers}>
+										<h4 class="card-title" id={arg.id}>{arg.title}</h4>
+									</ArgBody>
+								</section>
+							</>
+						))}
+						<Prose topic={topic} text={section.args.at(-1)!.after} mode="here" numbers={numbers} />
+					</>
+				))}
+			</>
+		))
+	}
+
+	<Sources topic={topic} numbers={numbers} gaps />
+	<Chart slot="chart" topic={topic} mode="here" />
+	<Peeks slot="late" topic={topic} />
+</Base>

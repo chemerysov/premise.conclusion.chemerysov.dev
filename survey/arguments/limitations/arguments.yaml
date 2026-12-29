@@ -1,0 +1,942 @@
+# The arguments of the survey on premises and conclusions. The parts of an entry are
+# explained in ../../../plato/arguments/02-crito/arguments.yaml. Nobody's text stands behind a survey, so every
+# premise is a scholar's or unstated, and no argument names a passage.
+
+# Can an argument be written as premises and a conclusion without changing it?
+
+- id: premises-unstated
+  title: "Writers leave some of their premises unstated"
+  speaker: "Davies, Barnett and van Gelder"
+  aim: "Why a list of premises has to say more than the text."
+  steps:
+    - p: "A typical argument in ordinary writing relies on beliefs that the writer does not state."
+      kind: scholars
+      refs: ["davies2019:missing-premises"]
+    - p: "A belief on which an argument relies is a premise of the argument."
+      kind: scholars
+      refs: ["davies2019:missing-premises", "groarke2026:depends-on"]
+    - so: "A typical argument in ordinary writing has premises that the writer does not state."
+      from: [1, 2]
+
+- id: which-premise
+  title: "The words do not settle which premise is missing"
+  speaker: "Sidgwick"
+  aim: "Why an unstated premise cannot simply be read off."
+  steps:
+    - p: "A premise that the writer of an argument does not state cannot be told with certainty from the words alone."
+      kind: scholars
+      refs: ["sidgwick1893:two-rules"]
+    - p: "Whoever states a premise that cannot be told with certainty from the words alone interprets the argument."
+      kind: unstated
+    - so: "Whoever states a premise that the writer of an argument does not state interprets the argument."
+      from: [1, 2]
+  objections:
+    - label: "Two rules help to find the missing premise"
+      by: "Davies, Barnett and van Gelder"
+      against: 1
+      refs: ["davies2019:two-rules"]
+      steps:
+        - p: "The terms that occur only once in an argument show which terms the missing premise has to contain."
+        - p: "Whatever shows which terms the missing premise has to contain helps to find the missing premise."
+          kind: unstated
+        - so: "The terms that occur only once in an argument help to find the missing premise."
+          from: [1, 2]
+      notes:
+        - label: "The limits of the software"
+          text: >-
+            The authors add that the colours and shading of their software do not help students to find a further premise in a text, and that clear instruction and much practice are needed [^davies2019:needs-practice].
+
+- id: a-reading
+  title: "A list of premises is an interpretation of an argument"
+  speaker: "Groarke; Davies, Barnett and van Gelder"
+  aim: "What somebody does who writes an argument out as premises and a conclusion."
+  steps:
+    - p: "A typical argument in ordinary writing has premises that the writer does not state."
+      kind: scholars
+      refs: ["davies2019:missing-premises", "groarke2026:depends-on"]
+      why: premises-unstated
+    - p: "Whoever makes a list of premises for an argument states the premises that the writer does not state."
+      kind: scholars
+      refs: ["groarke2026:write-them-out", "davies2019:make-explicit"]
+    - p: "Whoever states a premise that the writer of an argument does not state interprets the argument."
+      kind: scholars
+      refs: ["davies2019:possible-reading"]
+      why: which-premise
+    - so: "Whoever makes a list of premises for a typical argument in ordinary writing interprets the argument."
+      from: [1, 2, 3]
+  notes:
+    - label: "Editing before listing"
+      text: >-
+        Davies, Barnett and van Gelder describe how a text is prepared for a map: filler and repetition are removed, questions are dropped or turned into claims, and claims that make the same point become one [^davies2019:editing]. Groarke
+        describes similar steps [^groarke2026:discarding].
+    - label: "Common mistakes"
+      text: >-
+        Students in the seminar of Cullen and his co-authors often confused a premise with a support, which can consist of several premises, added needless premises or missed
+        important assumptions [^cullen2018:common-errors].
+
+- id: many-facts
+  title: "A hard question is rarely settled by one general rule"
+  speaker: "Sidgwick"
+  aim: "What the answer to a question that is hard to settle rests on."
+  steps:
+    - p: "The answer to a typical hard question rests on many facts weighed together."
+      kind: scholars
+      refs: ["sidgwick1901:many-facts"]
+    - p: "An answer that rests on many facts weighed together probably rests on no case under one general rule."
+      kind: scholars
+      refs: ["sidgwick1901:no-single-rule"]
+    - so: "The answer to a typical hard question probably rests on no case under one general rule."
+      from: [1, 2]
+
+- id: misrepresentation
+  title: "A syllogism can misrepresent an argument on a hard question"
+  speaker: "Sidgwick"
+  aim: "Why some arguments do not fit the classic form of a rule, a case and a conclusion."
+  steps:
+    - p: "The answer to a typical hard question probably rests on no case under one general rule."
+      kind: scholars
+      refs: ["sidgwick1901:many-facts", "sidgwick1901:no-single-rule"]
+      why: many-facts
+    - p: "A syllogism presents its conclusion as resting on a case under one general rule."
+      kind: scholars
+      refs: ["sidgwick1901:rule-and-case"]
+    - p: "An argument that presents an answer as resting on a case under one general rule risks misrepresentation, if the answer probably rests on none."
+      kind: unstated
+    - so: "A syllogism whose conclusion is the answer to a typical hard question risks misrepresentation."
+      from: [1, 2, 3]
+  objections:
+    - label: "Every justified conclusion has a rule behind it"
+      by: "the philosopher Mill"
+      against: 1
+      refs: ["mill1843:one-case-every-case", "mill1843:always-represented"]
+      steps:
+        - p: "Whatever evidence justifies a conclusion about one case justifies the conclusion about every case of the same kind."
+          refs: ["mill1843:one-case-every-case"]
+        - p: "A conclusion about every case of the same kind is a general rule under which the one case falls."
+          refs: ["mill1843:always-represented"]
+        - so: "Whatever evidence justifies a conclusion about one case justifies a general rule under which the case falls."
+          from: [1, 2]
+    - label: "A rule devised for the occasion"
+      by: "the logician Sidgwick"
+      refs: ["sidgwick1901:made-up-rule"]
+      steps:
+        - p: "A general rule devised for one case is no easier to admit than the conclusion about the case."
+        - p: "A general rule helps to prove a conclusion only if the rule is easier to admit than the conclusion."
+        - so: "A general rule devised for one case does not help to prove the conclusion about the case."
+          from: [1, 2]
+
+- id: one-right-form
+  title: "Is there one right way to write an argument out?"
+  speaker: "The works read"
+  aim: "Whether one list of premises can be the correct one."
+  lead: >-
+    Two of the answers from the works read concern the logical form of a single sentence, and one concerns a whole argument.
+  versions:
+    - label: "The claim is open to doubt"
+      by: "Brun"
+      refs: ["brun2023:sceptical", "brun2023:most-detailed"]
+      steps:
+        - p: "The claim that every sentence has one logical form depends on a general line between putting a sentence into symbols and explaining its meaning."
+          refs: ["brun2023:most-detailed"]
+        - p: "Nobody has yet shown that a general line between putting a sentence into symbols and explaining its meaning is acceptable."
+          refs: ["brun2023:sceptical"]
+        - p: "A claim that depends on something that nobody has yet shown to be acceptable is open to doubt."
+          kind: unstated
+        - so: "The claim that every sentence has one logical form is open to doubt."
+          from: [1, 2, 3]
+      notes:
+        - label: "Several faithful lists"
+          text: >-
+            Ryu and co-authors, who built a program that writes arguments out, hold that one argument may have several
+            faithful reconstructions [^ryu2026:several-faithful].
+    - label: "The form is chosen for a purpose"
+      by: "Quine, whom Pietroski reports"
+      refs: ["pietroski2021:quine", "quine"]
+      steps:
+        - p: "The way in which people use a sentence does not settle which logical form the sentence has."
+        - p: "If the use of a sentence does not settle its logical form, the logical form is chosen for a purpose."
+        - so: "The logical form of a sentence is chosen for a purpose."
+          from: [1, 2]
+      notes:
+        - label: "Science as the purpose"
+          text: >-
+            The purpose that Quine has in mind is above all scientific inquiry [^pietroski2021:quine]. The philosopher Rudolf Carnap (1891 to 1970) likewise left
+            it to practical grounds which language of logic is best for a purpose [^pietroski2021:carnap][^carnap].
+    - label: "Some readings are preferable to others"
+      by: "Groarke"
+      refs: ["groarke2026:other-readings"]
+      steps:
+        - p: "By the principle of charity, a reading that makes an argument more credible than another reading is preferable to the other reading."
+        - p: "Some readings of an argument make the argument more credible than other readings."
+          kind: unstated
+        - so: "By the principle of charity, some readings of an argument are preferable to other readings."
+          from: [1, 2]
+      notes:
+        - label: "Charity is not faithfulness"
+          text: >-
+            Younis separates two aims: to restate a view fairly, and to improve the view. A fair restatement does not have to be an improvement [^younis2026:not-stronger].
+
+- id: old-authors
+  title: "May an old author be put into modern terms?"
+  speaker: "The works read"
+  aim: "Whether the arguments of the past may be restated in words that their authors did not have."
+  lead: >-
+    Whether an old author may be made to speak in the terms of today is disputed among historians of philosophy.
+  versions:
+    - label: "Yes, if the author is told apart from the restatement"
+      by: "Chukhray"
+      refs: ["chukhray2015:right-to-ask", "chukhray2015:say-which"]
+      steps:
+        - p: "An old view may be restated in the terms of today, unless the restatement is presented as history."
+        - p: "A restatement that is openly called a restatement is not presented as history."
+          kind: unstated
+        - so: "An old view may be restated in the terms of today, if the restatement is openly called a restatement."
+          from: [1, 2]
+    - label: "Yes: reasoning with old statements means restating them"
+      by: "Gabriel Ferreira, following Brandom"
+      refs: ["ferreira2024:own-premises", "brandom"]
+      steps:
+        - p: "To reason with the statements of an old philosopher, a reader has to say what follows from them on present assumptions."
+        - p: "Whoever says what follows from old statements on present assumptions restates the statements in new terms."
+          kind: unstated
+        - so: "To reason with the statements of an old philosopher, a reader has to restate the statements in new terms."
+          from: [1, 2]
+      notes:
+        - label: "Saying what is being done"
+          text: >-
+            Ferreira asks interpreters to say openly what they are doing, for example comparing an old view with a
+            modern one. A comparison that is called one is hard to accuse of putting words into the mouth of an
+            old author [^ferreira2024:say-what].
+    - label: "No: only what the author would have accepted"
+      by: "Skinner, whom Gabriel Ferreira reports"
+      refs: ["ferreira2024:skinner", "skinner1969"]
+      steps:
+        - p: "An account of what an author meant is wrong if the author could never have been brought to accept the account."
+        - p: "An author of the past could never have been brought to accept an account in terms that did not yet exist."
+          kind: unstated
+        - so: "An account of what an author of the past meant is wrong if given in terms that did not yet exist."
+          from: [1, 2]
+      notes:
+        - label: "Ferreira’s reply"
+          text: >-
+            Whoever wants to show that an old view and a modern one are about different things has to compare the two, and thereby makes the very comparison that critics of modern terms forbid [^ferreira2024:anachronism].
+
+# What does a list of premises leave out?
+
+- id: same-word
+  title: "The same word can mean different things to different speakers"
+  speaker: "Scolnicov"
+  aim: "What the word knowledge means in Plato’s Meno."
+  steps:
+    - p: "By “knowledge”, Meno, a speaker in a dialogue of Plato, means a store of information."
+      kind: scholars
+      refs: ["scolnicov2003:who-speaks"]
+    - p: "By “knowledge”, Socrates, another speaker in the dialogue, means a true opinion that a person can justify."
+      kind: scholars
+      refs: ["scolnicov2003:who-speaks"]
+    - p: "A store of information is not the same as a true opinion that a person can justify."
+      kind: unstated
+    - so: "The same word can mean different things when different speakers in a dialogue of Plato use it."
+      from: [1, 2, 3]
+
+- id: who-speaks
+  title: "A statement depends on who makes it"
+  speaker: "Scolnicov"
+  aim: "Why the statements of a dialogue are hard to take out of it."
+  steps:
+    - p: "The same word can mean different things when different speakers in a dialogue of Plato use it."
+      kind: scholars
+      refs: ["scolnicov2003:who-speaks"]
+      why: same-word
+    - p: "If the same word can mean different things when different speakers use it, a statement taken without its speaker can be misunderstood."
+      kind: scholars
+      refs: ["scolnicov2003:not-detached"]
+    - p: "Formal logic takes a statement without its speaker."
+      kind: scholars
+      refs: ["scolnicov2003:not-detached"]
+    - so: "A statement in a dialogue of Plato, taken as formal logic takes it, can be misunderstood."
+      from: [1, 2, 3]
+
+- id: layers
+  title: "The arguments of a dialogue need its story"
+  speaker: "McCoy"
+  aim: "How the parts of a dialogue explain one another."
+  steps:
+    - p: "The arguments of a dialogue of Plato are fully understood only together with the drama of the dialogue."
+      kind: scholars
+      refs: ["mccoy2017:four-layers", "mccoy2017:layers-together"]
+      notes:
+        - label: "Four layers"
+          text: >-
+            McCoy names what the characters argue and what the story shows about them, and at times also what the reader knows
+            and they do not, or echoes of other works. Each layer has to be read with the others
+            [^mccoy2017:four-layers][^mccoy2017:layers-together].
+    - p: "A list of premises gives the arguments without the drama."
+      kind: unstated
+    - so: "From a list of premises, the arguments of a dialogue of Plato are not fully understood."
+      from: [1, 2]
+
+- id: life-first
+  title: "For Plato, a way of living comes before statements"
+  speaker: "McDonough"
+  aim: "What Plato probably wanted to show first."
+  steps:
+    - p: "For Plato, philosophical statements bear genuine fruit only in a well-ordered life."
+      kind: scholars
+      refs: ["mcdonough2013:right-soil"]
+    - p: "If, for Plato, philosophical statements bear genuine fruit only in a well-ordered life, ways of living are probably Plato’s first concern."
+      kind: scholars
+      refs: ["mcdonough2013:portraits"]
+    - so: "Ways of living are probably Plato’s first concern."
+      from: [1, 2]
+
+- id: ways-of-living
+  title: "A list of premises shows no way of living"
+  speaker: "McDonough"
+  aim: "What is lost of Plato’s dialogues when only their statements are kept."
+  steps:
+    - p: "Ways of living are probably Plato’s first concern."
+      kind: scholars
+      refs: ["mcdonough2013:portraits"]
+      why: life-first
+    - p: "A list of premises leaves out ways of living."
+      kind: unstated
+    - so: "A list of premises leaves out something that is probably Plato’s first concern."
+      from: [1, 2]
+  notes:
+    - label: "Statements still matter"
+      text: >-
+        McDonough grants that the examination of philosophical statements plays an important part in the lives that the
+        dialogues portray [^mcdonough2013:portraits].
+
+- id: style
+  title: "The style of a text says something of its own"
+  speaker: "Pezzano"
+  aim: "What is lost when a text is put into another form."
+  steps:
+    - p: "The style of a philosophical text tells its readers something about truth."
+      kind: scholars
+      refs: ["pezzano2025:sense-of-truth"]
+      notes:
+        - label: "A message about the message"
+          text: >-
+            Pezzano calls style a message about the message. Before a text states anything true, its style already conveys an
+            idea of what truth is [^pezzano2025:sense-of-truth].
+    - p: "Whatever the style of a text tells its readers can be lost when the text is put into another style."
+      kind: scholars
+      refs: ["pezzano2025:retold", "pezzano2025:not-indifferent"]
+    - p: "Whoever turns a philosophical text into a list of premises puts the text into another style."
+      kind: unstated
+    - so: "When a philosophical text is turned into a list of premises, something that its style tells about truth can be lost."
+      from: [1, 2, 3]
+
+- id: effects
+  title: "Philosophy works on its readers"
+  speaker: "Whistler"
+  aim: "Why the feelings of readers belong to reading philosophy."
+  steps:
+    - p: "What readers feel while they read philosophy matters for doing philosophy."
+      kind: scholars
+      refs: ["whistler2022:passions"]
+    - p: "Whoever takes reading to be nothing but the search for a meaning leaves out what readers feel."
+      kind: scholars
+      refs: ["whistler2022:only-interpretation"]
+    - so: "Whoever takes reading to be nothing but the search for a meaning leaves out something that matters for doing philosophy."
+      from: [1, 2]
+
+- id: purposes
+  title: "An argument has a purpose that a list does not show"
+  speaker: "Hundleby, reporting Gilbert"
+  aim: "What is lost when an argument is taken out of the conversation in which it is made."
+  steps:
+    - p: "The purpose of an argument shows in the situation in which somebody makes the argument."
+      kind: scholars
+      refs: ["hundleby2021:purposes"]
+    - p: "A list of premises takes an argument out of the situation in which somebody makes the argument."
+      kind: scholars
+      refs: ["hundleby2021:purposes"]
+    - p: "Whatever shows in a situation can be lost when an argument is taken out of the situation."
+      kind: scholars
+      refs: ["hundleby2021:purposes"]
+    - so: "The purpose of an argument can be lost in a list of premises."
+      from: [1, 2, 3]
+  objections:
+    - label: "The situation can be written beside the list"
+      by: "Groarke"
+      against: 3
+      refs: ["groarke2026:supplemented"]
+      steps:
+        - p: "The audience and the aims of an arguer can be written beside a list of premises."
+        - p: "Whatever can be written beside a list of premises does not have to be lost."
+          kind: unstated
+        - so: "The audience and the aims of an arguer do not have to be lost."
+          from: [1, 2]
+
+- id: read-for-arguments
+  title: "Should a dialogue be read for its arguments?"
+  speaker: "The works read"
+  aim: "What readers of Plato should look for first."
+  lead: >-
+    The dialogues of Plato are a hard test for a list of premises, since they are also dramas.
+  versions:
+    - label: "Yes: reasoning is the soul of a dialogue"
+      by: "Nails"
+      refs: ["nails2017:soul", "nails2017:drama-carries"]
+      steps:
+        - p: "The most important part of a dialogue of Plato is its reasoning."
+        - p: "Whoever reads a work should attend most of all to its most important part."
+          kind: unstated
+        - so: "Whoever reads a dialogue of Plato should attend most of all to its reasoning."
+          from: [1, 2]
+      notes:
+        - label: "What the drama does"
+          text: >-
+            For Nails the drama carries the argument along and helps the reader to learn, best of all when it is hardly
+            noticed [^nails2017:drama-carries].
+        - label: "Missing premises as a service"
+          text: >-
+            Nails credits the best work of analytic philosophers with rescuing arguments that had been given up, by finding what
+            the arguments silently assume [^nails2017:at-its-best].
+    - label: "Yes, together with the drama"
+      by: "Karimov"
+      refs: ["karimov2026:reasoning", "karimov2026:adds"]
+      steps:
+        - p: "Attention to the drama of a dialogue adds to attention to the reasoning without replacing it."
+          refs: ["karimov2026:adds"]
+        - p: "Whatever adds to something else without replacing it complements the other thing."
+          kind: unstated
+        - so: "Attention to the drama of a dialogue complements attention to the reasoning."
+          from: [1, 2]
+      notes:
+        - label: "What the drama adds"
+          text: >-
+            Attention to the drama shows that the way in which a dialogue is built expresses the teaching as well [^karimov2026:adds].
+    - label: "Not without the drama"
+      by: "McCoy"
+      arg: layers
+    - label: "Not in the first place"
+      by: "McDonough"
+      arg: ways-of-living
+
+# Must a conclusion follow strictly?
+
+- id: without-rule
+  title: "People reason without general rules"
+  speaker: "Mill"
+  aim: "Whether every conclusion rests on a general premise in the mind of the person who draws it."
+  steps:
+    - p: "A child once burned by a flame keeps away from the next flame, because the child remembers the pain."
+      kind: scholars
+      refs: ["mill1843:burned-child"]
+    - p: "Whoever keeps away from a flame because of a remembered pain draws a conclusion."
+      kind: scholars
+      refs: ["mill1843:burned-child"]
+    - p: "A child once burned by a flame has not thought of any general rule about fire."
+      kind: scholars
+      refs: ["mill1843:burned-child"]
+    - so: "A child once burned by a flame draws a conclusion without having thought of any general rule about fire."
+      from: [1, 2, 3]
+  notes:
+    - label: "Mill does not praise the lack of rules"
+      text: >-
+        Mill counts it as a fault even in gifted people that they never worked out their general rules, and as the cause of many
+        errors. No other help to reasoning matters as
+        much as such rules, although reasoning is possible without them [^mill1843:defect].
+  versions:
+    - label: "A walk after a fever"
+      by: "the philosopher Locke"
+      refs: ["locke1690:gentlewoman"]
+      steps:
+        - p: "A country lady who hears of a rainy wind rightly concludes that going out thinly dressed after a fever is unsafe."
+        - p: "A country lady who hears of a rainy wind does not put her thoughts into syllogisms."
+        - so: "A country lady who hears of a rainy wind concludes rightly without putting her thoughts into syllogisms."
+          from: [1, 2]
+      notes:
+        - label: "What the form would destroy"
+          text: >-
+            Locke adds that the learned form would hide how probable the danger is, although the lady sees it at once [^locke1690:gentlewoman].
+
+- id: weighing
+  title: "Where only probability can be had, one proof is not enough"
+  speaker: "Locke"
+  aim: "Why a syllogism helps little where nothing is certain."
+  steps:
+    - p: "Where only probability can be had, whoever judges well weighs all the reasons on both sides."
+      kind: scholars
+      refs: ["locke1690:weighing"]
+    - p: "Whoever only follows a syllogism does not weigh all the reasons on both sides."
+      kind: scholars
+      refs: ["locke1690:weighing"]
+    - so: "Where only probability can be had, whoever only follows a syllogism does not judge well."
+      from: [1, 2]
+
+- id: doubt-moves
+  title: "An added premise does not remove a doubt"
+  speaker: "Groarke"
+  aim: "What is gained and not gained when an argument is made to follow strictly."
+  steps:
+    - p: "Whenever a doubtful step is made strict by an added premise, the added premise is doubtful."
+      kind: scholars
+      refs: ["groarke2026:doubt-moves"]
+    - p: "Whenever a premise of an argument is doubtful, the argument leaves its conclusion open to doubt."
+      kind: scholars
+      refs: ["groarke2026:no-more-certain"]
+    - so: "Whenever a doubtful step is made strict by an added premise, the argument leaves its conclusion open to doubt."
+      from: [1, 2]
+
+- id: no-compulsion
+  title: "No syllogism forces anybody to agree"
+  speaker: "Schiller"
+  aim: "Whether a strict conclusion ends a dispute."
+  steps:
+    - p: "By its form alone, a syllogism forces a person to accept its conclusion only if its form forces the person to accept its premises."
+      kind: scholars
+      refs: ["schiller1912:free-to-reject"]
+    - p: "The form of a syllogism forces nobody to accept its premises."
+      kind: scholars
+      refs: ["schiller1912:free-to-reject"]
+    - so: "By its form alone, a syllogism forces nobody to accept its conclusion."
+      from: [1, 2]
+  notes:
+    - label: "Locke’s doubt"
+      text: >-
+        Locke says that he has yet to meet anybody who gave up an opinion because a syllogism left no choice [^locke1690:nobody-forced].
+
+- id: must-follow
+  title: "Should every argument be written so that its conclusion follows strictly?"
+  speaker: "The works read"
+  aim: "Whether the strictest form is the right form for every argument."
+  lead: >-
+    Almost any argument can be made to follow strictly by one more premise: if the premises are true, so is the
+    conclusion. The view that arguments should be written out in such a way is called deductivism.
+  versions:
+    - label: "In favour: the form brings assumptions into the open"
+      by: "defenders of deductivism, whom Groarke reports"
+      refs: ["groarke2026:in-favour", "novaes2026:both-sides"]
+      steps:
+        - p: "Writing an argument so that its conclusion follows strictly can bring its assumptions into the open."
+          refs: ["groarke2026:in-favour"]
+        - p: "Whatever can bring the assumptions of an argument into the open can help to judge the argument."
+          refs: ["groarke2026:write-them-out"]
+        - so: "Writing an argument so that its conclusion follows strictly can help to judge the argument."
+          from: [1, 2]
+      notes:
+        - label: "Strict is not certain"
+          text: >-
+            Groarke calls it a misconception that a strict conclusion has to be certain. The conclusion is as likely as
+            the premises, and in real life mostly just probable [^groarke2026:no-more-certain]. Dutilh Novaes and
+            Lewiński count Groarke among those for whom strictness remains the main test of an argument
+            [^novaes2026:both-sides].
+    - label: "Against: the form is too narrow"
+      by: "Johnson and Godden, whom Groarke reports"
+      refs: ["groarke2026:in-favour", "johnson2000", "godden2005"]
+      steps:
+        - p: "Deductivism forces everyday arguments into a form that is too narrow for them."
+        - p: "No theory that forces arguments into a form that is too narrow for them should be used for the arguments."
+          kind: unstated
+        - so: "Deductivism should not be used for everyday arguments."
+          from: [1, 2]
+    - label: "Against: everyday conclusions stay open to revision"
+      by: "Dutilh Novaes and Lewiński"
+      refs: ["novaes2026:defeasible"]
+      steps:
+        - p: "An ordinary conclusion of everyday reasoning can fall although its premises stand."
+        - p: "A conclusion that follows strictly from its premises cannot fall although its premises stand."
+        - so: "An ordinary conclusion of everyday reasoning does not follow strictly from its premises."
+          from: [1, 2]
+      notes:
+        - label: "An open question"
+          text: >-
+            The two authors write only that strict arguments might be the exception in everyday life, and that others
+            find strict reasoning widespread [^novaes2026:defeasible][^novaes2026:both-sides].
+
+# Does the form help people to think?
+
+- id: shows-weak-point
+  title: "Writing out the general rule can show that a proof fails"
+  speaker: "Mill"
+  aim: "What the classic form is good for, although people do not usually think in it."
+  steps:
+    - p: "A case in which the general rule behind a proof is false refutes the proof."
+      kind: scholars
+      refs: ["mill1843:one-case-every-case", "mill1843:commodus"]
+      notes:
+        - label: "Why one case is enough"
+          text: >-
+            For Mill, evidence that justifies a conclusion about one case justifies the same conclusion about every case of
+            the kind. If the conclusion is false in one of them, the evidence was not enough for any
+            [^mill1843:one-case-every-case].
+    - p: "Whoever writes out a general rule that is false in a known case probably thinks of the case."
+      kind: scholars
+      refs: ["mill1843:commodus"]
+    - so: "If the general rule behind a proof is false in a known case, whoever writes out the rule probably thinks of a refutation."
+      from: [1, 2]
+  notes:
+    - label: "A critic agrees in part"
+      text: >-
+        Schiller, who attacks formal logic at length, grants that the bare form shows where to look for the weak points of an argument, if there are any [^schiller1912:weak-points].
+  versions:
+    - label: "Supplying what was left out"
+      by: "the philosopher Locke"
+      refs: ["locke1690:absent-proposition"]
+      steps:
+        - p: "A syllogism states the proposition that an everyday argument leaves out."
+        - p: "Whatever states the proposition that an everyday argument leaves out shows the strength or the error of the argument."
+          kind: unstated
+        - so: "A syllogism shows the strength or the error of an everyday argument."
+          from: [1, 2]
+      notes:
+        - label: "Suited to winning disputes"
+          text: >-
+            Locke adds that the form serves people who want to win a dispute better than people who want to find out what is true
+            [^locke1690:victory].
+    - label: "Breaking an argument into parts"
+      by: "the logician Sidgwick"
+      refs: ["sidgwick1901:only-method"]
+      steps:
+        - p: "Whoever takes an argument apart uses the only known way to test a conclusion said to rest on reasons."
+        - p: "Whoever writes an argument out as premises and a conclusion takes the argument apart."
+          kind: unstated
+        - so: "Whoever writes an argument out as premises and a conclusion uses the only known way to test a conclusion said to rest on reasons."
+          from: [1, 2]
+
+- id: own-judgment
+  title: "Readers can mostly judge an argument for themselves"
+  speaker: "Landes"
+  aim: "Why an argument asks for less trust than a report."
+  steps:
+    - p: "Readers can judge a typical philosophical argument by their own understanding."
+      kind: scholars
+      refs: ["landes2022:own-lights"]
+    - p: "Whoever can judge an argument by his or her own understanding does not have to trust the author of the argument."
+      kind: scholars
+      refs: ["landes2022:no-testimony"]
+    - so: "Readers do not have to trust the author of a typical philosophical argument."
+      from: [1, 2]
+  notes:
+    - label: "Where trust is needed in philosophy"
+      text: >-
+        Some philosophical arguments also rest on facts that a reader cannot check
+        [^landes2022:beyond-readers].
+    - label: "Do written arguments change minds?"
+      text: >-
+        Philosophers often describe an invented case, a thought experiment, and then argue about it. Wysocki found that the arguments
+        did not significantly change what readers thought of the case. Landes reports the study, with a warning that its method has been questioned
+        [^landes2022:wysocki][^wysocki2017].
+
+- id: seminar
+  title: "Practice in mapping arguments probably improved reasoning"
+  speaker: "Cullen, Fan, van der Brugge and Elga"
+  aim: "What an experiment at an American university found."
+  lead: >-
+    At Princeton University 105 students drew maps of arguments from works of philosophy for twelve weeks. The reasoning of the students was tested before and after the seminar, and so was the reasoning of 56 students who did not take part. Before the seminar the difference between the two groups was so small that chance could explain it.
+  steps:
+    - p: "Before the seminar, the reasoning of the two groups was not reliably different."
+      kind: scholars
+      refs: ["cullen2018:groups"]
+    - p: "Only one of the two groups took the seminar, and the reasoning of the group with the seminar improved more."
+      kind: scholars
+      refs: ["cullen2018:gain"]
+      notes:
+        - label: "How large the difference was"
+          text: >-
+            Students of the seminar answered 2.6 more questions correctly than before, the others about half a question
+            more. The difference between the groups was 0.71 of a standard deviation [^cullen2018:gain].
+    - p: "If two groups were not reliably different and the one with a seminar improved more, the improvement is probably due to the seminar."
+      kind: unstated
+    - so: "The greater improvement is probably due to the seminar."
+      from: [1, 2, 3]
+  notes:
+    - label: "No random groups"
+      text: >-
+        The difference between the groups before the seminar was small enough to be due to chance. But the students could
+        not be divided into the two groups at random. The authors compared the groups in other ways
+        instead [^cullen2018:groups].
+  questions:
+    - q: "Was it the maps that helped?"
+      answers:
+        - label: "The study cannot tell"
+          by: "Cullen, Fan, van der Brugge and Elga"
+          refs: ["cullen2018:not-separated"]
+          steps:
+            - p: "The study had no comparison group that trained as intensively without maps."
+            - p: "A study without a comparison group that trained as intensively without maps cannot tell what the maps added to the training."
+            - so: "The study cannot tell what the maps added to the training."
+              from: [1, 2]
+
+- id: does-it-train
+  title: "Does the form make people reason better?"
+  speaker: "The works read"
+  aim: "What the works read report about the effect of practice with premises and conclusions."
+  lead: >-
+    The works read report one experiment, one comparison of many studies, and one opinion.
+  versions:
+    - label: "Yes, with a seminar of twelve weeks"
+      by: "Cullen, Fan, van der Brugge and Elga"
+      arg: seminar
+    - label: "Yes, more than other courses do"
+      by: "Davies, Barnett and van Gelder"
+      refs: ["davies2019:effect"]
+      steps:
+        - p: "Courses with intensive practice in mapping arguments improve critical thinking by about 0.8 of a standard deviation."
+        - p: "Standard courses in critical thinking improve critical thinking by less than 0.4 of a standard deviation."
+        - so: "Courses with intensive practice in mapping arguments improve critical thinking more than standard courses in critical thinking."
+          from: [1, 2]
+      notes:
+        - label: "Where the numbers come from"
+          text: >-
+            The numbers are from a survey of many studies by van Gelder, one of the three authors
+            [^davies2019:effect][^vangelder2015]. Cullen and co-authors point out that many earlier studies had no
+            group for comparison [^cullen2018:earlier-studies].
+    - label: "No: logicians make the same mistakes"
+      by: "the philosopher Schiller"
+      refs: ["schiller1912:same-traps"]
+      steps:
+        - p: "Formal logicians apparently make formal mistakes as often as other people."
+        - p: "If formal logicians apparently make formal mistakes as often as other people, training in formal logic apparently does not make thinking more accurate."
+          kind: unstated
+        - so: "Training in formal logic apparently does not make thinking more accurate."
+          from: [1, 2]
+      notes:
+        - label: "An opinion, not a measurement"
+          text: >-
+            Schiller names no study. The lessons of formal logic are forgotten, he suggests, as soon as somebody begins to
+            think about a real problem [^schiller1912:same-traps].
+  notes:
+    - label: "Hard to judge"
+      text: >-
+        Groarke finds it difficult to judge how far courses in informal logic have spread good reasoning in public
+        [^groarke2026:hard-to-judge].
+
+# Does the form turn thinking into a fight?
+
+- id: narrow-claims
+  title: "Refuting single claims keeps a theory from being thought through again"
+  speaker: "Moulton, as Hundleby reports"
+  aim: "What is wrong with testing philosophy by attack."
+  steps:
+    - p: "When a theory is tested by the Adversary Method, the claims of the theory are set apart from one another."
+      kind: scholars
+      refs: ["hundleby2021:isolated-claims", "moulton1983"]
+    - p: "When the claims of a theory are set apart from one another, its defenders repair the theory piecemeal instead of thinking it through again."
+      kind: scholars
+      refs: ["hundleby2021:isolated-claims", "moulton1983"]
+    - so: "When a theory is tested by the Adversary Method, its defenders repair the theory piecemeal instead of thinking it through again."
+      from: [1, 2]
+  notes:
+    - label: "Socrates as Moulton reads him"
+      text: >-
+        Moulton suggests that Socrates argued for several purposes. Readers who expect nothing but refutation often overlook the
+        others
+        [^hundleby2021:socrates][^moulton1983].
+  objections:
+    - label: "Refutation can improve a view"
+      by: "Dutilh Novaes"
+      against: 2
+      refs: ["novaes2022:lakatos"]
+      steps:
+        - p: "A refutation shows what is inadequate in the attacked view."
+        - p: "Whatever shows what is inadequate in an attacked view helps to improve the view."
+        - so: "A refutation helps to improve the attacked view."
+          from: [1, 2]
+      notes:
+        - label: "A limit to counterexamples"
+          text: >-
+            Dutilh Novaes also warns that answering every far-fetched counterexample seems to make arguments ever more tangled and can cut philosophy off from
+            human experience [^novaes2022:far-fetched].
+
+- id: not-adversaries
+  title: "Not all who argue are opponents"
+  speaker: "Dutilh Novaes"
+  aim: "Whether arguing is a fight by its nature."
+  steps:
+    - p: "People who argue for the sake of a shared goal need not be opponents."
+      kind: scholars
+      refs: ["novaes2021:interests"]
+      notes:
+        - label: "Other ways to be opponents"
+          text: >-
+            The definition of opponents by their interests leaves open
+            that people may be opponents in other ways as well [^novaes2021:definition].
+    - p: "Some people argue for the sake of a shared goal."
+      kind: scholars
+      refs: ["novaes2021:interests"]
+    - so: "Some people who argue need not be opponents."
+      from: [1, 2]
+
+- id: misstated
+  title: "Restating an opponent wrongly costs trust"
+  speaker: "Younis"
+  aim: "What happens when the argument of somebody else is given inaccurately."
+  steps:
+    - p: "Participants in an experiment trusted the kind of speaker who misrepresents an opponent less than the kind who does not."
+      kind: scholars
+      refs: ["younis2026:trust"]
+      notes:
+        - label: "Trust and reasonableness"
+          text: >-
+            On a scale of seven points, 200 people rated a speaker who misrepresented the opponent 0.39 points less
+            trustworthy than one who gave an accurate restatement [^younis2026:trust]. In a second experiment 200 other people
+            rated the misrepresenting answer 0.74 points less reasonable [^younis2026:reasonable].
+    - p: "If the participants trusted one kind of speaker less than another, people like the participants probably trust the one kind less as well."
+      kind: unstated
+    - so: "People like the participants probably trust the kind of speaker who misrepresents an opponent less than the kind who does not."
+      from: [1, 2]
+  notes:
+    - label: "No extra reward for restating"
+      text: >-
+        An accurate restatement earned a speaker no more trust than no restatement at all [^younis2026:no-advantage]. In a third experiment the restatement made no significant difference to how far people were persuaded
+        [^younis2026:persuasion].
+
+- id: fight
+  title: "Does arguing in logical form set people against each other?"
+  speaker: "The works read"
+  aim: "Whether the trouble lies in logic or in how people use it."
+  lead: >-
+    Feminist philosophers have asked whether the form of an argument favours some people over others, and have not agreed on the answer.
+  versions:
+    - label: "Yes: logic hides whom it favours"
+      by: "Nye, whom Hundleby reports"
+      refs: ["hundleby2021:nye", "nye1990"]
+      steps:
+        - p: "Logical models put the interests of some people before the interests of others, and claim to hold for everybody."
+        - p: "Whatever puts the interests of some people before the interests of others, and claims to hold for everybody, hides whom it favours."
+          kind: unstated
+        - so: "Logical models hide whom they favour."
+          from: [1, 2]
+    - label: "Only where logic is taken for the only way"
+      by: "Ayim, whom Hundleby reports"
+      refs: ["hundleby2021:ayim", "ayim1995"]
+      steps:
+        - p: "The trouble with logic comes only from how some people see logic: as the only way to truth and reason."
+        - p: "Trouble that comes only from how some people see a thing does not lie in the thing itself."
+          kind: unstated
+        - so: "The trouble with logic does not lie in logic itself."
+          from: [1, 2]
+    - label: "No: stated reasons help people to respect each other"
+      by: "Govier, whom Hundleby reports"
+      refs: ["hundleby2021:govier", "govier1999"]
+      steps:
+        - p: "People who argue with one another state reasons for their views."
+        - p: "People who state reasons for their views can learn from disagreement and respect one another’s differences."
+        - so: "People who argue with one another can learn from disagreement and respect one another’s differences."
+          from: [1, 2]
+    - label: "No: a map can be made together"
+      by: "Davies, Barnett and van Gelder"
+      refs: ["davies2019:shared-map"]
+      steps:
+        - p: "In a debate, students can draw one map of the arguments together."
+        - p: "Drawing one map of the arguments together can help students to stop competing with one another."
+        - so: "In a debate, students can do something together that can help them to stop competing with one another."
+          from: [1, 2]
+    - label: "Not by its nature"
+      by: "Dutilh Novaes"
+      arg: not-adversaries
+
+# Can a program write arguments out faithfully?
+
+- id: program-recasts
+  title: "A program made for deductive arguments distorts the others"
+  speaker: "Ryu, Chu, Betz, Yang, Rosé and Welleck"
+  aim: "What went wrong in one program that writes arguments out."
+  steps:
+    - p: "An earlier program treated 80.6% of the inductive arguments given to it as deductive arguments."
+      kind: scholars
+      refs: ["ryu2026:recast"]
+    - p: "An inductive argument that is treated as a deductive argument is distorted."
+      kind: scholars
+      refs: ["ryu2026:recast"]
+    - so: "The earlier program distorted at least 80.6% of the inductive arguments given to it."
+      from: [1, 2]
+  notes:
+    - label: "Strict but not faithful"
+      text: >-
+        In the test, every argument that the program wrote out followed strictly, and so did every argument by a newer program. When the lists of the
+        two programs were compared, the earlier one was judged the more faithful in 21.4% of the comparisons that were not
+        ties [^ryu2026:valid-not-faithful].
+    - label: "Strict in form, inductive in kind"
+      text: >-
+        An inductive argument can also be written so that its conclusion follows strictly, by one more premise: if the premises
+        are true, so is the conclusion. The added premise does not change what the writer meant the argument to be. A distortion, for the authors, is an argument
+        meant as inductive and rebuilt as one meant to be deductive
+        [^ryu2026:connecting].
+    - label: "What counts as faithful"
+      text: >-
+        The authors ask three things of a list: that it is accurate, that it is complete, and that it has no needless premises
+        [^ryu2026:faithful].
+
+- id: untested
+  title: "The programs have not been tested on whole classic works"
+  speaker: "The works read"
+  aim: "How far the tests of two programs reach."
+  steps:
+    - p: "The two programs were tested on mostly short texts, such as arguments from textbooks and debates, and on no whole classic work of philosophy."
+      kind: scholars
+      refs: ["ryu2026:texts", "pirozelli2026:texts"]
+    - p: "Tests on no whole classic work of philosophy do not show how faithfully a program writes out a whole classic work of philosophy."
+      kind: unstated
+    - so: "The tests of the two programs do not show how faithfully they write out a whole classic work of philosophy."
+      from: [1, 2]
+  notes:
+    - label: "Philosophy in short passages"
+      text: >-
+        Some of the 42 textbook arguments given to one of the programs are about philosophy, among them arguments of a few
+        sentences on the existence of God [^pirozelli2026:texts].
+
+- id: program-faithful
+  title: "Can a program write an argument out faithfully?"
+  speaker: "The works read"
+  aim: "What has been measured, and what has not."
+  lead: >-
+    Few studies have measured how faithful to a text its premises and conclusion are when a program writes them out.
+  versions:
+    - label: "More faithfully, if it is taught several kinds of argument"
+      by: "Ryu, Chu, Betz, Yang, Rosé and Welleck"
+      refs: ["ryu2026:recast", "ryu2026:newer"]
+      steps:
+        - p: "The earlier program treated 80.6% of the inductive arguments as deductive arguments."
+          refs: ["ryu2026:recast"]
+        - p: "The newer program, which was taught several kinds of argument, treated 8.3% of the inductive arguments as deductive arguments."
+          refs: ["ryu2026:newer"]
+        - so: "The newer program treated a smaller share of the inductive arguments as deductive arguments than the earlier program."
+          from: [1, 2]
+      notes:
+        - label: "Judged by another program"
+          text: >-
+            The shares were counted by a language model, and no check of the count by a person is reported. A second model compared
+            lists in pairs, and an expert who checked a sample of its judgements found 89.2% of them correct [^ryu2026:judge].
+        - label: "Models that are simply asked"
+          text: >-
+            Language models that were only asked for premises and a conclusion gave arguments that follow strictly in 39.2%
+            to 80.8% of the cases, depending on the model [^ryu2026:only-asked].
+    - label: "Yes, for short arguments from a textbook"
+      by: "Pirozelli, Rocha, Cozman and Aldred"
+      refs: ["pirozelli2026:faithful"]
+      steps:
+        - p: "Two judges gave the program’s maps of 42 short arguments 2.92 of 3 points for adding nothing unsupported by the text."
+        - p: "If judges give maps 2.92 of 3 points for adding nothing unsupported by the text, the judges find almost nothing unsupported in the maps."
+          kind: unstated
+        - so: "The two judges found almost nothing unsupported in the program’s maps of 42 short arguments."
+          from: [1, 2]
+      notes:
+        - label: "Where the program failed"
+          text: >-
+            The program could not deal with a conclusion that the text leaves unstated [^pirozelli2026:no-conclusion]. The maps also differed considerably from one run to the next [^pirozelli2026:runs-vary]. On essays of students the results were
+            poor, by a measure that asks for the exact stretch of text [^pirozelli2026:essays].
+    - label: "Not without people"
+      by: "Dutilh Novaes and Lewiński"
+      refs: ["novaes2026:not-delegated"]
+      steps:
+        - p: "Arguing in ordinary language seems to require abilities that language models do not yet have."
+        - p: "Whatever seems to require abilities that language models do not yet have should not be fully left to language models."
+          kind: unstated
+        - so: "Arguing in ordinary language should not be fully left to language models."
+          from: [1, 2]
+      notes:
+        - label: "What most researchers think"
+          text: >-
+            The two authors report as the present consensus that expert argumentation cannot be handed over to language models
+            entirely, and add that the judgement may soon change [^novaes2026:not-delegated].
+    - label: "Unknown for whole classic works"
+      by: "the two studies together"
+      arg: untested

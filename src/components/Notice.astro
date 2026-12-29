@@ -1,0 +1,12 @@
+---
+// The notice near the top of every page that presents scholarship.
+import { notice } from "../lib/notice";
+
+interface Props {
+	// The page has just said what the AI does.
+	told?: boolean;
+}
+const { told } = Astro.props;
+---
+
+<p class="notice">{notice("page", "", told).map((piece) => (typeof piece === "object" && "url" in piece ? <a href={piece.url}>{piece.words}</a> : piece))}</p>

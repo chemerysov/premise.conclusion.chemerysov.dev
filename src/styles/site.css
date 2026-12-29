@@ -1,0 +1,2213 @@
+/* Ink: black hairlines on warm paper, and one red. Nothing is drawn but lines
+   and boxes. A premise stands in an outlined box, a conclusion in a black
+   one, and a line beside the list joins each conclusion to the steps it
+   follows from. A premise that nobody states has a dashed outline.
+
+   Plain rules only: no nesting and no width ranges, which older browsers drop
+   whole. */
+
+html {
+	--paper: #f3efe6;
+	--ink: #1c1a17;
+	--red: #c2371c;
+	--soft: #6b655a;
+	--line: #cfc8b8;
+	--mark: #e7dfcd;
+	--pale: #b9b2a3;
+	--mid: #a39b8b;
+	--copy: #b8862d;
+	--central: #3a6b93;
+	--blush: #f2a590;
+	--text: "Newsreader", "Iowan Old Style", "Palatino Linotype", Georgia, "Times New Roman", serif;
+	--label: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+	--bar: 5rem;
+	--run: 0rem;
+	--gap: 0.4rem;
+	--rail: 0.85rem;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+html {
+	background: var(--paper);
+	color: var(--ink);
+	font-family: var(--text);
+	font-size: 125%;
+	line-height: 1.5;
+	-webkit-text-size-adjust: 100%;
+	text-size-adjust: 100%;
+}
+
+body {
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+	margin: 0;
+	overflow-wrap: break-word;
+	font-size: 1.05rem;
+}
+
+/* What a link can lead to stops below the bar, and below the line that names
+   the section being read. The margin is on the targets, since Safari measures
+   a rem on the page itself by its own size of letter. */
+
+.headed {
+	--run: 2rem;
+}
+
+[id] {
+	scroll-margin-top: calc(var(--bar) + var(--run) + 1rem);
+}
+
+a {
+	color: inherit;
+	text-decoration: underline;
+	text-decoration-color: var(--red);
+	text-decoration-thickness: 0.07em;
+	text-underline-offset: 0.2em;
+}
+
+a:hover {
+	text-decoration-thickness: 0.14em;
+}
+
+/* A link that leaves the site is underlined in its own colour and has an arrow. */
+
+a[href^="http"] {
+	text-decoration-color: currentColor;
+}
+
+a[href^="http"]::after {
+	content: "\2197\FE0E";
+	content: "\2197\FE0E" / "";
+	margin-left: 0.12em;
+	font-family: var(--label);
+	font-size: 0.68em;
+	color: var(--soft);
+}
+
+/* A name or word that is explained elsewhere on the page, and the words at the place where it is explained. A reader who
+   comes to that place from elsewhere sees the lines before it too. */
+
+.term {
+	text-decoration: underline dotted;
+	text-decoration-color: currentColor;
+	text-decoration-thickness: 0.07em;
+}
+
+dfn {
+	font-style: inherit;
+}
+
+dfn[id] {
+	scroll-margin-top: calc(var(--bar) + var(--run) + 6rem);
+}
+
+dfn:target {
+	background: var(--mark);
+	box-shadow: 0 0 0 0.2rem var(--mark);
+	-webkit-box-decoration-break: clone;
+	box-decoration-break: clone;
+}
+
+/* Two quick taps on a button or a tab of the bar, or on boxes of the chart, are two taps: a phone would take them for a
+   double tap and zoom in. */
+
+summary,
+button,
+.tab,
+.scene {
+	touch-action: manipulation;
+}
+
+a:focus-visible,
+summary:focus-visible,
+button:focus-visible {
+	outline: 2px solid var(--red);
+	outline-offset: 3px;
+}
+
+::selection {
+	background: var(--ink);
+	color: var(--paper);
+}
+/* On black, selected text is shown the other way round. */
+.steps .so::selection,
+.steps .so ::selection,
+.back::selection,
+.tools [open] .tool::selection,
+.tool[aria-expanded="true"]::selection {
+	background: var(--paper);
+	color: var(--ink);
+}
+
+/* The bar stays in view while the page scrolls. It is fixed to the window, with its room kept at the head of the
+   page: a bar that sticks is set in place by the browser a picture late after the page has been set at a place, and
+   Safari on a phone then drew one picture without it. */
+
+body {
+	padding-top: var(--bar);
+}
+
+.top {
+	position: fixed;
+	top: 0;
+	right: 0;
+	left: 0;
+	z-index: 20;
+	height: var(--bar);
+	border-bottom: 1px solid var(--ink);
+	background: var(--paper);
+	font-family: var(--label);
+	font-size: 0.76rem;
+	line-height: 1.2;
+}
+
+/* The headings of what is being read stay in view in one line under the bar:
+   the part, the section and the argument, each a link to its head. The line
+   is a band across the window, as the bar is, so that nothing of the page
+   shows beside it; its words keep the left edge of the text. The band comes
+   out from under the bar when the first heading passes there, and has no
+   height in the page, so nothing moves. */
+
+.run {
+	position: fixed;
+	top: var(--bar);
+	right: 0;
+	left: 0;
+	z-index: 3;
+	height: 0;
+	font-family: var(--label);
+	font-size: 0.68rem;
+	line-height: 1.3;
+	pointer-events: none;
+}
+
+.run-line {
+	display: flex;
+	align-items: center;
+	min-height: var(--run);
+	border-bottom: 1px solid var(--line);
+	background: var(--paper);
+	color: var(--soft);
+	visibility: hidden;
+	transform: translateY(-102%);
+	transition:
+		transform 0.3s cubic-bezier(0.3, 0.7, 0.2, 1),
+		visibility 0s linear 0.3s;
+}
+
+.run.shown .run-line {
+	visibility: visible;
+	transform: none;
+	pointer-events: auto;
+	transition-delay: 0s;
+}
+
+.run.at-once .run-line {
+	transition: none;
+}
+
+.run-in {
+	width: 100%;
+	max-width: 41rem;
+	margin: 0 auto;
+	padding: 0.42rem 1rem;
+}
+
+.run-in a {
+	color: var(--ink);
+	text-decoration: none;
+}
+
+.run-in a[hidden] {
+	display: none;
+}
+
+/* A heading with another under it stands back, and a short hairline leads on. */
+
+.run-in a.led {
+	color: var(--soft);
+}
+
+.run-in a.led::after {
+	content: "";
+	display: inline-block;
+	width: 1.1em;
+	height: 1px;
+	margin: 0 0.55em;
+	background: var(--mid);
+	vertical-align: 0.3em;
+}
+
+.run-in a:hover,
+.run-in a:focus-visible {
+	color: var(--ink);
+	text-decoration: underline;
+	text-decoration-color: var(--red);
+	text-underline-offset: 0.2em;
+}
+
+.top-in {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	position: relative;
+	height: 100%;
+	padding: 0 1rem;
+}
+
+.mark {
+	display: flex;
+	align-items: center;
+	height: 2.7rem;
+	gap: 0.42rem;
+	font-family: var(--text);
+	font-size: 1rem;
+	font-weight: 500;
+	text-decoration: none;
+	white-space: nowrap;
+}
+
+.tools {
+	display: flex;
+	align-items: center;
+	gap: 0.3rem;
+}
+
+.dots {
+	display: inline-block;
+	width: 0.74rem;
+	height: 0.67rem;
+	fill: var(--red);
+}
+
+.site {
+	display: flex;
+	align-items: center;
+	order: 1;
+	width: 100%;
+	height: 2.3rem;
+	gap: 1.4rem;
+}
+
+.tab {
+	display: block;
+	padding: 0.5rem 0 0.4rem;
+	border-bottom: 2px solid transparent;
+	text-decoration: none;
+	white-space: nowrap;
+	cursor: pointer;
+	-webkit-tap-highlight-color: transparent;
+}
+
+.tab[aria-current] {
+	border-bottom-color: var(--red);
+}
+
+/* What acts on the page itself, its contents and its chart, is a button, set
+   apart from the links to other pages. */
+
+.tool {
+	padding: 0.3rem 0.4rem;
+	border: 1px solid var(--ink);
+}
+
+/* Where the bar is narrow, the button for the files stands at the end of its second row. */
+
+.get {
+	position: absolute;
+	right: 1rem;
+	bottom: 0.32rem;
+}
+
+.tools [open] .tool,
+.tool[aria-expanded="true"] {
+	background: var(--ink);
+	color: var(--paper);
+}
+
+@media (hover: hover) {
+	.tab:hover {
+		border-bottom-color: var(--ink);
+	}
+
+	.tool:hover {
+		background: var(--ink);
+		color: var(--paper);
+	}
+}
+
+/* What opens from the bar: the forms of a work, and the contents of a page. */
+
+.panel {
+	position: absolute;
+	z-index: 3;
+	padding: 0.8rem 1.1rem;
+	border: 1px solid var(--ink);
+	background: var(--paper);
+	box-shadow: 0 0.7rem 1.6rem rgba(28, 26, 23, 0.12);
+	font-family: var(--text);
+	font-size: 0.95rem;
+	line-height: 1.4;
+}
+
+.menu {
+	position: relative;
+}
+
+.menu .panel {
+	display: none;
+	top: 100%;
+	left: -1.1rem;
+	min-width: 12rem;
+}
+
+.menu .panel a,
+.menu .panel strong {
+	display: block;
+	padding: 0.25rem 0;
+}
+
+/* Only the name of a work is underlined as a link: the underline does not reach into an inline block. */
+
+.menu .panel .when {
+	display: inline-block;
+	font-size: 0.85rem;
+	white-space: nowrap;
+}
+
+.menu .panel strong {
+	font-size: 1.15rem;
+	font-weight: 500;
+}
+
+/* Only where a pointer can hover; on a touch screen the link itself leads to the same choice. */
+
+@media (hover: hover) {
+	.menu > a::after {
+		content: "";
+		display: inline-block;
+		width: 0.32em;
+		height: 0.32em;
+		margin: 0 0.1em 0.2em 0.45em;
+		border-right: 1px solid currentColor;
+		border-bottom: 1px solid currentColor;
+		transform: rotate(45deg);
+	}
+
+	.menu:hover .panel {
+		display: block;
+	}
+}
+
+.menu > a:focus-visible + .panel,
+.menu .panel:focus-within {
+	display: block;
+}
+
+.tools summary {
+	list-style: none;
+}
+
+.tools summary::-webkit-details-marker {
+	display: none;
+}
+
+.toc .panel {
+	top: 100%;
+	left: 1rem;
+	right: 1rem;
+	max-height: 68vh;
+	overflow-y: auto;
+	overscroll-behavior: contain;
+}
+
+/* The files that a page can be downloaded as, by format. */
+
+.get .panel {
+	top: calc(100% + 0.32rem);
+	right: 0;
+	white-space: nowrap;
+}
+
+.get p {
+	margin: 0;
+	padding: 0.3rem 0;
+	font-size: 1.08rem;
+	font-weight: 500;
+}
+
+.get ul + p {
+	margin-top: 0.45rem;
+}
+
+.toc ol,
+.get ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.toc li,
+.get li {
+	margin: 0;
+}
+
+.tools .panel a {
+	display: block;
+	padding: 0.3rem 0;
+	text-decoration: none;
+}
+
+.tools .panel a:hover {
+	text-decoration: underline;
+}
+
+.toc .l2 a {
+	margin-top: 0.45rem;
+	font-size: 1.08rem;
+	font-weight: 500;
+}
+
+.toc .l3 a,
+.get a {
+	padding-left: 1rem;
+}
+
+.toc .l4 a {
+	padding-left: 2rem;
+	color: var(--soft);
+}
+
+/* One column of text. */
+
+main {
+	width: 100%;
+}
+
+.column {
+	width: 100%;
+	max-width: 41rem;
+	margin: 0 auto;
+	padding: 1.7rem 1rem 3.4rem;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	font-weight: 400;
+	letter-spacing: -0.012em;
+	text-wrap: balance;
+}
+
+h1 {
+	margin: 0.2rem 0 1rem;
+	font-size: 2.05rem;
+	line-height: 1.06;
+}
+
+/* When a work takes place: the line under its name, on its page, in the bar and among the works. */
+
+.when {
+	color: var(--soft);
+	font-style: italic;
+}
+
+hgroup {
+	margin: 0.2rem 0 1rem;
+}
+
+hgroup > h1 {
+	margin: 0;
+}
+
+hgroup > .when {
+	margin: 0.35rem 0 0;
+	font-size: 1.08rem;
+	line-height: 1.25;
+}
+
+h2 {
+	margin: 3rem 0 0.8rem;
+	font-size: 1.7rem;
+	line-height: 1.1;
+}
+
+h3 {
+	margin: 2.2rem 0 0.5rem;
+	font-size: 1.38rem;
+	font-weight: 500;
+	line-height: 1.16;
+}
+
+h4 {
+	margin: 1.7rem 0 0.4rem;
+	font-size: 1.24rem;
+	font-weight: 500;
+	line-height: 1.2;
+}
+
+h5,
+h6 {
+	margin: 1.3rem 0 0.4rem;
+	font-size: 1.14rem;
+	font-weight: 500;
+	line-height: 1.2;
+}
+
+p {
+	margin: 0 0 1rem;
+}
+
+ul,
+ol {
+	margin: 0 0 1rem;
+	padding-left: 1.3rem;
+}
+
+li {
+	margin-bottom: 0.4rem;
+}
+
+strong {
+	font-weight: 600;
+}
+
+/* Small print: where a page is, what a number means, what no expert has checked. */
+
+.meta,
+.crumbs,
+.small,
+.notice {
+	font-family: var(--label);
+	font-size: 0.72rem;
+	line-height: 1.5;
+	color: var(--soft);
+}
+
+.crumbs {
+	margin-bottom: 0.5rem;
+}
+
+.lead {
+	font-size: 1.2rem;
+	line-height: 1.42;
+}
+
+/* The link to a work under the headline. */
+
+.work-link {
+	margin: 0;
+	font-size: 1.2rem;
+	font-weight: 500;
+}
+
+/* One argument: its name, its aim, and its steps. */
+
+.card,
+.plain {
+	margin: 1.2rem 0 1.8rem;
+}
+
+.card > :is(h2, h3, h4, h5, h6),
+.card > .name {
+	margin: 0;
+	font-size: 1.38rem;
+	font-weight: 500;
+	line-height: 1.16;
+}
+
+.card > .aim,
+.plain > .aim {
+	margin: 0.25rem 0 0;
+	color: var(--soft);
+	font-size: 1rem;
+	font-style: italic;
+	line-height: 1.4;
+}
+
+.plain > .aim + p {
+	margin-top: 0.8rem;
+}
+
+.steps {
+	list-style: none;
+	margin: 0.8rem 0 0;
+	padding: 0 0 0 calc(var(--cols) * var(--rail) + 0.5rem);
+	font-size: 0.97rem;
+	line-height: 1.4;
+}
+
+.steps li {
+	display: flex;
+	position: relative;
+	margin: 0 0 var(--gap);
+	padding: 0.5rem 0.85rem 0.55rem 0;
+	border: 1px solid var(--ink);
+}
+
+.steps .added {
+	border-style: dashed;
+}
+
+.steps .n {
+	flex: none;
+	width: 2.3rem;
+	color: var(--soft);
+	font-family: var(--label);
+	font-size: 0.66rem;
+	line-height: 1.36rem;
+	text-align: center;
+	white-space: nowrap;
+}
+
+.steps .t {
+	flex: 1;
+	min-width: 0;
+}
+
+.steps .s {
+	margin: 0;
+}
+
+.so-word {
+	font-style: italic;
+}
+
+.steps .so {
+	border-color: var(--ink);
+	background: var(--ink);
+	color: var(--paper);
+}
+
+.steps .so .s {
+	font-weight: 500;
+}
+
+.so .so-word {
+	color: var(--blush);
+	font-weight: 400;
+}
+
+.so .n,
+.so .src {
+	color: var(--pale);
+}
+
+.so a {
+	text-decoration-color: var(--blush);
+}
+
+/* The line beside the list: from the steps a conclusion follows from, down to
+   the conclusion. Each piece belongs to one row and reaches across the gap to
+   the next. */
+
+.rail {
+	position: absolute;
+	top: -1px;
+	bottom: -1px;
+	left: calc(-1px - (var(--c) + 1) * var(--rail));
+	width: calc((var(--c) + 1) * var(--rail));
+	pointer-events: none;
+}
+
+.rail::before {
+	content: "";
+	position: absolute;
+	top: 0;
+	bottom: calc(-1 * var(--gap));
+	left: 0;
+	border-left: 1px solid var(--ink);
+}
+
+.rail::after {
+	content: "";
+	position: absolute;
+	top: calc(50% + var(--y));
+	left: 0;
+	right: 0;
+	border-top: 1px solid var(--ink);
+}
+
+.rail.a::before {
+	top: calc(50% + var(--y));
+}
+
+.rail.z::before {
+	bottom: auto;
+	height: calc(50% + var(--y));
+}
+
+.rail.v::after {
+	display: none;
+}
+
+.rail b {
+	position: absolute;
+	top: calc(50% + var(--y));
+	right: 0;
+	width: 0.3rem;
+	height: 0.3rem;
+	border-radius: 50%;
+	background: var(--ink);
+	transform: translate(50%, -50%);
+}
+
+.rail.v b {
+	display: none;
+}
+
+.rail.z b {
+	right: 1px;
+	width: 0.42rem;
+	height: 0.42rem;
+	border-top: 1px solid var(--ink);
+	border-right: 1px solid var(--ink);
+	border-radius: 0;
+	background: none;
+	transform: translate(0, calc(-50% + 0.5px)) rotate(45deg);
+}
+
+/* Under a step, in small type: where it comes from. The numbers lead to the
+   references at the bottom of the page; the dotted labels open a note. */
+
+.src {
+	position: relative;
+	margin: 0.2rem 0 0;
+	color: var(--soft);
+	font-family: var(--label);
+	font-size: 0.68rem;
+	font-weight: 400;
+	line-height: 1.5;
+}
+
+.cite {
+	color: var(--red);
+	font-family: var(--label);
+	font-size: 0.7em;
+	text-decoration: none;
+	white-space: nowrap;
+}
+
+.cite:hover {
+	text-decoration: underline;
+}
+
+.src > .cite {
+	font-size: inherit;
+}
+
+.so .cite {
+	color: var(--blush);
+}
+
+.cite.next {
+	margin-left: 0.2em;
+}
+
+.note-label {
+	margin: 0 0.7em 0 0;
+	padding: 0;
+	border: 0;
+	border-bottom: 1px dotted currentColor;
+	border-radius: 0;
+	background: none;
+	color: var(--ink);
+	font: inherit;
+	text-align: left;
+	cursor: help;
+}
+
+.so .note-label {
+	color: var(--paper);
+}
+
+.remarks {
+	margin-top: 0.5rem;
+}
+
+/* The note stays for a moment after the pointer leaves its label, so that the
+   pointer can travel down into it. */
+
+.note-body {
+	position: absolute;
+	z-index: 5;
+	top: 100%;
+	left: 0;
+	right: 0;
+	margin-top: 0.3rem;
+	padding: 0.75rem 0.95rem;
+	border: 1px solid var(--ink);
+	background: var(--paper);
+	box-shadow: 0 0.7rem 1.6rem rgba(28, 26, 23, 0.14);
+	color: var(--ink);
+	font-family: var(--text);
+	font-size: 0.95rem;
+	line-height: 1.42;
+	visibility: hidden;
+	opacity: 0;
+	transition:
+		visibility 0s linear 0.3s,
+		opacity 0.1s linear 0.3s;
+}
+
+.note-body a {
+	text-decoration-color: var(--red);
+}
+
+.note-body .cite {
+	color: var(--red);
+}
+
+.note:hover .note-body,
+.note:focus-within .note-body,
+.note.open .note-body {
+	visibility: visible;
+	opacity: 1;
+	transition-delay: 0s;
+}
+
+.note:hover .note-label,
+.note.open .note-label {
+	border-bottom-style: solid;
+}
+
+/* Closed on its own label, where the pointer or the focus still is. */
+
+.note.closed .note-body {
+	visibility: hidden;
+	opacity: 0;
+}
+
+.note.closed .note-label {
+	border-bottom-style: dotted;
+}
+
+/* What stands beside the main form of an argument has no heading: headings
+   are for the arguments themselves. A question is a sentence of the text in a
+   heavier weight, and a line of each card says what the card is and whose. */
+
+.asks {
+	margin: 1.5rem 0 0.4rem;
+	font-weight: 600;
+	line-height: 1.35;
+}
+
+.side > .aim {
+	margin: 0 0 0.6rem;
+}
+
+/* The word that opens what stands beside an argument: "Objections:". */
+
+.sign {
+	font-weight: 600;
+}
+
+.uses {
+	margin: 1.1rem 0;
+}
+
+/* A small word above a block that says what the block is. */
+
+.kicker {
+	margin: 0 0 0.5rem;
+	color: var(--red);
+	font-family: var(--label);
+	font-size: 0.62rem;
+	font-weight: 500;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+}
+
+/* A piece of a page of the site, shown elsewhere as an example. */
+
+.example {
+	margin: 1.4rem 0 2.2rem;
+	padding: 1rem 1.1rem 0.3rem;
+	background: var(--mark);
+}
+
+.example .card,
+.example .plain {
+	margin: 0 0 1rem;
+}
+
+.example .steps {
+	padding-left: calc(var(--cols) * var(--rail) + 0.3rem);
+}
+
+.example .steps .p {
+	background: var(--paper);
+}
+
+.example .bridge:first-child {
+	margin-top: 0;
+}
+
+/* The full version: parts, sections, and the arguments in each. */
+
+.part {
+	margin-top: 4rem;
+	padding-top: 1.3rem;
+	border-top: 1px solid var(--ink);
+	font-size: 2.05rem;
+	line-height: 1.06;
+}
+
+.section {
+	margin: 3rem 0 0.7rem;
+	font-size: 1.55rem;
+	font-weight: 400;
+}
+
+.part + .section {
+	margin-top: 1.2rem;
+}
+
+/* What leads from one argument to the next. */
+
+.bridge {
+	margin: 1.4rem 0 1.1rem;
+}
+
+h2 + .bridge,
+.section + .bridge {
+	margin-top: 0;
+}
+
+/* The notes of an entry that is set out elsewhere stand close under its sentence. */
+
+.bridge + .remarks {
+	margin: -0.6rem 0 1.1rem;
+}
+
+/* The sources of a page: the works, then each reference under its number. */
+
+.refs {
+	margin-top: 4rem;
+	border-top: 1px solid var(--ink);
+}
+
+.refs h2 {
+	margin-top: 1.4rem;
+}
+
+.sources {
+	list-style: none;
+	padding: 0;
+	font-size: 0.93rem;
+	line-height: 1.42;
+}
+
+.sources li {
+	display: flex;
+	gap: 0.5rem;
+	margin: 0;
+	padding: 0.6rem 0;
+	border-top: 1px solid var(--line);
+}
+
+.sources.bare li {
+	display: block;
+}
+
+.sources .num {
+	flex: none;
+	min-width: 2.2rem;
+	color: var(--soft);
+	font-family: var(--label);
+	font-size: 0.68rem;
+	line-height: 1.32rem;
+}
+
+.sources li > div {
+	flex: 1;
+	min-width: 0;
+}
+
+.label {
+	display: block;
+	margin-top: 0.2rem;
+	color: var(--soft);
+	font-family: var(--label);
+	font-size: 0.68rem;
+	line-height: 1.5;
+}
+
+.back {
+	margin: 0.5rem 0 0.1rem;
+	padding: 0.4rem 0.9rem;
+	border: 0;
+	border-radius: 0;
+	background: var(--ink);
+	color: var(--paper);
+	font-family: var(--label);
+	font-size: 0.68rem;
+	cursor: pointer;
+}
+
+.back[hidden] {
+	display: none;
+}
+
+/* Lists of links. */
+
+.links {
+	list-style: none;
+	padding: 0;
+}
+
+.links li {
+	margin: 0;
+	padding: 0.75rem 0;
+	border-top: 1px solid var(--line);
+}
+
+.links a {
+	display: block;
+	font-size: 1.2rem;
+	font-weight: 500;
+	line-height: 1.25;
+}
+
+.links p {
+	margin: 0.15rem 0 0;
+}
+
+.sources li:target {
+	background: var(--mark);
+	box-shadow: 0 0 0 0.4rem var(--mark);
+}
+
+/* The chart of a whole work. Black: the main form of an argument. Grey:
+   another version. A filled box has an argument of its own, an empty one has
+   none. Blue: a central argument of the work. */
+
+.boxes {
+	display: block;
+	width: 100%;
+	height: auto;
+	overflow: visible;
+}
+
+/* A box that is pressed takes no focus ring and no selection: the ring would be drawn at the scale of the chart,
+   many times its width, and the box already shows that the pointer is on it. */
+
+.boxes,
+.boxes a {
+	outline: none;
+	-webkit-user-select: none;
+	user-select: none;
+	-webkit-tap-highlight-color: transparent;
+}
+
+.boxes a:focus,
+.boxes a:focus-visible {
+	outline: none;
+}
+
+.boxes path {
+	fill: none;
+	stroke: var(--ink);
+	stroke-width: 1px;
+	vector-effect: non-scaling-stroke;
+}
+
+.boxes path.other,
+.boxes .other > path,
+.boxes path.grey {
+	stroke: var(--mid);
+}
+
+.boxes rect {
+	fill: var(--ink);
+	stroke: var(--ink);
+	stroke-width: 1px;
+	vector-effect: non-scaling-stroke;
+}
+
+.boxes .leaf rect {
+	fill: var(--paper);
+}
+
+/* What the whole work sets out to show, in the chart and where the argument is named. */
+
+.boxes .central rect {
+	fill: var(--central);
+	stroke: var(--central);
+}
+
+.boxes .central.leaf rect {
+	fill: var(--paper);
+}
+
+.uses .central,
+.peek .kicker {
+	color: var(--central);
+}
+
+/* A premise that nobody states, as in the lists of steps. */
+
+.boxes .added rect {
+	stroke-dasharray: 2.4 1.8;
+}
+
+.boxes .other rect {
+	fill: var(--mid);
+	stroke: var(--mid);
+}
+
+.boxes .other.leaf rect {
+	fill: var(--paper);
+}
+
+/* The argument being read or under the pointer in red, and in a lighter red
+   everything that argument rests on. */
+
+.boxes .rests rect {
+	fill: var(--blush);
+	stroke: var(--blush);
+}
+
+.boxes .here rect {
+	fill: var(--red);
+	stroke: var(--red);
+}
+
+.boxes .rests.leaf rect,
+.boxes .here.leaf rect {
+	fill: var(--paper);
+}
+
+/* An objection or an answer is one box, so its mark is drawn larger. */
+
+.boxes .alone.here rect {
+	stroke-width: 3px;
+}
+
+/* A statement elsewhere whose argument is the one marked, or one it rests
+   on: the same argument a second time, not a part of it. */
+
+.boxes .copy rect {
+	fill: var(--copy);
+	stroke: var(--copy);
+}
+
+/* The box under the pointer is drawn larger and filled, whatever it is. */
+
+.boxes a:hover rect,
+.boxes .at rect,
+.boxes .leaf .at rect {
+	fill: var(--red);
+	stroke: var(--red);
+	stroke-width: 3px;
+}
+
+.boxes rect {
+	transition:
+		fill 0.2s linear,
+		stroke 0.2s linear;
+}
+
+/* The argument of the box under the pointer, in an abridged form, laid over
+   the text beside the chart, which shows through blurred. */
+
+.peek {
+	display: flex;
+	align-items: center;
+	position: fixed;
+	z-index: 25;
+	right: 0;
+	bottom: 0;
+	left: 0;
+	max-height: 60vh;
+	padding: 1.1rem 1rem 0.9rem 2.4rem;
+	overflow: hidden;
+	border-top: 1px solid var(--ink);
+	background: rgba(243, 239, 230, 0.94);
+	font-size: 0.9rem;
+	opacity: 0;
+	visibility: hidden;
+	pointer-events: none;
+	transition:
+		opacity 0.22s linear,
+		visibility 0s linear 0.22s;
+}
+
+.peek.shown {
+	opacity: 1;
+	visibility: visible;
+	transition-delay: 0s;
+}
+
+.peek > div {
+	width: 100%;
+	max-height: 100%;
+	transform: translateY(0.6rem);
+	transition: transform 0.32s cubic-bezier(0.3, 0.7, 0.2, 1);
+}
+
+.peek.shown > div {
+	transform: none;
+}
+
+.peek-title {
+	margin: 0;
+	font-size: 1.38rem;
+	font-weight: 500;
+	letter-spacing: -0.012em;
+	line-height: 1.16;
+}
+
+.peek .aim {
+	margin: 0.25rem 0 0;
+	color: var(--soft);
+	font-style: italic;
+	line-height: 1.4;
+}
+
+.peek .steps {
+	padding-left: 0;
+}
+
+.peek .steps .p {
+	background: var(--paper);
+}
+
+/* The answers to a question about the work, each in a line with whose answer
+   it is, close enough together for all to stand on one screen. */
+
+.peek .answers {
+	margin: 0.7rem 0 0;
+	padding: 0;
+	border-top: 1px solid var(--ink);
+	list-style: none;
+}
+
+.peek .answers li {
+	padding: 0.42rem 0 0.46rem;
+	border-bottom: 1px solid var(--line);
+	font-size: 0.94em;
+	line-height: 1.32;
+}
+
+.peek .answers .whose {
+	display: block;
+	margin-top: 0.1rem;
+	color: var(--soft);
+	font-family: var(--label);
+	font-size: 0.7em;
+}
+
+.peek.tap .answers li {
+	padding: 0.28rem 0 0.3rem;
+	font-size: 0.7rem;
+}
+
+.peek-more {
+	margin: 0.7rem 0 0;
+	color: var(--soft);
+	font-family: var(--label);
+	font-size: 0.68rem;
+	line-height: 1.5;
+}
+
+.peek-more .by-press,
+.peek.tap .peek-more .by-box {
+	display: none;
+}
+
+.peek.tap .peek-more .by-press {
+	display: inline;
+}
+
+/* In the sheet of a narrow screen the argument of a pressed box lies under
+   the chart, in small type so that the chart keeps most of the screen;
+   pressing the argument leads to its place in the text. */
+
+.peek.tap {
+	z-index: 30;
+	align-items: flex-start;
+	/* One height for every argument, so that the chart above keeps one room and does not move from press to press. */
+	height: 46vh;
+	max-height: none;
+	padding: 0.7rem 1rem 0.8rem;
+	overflow-y: auto;
+	font-size: 0.66rem;
+	pointer-events: auto;
+	cursor: pointer;
+	-webkit-tap-highlight-color: transparent;
+}
+
+.peek.tap > div {
+	max-height: none;
+}
+
+.peek.tap .peek-title {
+	font-size: 0.92rem;
+}
+
+.peek.tap .aim {
+	margin-top: 0.1rem;
+	font-size: 0.66rem;
+}
+
+.peek.tap .steps {
+	/* An argument with a conclusion inside it has a second line beside its steps, which needs its own room. */
+	padding-left: calc((var(--cols) - 1) * var(--rail));
+	margin-top: 0.45rem;
+	font-size: 0.7rem;
+	line-height: 1.32;
+	--gap: 0.22rem;
+}
+
+.peek.tap .steps li {
+	padding: 0.28rem 0.5rem 0.3rem 0;
+}
+
+.peek.tap .steps .n {
+	width: 1.5rem;
+	font-size: 0.56rem;
+	line-height: 0.93rem;
+}
+
+.peek.tap .src {
+	margin-top: 0.05rem;
+	font-size: 0.56rem;
+	line-height: 1.4;
+}
+
+.peek.tap .peek-more {
+	margin-top: 0.4rem;
+	font-size: 0.58rem;
+}
+
+/* The step that the box stands for. */
+
+.peek .steps .at {
+	box-shadow:
+		0 0 0 2px var(--paper),
+		0 0 0 4px var(--red);
+}
+
+/* The landing page opens as a row of full screens, each with a few words
+   beside the chart of a whole work. As it stands here, without the script,
+   the chart is shown once under the headline and the words follow. */
+
+.story {
+	display: flex;
+	flex-direction: column;
+	max-width: 43rem;
+	margin: 0 auto;
+	padding: 1.8rem 1rem 0;
+}
+
+.screen {
+	order: 2;
+	margin-bottom: 1.6rem;
+}
+
+.screen:first-of-type {
+	order: 0;
+}
+
+.screen h2 {
+	margin-top: 0;
+}
+
+.scene {
+	order: 1;
+	position: relative;
+	margin-bottom: 1.6rem;
+}
+
+.scene .boxes {
+	max-height: min(46rem, 78vh);
+}
+
+.scene-title,
+.shut {
+	display: none;
+}
+
+/* A premise for which no argument is given appears when its argument is
+   selected, which takes the script. */
+
+html:not(.grown) .boxes .leaf {
+	display: none;
+}
+
+/* On the page of a work the chart stands in the page itself, above the text. */
+
+main > .scene {
+	max-width: 43rem;
+	margin: 1.8rem auto 0;
+	padding: 0 1rem;
+}
+
+main > .scene .boxes {
+	max-height: 60vh;
+}
+
+.scene circle {
+	fill: var(--red);
+}
+
+.scene .other > circle {
+	fill: var(--mid);
+}
+
+.scene .n:not(.open) > .in {
+	visibility: hidden;
+}
+
+/* With the script the chart stays in place and changes with the screen being
+   read: a box moves out of the box it supports, and the view draws back to
+   take in what has been added. On a narrow screen the chart has the upper
+   part of the screen, and the words of each screen pass below it. */
+
+.grown .story {
+	display: block;
+	max-width: none;
+	padding: 0;
+}
+
+.grown .scene {
+	position: sticky;
+	z-index: 2;
+	top: var(--bar);
+	height: 44vh;
+	margin: 0;
+	overflow: hidden;
+	border-bottom: 1px solid var(--line);
+	background: var(--paper);
+}
+
+/* The chart waits for the script that lays it out, and then comes in softly.
+   The script starts as soon as the chart itself has been read, and takes its
+   own layout away again if it fails, so no clock is needed here: a chart
+   shown before it is laid out would be a tangle over the text. */
+
+.grown .scene .boxes {
+	transition: opacity 0.6s ease;
+}
+
+.grown .scene:not(.ready) .boxes,
+.grown .scene:not(.ready) .scene-title {
+	visibility: hidden;
+	opacity: 0;
+}
+
+/* A page opened at a place shows nothing of its text until the place is there. */
+
+.arriving main,
+.arriving .run,
+.arriving .foot {
+	visibility: hidden;
+}
+
+/* The mark of an arrival: one hairline in ink across the head of the place,
+   there at once and then gone. No colour, no shadow, and nothing that grows. */
+
+.marked {
+	position: relative;
+}
+
+.arrival {
+	position: absolute;
+	z-index: 1;
+	top: -0.4rem;
+	right: 0;
+	left: 0;
+	height: 1px;
+	background: var(--ink);
+	pointer-events: none;
+	animation: arrival 1.6s ease-out both;
+}
+
+@keyframes arrival {
+	from {
+		opacity: 0;
+	}
+
+	12% {
+		opacity: 1;
+	}
+
+	35% {
+		opacity: 1;
+	}
+
+	to {
+		opacity: 0;
+	}
+}
+
+/* From one page to the next, nothing shows twice. The old page goes first and
+   the new one comes in after it; the bar keeps still; the thing that was
+   pressed travels, as one sharp picture, to the place it leads to. The chart
+   goes and comes with the page, and keeps still when the page stays the same:
+   a place far off on the same page is reached this way too. */
+
+/* With a pointer only. On a phone the browsers place a picture of the bar
+   wrongly while the page changes (Safari on iOS and Chrome on Android both
+   lost the bar for the half second, seen on the simulators), and a page that
+   goes and comes as a whole leaves the screen empty for a moment. There the
+   page changes as the browser changes it: the old page stays until the new
+   one is ready at its place. */
+
+@media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
+	@view-transition {
+		navigation: auto;
+	}
+
+	.top {
+		view-transition-name: bar;
+	}
+
+	.grown .scene {
+		view-transition-name: chart;
+	}
+}
+
+::view-transition-old(root),
+::view-transition-old(chart),
+::view-transition-old(place):only-child {
+	animation: 0.16s cubic-bezier(0.4, 0, 1, 1) both page-out;
+}
+
+::view-transition-new(root),
+::view-transition-new(place):only-child {
+	animation: 0.42s cubic-bezier(0.22, 0.78, 0.24, 1) 0.16s both page-in;
+}
+
+.backward::view-transition-new(root) {
+	animation-name: page-in-back;
+}
+
+::view-transition-new(chart) {
+	animation: 0.42s cubic-bezier(0.22, 0.78, 0.24, 1) 0.16s both page-in-still;
+}
+
+/* Of two pictures of one thing, only the new one is shown. */
+
+::view-transition-old(bar),
+::view-transition-old(place),
+.onward::view-transition-old(chart),
+.backward::view-transition-old(chart) {
+	display: none;
+}
+
+::view-transition-old(place):only-child {
+	display: block;
+}
+
+::view-transition-new(bar),
+::view-transition-new(place),
+.onward::view-transition-new(chart),
+.backward::view-transition-new(chart) {
+	animation: none;
+	mix-blend-mode: normal;
+}
+
+/* The thing that travels keeps its size: where its place is wider or narrower,
+   the picture is not stretched. */
+
+::view-transition-new(place) {
+	width: 100%;
+	height: 100%;
+	object-fit: none;
+	object-position: left top;
+}
+
+::view-transition-group(place) {
+	animation-duration: 0.5s;
+	animation-timing-function: cubic-bezier(0.3, 0.7, 0.2, 1);
+}
+
+@keyframes page-out {
+	to {
+		opacity: 0;
+	}
+}
+
+@keyframes page-in {
+	from {
+		transform: translateY(0.6rem);
+		opacity: 0;
+	}
+}
+
+@keyframes page-in-back {
+	from {
+		transform: translateY(-0.6rem);
+		opacity: 0;
+	}
+}
+
+@keyframes page-in-still {
+	from {
+		opacity: 0;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.arrival {
+		display: none;
+	}
+
+	.run-line {
+		transition: none;
+	}
+
+	::view-transition-group(*),
+	::view-transition-old(*),
+	::view-transition-new(*) {
+		animation: none;
+	}
+}
+
+/* A page that is all text has no place for the chart on a narrow screen: the
+   tab of the bar opens it as a sheet over the page, on the landing page too. */
+
+.grown main > .scene {
+	display: none;
+	max-width: none;
+	padding: 0;
+}
+
+.grown .scene.open,
+.grown main > .scene.open {
+	display: block;
+	position: fixed;
+	z-index: 19;
+	top: var(--bar);
+	right: 0;
+	left: 0;
+	height: calc(100vh - var(--bar));
+	margin: 0;
+	border-bottom: 1px solid var(--ink);
+	box-shadow: 0 0.7rem 1.6rem rgba(28, 26, 23, 0.12);
+}
+
+.scene.open .shut {
+	display: block;
+	position: absolute;
+	bottom: 1rem;
+	left: 1rem;
+	font-family: var(--label);
+	font-size: 0.72rem;
+}
+
+.scene.open.pinned .shut {
+	display: none;
+}
+
+/* The numbers of the steps of the argument under the pointer, each inside
+   its own box: in the colour of the paper on a filled box, in red on an
+   empty one. */
+
+/* What a link in the text leads to in another work: a second frame, around the
+   block that names the work and around the box that the link belongs to. */
+
+.abroad {
+	visibility: hidden;
+	opacity: 0;
+	pointer-events: none;
+	transition:
+		opacity 0.2s linear,
+		visibility 0s linear 0.2s;
+}
+
+.abroad.shown {
+	visibility: visible;
+	opacity: 1;
+	transition: opacity 0.24s linear 0.1s;
+}
+
+.abroad .block {
+	fill: var(--red);
+	stroke: none;
+}
+
+.abroad .ring {
+	fill: none;
+	stroke: var(--red);
+	stroke-width: 1px;
+}
+
+.abroad text {
+	fill: var(--paper);
+	font-family: var(--label);
+	font-size: 0.62rem;
+	text-anchor: middle;
+	dominant-baseline: central;
+}
+
+.boxes .num {
+	fill: var(--paper);
+	font-family: var(--label);
+	font-weight: 600;
+	text-anchor: middle;
+	pointer-events: none;
+}
+
+.boxes .num.hollow {
+	fill: var(--red);
+}
+
+.grown .scene .boxes {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	max-height: none;
+	overflow: hidden;
+}
+
+.grown .screen {
+	max-width: 43rem;
+	min-height: 50vh;
+	margin: 0 auto;
+	padding: 1.6rem 1rem 2.4rem;
+}
+
+/* A link to the words of a screen stops below the chart, which covers the upper part. */
+
+.grown .words > [id] {
+	scroll-margin-top: calc(var(--bar) + 44vh + 1.6rem);
+}
+
+.grown .view,
+.grown .n,
+.grown .up {
+	transition:
+		transform 0.9s cubic-bezier(0.3, 0.7, 0.2, 1),
+		opacity 0.5s linear,
+		visibility 0s linear;
+}
+
+/* What is out of sight is not drawn at all, once it has faded. */
+
+.grown .gone {
+	opacity: 0;
+	visibility: hidden;
+	pointer-events: none;
+	transition:
+		transform 0.9s cubic-bezier(0.3, 0.7, 0.2, 1),
+		opacity 0.5s linear,
+		visibility 0s linear 0.5s;
+}
+
+/* Boxes that come in or go out for what is selected, or for the choice under
+   the chart, take a third of a second: long enough to be followed, short
+   enough to answer the hand. */
+
+.grown .quick .view,
+.grown .quick .n,
+.grown .quick .up {
+	transition:
+		transform 0.36s cubic-bezier(0.22, 0.78, 0.24, 1),
+		opacity 0.28s linear,
+		visibility 0s linear;
+}
+
+.grown .quick .gone {
+	transition:
+		transform 0.36s cubic-bezier(0.22, 0.78, 0.24, 1),
+		opacity 0.22s linear,
+		visibility 0s linear 0.3s;
+}
+
+.scene.still *,
+.scene.still {
+	transition: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.grown .view,
+	.grown .n,
+	.grown .up,
+	.grown .gone,
+	.grown .quick .n,
+	.grown .quick .up,
+	.grown .quick .view,
+	.grown .quick .gone,
+	.grown .scene-title {
+		transition: none;
+	}
+}
+
+/* The foot of every page. */
+
+.foot {
+	width: 100%;
+	max-width: 41rem;
+	margin: auto auto 0;
+	padding: 0 1rem 2.2rem;
+	color: var(--soft);
+	font-family: var(--label);
+	font-size: 0.68rem;
+	line-height: 1.5;
+}
+
+.foot p {
+	margin: 0 0 0.4rem;
+}
+
+.foot p:first-child {
+	padding-top: 1.2rem;
+	border-top: 1px solid var(--ink);
+}
+
+.foot a {
+	color: var(--ink);
+}
+
+.foot-line {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	gap: 0.2rem 1.4rem;
+}
+
+@media (max-width: 23.99em) {
+	.site {
+		gap: 0.9rem;
+	}
+
+	.top {
+		font-size: 0.7rem;
+	}
+
+	.mark {
+		gap: 0.34rem;
+		font-size: 0.78rem;
+	}
+
+	.tools {
+		gap: 0.25rem;
+		font-size: 0.6rem;
+	}
+
+	.tool {
+		padding: 0.25rem 0.28rem;
+	}
+}
+
+@media (min-width: 48em) {
+	h1 {
+		font-size: 2.6rem;
+		line-height: 1.03;
+	}
+
+	hgroup > .when {
+		font-size: 1.3rem;
+	}
+
+	h2 {
+		font-size: 2.05rem;
+	}
+
+	h3 {
+		font-size: 1.5rem;
+	}
+
+	.part {
+		font-size: 2.6rem;
+	}
+
+	.section {
+		font-size: 1.85rem;
+	}
+
+	.column {
+		padding-top: 2.4rem;
+		padding-bottom: 4.4rem;
+	}
+
+	/* The lines beside the steps stand in the margin, and the boxes keep the edge of the text. */
+
+	.steps {
+		padding-left: 0;
+	}
+}
+
+/* Wide enough for the name and the whole bar in one row. */
+
+@media (max-width: 59.99em) {
+	/* On a narrow screen the band has room for two lines, which a section and an argument take, and keeps that
+	   height with one line, so that it does not change from argument to argument. Where a page has three levels
+	   of headings the band names the section and the argument; the part is in the contents. */
+
+	.headed {
+		--run: 2.6rem;
+	}
+
+	.run {
+		font-size: 0.66rem;
+	}
+
+	.run.deep .run-in a.run-2.led {
+		display: none;
+	}
+}
+
+@media (min-width: 60em) {
+	html {
+		--bar: 3.6rem;
+	}
+
+	/* Each title keeps to one line where there is room for it. */
+
+	.run-in a {
+		display: inline-block;
+		max-width: 100%;
+	}
+
+	.top-in {
+		flex-wrap: nowrap;
+		gap: 1.7rem;
+		max-width: 66rem;
+		margin: 0 auto;
+	}
+
+	.mark {
+		height: 100%;
+		margin-right: auto;
+		font-size: 1.12rem;
+	}
+
+	.tool {
+		padding: 0.32rem 0.6rem;
+	}
+
+	.get {
+		position: relative;
+		right: auto;
+		bottom: auto;
+	}
+
+	.get .panel {
+		top: calc(100% + 0.9rem);
+	}
+
+	.top {
+		font-size: 0.86rem;
+	}
+
+	.site {
+		order: 0;
+		width: auto;
+		height: auto;
+		gap: 1.7rem;
+	}
+
+	.toc .panel {
+		left: auto;
+		right: 1rem;
+		width: 30rem;
+	}
+}
+
+/* Room beside the text for the chart of the whole work. */
+
+@media (min-width: 72em) {
+	.tab-chart,
+	.shut {
+		display: none;
+	}
+
+	.split {
+		display: grid;
+		grid-template-columns: minmax(0, 41rem) minmax(0, 1fr);
+		column-gap: 2.6rem;
+		max-width: 66rem;
+		margin: 0 auto;
+		padding: 0 1rem;
+	}
+
+	.split > .column {
+		margin: 0;
+		padding-right: 0;
+		padding-left: 0;
+	}
+
+	/* Beside the chart the band has the whole width of the layout for its one line. */
+
+	.run-split .run-in {
+		max-width: 66rem;
+	}
+
+	/* Wide enough for the chart beside the words: each screen is as tall as
+	   the window, and the chart lies over the whole page, to the right of the
+	   words and later of the text, letting the pointer through to the page. */
+
+	.grown .story {
+		display: contents;
+	}
+
+	.grown .scene {
+		height: calc(100vh - var(--bar));
+		margin-bottom: calc(var(--bar) - 100vh);
+		border: 0;
+		background: none;
+		pointer-events: none;
+	}
+
+	.grown main > .scene {
+		display: block;
+	}
+
+	.grown .scene a {
+		pointer-events: auto;
+	}
+	/* A box that a screen does not show yet waits inside another box and must not take the pointer from that box. */
+	.grown .scene .gone a {
+		pointer-events: none;
+	}
+
+	.grown .screen {
+		display: flex;
+		align-items: center;
+		max-width: 66rem;
+		min-height: calc(100vh - var(--bar));
+		padding: 2rem 1rem;
+	}
+
+	.grown .words {
+		width: 27rem;
+	}
+
+	.grown .words > [id] {
+		scroll-margin-top: calc(var(--bar) + var(--run) + 1rem);
+	}
+
+	.grown .screen h1,
+	.grown .screen h2 {
+		margin: 0 0 1.3rem;
+		font-size: 2.6rem;
+		line-height: 1.04;
+	}
+
+	.grown .screen .lead {
+		margin-bottom: 1.6rem;
+	}
+
+	.grown .scene-title {
+		display: block;
+		position: absolute;
+		/* One measure for all, so that each breaks into two even lines and none runs up to the next. */
+		max-width: 13em;
+		margin: 0;
+		text-wrap: balance;
+		color: var(--soft);
+		font-family: var(--label);
+		font-size: 0.66rem;
+		line-height: 1.35;
+		transition:
+			left 0.9s cubic-bezier(0.3, 0.7, 0.2, 1),
+			top 0.9s cubic-bezier(0.3, 0.7, 0.2, 1),
+			width 0.9s cubic-bezier(0.3, 0.7, 0.2, 1),
+			opacity 0.5s linear;
+	}
+
+	/* The argument under the pointer covers the text from the bar down. */
+
+	.peek {
+		top: var(--bar);
+		right: auto;
+		max-height: none;
+		padding: 1.4rem 1.6rem 1.4rem 2.4rem;
+		border-top: 0;
+		background: rgba(243, 239, 230, 0.94);
+		font-size: inherit;
+	}
+
+	/* While the line that names the section shows, the argument begins under it. */
+
+	.running .peek {
+		top: calc(var(--bar) + var(--run));
+	}
+
+	.foot-split {
+		max-width: 66rem;
+	}
+
+	.foot-split p {
+		max-width: 41rem;
+	}
+}
+
+@media print {
+	body {
+		padding-top: 0;
+	}
+
+	.run {
+		display: none;
+	}
+
+	.top {
+		position: static;
+	}
+
+	.note-body {
+		position: static;
+		display: block;
+		visibility: visible;
+		opacity: 1;
+		box-shadow: none;
+	}
+
+	.back,
+	.site,
+	.tools,
+	.scene {
+		display: none;
+	}
+}
+
+/* A wide window that is not tall: the words of a screen are set smaller, so that a screen holds them. */
+
+@media (min-width: 72em) and (max-height: 49.99em) {
+	.grown .screen h1,
+	.grown .screen h2 {
+		margin-bottom: 0.9rem;
+		font-size: 2.05rem;
+	}
+
+	.grown .screen .lead {
+		margin-bottom: 1.1rem;
+		font-size: 1.05rem;
+	}
+}
+
+/* Where the browser can blur what lies behind, the text under the argument shows through blurred. */
+
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+	.peek {
+		background: rgba(243, 239, 230, 0.8);
+		-webkit-backdrop-filter: blur(8px);
+		backdrop-filter: blur(8px);
+	}
+}
+
+/* On a phone 100vh reaches under the browser's own bars; where the browser
+   knows the part of the screen that shows, the sheet with the chart is sized
+   by that part. */
+
+@supports (height: 100dvh) {
+	.grown .scene.open,
+	.grown main > .scene.open {
+		height: calc(100dvh - var(--bar));
+	}
+}

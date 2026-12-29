@@ -1,0 +1,62 @@
+---
+// One work with its label: how much of it was read, on what legal basis, and
+// when that was checked. A work that was not read names the works through
+// which it is known.
+import { date, shortName, source, terms, type Source, type Topic } from "../lib/content";
+
+interface Props {
+	item: Source;
+	topic: Topic;
+}
+const { item, topic } = Astro.props;
+const licence = item.licence ? terms(item.licence) : undefined;
+---
+
+<span class="source">
+	{item.author && <>{item.author}, </>}
+	{item.url ? <a href={item.url}>{item.title}</a> : <span>{item.title}</span>}
+	{item.year && item.kind !== "reported" && <> ({item.year})</>}
+	{item.detail && <>, {item.detail}</>}.
+	<span class="label">
+		{item.abstract && <>Only the abstract was read. </>}
+		{
+			item.basis && (
+				<>
+					Legal basis: {item.basis}. Checked on {date(item.checked!)}.
+				</>
+			)
+		}
+		{
+			item.silent && (
+				<>
+					No open licence is stated. {item.terms} Read for non-commercial research under{" "}
+					<a href="/legal/#research">section 29(1) of the United Kingdom’s Copyright, Designs and Patents Act 1988</a>; no court is known to the project to have decided whether the section allows a work to be given to an AI. Checked on{" "}
+					{date(item.checked!)}. <a href="/legal/#removal">Request removal</a>
+				</>
+			)
+		}
+		{
+			item.licence && (
+				<>
+					Legal basis: licence <a href={item.licenceUrl}>{item.licence}</a>, which gives every person the right to copy the work “{licence!.words}” (
+					<a href={licence!.url}>{licence!.section}</a>
+					{licence!.versions && <> {licence!.versions}</>}).{item.licenceNote && <> {item.licenceNote}</>} Checked on {date(item.checked!)}.
+				</>
+			)
+		}
+		{
+			item.kind === "reported" && (
+				<>
+					Known through{" "}
+					{item.via!.map((id, i) => (
+						<>
+							{i > 0 && (i === item.via!.length - 1 ? " and " : ", ")}
+							<a href={`#src-${id}`}>{shortName(source(topic, id))}</a>
+						</>
+					))}
+					.
+				</>
+			)
+		}
+	</span>
+</span>
